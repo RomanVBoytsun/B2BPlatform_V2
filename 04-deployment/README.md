@@ -1,7 +1,17 @@
 # Модель развёртывания
 
-Prototype и Production.
+Описание Prototype и Production, включая C4 Deployment, на основании [архитектуры](../02-architecture/README.md), [технологического стека](../03-technology-stack/README.md) и [требований](../01-requirements/README.md). Исторические решения автоматически не наследуются.
 
-Раздел предусмотрен согласованной структурой проекта. Содержание предстоит разработать; архитектурные и технические решения пока не зафиксированы в этом разделе.
+## Содержание
+
+1. [Общая модель развёртывания](01-deployment-overview/README.md).
+2. [Prototype](02-prototype/README.md).
+3. [Production](03-production/README.md).
+4. [Сеть и конфигурация](04-network-and-configuration/README.md).
+5. [Эксплуатация данных](05-data-operations/README.md).
+6. [Инфраструктура и эксплуатация](06-infrastructure-and-runbooks/README.md).
+7. [Переход между окружениями](07-environment-transition/README.md).
+
+Статус: структура подготовлена; модели и конфигурации предстоит разработать.
 
 [Вернуться в оглавление](../README.md)
