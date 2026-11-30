@@ -8,19 +8,12 @@
 2. [Бизнес-модель и идентификация организаций](01-business-model-and-organization-identity.md).
 3. [Полномочия и жизненный цикл тенанта](02-authority-and-tenant-lifecycle.md).
 4. [Технические требования](03-technical-requirements.md).
-5. [Технологический стек](05-technology-stack-legacy.md) (Актуализирован в рамках Архитектуры C4 — [актуальный технологический стек](../05-technology-stack/README.md)).
-6. [Модель развертывания](06-deployment-model-legacy.md) (Актуализирована в рамках Архитектуры C4 — [актуальная модель развёртывания](../06-deployment/README.md)).
+5. [Технологический стек](05-technology-stack-legacy.md) (историческая версия; [раздел технологического стека](../03-technology-stack/README.md) предстоит разработать).
+6. [Модель развертывания](06-deployment-model-legacy.md) (историческая версия; [раздел модели развёртывания](../04-deployment/README.md) предстоит разработать).
 7. [Проектирование, проверки и приёмка](04-design-validation-and-acceptance.md).
 
 ## Приложения
 
-- [A. Идентификация организаций и исправление связей](../03-appendices/A-organization-identity-and-link-correction.md).
-- [B. Подключение и первичное назначение](../03-appendices/B-onboarding-and-first-assignment.md).
-- [C. Смена и восстановление администраторов](../03-appendices/C-administrator-change-and-recovery.md).
-- [D. Клиентская авторизация и полномочия](../03-appendices/D-client-authorization-and-permissions.md).
-- [E. Договоры и документы](../03-appendices/E-contracts-and-documents.md).
-- [F. Межтенантное редактирование карточек](../03-appendices/F-cross-tenant-profile-editing.md).
-- [G. Подтверждение полномочий и отзыв права записи](../03-appendices/G-authority-proof-and-write-revocation.md).
-- [H. Аудит, выгрузка и архив](../03-appendices/H-audit-export-and-archive.md).
+[Приложения A–H](appendices/README.md) — отдельные документы пока отсутствуют.
 
-[Вернуться в оглавление репозитория](../../README.md).
+[Вернуться в оглавление репозитория](../README.md).
