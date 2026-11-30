@@ -5,3 +5,5 @@ Architecture Decision Records в Markdown. Архитектурные решен
 Статус: решения предстоит разработать и согласовать.
 
 [К разделу архитектуры](../README.md)
+
+[Перечень ADR — Draft](01-adr-roadmap-draft.md)

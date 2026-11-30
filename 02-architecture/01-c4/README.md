@@ -5,3 +5,5 @@
 Статус: модели предстоит разработать.
 
 [Стандарт описания архитектуры](../00-architecture-description-standard.md) · [К разделу архитектуры](../README.md)
+
+[C4 L1–L2 — Draft](01-c4-draft.md) · [Structurizr DSL](workspace.dsl)
