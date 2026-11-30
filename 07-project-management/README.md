@@ -4,6 +4,8 @@
 
 ## Содержание
 
+- [Методология проекта — ADID](00-project-methodology.md) — согласована владельцем проекта.
+
 1. [Структура проекта](01-project-structure.md).
 2. [План проекта](02-project-plan/README.md).
 3. [Статус проекта](03-project-status/README.md).
