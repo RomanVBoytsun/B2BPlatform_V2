@@ -3990,13 +3990,53 @@
       "source": "05-joining-contract.md",
       "blob": "b2803411a64c59adc4e44307ff1f186acff55798",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
       "findings": [
-        "Исправлено двуязычное оформление; визуальный рендер не выполнен."
+        "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
+        "4 архитектурных, 3 покрытия, 6 выполнения — все 13 кодов и контекстных переводов совпадают с CT-001."
       ],
-      "rule_references": []
+      "rule_references": [
+        "JC-470–473, JC-480–482, JC-488"
+      ],
+      "status_labels": [
+        "Независимые статусы",
+        "Архитектура",
+        "Draft",
+        "Черновик",
+        "Review",
+        "На рассмотрении",
+        "Accepted",
+        "Согласовано",
+        "Superseded",
+        "Заменено",
+        "Покрытие",
+        "Unmapped",
+        "Не сопоставлено",
+        "Partial",
+        "Частичное покрытие",
+        "Mapped",
+        "Сопоставлено",
+        "Проверка",
+        "Not Run",
+        "Не выполнено",
+        "Running",
+        "Выполняется",
+        "Passed",
+        "Пройдено",
+        "Failed",
+        "Не пройдено",
+        "Blocked",
+        "Заблокировано",
+        "Retest Required",
+        "Требуется повторная проверка"
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001, DDD-паспортом и контекстным справочником",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-traceability-gate.svg",
@@ -4034,18 +4074,27 @@
       "source": "contexts/joining-contracts/",
       "blob": "7ac7931ec6f831d4b8c106ce9e9077d6c440c512",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Логическое владение договорными фактами отделено от идентичностей, полномочий, эксплуатации, выдачи и аудита; физическая граница не утверждается."
+      ],
+      "rule_references": [
+        "JC-491–510; DDD-паспорт README"
+      ],
       "status_labels": [
         "Joining Contracts — логическая граница",
         "Organization Registry · Identity &amp; Employment · Authority &amp; Access",
         "Joining Contracts: договор, факты, версии условий, проверка, корректировка",
         "Tenant Lifecycle: эксплуатация · Contract Document Access: выдача",
         "Общие механизмы: CRIT, SOD, Independent Audit"
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001, DDD-паспортом и контекстным справочником",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-ddd-invariant.svg",
@@ -4085,29 +4134,42 @@
       "source": "contexts/joining-contracts/",
       "blob": "37f5427e0c742421ae0cd3434597e70039a72869",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "S1 и S2, пять критериев сравнения и открытый выбор соответствуют паспорту."
+      ],
+      "rule_references": [
+        "JC-491–510; service-boundary-assessment.md"
+      ],
       "status_labels": [
         "Кандидаты сервисной границы",
         "S1 — модуль Joining Contracts внутри Control Plane",
         "S2 — самостоятельный исполняемый сервис Joining Contracts",
         "Оценка: связанность, транзакции, масштабирование, выпуск, эксплуатация",
         "Решение открыто; C4 L2 не утверждена"
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001, DDD-паспортом и контекстным справочником",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/status-formatting-standard.svg",
       "source": "joining-contract-statuses.md",
       "blob": "92dc3065ed209610bc49466fdd7ec35b4a72fcba",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Четыре контекстные пары Terminated и Failed совпадают со справочником; английская и русская подписи отдельными строками."
+      ],
+      "rule_references": [
+        "AUD-16; FMT-P03, FMT-P06–07"
+      ],
       "status_labels": [
         "Одинаковый код — контекстное наименование",
         "Договор",
@@ -4122,7 +4184,12 @@
         "Проверка",
         "Failed",
         "Не пройдено"
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001, DDD-паспортом и контекстным справочником",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     }
   ]
 }
