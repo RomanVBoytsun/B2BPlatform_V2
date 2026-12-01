@@ -1092,12 +1092,36 @@
       "source": "05-joining-contract.md",
       "blob": "f5d058af93de9cca0feafada489d76a6508114d3",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
-      "status_labels": []
+      "findings": [
+        "Пять независимых измерений и совокупная проверка отражены."
+      ],
+      "rule_references": [
+        "JC-08, JC-139–141, JC-302"
+      ],
+      "status_labels": [
+        "Независимые жизненные циклы CT-001",
+        "Joining Contract",
+        "Договорное основание",
+        "Platform User Status",
+        "Признак Пользователя",
+        "Tenant Lifecycle",
+        "Рабочее пространство",
+        "Lifecycle Workflow",
+        "Подключение · реактивация · прекращение",
+        "Authority &amp; Access",
+        "Индивидуальные и организационные полномочия",
+        "Совокупная проверка",
+        "Ни одно состояние не гарантирует доступ само по себе",
+        "Не объединять в универсальное поле Status."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-authoritative-view.svg",
@@ -1198,17 +1222,39 @@
       "source": "05-joining-contract.md",
       "blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: двуязычные подписи подтверждены по исходному SVG)",
       "visual": "Not Run (Не выполнено)",
       "findings": [
-        "Ранее предполагавшееся нарушение не подтверждено: русские подписи уже присутствуют отдельными строками. SVG не изменён. Визуальный контроль открыт."
+        "Ранее предполагавшееся нарушение не подтверждено: русские подписи уже присутствуют отдельными строками. SVG не изменён. Визуальный контроль открыт.",
+        "Действующее основание, активный тенант, признак, УЗ, Employment, полномочия и независимые отношения отражены."
       ],
-      "rule_references": [],
+      "rule_references": [
+        "JC-14, JC-20, JC-141"
+      ],
       "status_labels": [
+        "Platform User Access Gate",
+        "Договорное основание",
         "Effective",
-        "Active"
-      ]
+        "Действующий",
+        "Тенант",
+        "Active",
+        "Активный",
+        "Признак и полномочия",
+        "УЗ · Employment · Permission · защита",
+        "Совокупная серверная проверка",
+        "Все обязательные условия",
+        "Разрешено",
+        "В пределах полномочий",
+        "Заблокировано",
+        "Независимые клиентские отношения сохраняются",
+        "Техническая активность не заменяет действующее договорное основание."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-business-command-gate.svg",
@@ -1464,11 +1510,15 @@
       "source": "05-joining-contract.md",
       "blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Даты примера совпадают; юридическая непрерывность и фактический перерыв разделены."
+      ],
+      "rule_references": [
+        "JC-171–179"
+      ],
       "status_labels": [
         "Позднее обнаружение пролонгации — условный пример",
         "Legal Time",
@@ -1487,18 +1537,27 @@
         "System Time",
         "Фактический перерыв доступа остаётся в истории",
         "Доступ задним числом не предоставляется."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-late-renewal-process.svg",
       "source": "05-joining-contract.md",
       "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Этапы корректировки, оценки последствий и восстановления согласованности отражены."
+      ],
+      "rule_references": [
+        "JC-173–174, JC-189–190; LC-V01–12"
+      ],
       "status_labels": [
         "Обработка поздней пролонгации",
         "Обнаружение и регистрация",
@@ -1514,18 +1573,27 @@
         "Audit &amp; Completion",
         "Фиксация результата и последствий",
         "Универсальный процесс корректировки — AUD-06."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-late-renewal-correction.svg",
       "source": "05-joining-contract.md",
       "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Специальная операция, сохранение ID и истории, конфликт и историческая корректировка отражены."
+      ],
+      "rule_references": [
+        "JC-175–180"
+      ],
       "status_labels": [
         "Специальная корректировка, не штатный переход",
         "Expired",
@@ -1539,18 +1607,27 @@
         "Историческая корректировка",
         "Если договор затем прекратился; без автоматического доступа",
         "contract_id сохраняется; исходная запись не удаляется."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-late-renewal-tenant.svg",
       "source": "05-joining-contract.md",
       "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Шесть вариантов состояния и отсутствия тенанта соответствуют таблице; автоматической активации нет."
+      ],
+      "rule_references": [
+        "JC-181–185"
+      ],
       "status_labels": [
         "Действия по состоянию тенанта",
         "Скорректированное действующее основание",
@@ -1573,7 +1650,12 @@
         "Тенант отсутствует",
         "Штатное подключение при необходимости",
         "Исправление договора не активирует тенант автоматически."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-late-renewal-deletion-guard.svg",
@@ -1614,11 +1696,15 @@
       "source": "05-joining-contract.md",
       "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Проверка сохранившихся оснований, запрет восстановления отозванных прав и независимые ограничения отражены."
+      ],
+      "rule_references": [
+        "JC-183, JC-186–188"
+      ],
       "status_labels": [
         "Проверка клиентских доступов после корректировки",
         "Active",
@@ -1633,7 +1719,12 @@
         "Независимые основания",
         "Другие тенанты и самостоятельные ограничения сохраняются",
         "Отмена ошибочной блокировки не отменяет самостоятельный отзыв."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "No discrepancy found (Расхождений не обнаружено)"
+      }
     },
     {
       "image": "../diagrams/joining-provisioning-cancellation-gate.svg",
