@@ -3958,13 +3958,17 @@
     {
       "image": "../diagrams/joining-traceability-chain.svg",
       "source": "05-joining-contract.md",
-      "blob": "0e47ef31d66e36449e1b5fb28787d963986f87e4",
+      "blob": "be910e1528abb5506663b91429e7385b554b054f",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Добавлены обратные стрелки и пояснение many-to-many."
+      ],
+      "rule_references": [
+        "JC-461–469, JC-472–473"
+      ],
       "status_labels": [
         "Двунаправленная трассируемость",
         "Исходное требование",
@@ -3972,8 +3976,14 @@
         "Архитектурный артефакт / ADR",
         "Контрольный сценарий / PoC",
         "Доказательство и версия",
-        "Решение о готовности"
-      ]
+        "Решение о готовности",
+        "Связи many-to-many; групповая связь не доказывает индивидуальное покрытие."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001 и DDD-паспортом",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-traceability-status.svg",
@@ -3991,21 +4001,33 @@
     {
       "image": "../diagrams/joining-traceability-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "57c5dfb820c1c1bc84aa452f6cbd7185fd1dfdb9",
+      "blob": "90bebff8ffd679477ab6a6c9413a6aabc901b8fd",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Разграничены концептуальный этап, доказательства и допуск."
+      ],
+      "rule_references": [
+        "JC-470–479, JC-488–489"
+      ],
       "status_labels": [
         "Контроль допуска",
         "Требования и правила определены",
         "Критерии проверки определены",
         "Блокирующие неопределённости устранены",
-        "Обязательные проверки выполнены",
-        "Успех: решение о допуске; провал: блокировка области"
-      ]
+        "Обязательные проверки выполнены и подтверждены доказательствами",
+        "Успех: решение о допуске; провал: блокировка области",
+        "Неподтверждённая гипотеза не блокирует концептуальный этап; требуется план проверки.",
+        "Неуспех обязательного PoC блокирует зависимую область; результаты не заменяют решение о готовности.",
+        "Покрытие и подтверждённость измеряются раздельно."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001 и DDD-паспортом",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-ddd-boundary.svg",
@@ -4028,15 +4050,35 @@
     {
       "image": "../diagrams/joining-ddd-invariant.svg",
       "source": "contexts/joining-contracts/",
-      "blob": "eac9c4039dd089d021b53deac07cdaa25e983285",
+      "blob": "55bf4690412804eccc26238cd864c55340de35d7",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
       "findings": [
-        "Исправлено двуязычное оформление; визуальный рендер не выполнен."
+        "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
+        "Явно обозначены общий organization_id, разные договоры и открытая граница агрегата."
       ],
-      "rule_references": []
+      "rule_references": [
+        "JC-02, JC-07, JC-491–510"
+      ],
+      "status_labels": [
+        "Инвариант organization_id",
+        "Terminated",
+        "Прекращён — исторический договор",
+        "Effective",
+        "Действующий — текущий договор",
+        "PendingEffective",
+        "Ожидает вступления в силу — будущий договор",
+        "Не более одного действующего основания; защищённая смена",
+        "Условный пример: три разных contract_id одной организации (organization_id).",
+        "Согласованность защищается поверх отдельных договоров; граница агрегата открыта."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001 и DDD-паспортом",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-ddd-service-options.svg",
