@@ -15,3 +15,5 @@
 [Authority Bootstrap](04-authority-bootstrap.md) — согласованные BOOT-01–BOOT-12.
 
 [Separation of Duties — совместимость ролей Владельца](05-separation-of-duties.md) — SOD-01–SOD-12.
+
+[Critical Operations Management](06-critical-operations.md) — согласованные CRIT-01–CRIT-15 и матрица операций.

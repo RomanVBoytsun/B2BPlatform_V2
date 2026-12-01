@@ -39,3 +39,5 @@ DDD: границы доменных контекстов, ответствен�
 [Authority Bootstrap](../07-security-model/04-authority-bootstrap.md) — BOOT-01–BOOT-12.
 
 [Разделение обязанностей Владельца](../07-security-model/05-separation-of-duties.md) — согласованные SOD-01–SOD-12.
+
+[Критические операции Владельца](../07-security-model/06-critical-operations.md) — CRIT-01–CRIT-15.

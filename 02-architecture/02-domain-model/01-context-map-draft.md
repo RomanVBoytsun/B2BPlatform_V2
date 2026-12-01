@@ -34,3 +34,5 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 Согласованы [AUTH-01–AUTH-15](../07-security-model/02-authority-delegation.md): юридические МЧД, внутреннее IAD, отдельные полномочия руководителя. Authority & Access рассматривается как область проверки бизнес-полномочий; точное владение данными, агрегаты и границы взаимодействия остаются открытыми. Document Signing и Approval Workflow — функциональные области, не утверждённые микросервисы.
 
 [ROOT-01–ROOT-21](../07-security-model/03-root-authority.md) и [вариант Б подключения Клиента](../03-business-processes/02-client-onboarding.md): централизованная идентичность, децентрализованное хозяйственное решение. Границы сервисов и авторитетное владение данными корневых полномочий требуют DDD-проработки.
+
+[Critical Operations Management](../07-security-model/06-critical-operations.md) — согласованная функциональная область координации критических операций; принадлежность bounded context, контракты и сервисная граница не утверждены.
