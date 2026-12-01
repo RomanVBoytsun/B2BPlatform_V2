@@ -324,3 +324,9 @@
 - [Логические источники событий](joining-event-ownership.svg).
 - [Устойчивая публикация и обработка](joining-event-delivery.svg).
 - [Повторы, версии и сверка](joining-event-reconciliation.svg).
+
+## Трассируемость CT-001
+
+- [Двунаправленная трассируемость](joining-traceability-chain.svg).
+- [Независимые статусы](joining-traceability-status.svg).
+- [Контроль допуска](joining-traceability-gate.svg).
