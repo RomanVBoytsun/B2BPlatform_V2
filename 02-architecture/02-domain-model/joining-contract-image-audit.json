@@ -2177,51 +2177,50 @@
     {
       "image": "../diagrams/joining-legal-facts-recognition.svg",
       "source": "05-joining-contract.md",
-      "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "e6d1ae8d3c13524ce21c441998a66692121ea11b",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Разграничены юридические факты, признание, семь состояний, независимые жизненные циклы и допуск."
       ],
       "rule_references": [
         "JC-146–155"
       ],
-      "status_labels": [],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка текстовых подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
-      },
-      "structural_check": {
-        "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-legal-facts-recognition.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Унифицировать термин «признак Пользователя»."
-        ]
-      },
+      "status_labels": [
+        "CT-001 — юридические факты и признание основания",
+        "Legal Facts",
+        "Документы · юридические факты · доказательства",
+        "Verification",
+        "Независимая проверка C2 · ROOT · REP · POA · SOD",
+        "Joining Contracts",
+        "Семь состояний зарегистрированного основания",
+        "Platform User Status",
+        "Признак Пользователя",
+        "Tenant Lifecycle",
+        "Жизненный цикл тенанта",
+        "Authority &amp; Access",
+        "Совокупная проверка допуска к операции",
+        "Системное состояние не создаёт юридических обязательств."
+      ],
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать термин «признак Пользователя».",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-legal-facts-recognition.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Унифицировать термин «признак Пользователя»."
+          ]
+        }
+      },
+      "previous_blob": "1aa106546b25649542c91e745cd9f92e941ab1aa"
     },
     {
       "image": "../diagrams/joining-legal-recognition-timeline.svg",
@@ -2271,11 +2270,11 @@
     {
       "image": "../diagrams/joining-legal-recognition-access.svg",
       "source": "05-joining-contract.md",
-      "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: двуязычные подписи подтверждены по исходному SVG)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "a959953e97da3010345d6f22d0091d224503b81e",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Ранее предполагавшееся нарушение не подтверждено: русские подписи уже присутствуют отдельными строками. SVG не изменён. Визуальный контроль открыт.",
         "Действующее основание, активный тенант, защитные условия, полномочия, независимые основания отражены."
@@ -2284,42 +2283,42 @@
         "JC-153–155"
       ],
       "status_labels": [
+        "Проверка договорного основания и рабочего доступа",
+        "Подтверждённое основание",
         "Effective",
-        "Active"
+        "Действующий",
+        "Готовность тенанта",
+        "Active",
+        "Активный",
+        "Защитные условия",
+        "Нет достоверного прекращения или блокировки",
+        "Признак Пользователя установлен;",
+        "полномочия действуют",
+        "Серверная проверка",
+        "Все обязательные условия актуальны",
+        "Допуск",
+        "В пределах полномочий",
+        "Блокировка",
+        "Не выполнено обязательное условие",
+        "Защитная блокировка не подменяет юридическое подтверждение; независимые основания сохраняются."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка текстовых подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
-      },
-      "structural_check": {
-        "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-legal-recognition-access.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Унифицировать термин «признак Пользователя»."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать термин «признак Пользователя».",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-legal-recognition-access.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Унифицировать термин «признак Пользователя»."
+          ]
+        }
+      },
+      "previous_blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45"
     },
     {
       "image": "../diagrams/joining-verification-result-model.svg",
@@ -4756,11 +4755,11 @@
     {
       "image": "../diagrams/joining-state-compatibility-model.svg",
       "source": "05-joining-contract.md",
-      "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "48dedf098050b49339e13ef8d9304327920cb97c",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Уточнены отсутствие объектов, момент изменения признака и актуальная область оценки."
       ],
@@ -4772,7 +4771,7 @@
         "D1 — договор",
         "Семь состояний",
         "Отсутствие — не состояние",
-        "D2 — статус Пользователя",
+        "D2 — признак Пользователя",
         "True (Да) / False (Нет)",
         "При успешной активации — True",
         "При прекращении без замены — False",
@@ -4788,39 +4787,23 @@
         "Оцениваются все договоры организации и актуальный тенант; исторические записи не подменяют актуальные.",
         "Матрица не является источником истины или разрешением доступа."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-state-compatibility-model.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "D2 — признак Пользователя."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "D2 — признак Пользователя.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-state-compatibility-model.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "D2 — признак Пользователя."
+          ]
+        }
+      },
+      "previous_blob": "682afdf16047866f37df58432a4bc7ea42c2f768"
     },
     {
       "image": "../diagrams/joining-state-compatibility-matrix.svg",
@@ -5047,11 +5030,11 @@
     {
       "image": "../diagrams/joining-state-access-gates.svg",
       "source": "05-joining-contract.md",
-      "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: G1–G6 сверены, уточнение G2 внесено)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "5b8c3a51db39896af1df06be488f4a392721c187",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "G1–G6 присутствуют в правильном порядке; G2 не поясняет отдельное основание клиента/гостя, требуется уточнить подпись; G6 перечисляет identity, Employment, Grant, Permission.",
         "Подпись G2 дополнена по каноническому тексту; визуальная проверка открыта."
@@ -5062,9 +5045,9 @@
         "G1 — Contract Basis Gate",
         "Применимость договорного основания",
         "G2 — Platform User Gate",
-        "Необходимый статус владельца тенанта",
+        "Необходимый признак Пользователя у владельца тенанта",
         "Для Клиента / гостя — самостоятельное основание субъекта",
-        "Статус Пользователя у Клиента не обязателен",
+        "Признак Пользователя у Клиента не обязателен",
         "G3 — Tenant State Gate",
         "Допустимое состояние и готовность",
         "G4 — Lifecycle Operation Guard",
@@ -5077,34 +5060,23 @@
         "Конкретная разрешённая операция",
         "Логические условия, не отдельные микросервисы."
       ],
-      "structural_check": {
-        "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-state-access-gates.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Унифицировать термин «признак Пользователя» в G2."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать термин «признак Пользователя» в G2.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-state-access-gates.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Унифицировать термин «признак Пользователя» в G2."
+          ]
+        }
+      },
+      "previous_blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2"
     },
     {
       "image": "../diagrams/joining-state-reconciliation.svg",
@@ -6779,23 +6751,12 @@
     }
   ],
   "structural_validation": {
-    "source": "Отчёт svg-audit.json, предоставленный пользователем после локального запуска Python 3.12",
-    "validator": "verify_joining_images.py",
-    "registry_blob_before_import": "580bb23a80a3c759a7bc25eabff27ff9659b4dd2",
-    "total": 109,
-    "passed": 109,
-    "failed": 0,
-    "warnings": 0,
-    "scope": "XML, blob SHA, размеры, внутренние ID и ссылки; координаты привязки текста. Не визуальная проверка."
+    "status": "Retest Required (Требуется повторная проверка)",
+    "reason": "P1: изменены 4 SVG"
   },
   "render_validation": {
-    "source": "svg-visual-audit.zip",
-    "total": 109,
-    "rendered": 109,
-    "failed": 0,
-    "png_checksum_mismatches": 0,
-    "png_dimension_mismatches": 0,
-    "scope": "Предоставленный снимок; обзорные листы просмотрены; после двух исправлений требуется повтор для изменённых SVG."
+    "status": "Retest Required (Требуется повторная проверка)",
+    "reason": "P1: PNG не обновлены"
   },
   "render_retest": {
     "source": "svg-retest.zip",
@@ -6825,9 +6786,10 @@
     "reviewed": 109,
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
-    "corrections_implemented": 0,
+    "corrections_implemented": 4,
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
-    "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка."
+    "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка.",
+    "png_pending": 4
   }
 }
