@@ -4350,11 +4350,11 @@
     {
       "image": "../diagrams/joining-reverification-continuity.svg",
       "source": "05-joining-contract.md",
-      "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "1fb4a6954b3a061fb563c6b5ec77480a719d6569",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Уточнены остальные обязательные условия и последствия для всех состояний тенанта."
       ],
@@ -4363,6 +4363,7 @@
       ],
       "status_labels": [
         "Повторная проверка и непрерывность обслуживания",
+        "Исходные условия рассматриваемого сценария, не условия запуска проверки",
         "Effective",
         "Действующий",
         "Active",
@@ -4371,7 +4372,8 @@
         "Выполняется",
         "Повторная проверка",
         "Основание применимо",
-        "Рабочий доступ сохраняется при остальных обязательных условиях",
+        "Рабочий доступ сохраняется",
+        "при остальных обязательных условиях",
         "Основание неприменимо",
         "Защитная блокировка независимо от состояния тенанта",
         "Другие состояния тенанта",
@@ -4381,39 +4383,23 @@
         "Decommissioned — Выведен из эксплуатации: проверка не восстанавливает прежнюю БД.",
         "Техническая готовность не отменяет обязательную проверку основания."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-reverification-continuity.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Обозначить конкретный сценарий, не универсальное условие запуска."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Обозначить конкретный сценарий, не универсальное условие запуска.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-reverification-continuity.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Обозначить конкретный сценарий, не универсальное условие запуска."
+          ]
+        }
+      },
+      "previous_blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724"
     },
     {
       "image": "../diagrams/joining-reverification-client-access.svg",
@@ -5118,11 +5104,11 @@
     {
       "image": "../diagrams/joining-decommissioning-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "05315c577e60a5850bd716dbe504287e5c76b5de",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлено расположение подписей; визуальный контроль открыт.",
         "Явно обозначены все 20 проверок и случай отсутствующей БД."
@@ -5149,43 +5135,29 @@
         "DC-V14–16: актуальное разрешение конкретной версии; полномочия и SOD",
         "Защищённое исполнение",
         "DC-V18/19: повторная проверка, доказательства и аудит",
+        "Deletion Confirmation (Подтверждение удаления)",
         "DC-V20: подтверждённое удаление обязательных рабочих ресурсов",
+        "Неподтверждённый результат — урегулирование, а не завершение вывода",
         "При отсутствии созданной БД подтверждается её отсутствие; БД и архив искусственно не создаются.",
-        "Проверка непосредственно перед необратимым действием."
+        "DC-V18/19 — защищённое исполнение; DC-V20 — подтверждение результата."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-decommissioning-gate.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Отделить подтверждение DC-V20 от предварительных проверок."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Отделить подтверждение DC-V20 от предварительных проверок.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-decommissioning-gate.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Отделить подтверждение DC-V20 от предварительных проверок."
+          ]
+        }
+      },
+      "previous_blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e"
     },
     {
       "image": "../diagrams/joining-decommissioning-competition.svg",
@@ -6523,7 +6495,7 @@
   ],
   "structural_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "P1/P2: изменены 20 SVG"
+    "reason": "P1/P2: изменены 22 SVG"
   },
   "render_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
@@ -6557,10 +6529,10 @@
     "reviewed": 109,
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
-    "corrections_implemented": 20,
+    "corrections_implemented": 22,
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
     "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка.",
-    "png_pending": 20
+    "png_pending": 22
   }
 }
