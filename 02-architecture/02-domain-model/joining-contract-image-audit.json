@@ -2594,13 +2594,17 @@
     {
       "image": "../diagrams/joining-reverification-model.svg",
       "source": "05-joining-contract.md",
-      "blob": "d3bf337a86650827bca2ae1665436118049fc416",
+      "blob": "f7d80347a4173133817e409ce3df3b9941a06501",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Уточнена немедленная блокировка затронутого доступа."
+      ],
+      "rule_references": [
+        "JC-271–278"
+      ],
       "status_labels": [
         "Независимые характеристики повторной проверки",
         "Effective",
@@ -2614,20 +2618,30 @@
         "Access Restrictions",
         "Самостоятельные защитные ограничения",
         "Access Gate",
-        "Актуальное основание · состояние тенанта · полномочия",
+        "Актуальное основание · состояние тенанта · полномочия · защитные ограничения",
+        "При утрате применимости обязательного основания доступ блокируется без ожидания окончания проверки.",
         "Начало проверки само по себе не прекращает обслуживание."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-reverification-access-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "a69d6d2945a26b45e99f2693b6457b64c5eeba3d",
+      "blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Уточнены условия всех трёх режимов."
+      ],
+      "rule_references": [
+        "JC-274–278; RV-M01–03"
+      ],
       "status_labels": [
         "Режимы обслуживания при повторной проверке",
         "Оценка применимости",
@@ -2635,14 +2649,23 @@
         "Continue",
         "Продолжение обслуживания",
         "Актуальное основание",
+        "Остальные условия обязательны",
         "Restricted",
         "Ограниченное обслуживание",
         "Безопасное разделение областей",
+        "Подтверждённые независимые основания",
         "Blocked",
         "Обслуживание заблокировано",
         "Нет применимого обязательного основания",
+        "Или безопасное разграничение невозможно",
+        "Режимы обслуживания не являются состояниями договора или тенанта.",
         "Незатронутые операции требуют собственных подтверждённых оснований."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-reverification-states.svg",
@@ -2724,18 +2747,22 @@
     {
       "image": "../diagrams/joining-reverification-outcomes.svg",
       "source": "05-joining-contract.md",
-      "blob": "b9dc1ecd95958add26099f0de3d25322ca915ca2",
+      "blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Отделены отрицательный результат, юридическое прекращение и последующие действия."
+      ],
+      "rule_references": [
+        "JC-281–289, JC-297; RV-O01–06"
+      ],
       "status_labels": [
         "Результаты повторной проверки",
         "Completed",
         "Завершён",
-        "Результат зафиксирован",
+        "Результат зафиксирован, включая отрицательный",
         "Confirmed",
         "Основание подтверждено",
         "Новый результат",
@@ -2754,34 +2781,51 @@
         "IncidentDetected",
         "Обнаружен инцидент",
         "Самостоятельная процедура",
+        "Неприменимость основания и недостаток доказательств сами по себе не являются юридическим прекращением.",
+        "При подтверждённом прекращении — JC-61–JC-90; незавершённые процессы — AUD-04/AUD-05.",
         "Возможны связанные заключения; завершение не открывает доступ автоматически."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-reverification-version-history.svg",
       "source": "05-joining-contract.md",
-      "blob": "b182442a8f1358782ae7a46c00e1f96b89f38b55",
+      "blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Уточнена применимость предыдущего результата при отрицательном заключении."
+      ],
+      "rule_references": [
+        "JC-283–286, JC-294"
+      ],
       "status_labels": [
         "Версионность результатов повторной проверки",
         "Verification Result V1",
         "Current",
         "Актуален",
         "Reverification Workflow",
-        "Новые сведения · независимая проверка",
+        "Новые сведения · проверяемая версия · применимое независимое подтверждение",
         "Verification Result V1",
         "Superseded",
         "Заменён новым результатом",
         "Verification Result V2",
         "Current",
         "Актуален",
+        "Опровержение обязательного условия не оставляет прежнее основание автоматически применимым.",
         "Пример положительного результата; история сохраняется, смена версии защищена."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-reverification-continuity.svg",
