@@ -7,3 +7,5 @@
 [К разделу архитектуры](../README.md)
 
 [Авторизация — Draft](01-authorization-draft.md)
+
+[Юридические и внутренние полномочия — AUTH-01–AUTH-15](02-authority-delegation.md) — согласованная концептуальная модель МЧД + IAD.
