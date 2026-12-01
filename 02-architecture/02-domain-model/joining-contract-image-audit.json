@@ -6303,6 +6303,11 @@
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
     "remaining": "Синхронное обновление PNG, структурная проверка, контрольные суммы, повторный визуальный аудит и нормативная сверка.",
-    "png_pending": 41
+    "png_pending": 41,
+    "formatting_standard": {
+      "status": "Recorded (Зафиксировано)",
+      "path": "../00-architecture-description-standard.md#оформление-и-публикация-концептуальных-схем",
+      "scope": "Концептуальные схемы; CT-001 SVG/PNG и контроль публикации"
+    }
   }
 }
