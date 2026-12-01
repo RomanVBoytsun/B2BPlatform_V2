@@ -88,3 +88,5 @@
 [Technical Root of Trust](07-technical-root-of-trust.md) · [Bootstrap](04-authority-bootstrap.md) · [Критические операции](06-critical-operations.md) · [Модель безопасности](README.md)
 
 [SI-01–SI-20](10-service-identity.md): отдельная служебная идентичность, ограниченные полномочия и изоляция сред; первоначальная аутентификация нагрузки и числовые параметры открыты.
+
+[Break Glass](13-break-glass.md): аварийные credentials отделены от штатных, защищены независимой активацией и отзываются после использования.

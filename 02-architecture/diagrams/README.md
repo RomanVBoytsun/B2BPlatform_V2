@@ -89,3 +89,12 @@
 - [audit-outbox-delivery.svg](audit-outbox-delivery.svg) — концептуальная схема AUD, не C4.
 - [audit-integrity.svg](audit-integrity.svg) — концептуальная схема AUD, не C4.
 - [audit-organization-scope.svg](audit-organization-scope.svg) — концептуальная схема AUD, не C4.
+
+## Аварийный привилегированный доступ
+
+- [break-glass-architecture.svg](break-glass-architecture.svg) — концептуальная схема BG, не C4.
+- [break-glass-scopes.svg](break-glass-scopes.svg) — концептуальная схема BG, не C4.
+- [break-glass-activation.svg](break-glass-activation.svg) — концептуальная схема BG, не C4.
+- [break-glass-vs-ce.svg](break-glass-vs-ce.svg) — концептуальная схема BG, не C4.
+- [break-glass-lifecycle.svg](break-glass-lifecycle.svg) — концептуальная схема BG, не C4.
+- [break-glass-audit.svg](break-glass-audit.svg) — концептуальная схема BG, не C4.
