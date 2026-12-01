@@ -330,3 +330,9 @@
 - [Двунаправленная трассируемость](joining-traceability-chain.svg).
 - [Независимые статусы](joining-traceability-status.svg).
 - [Контроль допуска](joining-traceability-gate.svg).
+
+## DDD-паспорт Joining Contracts
+
+- [Логическая граница](joining-ddd-boundary.svg).
+- [Инвариант organization_id](joining-ddd-invariant.svg).
+- [Кандидаты сервисной границы](joining-ddd-service-options.svg).
