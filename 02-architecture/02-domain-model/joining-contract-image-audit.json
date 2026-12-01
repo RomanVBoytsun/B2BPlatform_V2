@@ -1923,13 +1923,17 @@
     {
       "image": "../diagrams/joining-provisioning-cancellation-guard.svg",
       "source": "05-joining-contract.md",
-      "blob": "f1a7d7c7cc52e0d5721692eb0217750f41493ecb",
+      "blob": "b7472a54db4ea61a74343b59d1f5caacc51b9085",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Уточнены обязательные условия завершения отмены и последующего подключения по каноническому тексту."
+      ],
+      "rule_references": [
+        "JC-191–215; PC-V01–12"
+      ],
       "status_labels": [
         "Конкурентная активация и отмена",
         "ActivateTenant",
@@ -1938,25 +1942,36 @@
         "Утрата основания",
         "Tenant Lifecycle Operation Guard",
         "Авторитетное состояние · версия · договорное основание",
+        "Повторная проверка непосредственно перед активацией",
         "Active",
         "Активный",
         "Только при действующем основании",
         "Cancelling",
         "Выполняется отмена",
         "Устаревшая активация запрещена",
+        "Отмена завершается только после PC-V01–PC-V12; незавершённые операции не должны активировать тенант.",
         "Идемпотентность и конкурентная защита подтверждаются PoC."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-provisioning-restart.svg",
       "source": "05-joining-contract.md",
-      "blob": "77a11c8262ef5b0dbbbf42d2c2a42320848a95aa",
+      "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Уточнены обязательные условия завершения отмены и последующего подключения по каноническому тексту."
+      ],
+      "rule_references": [
+        "JC-191–215; RA-V01"
+      ],
       "status_labels": [
         "Повторное подключение после отмены",
         "Новое действующее основание",
@@ -1965,13 +1980,21 @@
         "Первичное подключение",
         "БД отсутствует или частичная",
         "Подготовка с прежним tenant_id",
+        "Частичная БД — после оценки",
         "БД готова",
         "Reactivation Gate; прежний tenant_id",
         "Decommissioned",
         "Выведен из эксплуатации",
         "Новый tenant_id",
+        "Непригодная БД — отдельное решение о восстановлении или отказе.",
+        "Следующая процедура только после завершения или безопасного урегулирования отмены.",
         "RA-V01 учитывает фактическое наличие БД; готовность обязательна."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-gate.svg",
