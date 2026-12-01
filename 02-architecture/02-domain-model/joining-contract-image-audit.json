@@ -5539,11 +5539,11 @@
     {
       "image": "../diagrams/joining-document-retention.svg",
       "source": "05-joining-contract.md",
-      "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "17aa82f9697ae0882e905eb4d8cc7d8ab46c1838",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
         "Уточнены условия удаления, временные копии и сроки аудита."
@@ -5554,11 +5554,13 @@
       "status_labels": [
         "Раздельные сроки хранения",
         "Terminated",
-        "Эксплуатация прекращена — рабочая БД сохранена",
+        "Эксплуатация прекращена",
+        "Рабочая БД сохранена",
         "H.2 — подтверждённая доставка, окно запроса, проверенная выдача",
         "C3 и Decommissioning Gate — удаление рабочей БД",
         "Decommissioned",
-        "Выведен из эксплуатации — архив до 90 календарных дней*",
+        "Выведен из эксплуатации",
+        "Архив до 90 календарных дней*",
         "Уничтожение всех копий с истёкшим сроком",
         "Центральные документы — самостоятельные сроки",
         "* Более ранний обязательный срок уничтожения ПДн имеет приоритет.",
@@ -5566,48 +5568,32 @@
         "Временные копии и пакеты — самостоятельный контроль хранения и уничтожения.",
         "Аудит просмотра и скачивания — 12 месяцев; критических действий — 36 месяцев."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-document-retention.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-document-retention.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+          ]
+        }
+      },
+      "previous_blob": "4d55bd08e780b55f6b63e57e35fa791458853732"
     },
     {
       "image": "../diagrams/joining-normative-policy.svg",
       "source": "05-joining-contract.md",
-      "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "6c219cfdea2f8cf6fa86675afb049ecf3cc46ce1",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Разграничены цели приёмки и SLA, интервал измерения, ограничения настроек."
       ],
@@ -5625,48 +5611,32 @@
         "От согласования состава до готовности проверенного пакета; без доставки и получения.",
         "Настройки не ослабляют обязательные нормативы; применение версии к текущим процессам открыто."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-normative-policy.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-normative-policy.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+          ]
+        }
+      },
+      "previous_blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9"
     },
     {
       "image": "../diagrams/joining-normative-timeline.svg",
       "source": "05-joining-contract.md",
-      "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "0b963c466e1c5ecbbd189e4046ff317f1532b47f",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
         "Уточнены отсчёт, получение пакета, прекращение задач и обязательные условия удаления."
@@ -5681,6 +5651,9 @@
         "365 дней — первая задача; повтор 30 календарных дней (по умолчанию)",
         "Подтверждённая доставка — окно запроса 30 календарных дней",
         "Запросы исполнены; получение подтверждено или срок получения истёк",
+        "Decommissioning Gate",
+        "C3 · проверка бэкапа · отсутствие конфликта · обязательные условия",
+        "Защищённое удаление и подтверждение результата",
         "Decommissioned",
         "Выведен из эксплуатации",
         "Архив до 90 календарных дней; подтверждение уничтожения",
@@ -5689,39 +5662,23 @@
         "До удаления: проверка бэкапа, отсутствие конфликта, C3 и все условия Decommissioning Gate.",
         "Повторные задачи прекращаются после реактивации или удаления рабочей БД."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-normative-timeline.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Явно выделить Decommissioning Gate перед выводом; унифицировать оформление."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Явно выделить Decommissioning Gate перед выводом; унифицировать оформление.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-normative-timeline.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Явно выделить Decommissioning Gate перед выводом; унифицировать оформление."
+          ]
+        }
+      },
+      "previous_blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf"
     },
     {
       "image": "../diagrams/joining-notification-escalation.svg",
@@ -6459,7 +6416,7 @@
   ],
   "structural_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "P1/P2/P3: изменены 26 SVG"
+    "reason": "P1/P2/P3: изменены 29 SVG"
   },
   "render_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
@@ -6493,10 +6450,10 @@
     "reviewed": 109,
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
-    "corrections_implemented": 26,
+    "corrections_implemented": 29,
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
     "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка.",
-    "png_pending": 26
+    "png_pending": 29
   }
 }
