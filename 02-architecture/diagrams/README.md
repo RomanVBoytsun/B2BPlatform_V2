@@ -252,3 +252,13 @@
 - [joining-provisioning-cancellation-access.svg](joining-provisioning-cancellation-access.svg) — концептуальная схема CT-001.
 - [joining-provisioning-cancellation-guard.svg](joining-provisioning-cancellation-guard.svg) — концептуальная схема CT-001.
 - [joining-provisioning-restart.svg](joining-provisioning-restart.svg) — концептуальная схема CT-001.
+
+## Отмена реактивации
+
+- [joining-reactivation-cancellation-gate.svg](joining-reactivation-cancellation-gate.svg) — концептуальная схема CT-001.
+- [joining-reactivation-cancellation-states.svg](joining-reactivation-cancellation-states.svg) — концептуальная схема CT-001.
+- [joining-reactivation-cancellation-timeline.svg](joining-reactivation-cancellation-timeline.svg) — концептуальная схема CT-001.
+- [joining-reactivation-migration-stop.svg](joining-reactivation-migration-stop.svg) — концептуальная схема CT-001.
+- [joining-reactivation-cancellation-guard.svg](joining-reactivation-cancellation-guard.svg) — концептуальная схема CT-001.
+- [joining-reactivation-cancellation-retention.svg](joining-reactivation-cancellation-retention.svg) — концептуальная схема CT-001.
+- [joining-reactivation-cancellation-retry.svg](joining-reactivation-cancellation-retry.svg) — концептуальная схема CT-001.
