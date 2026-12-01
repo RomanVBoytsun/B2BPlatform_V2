@@ -291,3 +291,13 @@
 - [joining-state-process-matrix.svg](joining-state-process-matrix.svg) — концептуальная схема CT-001.
 - [joining-state-access-gates.svg](joining-state-access-gates.svg) — концептуальная схема CT-001.
 - [joining-state-reconciliation.svg](joining-state-reconciliation.svg) — концептуальная схема CT-001.
+
+## Вывод тенанта из эксплуатации
+
+- [joining-decommissioning-barriers.svg](joining-decommissioning-barriers.svg) — концептуальная схема CT-001.
+- [joining-decommissioning-states.svg](joining-decommissioning-states.svg) — концептуальная схема CT-001.
+- [joining-decommissioning-gate.svg](joining-decommissioning-gate.svg) — концептуальная схема CT-001.
+- [joining-decommissioning-competition.svg](joining-decommissioning-competition.svg) — концептуальная схема CT-001.
+- [joining-decommissioning-fencing.svg](joining-decommissioning-fencing.svg) — концептуальная схема CT-001.
+- [joining-decommissioning-reconciliation.svg](joining-decommissioning-reconciliation.svg) — концептуальная схема CT-001.
+- [joining-decommissioning-archive.svg](joining-decommissioning-archive.svg) — концептуальная схема CT-001.
