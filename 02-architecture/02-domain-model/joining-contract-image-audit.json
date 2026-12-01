@@ -682,7 +682,7 @@
       "source": "05-joining-contract.md",
       "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -695,7 +695,13 @@
         "Cancelled",
         "Expired",
         "Terminated"
-      ]
+      ],
+      "transition_check": {
+        "expected": 12,
+        "actual": 12,
+        "mismatches": [],
+        "method": "Сверка идентификаторов и ручная интерпретация путей SVG; условия переходов не полностью нанесены; визуальный контроль открыт."
+      }
     },
     {
       "image": "../diagrams/joining-user-access-gate.svg",
@@ -1056,7 +1062,7 @@
       "source": "05-joining-contract.md",
       "blob": "e1ba9becd1f9e9d060247b6170a60dafe510901b",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -1085,7 +1091,13 @@
         "Cancelled",
         "Отменён",
         "Нет перехода из отмены в завершённое подключение."
-      ]
+      ],
+      "transition_check": {
+        "expected": 5,
+        "actual": 5,
+        "mismatches": [],
+        "method": "Сверка идентификаторов и ручная интерпретация путей SVG; условия переходов не полностью нанесены; визуальный контроль открыт."
+      }
     },
     {
       "image": "../diagrams/joining-tenant-cancellation-lifecycle.svg",
@@ -1252,7 +1264,7 @@
       "source": "05-joining-contract.md",
       "blob": "f38ae232cbf467d26639662478aa55411748b236",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -1281,7 +1293,13 @@
         "Cancelled",
         "Отменён",
         "Отменённый экземпляр не возобновляется; повтор после ошибки требует действующего основания."
-      ]
+      ],
+      "transition_check": {
+        "expected": 9,
+        "actual": 9,
+        "mismatches": [],
+        "method": "Сверка идентификаторов и ручная интерпретация путей SVG; условия переходов не полностью нанесены; визуальный контроль открыт."
+      }
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-timeline.svg",
