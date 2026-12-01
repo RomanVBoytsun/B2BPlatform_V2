@@ -2,7 +2,7 @@
   "schema_version": 1,
   "canonical_rule_file": "../05-joining-contract.md",
   "baseline_rule_count": 510,
-  "baseline_rule_blob": "44db22877af281f55846668f808b199b5d78f548",
+  "baseline_rule_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
   "group_hints": [
     {
       "id": "TG-01",
