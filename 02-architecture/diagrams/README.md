@@ -188,3 +188,15 @@
 - [joining-atomic-replacement.svg](joining-atomic-replacement.svg) — концептуальная схема CT-001, не C4.
 - [joining-replacement-scenarios.svg](joining-replacement-scenarios.svg) — концептуальная схема CT-001, не C4.
 - [joining-service-scope-change.svg](joining-service-scope-change.svg) — концептуальная схема CT-001, не C4.
+
+## Прекращение договора присоединения и каскадный отзыв доступа
+
+- [joining-termination-boundaries.svg](joining-termination-boundaries.svg) — концептуальная схема CT-001, не C4.
+- [joining-planned-termination.svg](joining-planned-termination.svg) — концептуальная схема CT-001, не C4.
+- [joining-termination-process.svg](joining-termination-process.svg) — концептуальная схема CT-001, не C4.
+- [joining-termination-replacement-gate.svg](joining-termination-replacement-gate.svg) — концептуальная схема CT-001, не C4.
+- [joining-termination-organization.svg](joining-termination-organization.svg) — концептуальная схема CT-001, не C4.
+- [joining-client-access-cascade.svg](joining-client-access-cascade.svg) — концептуальная схема CT-001, не C4.
+- [joining-termination-access-revocation.svg](joining-termination-access-revocation.svg) — концептуальная схема CT-001, не C4.
+- [joining-termination-retention.svg](joining-termination-retention.svg) — концептуальная схема CT-001, не C4.
+- [joining-termination-export.svg](joining-termination-export.svg) — концептуальная схема CT-001, не C4.
