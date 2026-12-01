@@ -411,47 +411,89 @@
     {
       "image": "../diagrams/joining-termination-export.svg",
       "source": "05-joining-contract.md",
-      "blob": "e976673c948ad0b4fb594e5b9a6fca0c0e29025d",
+      "blob": "a62cb75d3e5640333d063d38855988dd8c3ab6ce",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
-        "Terminated"
+        "Выгрузка бывшему Пользователю",
+        "Terminated",
+        "Эксплуатация прекращена",
+        "Рабочий доступ закрыт",
+        "Запрос через СТП Владельца",
+        "Самостоятельная процедура обслуживания",
+        "Проверка заявителя и основания",
+        "Полномочия · допустимый состав данных",
+        "Контролируемая выдача",
+        "Без восстановления статуса и рабочего доступа",
+        "Архивные документы — по H.3; выдача и проверки аудируются."
       ]
     },
     {
       "image": "../diagrams/joining-reactivation-scenarios.svg",
       "source": "05-joining-contract.md",
-      "blob": "79ecec5483b891cde93376b1504d88523bb7aaf9",
+      "blob": "3bc6abb31a463bae8c077746de3a1cf208cadf1f",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
+        "Выбор сценария подключения",
         "CT-001 — Effective",
-        "Terminated · прежняя БД и tenant_id",
-        "Decommissioned · новый tenant_id",
-        "Active/Suspended при непрерывном основании — продление или замена."
+        "Действующий",
+        "Проверка organization_id и истории Tenant Registry",
+        "First Onboarding",
+        "Тенанта не было · новый tenant_id",
+        "Reactivation",
+        "Terminated",
+        "Эксплуатация прекращена · прежняя БД и tenant_id",
+        "Re-onboarding",
+        "Decommissioned",
+        "Выведен из эксплуатации · новый tenant_id",
+        "Active / Suspended",
+        "Активный / Приостановлен: при непрерывном основании — продление или замена."
       ]
     },
     {
       "image": "../diagrams/joining-reactivation-process.svg",
       "source": "05-joining-contract.md",
-      "blob": "ef40990fff50b16ce5e8a863b5a8eb15448a32c5",
+      "blob": "83cd0398e58cb116c39c66d5699b542588f3cb60",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
+        "Реактивация прежнего тенанта",
+        "Reactivation Requested",
+        "Подтверждённый действующий CT-001",
+        "Tenant Assessment",
+        "БД · схема · состояние",
+        "Migration",
+        "При необходимости · безопасный путь",
+        "Data Integrity Verification",
+        "Целостность и совместимость",
+        "Authority Reconciliation",
+        "Администратор · сотрудники · клиентские основания",
+        "Reactivation Gate",
+        "RA-V01–RA-V12 · независимое подтверждение",
         "Tenant Active",
-        "До успешной фиксации Active тенант остаётся Terminated."
+        "Активный",
+        "Прежний tenant_id · актуальные полномочия",
+        "Active / Terminated",
+        "До фиксации состояния «Активный» тенант остаётся в состоянии «Эксплуатация прекращена»."
       ]
     },
     {
