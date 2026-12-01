@@ -200,3 +200,14 @@
 - [joining-termination-access-revocation.svg](joining-termination-access-revocation.svg) — концептуальная схема CT-001, не C4.
 - [joining-termination-retention.svg](joining-termination-retention.svg) — концептуальная схема CT-001, не C4.
 - [joining-termination-export.svg](joining-termination-export.svg) — концептуальная схема CT-001, не C4.
+
+## Повторное присоединение и реактивация
+
+- [joining-reactivation-scenarios.svg](joining-reactivation-scenarios.svg) — концептуальная схема CT-001, не C4.
+- [joining-reactivation-process.svg](joining-reactivation-process.svg) — концептуальная схема CT-001, не C4.
+- [joining-reactivation-states.svg](joining-reactivation-states.svg) — концептуальная схема CT-001, не C4.
+- [joining-reactivation-authorities.svg](joining-reactivation-authorities.svg) — концептуальная схема CT-001, не C4.
+- [joining-reactivation-client-gate.svg](joining-reactivation-client-gate.svg) — концептуальная схема CT-001, не C4.
+- [joining-reactivation-migration.svg](joining-reactivation-migration.svg) — концептуальная схема CT-001, не C4.
+- [joining-reactivation-operation-guard.svg](joining-reactivation-operation-guard.svg) — концептуальная схема CT-001, не C4.
+- [joining-reonboarding-after-decommission.svg](joining-reonboarding-after-decommission.svg) — концептуальная схема CT-001, не C4.
