@@ -45,3 +45,5 @@ DDD: границы доменных контекстов, ответствен�
 [Технический корень доверия](../07-security-model/07-technical-root-of-trust.md) — TRUST-01–TRUST-15.
 
 [Secrets Management](../07-security-model/08-secrets-management.md) — SEC-01–SEC-20; не определяет самостоятельный bounded context или сервис.
+
+[Key Management](../07-security-model/09-key-management.md) — KEY-01–KEY-20; функциональная область, не утверждённый самостоятельный сервис.

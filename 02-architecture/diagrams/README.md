@@ -53,3 +53,11 @@
 - [secrets-isolation.svg](secrets-isolation.svg) — концептуальная схема SEC, не C4.
 - [secrets-issuance.svg](secrets-issuance.svg) — концептуальная схема SEC, не C4.
 - [secrets-lifecycle.svg](secrets-lifecycle.svg) — концептуальная схема SEC, не C4.
+
+## Управление криптографическими ключами
+
+- [key-envelope-encryption.svg](key-envelope-encryption.svg) — концептуальная схема KEY, не C4.
+- [key-tenant-isolation.svg](key-tenant-isolation.svg) — концептуальная схема KEY, не C4.
+- [key-platform-vs-user-signing.svg](key-platform-vs-user-signing.svg) — концептуальная схема KEY, не C4.
+- [key-lifecycle.svg](key-lifecycle.svg) — концептуальная схема KEY, не C4.
+- [key-recovery.svg](key-recovery.svg) — концептуальная схема KEY, не C4.

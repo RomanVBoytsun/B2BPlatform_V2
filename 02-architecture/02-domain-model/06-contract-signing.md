@@ -78,3 +78,5 @@ ES-02 и ES-03 уточнены; SM-01–SM-03 и остальные ES сохр
 ![Процесс подписания — Draft](../diagrams/contract-signing-workflow-draft.svg)
 
 ![Доказательства подписания — Draft](../diagrams/signature-evidence-draft.svg)
+
+[KEY-09 и модель Key Management](../07-security-model/09-key-management.md): закрытые ключи УКЭП физических лиц отделены от прикладных ключей; администратор не подписывает от имени пользователя. Механизм локальной/облачной УКЭП открыт.

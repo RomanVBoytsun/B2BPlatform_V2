@@ -129,3 +129,5 @@ Critical Operations Management — функциональная область �
 Числовые сроки подтверждений, состав утверждающих по операциям, технические гарантии исполнения и отзыва, аварийное восстановление, защита от обхода инфраструктурными администраторами. [Technical Root of Trust — TRUST-01–TRUST-15](07-technical-root-of-trust.md) согласован; следующий вопрос — Secrets Management.
 
 [SOD](05-separation-of-duties.md) · [Bootstrap](04-authority-bootstrap.md) · [Авторизация](01-authorization-draft.md) · [Модель безопасности](README.md)
+
+[Key Management](09-key-management.md) содержит классы-кандидаты операций с ключами; обязательные C3 и CE сохраняются, точные классы прикладных изменений и состав утверждающих уточняются.

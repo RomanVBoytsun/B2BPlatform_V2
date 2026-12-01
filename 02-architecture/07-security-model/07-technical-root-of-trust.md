@@ -55,6 +55,6 @@ L0 — организационный корень доверия; L1 — инф
 
 ## Открытые вопросы
 
-[Secrets Management — SEC-01–SEC-20](08-secrets-management.md) согласован; Key Management (следующий вопрос), Service Identity, Trusted Deployment, Independent Audit, Break Glass, восстановление после компрометации, модель угроз. Продукты, физическая топология, технический Bootstrap и проверяемые критерии изоляции не определены.
+[Secrets Management — SEC-01–SEC-20](08-secrets-management.md) согласован; [Key Management — KEY-01–KEY-20](09-key-management.md) согласован; Service Identity (следующий вопрос), Trusted Deployment, Independent Audit, Break Glass, восстановление после компрометации, модель угроз. Продукты, физическая топология, технический Bootstrap и проверяемые критерии изоляции не определены.
 
 [Критические операции](06-critical-operations.md) · [SOD](05-separation-of-duties.md) · [Bootstrap](04-authority-bootstrap.md) · [Модель безопасности](README.md)

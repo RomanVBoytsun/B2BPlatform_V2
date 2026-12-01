@@ -21,3 +21,5 @@
 [Technical Root of Trust](07-technical-root-of-trust.md) — TRUST-01–TRUST-15.
 
 [Secrets Management](08-secrets-management.md) — SEC-01–SEC-20.
+
+[Key Management](09-key-management.md) — KEY-01–KEY-20 и Envelope Encryption.
