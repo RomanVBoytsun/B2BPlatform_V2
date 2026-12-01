@@ -141,3 +141,5 @@ Critical Operations Management — функциональная область �
 [Compromise Recovery](14-compromise-recovery.md): классы-кандидаты восстановления, CE для ограничения, C3 для корня доверия и Recovery Gate. Составные операции не ослабляют CRIT.
 
 [Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) содержит классы-кандидаты системных операций с МЧД; CRIT не подменяет юридическую выдачу, передоверие или отмену.
+
+[IAD Lifecycle](19-iad-lifecycle.md) содержит классы-кандидаты предоставления, изменения и отзыва IAD. Они не ослабляют CRIT.

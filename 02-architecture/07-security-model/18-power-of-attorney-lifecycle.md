@@ -142,6 +142,6 @@ Legal Revocation — юридическая отмена в установлен
 
 ## Открытые вопросы
 
-Состав MVP, доменное владение данными, физическое хранение, API, форматы, числовые сроки актуальности, совместные МЧД, нотариальные требования, специальные юридические случаи и гарантии отзыва. Следующий вопрос — IAD Lifecycle.
+Состав MVP, доменное владение данными, физическое хранение, API, форматы, числовые сроки актуальности, совместные МЧД, нотариальные требования, специальные юридические случаи и гарантии отзыва. [IAD Lifecycle — IAD-01–IAD-30](19-iad-lifecycle.md) согласован; следующий вопрос — Internal Approval & Signing.
 
 [МЧД и IAD](02-authority-delegation.md) · [Root Authority](03-root-authority.md) · [Representation Policy](16-representation-policy.md) · [Management Change](17-management-change.md) · [Independent Audit](12-independent-audit.md) · [Модель безопасности](README.md)

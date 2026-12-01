@@ -144,3 +144,15 @@
 - [poa-authority-mapping.svg](poa-authority-mapping.svg) — концептуальная схема POA, не C4.
 - [poa-subdelegation.svg](poa-subdelegation.svg) — концептуальная схема POA, не C4.
 - [poa-revocation.svg](poa-revocation.svg) — концептуальная схема POA, не C4.
+
+## Внутреннее делегирование полномочий
+
+- [iad-authority-model.svg](iad-authority-model.svg) — концептуальная схема IAD, не C4.
+- [iad-basis-types.svg](iad-basis-types.svg) — концептуальная схема IAD, не C4.
+- [iad-delegation-hierarchy.svg](iad-delegation-hierarchy.svg) — концептуальная схема IAD, не C4.
+- [iad-financial-limits.svg](iad-financial-limits.svg) — концептуальная схема IAD, не C4.
+- [iad-issuance.svg](iad-issuance.svg) — концептуальная схема IAD, не C4.
+- [iad-lifecycle.svg](iad-lifecycle.svg) — концептуальная схема IAD, не C4.
+- [iad-versioning.svg](iad-versioning.svg) — концептуальная схема IAD, не C4.
+- [iad-cascade-revocation.svg](iad-cascade-revocation.svg) — концептуальная схема IAD, не C4.
+- [iad-authorization-gate.svg](iad-authorization-gate.svg) — концептуальная схема IAD, не C4.

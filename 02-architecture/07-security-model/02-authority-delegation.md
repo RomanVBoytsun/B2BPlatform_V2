@@ -46,10 +46,10 @@
 
 ## Открытые вопросы
 
-1. [Root Authority и ROOT-01–ROOT-21](03-root-authority.md) согласованы; [Authority Bootstrap](04-authority-bootstrap.md) и [Representation Policy — REP-01–REP-15](16-representation-policy.md) согласованы; следующий вопрос — смена руководителя.
-2. Создание, импорт, проверка и отзыв МЧД.
-3. Создание и утверждение IAD.
-4. Иерархия, передача, финансовые и ресурсные ограничения.
+1. [Root Authority и ROOT-01–ROOT-21](03-root-authority.md) согласованы; [Authority Bootstrap](04-authority-bootstrap.md) и [Representation Policy — REP-01–REP-15](16-representation-policy.md) согласованы; [Management Change](17-management-change.md) согласован.
+2. [Жизненный цикл МЧД](18-power-of-attorney-lifecycle.md) согласован; технические и специальные юридические детали открыты.
+3. [IAD Lifecycle](19-iad-lifecycle.md) согласован; точные процедуры и технические гарантии открыты.
+4. Детализация финансовых лимитов, глубины и технических гарантий иерархии IAD.
 5. Маршруты согласования и применение ПЭП/УКЭП.
 6. Владение данными, агрегаты, контракты, технические форматы, транзакционные гарантии отзыва и границы Authority & Access; состав MVP.
 
@@ -57,6 +57,6 @@
 
 Юридический порядок выдачи МЧД и внутренние основания IAD различаются согласно [REP-01–REP-15](16-representation-policy.md).
 
-[MC-01–MC-20](17-management-change.md): МЧД не отзываются автоматически при смене руководителя; Organization-based и Delegation-based IAD проверяются по самостоятельному основанию и зависимости. Детализация жизненных циклов открыта.
+[MC-01–MC-20](17-management-change.md): МЧД не отзываются автоматически при смене руководителя; Organization-based и Delegation-based IAD проверяются по самостоятельному основанию и зависимости. Детальные технические и юридические вопросы открыты.
 
-[Power of Attorney Lifecycle — POA-01–POA-25](18-power-of-attorney-lifecycle.md) согласован: создание, импорт, проверки, передоверие и прекращение, три независимых состояния. Следующий вопрос — IAD Lifecycle.
+[Power of Attorney Lifecycle — POA-01–POA-25](18-power-of-attorney-lifecycle.md) согласован: создание, импорт, проверки, передоверие и прекращение, три независимых состояния. [IAD Lifecycle — IAD-01–IAD-30](19-iad-lifecycle.md) согласован; следующий вопрос — Internal Approval & Signing.

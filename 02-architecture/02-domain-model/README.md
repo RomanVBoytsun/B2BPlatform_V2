@@ -59,3 +59,5 @@ DDD: границы доменных контекстов, ответствен�
 [Management Change](../07-security-model/17-management-change.md) — дифференцированная актуализация полномочий; границы агрегатов открыты.
 
 [Power of Attorney Lifecycle](../07-security-model/18-power-of-attorney-lifecycle.md) — функциональная модель МЧД; агрегаты и владение данными открыты.
+
+[IAD Lifecycle](../07-security-model/19-iad-lifecycle.md) — функциональная модель внутреннего делегирования; агрегаты, владение данными и границы сервисов открыты.

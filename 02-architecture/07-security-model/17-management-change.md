@@ -120,6 +120,6 @@ Confirmed, PendingVerification, Incomplete, Disputed, Unavailable — конце
 
 ## Открытые вопросы
 
-Периодичность проверок реестров, противоречия источников, точные сроки и технические гарантии отзыва, процедуры смены руководителей Владельца, юридические и организационные основания IAD, жизненный цикл МЧД и IAD. [Power of Attorney Lifecycle — POA-01–POA-25](18-power-of-attorney-lifecycle.md) согласован; следующий вопрос — IAD Lifecycle.
+Периодичность проверок реестров, противоречия источников, точные сроки и технические гарантии отзыва, процедуры смены руководителей Владельца, юридические и организационные основания IAD, жизненный цикл МЧД и IAD. [Power of Attorney Lifecycle — POA-01–POA-25](18-power-of-attorney-lifecycle.md) согласован; [IAD Lifecycle — IAD-01–IAD-30](19-iad-lifecycle.md) согласован; следующий вопрос — Internal Approval & Signing.
 
 [Root Authority](03-root-authority.md) · [Representation Policy](16-representation-policy.md) · [МЧД и IAD](02-authority-delegation.md) · [Модель безопасности](README.md)

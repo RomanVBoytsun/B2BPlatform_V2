@@ -41,3 +41,5 @@
 [Management Change](17-management-change.md) — MC-01–MC-20.
 
 [Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) — POA-01–POA-25.
+
+[IAD Lifecycle](19-iad-lifecycle.md) — IAD-01–IAD-30.
