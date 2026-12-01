@@ -1994,7 +1994,7 @@
       "source": "05-joining-contract.md",
       "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: ячейки и заголовки сверены, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -2077,14 +2077,21 @@
         "С",
         "С",
         "С — согласованное; П — переходное (нужен процесс); Н — несогласованное. D2/D4 и доступ проверяются отдельно."
-      ]
+      ],
+      "matrix_check": {
+        "expected": 48,
+        "actual": 48,
+        "mismatches": [],
+        "absent_headers": [],
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24"
+      }
     },
     {
       "image": "../diagrams/joining-state-process-matrix.svg",
       "source": "05-joining-contract.md",
       "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: ячейки и заголовки сверены, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -2155,17 +2162,26 @@
         "У",
         "У",
         "Д — допустимо с проверками; У — проверка конфликта; З — конфликтующее исполнение запрещено."
-      ]
+      ],
+      "matrix_check": {
+        "expected": 49,
+        "actual": 49,
+        "mismatches": [],
+        "absent_headers": [],
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24"
+      }
     },
     {
       "image": "../diagrams/joining-state-access-gates.svg",
       "source": "05-joining-contract.md",
       "blob": "9d565fff3509ec45f9dd273271766d9593d28bb4",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: логические этапы сверены)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "G1–G6 присутствуют в правильном порядке; G2 не поясняет отдельное основание клиента/гостя, требуется уточнить подпись; G6 перечисляет identity, Employment, Grant, Permission."
+      ],
       "rule_references": [],
       "status_labels": [
         "Совокупная проверка рабочего доступа",
@@ -2191,10 +2207,12 @@
       "source": "05-joining-contract.md",
       "blob": "275c85b700355fec93bbed01a9df87260db90797",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: логические этапы сверены)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Шесть логических этапов соответствуют тексту; выявление расхождения подразумевается проверкой инвариантов, защитные действия предшествуют плану; запрет произвольного изменения состояний указан."
+      ],
       "rule_references": [],
       "status_labels": [
         "State Reconciliation — сверка и урегулирование",
