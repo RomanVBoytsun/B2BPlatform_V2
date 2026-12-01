@@ -284,90 +284,117 @@
     {
       "image": "../diagrams/joining-termination-replacement-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "9e422f3b159f0cfb3daaf12387fb3bc8fc30edac",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Собственный тенант закрывается · Terminated"
+      ]
     },
     {
       "image": "../diagrams/joining-termination-organization.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "973e9a689f7e423af488e15c225ec93e9c79d26a",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Terminated · БД сохранена"
+      ]
     },
     {
       "image": "../diagrams/joining-client-access-cascade.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "b3ba84bbfb22bfaa0a0787e8ebdb53e3fee1b4b0",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Tenant A — Terminated"
+      ]
     },
     {
       "image": "../diagrams/joining-termination-access-revocation.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "ee1d7875ce2c195e1cb3c870b3c5e18cec49722a",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": []
     },
     {
       "image": "../diagrams/joining-termination-retention.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "997f64357822733ecbd77e0a7c8389bea70dc138",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Terminated",
+        "Decommissioned"
+      ]
     },
     {
       "image": "../diagrams/joining-termination-export.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "e976673c948ad0b4fb594e5b9a6fca0c0e29025d",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Terminated"
+      ]
     },
     {
       "image": "../diagrams/joining-reactivation-scenarios.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "79ecec5483b891cde93376b1504d88523bb7aaf9",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "CT-001 — Effective",
+        "Terminated · прежняя БД и tenant_id",
+        "Decommissioned · новый tenant_id",
+        "Active/Suspended при непрерывном основании — продление или замена."
+      ]
     },
     {
       "image": "../diagrams/joining-reactivation-process.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "ef40990fff50b16ce5e8a863b5a8eb15448a32c5",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Tenant Active",
+        "До успешной фиксации Active тенант остаётся Terminated."
+      ]
     },
     {
       "image": "../diagrams/joining-reactivation-states.svg",
