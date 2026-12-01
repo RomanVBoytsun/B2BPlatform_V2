@@ -1,11 +1,11 @@
-# Графические представления — Draft v0.1
+# Дополнительные концептуальные схемы — Draft v0.1
 
 Реконструкции концептуальных схем из чата, не автоматический экспорт Structurizr. Стрелки показывают упрощённые логические зависимости; точные интерфейсы определяются моделью. 
 
 - [architecture-planes](architecture-planes.svg)
 - [business-model](business-model.svg)
-- [c4-l1](c4-l1.svg)
-- [c4-l2](c4-l2.svg)
+- [Обзор контекста (прежний эскиз L1)](c4-l1.svg) — не C4-представление.
+- [Обзор слоёв (прежний эскиз L2)](c4-l2.svg) — не C4-представление.
 - [modular-evolution](modular-evolution.svg)
 - [context-map](context-map.svg)
 - [db-per-tenant](db-per-tenant.svg)
@@ -16,3 +16,5 @@
 - [ram-budget](ram-budget.svg)
 
 [К архитектурному обзору](../01-architecture-overview.md)
+
+Нормативный источник C4 — [Structurizr DSL](../01-c4/workspace.dsl). [Автоматическая генерация представлений](../01-c4/README.md).
