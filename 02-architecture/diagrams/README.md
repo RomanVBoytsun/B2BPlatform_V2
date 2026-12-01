@@ -336,3 +336,7 @@
 - [Логическая граница](joining-ddd-boundary.svg).
 - [Инвариант organization_id](joining-ddd-invariant.svg).
 - [Кандидаты сервисной границы](joining-ddd-service-options.svg).
+
+## Оформление статусов
+
+- [Двуязычные контекстные наименования](status-formatting-standard.svg).
