@@ -2455,14 +2455,15 @@
     {
       "image": "../diagrams/joining-provisioning-cancellation-states.svg",
       "source": "05-joining-contract.md",
-      "blob": "ece80535950a87800692a29c08edcc4e5f26a792",
-      "structural": "Passed (Пройдено)",
+      "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
+      "structural": "Retest Required (Требуется повторная проверка)",
       "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: исправленная стрелка проверена; остальные соединения требуют оценки)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Стрелка повтора Failed → InProgress доведена до левой границы InProgress.",
-        "Повторный рендер: стрелка Failed → InProgress достигает целевого блока; подписи читаемы. Входящие стрелки Pending/Failed → Cancelling визуально сливаются, требуется разнести маршруты."
+        "Повторный рендер: стрелка Failed → InProgress достигает целевого блока; подписи читаемы. Входящие стрелки Pending/Failed → Cancelling визуально сливаются, требуется разнести маршруты.",
+        "Разнесены входящие стрелки Pending и Failed → Cancelling; требуется повторный рендер."
       ],
       "rule_references": [],
       "status_labels": [
@@ -2509,7 +2510,8 @@
         "width": 1200,
         "height": 650,
         "result": "Rendered (Визуализировано)",
-        "source": "B2BPlatform_V2.zip; PNG SHA-256 и размеры проверены"
+        "source": "B2BPlatform_V2.zip; PNG SHA-256 и размеры проверены",
+        "current_result": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -2814,14 +2816,15 @@
     {
       "image": "../diagrams/joining-reactivation-cancellation-states.svg",
       "source": "05-joining-contract.md",
-      "blob": "6251827c7f78e0ef862b07e8778016b3209f867d",
-      "structural": "Passed (Пройдено)",
+      "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
+      "structural": "Retest Required (Требуется повторная проверка)",
       "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: исправленная стрелка проверена; остальные соединения требуют оценки)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Стрелка RC-T03 Failed → InProgress доведена до левой границы InProgress.",
-        "Повторный рендер: стрелка Failed → InProgress достигает целевого блока; подписи читаемы. Входящие стрелки Pending/Failed → Cancelling визуально сливаются, требуется разнести маршруты."
+        "Повторный рендер: стрелка Failed → InProgress достигает целевого блока; подписи читаемы. Входящие стрелки Pending/Failed → Cancelling визуально сливаются, требуется разнести маршруты.",
+        "Разнесены входящие стрелки Pending и Failed → Cancelling; требуется повторный рендер."
       ],
       "rule_references": [],
       "status_labels": [
@@ -2868,7 +2871,8 @@
         "width": 1200,
         "height": 700,
         "result": "Rendered (Визуализировано)",
-        "source": "B2BPlatform_V2.zip; PNG SHA-256 и размеры проверены"
+        "source": "B2BPlatform_V2.zip; PNG SHA-256 и размеры проверены",
+        "current_result": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
