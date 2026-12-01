@@ -21,12 +21,14 @@ jobs:
           mkdir -p c4-output
           docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr validate -workspace 02-architecture/01-c4/workspace.dsl
           docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr export -workspace 02-architecture/01-c4/workspace.dsl -format plantuml -output c4-output
-      - name: Render SVG
+      - name: Render SVG and PNG
         run: |
           sudo apt-get update
           sudo apt-get install -y plantuml graphviz fonts-dejavu
           find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tsvg
+          find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tpng
           test "$(find c4-output -name '*.svg' | wc -l)" -ge 2
+          test "$(find c4-output -name '*.png' | wc -l)" -ge 2
           printf '%s\n' "$GITHUB_SHA" > c4-output/source-commit.txt
       - uses: actions/upload-artifact@v4
         with:
