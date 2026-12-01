@@ -179,6 +179,6 @@ Business Approval — внутреннее решение, IAD, политика
 
 ## Открытые вопросы
 
-Workflow Engine, формат маршрутов, агрегаты, физическая схема, сроки, эскалация, детальная семантика завершения и отрицательных решений, матрица подписей внутренних документов, PoC и MVP. Следующий вопрос — CT-001, ранее отложенные JC-21–JC-30 (не согласованы).
+Workflow Engine, формат маршрутов, агрегаты, физическая схема, сроки, эскалация, детальная семантика завершения и отрицательных решений, матрица подписей внутренних документов, PoC и MVP. [JC-21–JC-30](../02-domain-model/05-joining-contract.md) согласованы; следующий вопрос — продление и замена CT-001.
 
 [Authority Delegation](02-authority-delegation.md) · [IAD](19-iad-lifecycle.md) · [МЧД](18-power-of-attorney-lifecycle.md) · [CRIT](06-critical-operations.md) · [Подписание договоров](../02-domain-model/06-contract-signing.md) · [CT-001](../02-domain-model/05-joining-contract.md) · [Модель безопасности](README.md)

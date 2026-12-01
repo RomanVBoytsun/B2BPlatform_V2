@@ -169,3 +169,11 @@
 - [wf-decision-versioning.svg](wf-decision-versioning.svg) — концептуальная схема WF, не C4.
 - [wf-lifecycle.svg](wf-lifecycle.svg) — концептуальная схема WF, не C4.
 - [wf-business-critical-approval.svg](wf-business-critical-approval.svg) — концептуальная схема WF, не C4.
+
+## Регистрация и подтверждение договора присоединения
+
+- [joining-contract-verification.svg](joining-contract-verification.svg) — концептуальная схема CT-001, не C4.
+- [joining-signing-evidence.svg](joining-signing-evidence.svg) — концептуальная схема CT-001, не C4.
+- [joining-contract-dates.svg](joining-contract-dates.svg) — концептуальная схема CT-001, не C4.
+- [joining-effective-gate.svg](joining-effective-gate.svg) — концептуальная схема CT-001, не C4.
+- [joining-provisioning-gate.svg](joining-provisioning-gate.svg) — концептуальная схема CT-001, не C4.
