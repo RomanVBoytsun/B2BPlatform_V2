@@ -4,12 +4,14 @@
     {
       "image": "../diagrams/joining-provisioning.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "e230387e99911d5b6576a86d45aaf918b2243b72",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено двуязычное оформление; визуальный рендер не выполнен."
+      ],
       "rule_references": []
     },
     {
@@ -1038,12 +1040,14 @@
     {
       "image": "../diagrams/joining-document-retention.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "705ad4dd18c4c8af843ecd40d62a909875acda8c",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено двуязычное оформление; визуальный рендер не выполнен."
+      ],
       "rule_references": []
     },
     {
@@ -1060,12 +1064,14 @@
     {
       "image": "../diagrams/joining-normative-timeline.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "16851924f07d0d6696bbf75010816f084b4d8db0",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено двуязычное оформление; визуальный рендер не выполнен."
+      ],
       "rule_references": []
     },
     {
@@ -1137,12 +1143,14 @@
     {
       "image": "../diagrams/joining-traceability-status.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "b2803411a64c59adc4e44307ff1f186acff55798",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено двуязычное оформление; визуальный рендер не выполнен."
+      ],
       "rule_references": []
     },
     {
@@ -1170,12 +1178,14 @@
     {
       "image": "../diagrams/joining-ddd-invariant.svg",
       "source": "contexts/joining-contracts/",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "eac9c4039dd089d021b53deac07cdaa25e983285",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено двуязычное оформление; визуальный рендер не выполнен."
+      ],
       "rule_references": []
     },
     {
