@@ -98,3 +98,14 @@
 - [break-glass-vs-ce.svg](break-glass-vs-ce.svg) — концептуальная схема BG, не C4.
 - [break-glass-lifecycle.svg](break-glass-lifecycle.svg) — концептуальная схема BG, не C4.
 - [break-glass-audit.svg](break-glass-audit.svg) — концептуальная схема BG, не C4.
+
+## Восстановление после компрометации
+
+- [compromise-scope.svg](compromise-scope.svg) — концептуальная схема REC, не C4.
+- [compromise-recovery-process.svg](compromise-recovery-process.svg) — концептуальная схема REC, не C4.
+- [compromise-dependencies.svg](compromise-dependencies.svg) — концептуальная схема REC, не C4.
+- [recovery-trust-state.svg](recovery-trust-state.svg) — концептуальная схема REC, не C4.
+- [recovery-key-compromise.svg](recovery-key-compromise.svg) — концептуальная схема REC, не C4.
+- [root-of-trust-recovery.svg](root-of-trust-recovery.svg) — концептуальная схема REC, не C4.
+- [recovery-gate.svg](recovery-gate.svg) — концептуальная схема REC, не C4.
+- [trusted-recovery-point.svg](trusted-recovery-point.svg) — концептуальная схема REC, не C4.

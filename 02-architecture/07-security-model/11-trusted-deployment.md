@@ -105,3 +105,5 @@ Desired State сопоставляется с Actual State по версии, di
 Продукты CI/CD и Registry, инструменты и критерии проверок, формат происхождения и подписи, физическая топология, точные классы операций, защита от обхода инфраструктурными администраторами, проверяемые PoC-критерии. [Independent Audit — AUD-01–AUD-25](12-independent-audit.md) согласован; следующий вопрос — Break Glass.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [Service Identity](10-service-identity.md) · [Key Management](09-key-management.md) · [Secrets Management](08-secrets-management.md) · [CRIT](06-critical-operations.md) · [Модель безопасности](README.md)
+
+[Compromise Recovery](14-compromise-recovery.md): восстановление компонентов только из проверенных допустимых артефактов; работоспособность не заменяет проверку доверенности.

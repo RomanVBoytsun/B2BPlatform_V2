@@ -118,3 +118,5 @@ ARCH-02 согласован в уточнённой редакции: моду�
 [TD-01–TD-20](07-security-model/11-trusted-deployment.md): защищённый CI/CD, Build Once — Deploy Many, Deployment Gate и контроль фактического состояния; защита от инфраструктурного обхода требует проверки.
 
 [AUD-01–AUD-25](07-security-model/12-independent-audit.md): независимый логический аудит, WORM, надёжная доставка, изоляция, контроль целостности и производный поиск; физическая независимость требует проверки.
+
+[REC-01–REC-20](07-security-model/14-compromise-recovery.md): восстановление доверия отдельно от работоспособности, анализ зависимостей, Trusted Recovery Point и Recovery Gate.

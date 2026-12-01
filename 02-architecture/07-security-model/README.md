@@ -31,3 +31,5 @@
 [Independent Audit](12-independent-audit.md) — AUD-01–AUD-25.
 
 [Break Glass](13-break-glass.md) — BG-01–BG-20.
+
+[Compromise Recovery](14-compromise-recovery.md) — REC-01–REC-20.

@@ -155,3 +155,5 @@ Event Category, Minimum Retention, Retention Until, Legal Hold, Archive Policy, 
 Продукты, физическая топология, алгоритмы целостности, числовые сроки хранения, размер Outbox, матрица операций при недоступности, подтверждение независимости и полноты событий, PoC. [Break Glass — BG-01–BG-20](13-break-glass.md) согласован; следующий вопрос — Compromise Recovery.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [CRIT](06-critical-operations.md) · [Key Management](09-key-management.md) · [Service Identity](10-service-identity.md) · [Модель безопасности](README.md)
+
+[REC-13, REC-19](14-compromise-recovery.md): доказательства компрометации сохраняются согласно AUD и Legal Hold; стадии восстановления аудируются.
