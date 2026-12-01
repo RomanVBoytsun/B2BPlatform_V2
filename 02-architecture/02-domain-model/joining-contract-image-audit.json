@@ -2735,13 +2735,20 @@
     {
       "image": "../diagrams/joining-ddd-boundary.svg",
       "source": "contexts/joining-contracts/",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "7ac7931ec6f831d4b8c106ce9e9077d6c440c512",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Joining Contracts — логическая граница",
+        "Organization Registry · Identity &amp; Employment · Authority &amp; Access",
+        "Joining Contracts: договор, факты, версии условий, проверка, корректировка",
+        "Tenant Lifecycle: эксплуатация · Contract Document Access: выдача",
+        "Общие механизмы: CRIT, SOD, Independent Audit"
+      ]
     },
     {
       "image": "../diagrams/joining-ddd-invariant.svg",
@@ -2759,24 +2766,46 @@
     {
       "image": "../diagrams/joining-ddd-service-options.svg",
       "source": "contexts/joining-contracts/",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "37f5427e0c742421ae0cd3434597e70039a72869",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Кандидаты сервисной границы",
+        "S1 — модуль Joining Contracts внутри Control Plane",
+        "S2 — самостоятельный исполняемый сервис Joining Contracts",
+        "Оценка: связанность, транзакции, масштабирование, выпуск, эксплуатация",
+        "Решение открыто; C4 L2 не утверждена"
+      ]
     },
     {
       "image": "../diagrams/status-formatting-standard.svg",
       "source": "joining-contract-statuses.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "92dc3065ed209610bc49466fdd7ec35b4a72fcba",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Одинаковый код — контекстное наименование",
+        "Договор",
+        "Terminated",
+        "Прекращён",
+        "Тенант",
+        "Terminated",
+        "Эксплуатация прекращена",
+        "Процесс",
+        "Failed",
+        "Ошибка выполнения",
+        "Проверка",
+        "Failed",
+        "Не пройдено"
+      ]
     }
   ]
 }
