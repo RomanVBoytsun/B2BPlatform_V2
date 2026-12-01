@@ -242,3 +242,13 @@
 - [joining-late-renewal-tenant.svg](joining-late-renewal-tenant.svg) — концептуальная схема CT-001.
 - [joining-late-renewal-deletion-guard.svg](joining-late-renewal-deletion-guard.svg) — концептуальная схема CT-001.
 - [joining-late-renewal-access.svg](joining-late-renewal-access.svg) — концептуальная схема CT-001.
+
+## Отмена первичного подключения
+
+- [joining-provisioning-cancellation-gate.svg](joining-provisioning-cancellation-gate.svg) — концептуальная схема CT-001.
+- [joining-provisioning-cancellation-states.svg](joining-provisioning-cancellation-states.svg) — концептуальная схема CT-001.
+- [joining-tenant-cancellation-lifecycle.svg](joining-tenant-cancellation-lifecycle.svg) — концептуальная схема CT-001.
+- [joining-provisioning-resource-compensation.svg](joining-provisioning-resource-compensation.svg) — концептуальная схема CT-001.
+- [joining-provisioning-cancellation-access.svg](joining-provisioning-cancellation-access.svg) — концептуальная схема CT-001.
+- [joining-provisioning-cancellation-guard.svg](joining-provisioning-cancellation-guard.svg) — концептуальная схема CT-001.
+- [joining-provisioning-restart.svg](joining-provisioning-restart.svg) — концептуальная схема CT-001.
