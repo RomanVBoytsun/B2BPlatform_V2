@@ -47,3 +47,5 @@ DDD: границы доменных контекстов, ответствен�
 [Secrets Management](../07-security-model/08-secrets-management.md) — SEC-01–SEC-20; не определяет самостоятельный bounded context или сервис.
 
 [Key Management](../07-security-model/09-key-management.md) — KEY-01–KEY-20; функциональная область, не утверждённый самостоятельный сервис.
+
+[Service Identity](../07-security-model/10-service-identity.md) — согласованная функциональная модель, не решение о самостоятельном bounded context или микросервисе.

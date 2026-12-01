@@ -23,3 +23,5 @@
 [Secrets Management](08-secrets-management.md) — SEC-01–SEC-20.
 
 [Key Management](09-key-management.md) — KEY-01–KEY-20 и Envelope Encryption.
+
+[Service Identity](10-service-identity.md) — SI-01–SI-20.

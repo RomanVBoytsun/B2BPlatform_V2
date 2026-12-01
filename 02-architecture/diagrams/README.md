@@ -61,3 +61,14 @@
 - [key-platform-vs-user-signing.svg](key-platform-vs-user-signing.svg) — концептуальная схема KEY, не C4.
 - [key-lifecycle.svg](key-lifecycle.svg) — концептуальная схема KEY, не C4.
 - [key-recovery.svg](key-recovery.svg) — концептуальная схема KEY, не C4.
+
+## Служебные идентичности
+
+- [service-human-identity.svg](service-human-identity.svg) — концептуальная схема SI, не C4.
+- [service-identity-management.svg](service-identity-management.svg) — концептуальная схема SI, не C4.
+- [service-workload-identity.svg](service-workload-identity.svg) — концептуальная схема SI, не C4.
+- [service-business-context.svg](service-business-context.svg) — концептуальная схема SI, не C4.
+- [service-interaction-scenarios.svg](service-interaction-scenarios.svg) — концептуальная схема SI, не C4.
+- [service-tenant-scope.svg](service-tenant-scope.svg) — концептуальная схема SI, не C4.
+- [service-environment-isolation.svg](service-environment-isolation.svg) — концептуальная схема SI, не C4.
+- [service-identity-lifecycle.svg](service-identity-lifecycle.svg) — концептуальная схема SI, не C4.
