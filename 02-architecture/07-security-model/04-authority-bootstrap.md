@@ -54,3 +54,5 @@
 [Root Authority](03-root-authority.md) · [Авторизация](01-authorization-draft.md) · [МЧД и IAD](02-authority-delegation.md) · [Модель безопасности](README.md)
 
 [CRIT-01–CRIT-15](06-critical-operations.md): аварийное ограничение доступа CE не предоставляет привилегий; активация привилегированного Break Glass — C3. Детальные процедуры восстановления и технический корень доверия открыты.
+
+[TRUST-01–TRUST-15](07-technical-root-of-trust.md): целевая многоуровневая модель доверия согласована; конкретный технический Bootstrap открыт.

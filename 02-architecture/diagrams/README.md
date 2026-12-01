@@ -29,3 +29,20 @@
 - [Подключение Клиента — распределение ответственности](client-onboarding-responsibility.svg) — концептуальная схема варианта Б, не C4.
 
 - [Authority Bootstrap](authority-bootstrap.svg) — концептуальная схема первичного доверенного запуска, не C4.
+
+## Схемы согласованных моделей и рабочие иллюстрации
+
+- [trust-levels.svg](trust-levels.svg) — концептуальная иллюстрация; не C4.
+- [trust-functional-areas.svg](trust-functional-areas.svg) — концептуальная иллюстрация; не C4.
+- [trust-boundaries.svg](trust-boundaries.svg) — концептуальная иллюстрация; не C4.
+- [contract-signing-methods.svg](contract-signing-methods.svg) — концептуальная иллюстрация; не C4.
+- [contract-signing-workflow-draft.svg](contract-signing-workflow-draft.svg) — Draft, не согласованная детализация.
+- [signing-policy.svg](signing-policy.svg) — концептуальная иллюстрация; не C4.
+- [signature-evidence-draft.svg](signature-evidence-draft.svg) — Draft, не согласованная детализация.
+- [root-authority.svg](root-authority.svg) — концептуальная иллюстрация; не C4.
+- [iad-delegation-example.svg](iad-delegation-example.svg) — концептуальная иллюстрация; не C4.
+- [owner-minimum-staff.svg](owner-minimum-staff.svg) — концептуальная иллюстрация; не C4.
+- [critical-operation-classes.svg](critical-operation-classes.svg) — концептуальная иллюстрация; не C4.
+- [critical-operation-approval.svg](critical-operation-approval.svg) — концептуальная иллюстрация; не C4.
+- [critical-operation-lifecycle.svg](critical-operation-lifecycle.svg) — концептуальная иллюстрация; не C4.
+- [sod-role-matrix.svg](sod-role-matrix.svg) — концептуальная иллюстрация; не C4.
