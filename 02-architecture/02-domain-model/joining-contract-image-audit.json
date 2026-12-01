@@ -2456,14 +2456,15 @@
       "image": "../diagrams/joining-provisioning-cancellation-states.svg",
       "source": "05-joining-contract.md",
       "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
-      "structural": "Retest Required (Требуется повторная проверка)",
+      "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Стрелка повтора Failed → InProgress доведена до левой границы InProgress.",
         "Повторный рендер: стрелка Failed → InProgress достигает целевого блока; подписи читаемы. Входящие стрелки Pending/Failed → Cancelling визуально сливаются, требуется разнести маршруты.",
-        "Разнесены входящие стрелки Pending и Failed → Cancelling; требуется повторный рендер."
+        "Разнесены входящие стрелки Pending и Failed → Cancelling; требуется повторный рендер.",
+        "Последний повторный рендер подтверждает устранение наложения стрелок; визуальная проверка пройдена."
       ],
       "rule_references": [],
       "status_labels": [
@@ -2498,20 +2499,26 @@
         "method": "Сверка идентификаторов и ручная интерпретация путей SVG; условия переходов не полностью нанесены; визуальный контроль открыт."
       },
       "structural_check": {
-        "blob": "ece80535950a87800692a29c08edcc4e5f26a792",
+        "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
         "result": "Passed (Пройдено)",
         "errors": [],
-        "source": "Повторный запуск render_joining_images.py, включающий inspect перед рендером; отчёт из B2BPlatform_V2.zip"
+        "source": "svg-retest.zip: inspect перед успешным рендером"
       },
       "render_check": {
         "index": 52,
-        "blob": "ece80535950a87800692a29c08edcc4e5f26a792",
-        "png_sha256": "a1d0f1657107cf2b62e34cd8d495e05177574b0313f42fe6e9e325291583d2e6",
+        "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
+        "png_sha256": "ea08d91d0980544e4b4a473097a7207709bb54f201024fee0f1ae6048bad45d6",
         "width": 1200,
         "height": 650,
         "result": "Rendered (Визуализировано)",
-        "source": "B2BPlatform_V2.zip; PNG SHA-256 и размеры проверены",
-        "current_result": "Retest Required (Требуется повторная проверка)"
+        "source": "svg-retest.zip: SHA-256 и размеры PNG проверены непосредственно"
+      },
+      "visual_check": {
+        "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
+        "result": "Passed (Пройдено)",
+        "scope": "Просмотр PNG в исходном разрешении: маршруты стрелок, подписи, двуязычность, наложения и обрезание",
+        "source": "svg-retest.zip",
+        "findings": []
       }
     },
     {
@@ -2817,14 +2824,15 @@
       "image": "../diagrams/joining-reactivation-cancellation-states.svg",
       "source": "05-joining-contract.md",
       "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
-      "structural": "Retest Required (Требуется повторная проверка)",
+      "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Стрелка RC-T03 Failed → InProgress доведена до левой границы InProgress.",
         "Повторный рендер: стрелка Failed → InProgress достигает целевого блока; подписи читаемы. Входящие стрелки Pending/Failed → Cancelling визуально сливаются, требуется разнести маршруты.",
-        "Разнесены входящие стрелки Pending и Failed → Cancelling; требуется повторный рендер."
+        "Разнесены входящие стрелки Pending и Failed → Cancelling; требуется повторный рендер.",
+        "Последний повторный рендер подтверждает устранение наложения стрелок; визуальная проверка пройдена."
       ],
       "rule_references": [],
       "status_labels": [
@@ -2859,20 +2867,26 @@
         "method": "Сверка идентификаторов и ручная интерпретация путей SVG; условия переходов не полностью нанесены; визуальный контроль открыт."
       },
       "structural_check": {
-        "blob": "6251827c7f78e0ef862b07e8778016b3209f867d",
+        "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
         "result": "Passed (Пройдено)",
         "errors": [],
-        "source": "Повторный запуск render_joining_images.py, включающий inspect перед рендером; отчёт из B2BPlatform_V2.zip"
+        "source": "svg-retest.zip: inspect перед успешным рендером"
       },
       "render_check": {
         "index": 59,
-        "blob": "6251827c7f78e0ef862b07e8778016b3209f867d",
-        "png_sha256": "60c2256fd42c26cdd058da82b99ccfecbab2e5a7e0d1aeaa841e8e798b519b0d",
+        "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
+        "png_sha256": "9af3b29e0c1ba79f8abac0f5a2ff04a467a59a191cbe25c78204d44c79fde38b",
         "width": 1200,
         "height": 700,
         "result": "Rendered (Визуализировано)",
-        "source": "B2BPlatform_V2.zip; PNG SHA-256 и размеры проверены",
-        "current_result": "Retest Required (Требуется повторная проверка)"
+        "source": "svg-retest.zip: SHA-256 и размеры PNG проверены непосредственно"
+      },
+      "visual_check": {
+        "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
+        "result": "Passed (Пройдено)",
+        "scope": "Просмотр PNG в исходном разрешении: маршруты стрелок, подписи, двуязычность, наложения и обрезание",
+        "source": "svg-retest.zip",
+        "findings": []
       }
     },
     {
@@ -5616,10 +5630,26 @@
     "scope": "Предоставленный снимок; обзорные листы просмотрены; после двух исправлений требуется повтор для изменённых SVG."
   },
   "render_retest": {
-    "source": "B2BPlatform_V2.zip",
+    "source": "svg-retest.zip",
     "total": 2,
     "rendered": 2,
     "failed": 0,
-    "checksum_mismatches": 0
+    "checksum_mismatches": 0,
+    "results": [
+      {
+        "index": 52,
+        "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
+        "png_sha256": "ea08d91d0980544e4b4a473097a7207709bb54f201024fee0f1ae6048bad45d6",
+        "width": 1200,
+        "height": 650
+      },
+      {
+        "index": 59,
+        "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
+        "png_sha256": "9af3b29e0c1ba79f8abac0f5a2ff04a467a59a191cbe25c78204d44c79fde38b",
+        "width": 1200,
+        "height": 700
+      }
+    ]
   }
 }
