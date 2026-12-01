@@ -152,6 +152,6 @@ Authority ID, Authority Version, Organization ID, Basis Type, Grantor Person ID,
 
 ## Открытые вопросы
 
-Физическая структура, агрегаты и владение данными, максимальная глубина и точные переходы, финансовые нормативы и правила накопительных лимитов, классы критичности, технические гарантии и PoC, состав MVP. Следующий вопрос — Internal Approval & Signing.
+Физическая структура, агрегаты и владение данными, максимальная глубина и точные переходы, финансовые нормативы и правила накопительных лимитов, классы критичности, технические гарантии и PoC, состав MVP. [Internal Approval & Signing — WF-01–WF-30](20-internal-approval-signing.md) согласован; следующий вопрос — CT-001.
 
 [Authority Delegation](02-authority-delegation.md) · [Management Change](17-management-change.md) · [МЧД](18-power-of-attorney-lifecycle.md) · [CRIT](06-critical-operations.md) · [Модель безопасности](README.md)

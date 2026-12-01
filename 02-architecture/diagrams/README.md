@@ -156,3 +156,16 @@
 - [iad-versioning.svg](iad-versioning.svg) — концептуальная схема IAD, не C4.
 - [iad-cascade-revocation.svg](iad-cascade-revocation.svg) — концептуальная схема IAD, не C4.
 - [iad-authorization-gate.svg](iad-authorization-gate.svg) — концептуальная схема IAD, не C4.
+
+## Внутренние согласования и подписание
+
+- [wf-functional-model.svg](wf-functional-model.svg) — концептуальная схема WF, не C4.
+- [wf-document-actions.svg](wf-document-actions.svg) — концептуальная схема WF, не C4.
+- [wf-route-types.svg](wf-route-types.svg) — концептуальная схема WF, не C4.
+- [wf-completion-rules.svg](wf-completion-rules.svg) — концептуальная схема WF, не C4.
+- [wf-participant-resolution.svg](wf-participant-resolution.svg) — концептуальная схема WF, не C4.
+- [wf-decision-methods.svg](wf-decision-methods.svg) — концептуальная схема WF, не C4.
+- [wf-contract-parties.svg](wf-contract-parties.svg) — концептуальная схема WF, не C4.
+- [wf-decision-versioning.svg](wf-decision-versioning.svg) — концептуальная схема WF, не C4.
+- [wf-lifecycle.svg](wf-lifecycle.svg) — концептуальная схема WF, не C4.
+- [wf-business-critical-approval.svg](wf-business-critical-approval.svg) — концептуальная схема WF, не C4.

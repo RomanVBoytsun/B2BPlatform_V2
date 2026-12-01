@@ -43,3 +43,5 @@
 [Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) — POA-01–POA-25.
 
 [IAD Lifecycle](19-iad-lifecycle.md) — IAD-01–IAD-30.
+
+[Internal Approval & Signing](20-internal-approval-signing.md) — WF-01–WF-30.

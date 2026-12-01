@@ -61,3 +61,5 @@ DDD: границы доменных контекстов, ответствен�
 [Power of Attorney Lifecycle](../07-security-model/18-power-of-attorney-lifecycle.md) — функциональная модель МЧД; агрегаты и владение данными открыты.
 
 [IAD Lifecycle](../07-security-model/19-iad-lifecycle.md) — функциональная модель внутреннего делегирования; агрегаты, владение данными и границы сервисов открыты.
+
+[Internal Approval & Signing](../07-security-model/20-internal-approval-signing.md) — функциональная модель маршрутов; агрегаты и границы сервисов открыты.
