@@ -311,3 +311,9 @@
 - [Каналы получения](joining-document-access-channels.svg).
 - [Проверки выдачи](joining-document-access-gate.svg).
 - [Раздельные сроки хранения](joining-document-retention.svg).
+
+## Нормативы выгрузки и архивирования
+
+- [Нормативная политика](joining-normative-policy.svg).
+- [Контрольные сроки](joining-normative-timeline.svg).
+- [Контроль доставки](joining-notification-escalation.svg).
