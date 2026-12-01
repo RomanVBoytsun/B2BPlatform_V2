@@ -38,3 +38,5 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 [Critical Operations Management](../07-security-model/06-critical-operations.md) — согласованная функциональная область координации критических операций; принадлежность bounded context, контракты и сервисная граница не утверждены.
 
 [Independent Audit](../07-security-model/12-independent-audit.md): Audit и Observability функционально разделены, авторитетное хранение отдельно от поискового представления; точные bounded contexts и сервисные границы открыты.
+
+[DDD-паспорт Joining Contracts](contexts/joining-contracts/README.md) — Draft (Черновик); логические границы, кандидаты агрегатов и сервисной границы, без утверждения новых контекстов или сервисов.
