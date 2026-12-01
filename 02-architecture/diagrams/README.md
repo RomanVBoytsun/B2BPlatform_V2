@@ -177,3 +177,14 @@
 - [joining-contract-dates.svg](joining-contract-dates.svg) — концептуальная схема CT-001, не C4.
 - [joining-effective-gate.svg](joining-effective-gate.svg) — концептуальная схема CT-001, не C4.
 - [joining-provisioning-gate.svg](joining-provisioning-gate.svg) — концептуальная схема CT-001, не C4.
+
+## Продление, замена и срок договора присоединения
+
+- [joining-term-types.svg](joining-term-types.svg) — концептуальная схема CT-001, не C4.
+- [joining-term-change.svg](joining-term-change.svg) — концептуальная схема CT-001, не C4.
+- [joining-continuity-options.svg](joining-continuity-options.svg) — концептуальная схема CT-001, не C4.
+- [joining-amendment-versions.svg](joining-amendment-versions.svg) — концептуальная схема CT-001, не C4.
+- [joining-renewal-gate.svg](joining-renewal-gate.svg) — концептуальная схема CT-001, не C4.
+- [joining-atomic-replacement.svg](joining-atomic-replacement.svg) — концептуальная схема CT-001, не C4.
+- [joining-replacement-scenarios.svg](joining-replacement-scenarios.svg) — концептуальная схема CT-001, не C4.
+- [joining-service-scope-change.svg](joining-service-scope-change.svg) — концептуальная схема CT-001, не C4.
