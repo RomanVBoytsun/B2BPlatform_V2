@@ -17,12 +17,14 @@
     {
       "image": "../diagrams/joining-contract-verification.svg",
       "source": "05-joining-contract.md",
-      "blob": "f6a729ea9867c119ddabdf9096c869792705202d",
+      "blob": "e9f550c2e0dfb1b40e4f405632802d000f084243",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
         "Draft · организация · реквизиты · доказательства",
@@ -56,12 +58,14 @@
     {
       "image": "../diagrams/joining-effective-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "48143acaa0177cfefcd32410dc346a5683e63869",
+      "blob": "21ac1291e760cbde511fe35f1d84eb98f9ebbf82",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
         "PendingEffective при ненаступивших условиях",
@@ -71,12 +75,14 @@
     {
       "image": "../diagrams/joining-provisioning-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "ef5159b65c187c6005d49b319f1dd3bdc432243a",
+      "blob": "ba57fe5193b4da7046f20292821db8feb94d2140",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
         "Effective",
@@ -87,12 +93,14 @@
     {
       "image": "../diagrams/joining-term-types.svg",
       "source": "05-joining-contract.md",
-      "blob": "de057c3f2dbb756e0210b531c33a0d08f94f9257",
+      "blob": "53e2f52626ba903b67d24798c90881deb6b80666",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
         "Окончание срока → Expired",
