@@ -1038,11 +1038,11 @@
     {
       "image": "../diagrams/joining-client-access-cascade.svg",
       "source": "05-joining-contract.md",
-      "blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется редакционная правка)",
+      "blob": "d6c4d01a87aa1115816bdb3c8311d5597cb42f4b",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлен четвёртый сценарий и уточнена область блокировки.",
@@ -1061,50 +1061,38 @@
         "Клиент К2",
         "Клиент А и Б",
         "Клиент К3",
-        "Клиент А и самостоятельный Пользователь",
+        "Клиент А и самостоятельный",
+        "Пользователь",
         "Нет других оснований",
-        "Вход и рабочий доступ прекращаются",
+        "Вход и рабочий доступ",
+        "прекращаются",
         "Tenant B",
-        "Доступ сохраняется при действующем основании",
+        "Доступ сохраняется",
+        "при действующем основании",
         "Собственный Tenant К3",
-        "Доступ сохраняется при действующем основании",
+        "Доступ сохраняется",
+        "при действующем основании",
         "Клиент К4 — Клиент А, Б и самостоятельный Пользователь",
         "Доступ к А закрыт; доступ к Б и собственному тенанту сохраняется при действующих основаниях и полномочиях.",
         "Блокировка охватывает всех сотрудников, все договоры, документы, чтение и запись в тенанте А.",
         "Закрытие А не отзывает независимые права; история и неотозванные назначения сохраняются."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a",
-        "result": "Partial (Частично: требуется редакционная правка)",
-        "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
-        "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
-        "findings": [
-          "Подписи в нижних боковых блоках близки к границам; увеличить горизонтальные поля переносом строки."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Подписи в нижних боковых блоках близки к границам; увеличить горизонтальные поля переносом строки.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a",
+          "result": "Partial (Частично: требуется редакционная правка)",
+          "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
+          "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
+          "findings": [
+            "Подписи в нижних боковых блоках близки к границам; увеличить горизонтальные поля переносом строки."
+          ]
+        }
+      },
+      "previous_blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a"
     },
     {
       "image": "../diagrams/joining-termination-access-revocation.svg",
@@ -1279,11 +1267,11 @@
     {
       "image": "../diagrams/joining-reactivation-scenarios.svg",
       "source": "05-joining-contract.md",
-      "blob": "8595238021eab0754e8b43872faf468f65a0037d",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется редакционная правка)",
+      "blob": "de8951f1bbd59af981daea90c5e842b647bb8f89",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлен случай отменённого подключения без готовой БД.",
@@ -1301,55 +1289,42 @@
         "Тенанта не было · новый tenant_id",
         "Reactivation",
         "Terminated",
-        "Эксплуатация прекращена · прежняя БД и tenant_id",
+        "Эксплуатация прекращена",
+        "Прежняя БД и tenant_id",
         "Re-onboarding",
         "Decommissioned",
-        "Выведен из эксплуатации · новый tenant_id",
+        "Выведен из эксплуатации",
+        "Новый tenant_id",
         "После отмены первого подключения без готовой БД — подготовка с прежним tenant_id (RA-V01).",
         "Active / Suspended",
-        "Активный / Приостановлен: при непрерывном основании — продление или замена."
+        "Активный / Приостановлен",
+        "При непрерывном основании — продление или замена."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "8595238021eab0754e8b43872faf468f65a0037d",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "8595238021eab0754e8b43872faf468f65a0037d",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "8595238021eab0754e8b43872faf468f65a0037d",
-        "result": "Partial (Частично: требуется редакционная правка)",
-        "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
-        "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
-        "findings": [
-          "Русские строки Terminated и Decommissioned объединены с пояснениями о БД и tenant_id; разнести."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Русские строки Terminated и Decommissioned объединены с пояснениями о БД и tenant_id; разнести.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "8595238021eab0754e8b43872faf468f65a0037d",
+          "result": "Partial (Частично: требуется редакционная правка)",
+          "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
+          "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
+          "findings": [
+            "Русские строки Terminated и Decommissioned объединены с пояснениями о БД и tenant_id; разнести."
+          ]
+        }
+      },
+      "previous_blob": "8595238021eab0754e8b43872faf468f65a0037d"
     },
     {
       "image": "../diagrams/joining-reactivation-process.svg",
       "source": "05-joining-contract.md",
-      "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "c2ba8bfd54263b4b74edb0f2471e247cbcd689aa",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены повторная проверка основания и момент предоставления признака Пользователя."
@@ -1376,41 +1351,26 @@
         "Активный",
         "Прежний tenant_id · признак Пользователя · доступ по актуальным полномочиям",
         "Active / Terminated",
+        "Активный / Эксплуатация прекращена",
         "До фиксации состояния «Активный» тенант остаётся в состоянии «Эксплуатация прекращена»."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-reactivation-process.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Увеличить нижний шрифт и отступ; разделить английские и русские статусы."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Увеличить нижний шрифт и отступ; разделить английские и русские статусы.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-reactivation-process.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Увеличить нижний шрифт и отступ; разделить английские и русские статусы."
+          ]
+        }
+      },
+      "previous_blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c"
     },
     {
       "image": "../diagrams/joining-reactivation-states.svg",
@@ -6691,7 +6651,7 @@
   ],
   "structural_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "P1: изменены 8 SVG"
+    "reason": "P1: изменены 11 SVG"
   },
   "render_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
@@ -6725,10 +6685,10 @@
     "reviewed": 109,
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
-    "corrections_implemented": 8,
+    "corrections_implemented": 11,
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
     "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка.",
-    "png_pending": 8
+    "png_pending": 11
   }
 }
