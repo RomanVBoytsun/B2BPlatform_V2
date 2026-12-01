@@ -39,3 +39,5 @@
 [Representation Policy](16-representation-policy.md) — REP-01–REP-15.
 
 [Management Change](17-management-change.md) — MC-01–MC-20.
+
+[Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) — POA-01–POA-25.

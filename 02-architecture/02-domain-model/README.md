@@ -57,3 +57,5 @@ DDD: границы доменных контекстов, ответствен�
 [Representation Policy](../07-security-model/16-representation-policy.md) — структурированная модель юридического представительства; границы агрегатов и сервисов открыты.
 
 [Management Change](../07-security-model/17-management-change.md) — дифференцированная актуализация полномочий; границы агрегатов открыты.
+
+[Power of Attorney Lifecycle](../07-security-model/18-power-of-attorney-lifecycle.md) — функциональная модель МЧД; агрегаты и владение данными открыты.

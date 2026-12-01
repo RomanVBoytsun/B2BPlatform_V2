@@ -133,3 +133,14 @@
 - [management-change-delegations.svg](management-change-delegations.svg) — концептуальная схема MC, не C4.
 - [management-change-administrator.svg](management-change-administrator.svg) — концептуальная схема MC, не C4.
 - [management-change-joint.svg](management-change-joint.svg) — концептуальная схема MC, не C4.
+
+## Жизненный цикл МЧД
+
+- [poa-management.svg](poa-management.svg) — концептуальная схема POA, не C4.
+- [poa-authoritative-data.svg](poa-authoritative-data.svg) — концептуальная схема POA, не C4.
+- [poa-issuance.svg](poa-issuance.svg) — концептуальная схема POA, не C4.
+- [poa-statuses.svg](poa-statuses.svg) — концептуальная схема POA, не C4.
+- [poa-verification.svg](poa-verification.svg) — концептуальная схема POA, не C4.
+- [poa-authority-mapping.svg](poa-authority-mapping.svg) — концептуальная схема POA, не C4.
+- [poa-subdelegation.svg](poa-subdelegation.svg) — концептуальная схема POA, не C4.
+- [poa-revocation.svg](poa-revocation.svg) — концептуальная схема POA, не C4.

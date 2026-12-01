@@ -45,3 +45,5 @@ Authentication, Organizational Identity и Business Authorization разделе
 [Representation Policy — REP-01–REP-15](16-representation-policy.md): юридическое представительство, внутреннее согласование и системная авторизация независимы; при применимости всех требований выполняются все.
 
 [Management Change](17-management-change.md): адресное прекращение подтверждённо недействующих оснований, повторная проверка незавершённых операций; системные права нового руководителя не возникают автоматически.
+
+[Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md): МЧД и Permission независимы, обязательна проверка актуальности, scope и цепочки передоверия; локальная блокировка не отменяет юридическую доверенность.

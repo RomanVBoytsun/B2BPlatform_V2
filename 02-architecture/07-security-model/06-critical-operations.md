@@ -139,3 +139,5 @@ Critical Operations Management — функциональная область �
 [Break Glass](13-break-glass.md): активация C3, CE не повышает права. Отзыв и подтверждение закрытия сессий обязательны; конкретный механизм открыт.
 
 [Compromise Recovery](14-compromise-recovery.md): классы-кандидаты восстановления, CE для ограничения, C3 для корня доверия и Recovery Gate. Составные операции не ослабляют CRIT.
+
+[Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) содержит классы-кандидаты системных операций с МЧД; CRIT не подменяет юридическую выдачу, передоверие или отмену.
