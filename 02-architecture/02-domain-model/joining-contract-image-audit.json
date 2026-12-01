@@ -1102,26 +1102,70 @@
     {
       "image": "../diagrams/joining-authoritative-view.svg",
       "source": "05-joining-contract.md",
-      "blob": "9bb3c44330f6bbd02b99e9fa23a3e99b2a5aaa35",
+      "blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
-      "status_labels": []
+      "findings": [
+        "Уточнены границы представления Пользователя и самостоятельного запроса."
+      ],
+      "rule_references": [
+        "JC-127–131"
+      ],
+      "status_labels": [
+        "Авторитетная карточка CT-001",
+        "Владелец",
+        "Ответственный за ведение",
+        "Joining Contracts / Central Owner DB",
+        "Авторитетная карточка · история · доказательства",
+        "Представление Владельца",
+        "Управление по полномочиям",
+        "Представление Пользователя",
+        "Разрешённые сведения собственного договора",
+        "Без прямого изменения, подтверждения или активации",
+        "Запрос изменения — не юридическое действие",
+        "Внутренние метаданные и защищённые доказательства не раскрываются автоматически.",
+        "Представление не является авторитетным источником."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-correction-vs-amendment.svg",
       "source": "05-joining-contract.md",
-      "blob": "5abca7bd72145def7a26ca34e2183f3fb0eacd62",
+      "blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
-      "status_labels": []
+      "findings": [
+        "Разграничены специальная корректировка, соглашение и замена; сохранён запрет штатного возврата."
+      ],
+      "rule_references": [
+        "JC-133–138, JC-241–270"
+      ],
+      "status_labels": [
+        "Исправление регистрации или изменение условий",
+        "Запрос изменения",
+        "Изменяется юридическое содержание?",
+        "Нет — исправление карточки",
+        "История и повторная проверка существенных сведений",
+        "Ошибочный юридический факт — специальная корректировка C2",
+        "Да — юридический документ",
+        "Дополнительное соглашение либо новый договор",
+        "Соглашение / продление — тот же ID; замена — новый ID",
+        "Закрытое основание не возвращается в действующее штатным переходом.",
+        "Подписанные оригиналы неизменяемы."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-contract-transitions.svg",
@@ -1169,14 +1213,38 @@
     {
       "image": "../diagrams/joining-business-command-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "c14ae8b337802f967836e2dbf7a985d0577a50b0",
+      "blob": "ffcde3a73a9dacfab72f5880202d798623b5e7c6",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
-      "status_labels": []
+      "findings": [
+        "Уточнены служебные полномочия, запрет прямой записи и аудит отказов."
+      ],
+      "rule_references": [
+        "JC-121–126, JC-142–145"
+      ],
+      "status_labels": [
+        "Контроль бизнес-операции",
+        "Business Command",
+        "Identity &amp; Context",
+        "Служебный исполнитель — собственная идентичность и полномочия",
+        "Authority &amp; Access",
+        "State Transition Guard · Business Invariants",
+        "Прямое произвольное изменение Status запрещено",
+        "Protected Execution",
+        "CRIT · конкурентная защита · идемпотентность",
+        "State Change &amp; Domain Event",
+        "Фиксация результата",
+        "Independent Audit",
+        "Основания · участники · версии · результат, включая отказы",
+        "Логический порядок проверок, не сетевое взаимодействие."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-legal-facts-recognition.svg",
@@ -1510,13 +1578,17 @@
     {
       "image": "../diagrams/joining-late-renewal-deletion-guard.svg",
       "source": "05-joining-contract.md",
-      "blob": "2b78ee177e968b965fae63948210a6ae5a6d2e49",
+      "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Добавлен неизвестный результат и уточнено условие нового tenant_id."
+      ],
+      "rule_references": [
+        "JC-184–185, AUD-09"
+      ],
       "status_labels": [
         "Корректировка и удаление",
         "Подтверждённая пролонгация",
@@ -1524,11 +1596,18 @@
         "Удаление не начато",
         "Блокировать конфликтующую процедуру",
         "Удаление обратимо",
-        "Контролируемая остановка и проверка",
+        "Безопасная остановка и проверка целостности",
         "Удаление необратимо",
         "Зафиксировать результат · инцидент при ошибке",
-        "После удаления новый tenant_id; точка необратимости открыта."
-      ]
+        "Неизвестный результат — изоляция и урегулирование; новый tenant_id до подтверждения удаления запрещён.",
+        "После подтверждённого удаления — новый tenant_id при подключении; архив не восстанавливается автоматически в MVP.",
+        "Точка необратимости открыта."
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-late-renewal-access.svg",
