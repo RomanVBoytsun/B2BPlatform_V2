@@ -693,6 +693,12 @@
         "findings": [
           "В нижнем блоке Suspended помещён в строку пояснения; рекомендуется отдельная пара строк статуса. Верхние подписи расположены близко к границам, но не обрезаны."
         ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "В нижнем блоке Suspended помещён в строку пояснения; рекомендуется отдельная пара строк статуса. Верхние подписи расположены близко к границам, но не обрезаны.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -845,6 +851,12 @@
         "findings": [
           "Между русской строкой статуса и пояснением слишком малый вертикальный интервал (видимое сближение); увеличить отступ."
         ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Между русской строкой статуса и пояснением слишком малый вертикальный интервал (видимое сближение); увеличить отступ.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1012,6 +1024,12 @@
         "findings": [
           "Русская строка статуса объединена с условием существования рабочего тенанта; выделить условие отдельно."
         ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Русская строка статуса объединена с условием существования рабочего тенанта; выделить условие отдельно.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1070,6 +1088,12 @@
         "findings": [
           "Русская строка статуса объединена с пояснением о сохранении БД; разделить."
         ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Русская строка статуса объединена с пояснением о сохранении БД; разделить.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1135,6 +1159,12 @@
         "findings": [
           "Подписи в нижних боковых блоках близки к границам; увеличить горизонтальные поля переносом строки."
         ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Подписи в нижних боковых блоках близки к границам; увеличить горизонтальные поля переносом строки.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1365,6 +1395,12 @@
         "findings": [
           "Русские строки Terminated и Decommissioned объединены с пояснениями о БД и tenant_id; разнести."
         ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Русские строки Terminated и Decommissioned объединены с пояснениями о БД и tenant_id; разнести.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1374,7 +1410,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены повторная проверка основания и момент предоставления признака Пользователя."
@@ -1419,6 +1455,22 @@
         "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-process.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Увеличить нижний шрифт и отступ; разделить английские и русские статусы."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Увеличить нижний шрифт и отступ; разделить английские и русские статусы.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1428,7 +1480,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Независимость договора, процесса и тенанта, отсутствие Reactivating, доступ только после успешного Gate отражены; схема иллюстративная, полный граф RC отдельно."
@@ -1474,6 +1526,14 @@
         "blob": "e2b49325180eae06e358da03905806901bf33639",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "e2b49325180eae06e358da03905806901bf33639",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-states.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1483,7 +1543,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Добавлены условия проверки администратора."
       ],
@@ -1521,6 +1581,14 @@
         "blob": "0fd7cd2cd99b9e328ccbf63516be98e37021cf7a",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "0fd7cd2cd99b9e328ccbf63516be98e37021cf7a",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-authorities.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1530,7 +1598,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены адресность Grant и независимость клиентских оснований."
@@ -1578,6 +1646,14 @@
         "blob": "ba0e4277f6359c74f3ce38dffe0ae0fc2adb5a1a",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "ba0e4277f6359c74f3ce38dffe0ae0fc2adb5a1a",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-client-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1587,7 +1663,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлено основание отказа: неподтверждённая целостность; уточнены действия ответственных."
@@ -1627,6 +1703,14 @@
         "blob": "0ab24e366599a9ef9a4b69fb2b68c523687e5662",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "0ab24e366599a9ef9a4b69fb2b68c523687e5662",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-migration.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1636,7 +1720,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Разграничены обратимость, неопределённый результат и необратимое удаление."
       ],
@@ -1675,6 +1759,14 @@
         "blob": "a2a10954fe3b850b075568d43e7461a17b5866d7",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "a2a10954fe3b850b075568d43e7461a17b5866d7",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-operation-guard.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1684,7 +1776,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены сохраняемые глобальные идентичности, действующие назначения, запрет автоматического переноса локальных данных и открытый вопрос импорта."
@@ -1723,6 +1815,14 @@
         "blob": "03b114faf473f050c58c999f41be72438a470b20",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "03b114faf473f050c58c999f41be72438a470b20",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reonboarding-after-decommission.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1732,7 +1832,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Пять независимых измерений и совокупная проверка отражены."
       ],
@@ -1771,6 +1871,22 @@
         "blob": "f5d058af93de9cca0feafada489d76a6508114d3",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "f5d058af93de9cca0feafada489d76a6508114d3",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-independent-lifecycles.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Показать независимые измерения без ложной последовательной зависимости."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Показать независимые измерения без ложной последовательной зависимости.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1780,7 +1896,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены границы представления Пользователя и самостоятельного запроса."
       ],
@@ -1818,6 +1934,14 @@
         "blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-authoritative-view.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1827,7 +1951,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Разграничены специальная корректировка, соглашение и замена; сохранён запрет штатного возврата."
       ],
@@ -1863,6 +1987,14 @@
         "blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-correction-vs-amendment.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1872,7 +2004,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
@@ -1901,6 +2033,22 @@
         "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-transitions.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Разнести T05/T11/T12, сверить 12 переходов."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Разнести T05/T11/T12, сверить 12 переходов.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -1910,7 +2058,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: двуязычные подписи подтверждены по исходному SVG)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Ранее предполагавшееся нарушение не подтверждено: русские подписи уже присутствуют отдельными строками. SVG не изменён. Визуальный контроль открыт.",
         "Действующее основание, активный тенант, признак, УЗ, Employment, полномочия и независимые отношения отражены."
@@ -1952,6 +2100,14 @@
         "blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-user-access-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -1961,7 +2117,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены служебные полномочия, запрет прямой записи и аудит отказов."
       ],
@@ -2000,6 +2156,22 @@
         "blob": "ffcde3a73a9dacfab72f5880202d798623b5e7c6",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "ffcde3a73a9dacfab72f5880202d798623b5e7c6",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-business-command-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Явно показать аудит отказов и ошибок."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Явно показать аудит отказов и ошибок.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -2009,7 +2181,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Разграничены юридические факты, признание, семь состояний, независимые жизненные циклы и допуск."
       ],
@@ -2033,6 +2205,22 @@
         "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-legal-facts-recognition.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать термин «признак Пользователя»."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать термин «признак Пользователя».",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -2042,7 +2230,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: двуязычные подписи подтверждены по исходному SVG)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Ранее предполагавшееся нарушение не подтверждено: русские подписи уже присутствуют отдельными строками. SVG не изменён. Визуальный контроль открыт.",
         "Все четыре даты условного примера совпадают; нет ретроактивного доступа."
@@ -2070,6 +2258,14 @@
         "blob": "ca012be3f94d1f83fa5013c59c22bc68fc38eb86",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "ca012be3f94d1f83fa5013c59c22bc68fc38eb86",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-legal-recognition-timeline.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2079,7 +2275,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: двуязычные подписи подтверждены по исходному SVG)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Ранее предполагавшееся нарушение не подтверждено: русские подписи уже присутствуют отдельными строками. SVG не изменён. Визуальный контроль открыт.",
         "Действующее основание, активный тенант, защитные условия, полномочия, независимые основания отражены."
@@ -2107,6 +2303,22 @@
         "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-legal-recognition-access.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать термин «признак Пользователя»."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать термин «признак Пользователя».",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -2116,7 +2328,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Разрешение, защищённое исполнение, исторический результат и применимость разделены. Уточнены запрет повторного исполнения и новое подтверждение при истечении неисполненного разрешения."
       ],
@@ -2153,6 +2365,14 @@
         "blob": "1627cf5047b83b61110bc976a9fcd48d71f8f8db",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "1627cf5047b83b61110bc976a9fcd48d71f8f8db",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-verification-result-model.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2162,7 +2382,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Четыре характеристики применимости и сохранение истории совпадают."
       ],
@@ -2201,6 +2421,22 @@
         "blob": "7344a93d5a13152e6e6720ab29b4ceb2f6bfced8",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "7344a93d5a13152e6e6720ab29b4ceb2f6bfced8",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-verification-actuality.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Связать замещение V1 с новым V2, сохранив историю."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Связать замещение V1 с новым V2, сохранив историю.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -2210,7 +2446,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Три даты совпадают; первоначальное разрешение не переиспользуется."
       ],
@@ -2250,6 +2486,14 @@
         "blob": "aed906c6a6f93e6579029b58f65478be783428aa",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "aed906c6a6f93e6579029b58f65478be783428aa",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-verification-approval-timeline.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2259,7 +2503,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены проверки истечения и противоречий, атомарная замена, запрет повторного использования токена/C2 и новое подтверждение критической операции."
       ],
@@ -2297,6 +2541,14 @@
         "blob": "1d4502a6d8e71e0676aae856ddf4a07d717d5068",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "1d4502a6d8e71e0676aae856ddf4a07d717d5068",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-verification-actuality-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2306,7 +2558,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Даты примера совпадают; юридическая непрерывность и фактический перерыв разделены."
       ],
@@ -2348,6 +2600,14 @@
         "blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-late-renewal-timeline.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2357,7 +2617,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Этапы корректировки, оценки последствий и восстановления согласованности отражены."
       ],
@@ -2396,6 +2656,14 @@
         "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-late-renewal-process.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2405,7 +2673,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Специальная операция, сохранение ID и истории, конфликт и историческая корректировка отражены."
       ],
@@ -2442,6 +2710,14 @@
         "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-late-renewal-correction.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2451,7 +2727,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Шесть вариантов состояния и отсутствия тенанта соответствуют таблице; автоматической активации нет."
       ],
@@ -2497,6 +2773,14 @@
         "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-late-renewal-tenant.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2506,7 +2790,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Добавлен неизвестный результат и уточнено условие нового tenant_id."
       ],
@@ -2543,6 +2827,14 @@
         "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-late-renewal-deletion-guard.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2552,7 +2844,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Проверка сохранившихся оснований, запрет восстановления отозванных прав и независимые ограничения отражены."
       ],
@@ -2590,6 +2882,14 @@
         "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-late-renewal-access.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2599,7 +2899,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены запрет зависимых полномочий и обязательность урегулирования отмены."
       ],
@@ -2636,6 +2936,14 @@
         "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2702,8 +3010,9 @@
       "visual_check": {
         "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
         "result": "Passed (Пройдено)",
-        "scope": "Просмотр PNG в исходном разрешении: маршруты стрелок, подписи, двуязычность, наложения и обрезание",
-        "source": "svg-retest.zip",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-states.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
         "findings": []
       }
     },
@@ -2714,7 +3023,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Добавлены условия отсутствия записи и частичной БД."
       ],
@@ -2761,6 +3070,22 @@
         "blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-tenant-cancellation-lifecycle.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Устранить неоднозначные пересечения переходов."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Устранить неоднозначные пересечения переходов.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -2770,7 +3095,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Раскрыты инвентаризация, изоляция и безопасное завершение."
       ],
@@ -2812,6 +3137,14 @@
         "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-provisioning-resource-compensation.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2821,7 +3154,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены категории доступа, приглашения, назначения и УЗ."
       ],
@@ -2859,6 +3192,14 @@
         "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-access.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2868,7 +3209,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены обязательные условия завершения отмены и последующего подключения по каноническому тексту."
       ],
@@ -2909,6 +3250,22 @@
         "blob": "b7472a54db4ea61a74343b59d1f5caacc51b9085",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "b7472a54db4ea61a74343b59d1f5caacc51b9085",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-guard.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Разграничить состояния тенанта и процесса подключения."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Разграничить состояния тенанта и процесса подключения.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -2918,7 +3275,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены обязательные условия завершения отмены и последующего подключения по каноническому тексту."
       ],
@@ -2959,6 +3316,14 @@
         "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-provisioning-restart.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -2968,7 +3333,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Проверка непрерывной замены, запрет активации без основания, сохранение tenant_id и обычное прекращение после правомерной активации отражены."
       ],
@@ -3004,6 +3369,14 @@
         "blob": "6aa40f9938961e8b751e255d2db3bceca357f73b",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "6aa40f9938961e8b751e255d2db3bceca357f73b",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-cancellation-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3070,8 +3443,9 @@
       "visual_check": {
         "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
         "result": "Passed (Пройдено)",
-        "scope": "Просмотр PNG в исходном разрешении: маршруты стрелок, подписи, двуязычность, наложения и обрезание",
-        "source": "svg-retest.zip",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-cancellation-states.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
         "findings": []
       }
     },
@@ -3082,7 +3456,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнён запрет выдачи зависимых прав."
       ],
@@ -3123,6 +3497,22 @@
         "blob": "b620e6e6b2e3d27b554b3ac85ed5e6c70e97ccdb",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "b620e6e6b2e3d27b554b3ac85ed5e6c70e97ccdb",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-cancellation-timeline.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Подписать три независимые группы состояний."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Подписать три независимые группы состояний.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -3132,7 +3522,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены условия остановки, изоляции и инцидента.",
         "Добавлены связи вариантов безопасной остановки с результатами проверки целостности; длинная подпись разделена."
@@ -3176,6 +3566,22 @@
         "blob": "33e58b488a91029ba91d2dc815083721bf27d033",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "33e58b488a91029ba91d2dc815083721bf27d033",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-migration-stop.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Добавить наконечник и общую проверку целостности."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Добавить наконечник и общую проверку целостности.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -3185,7 +3591,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены устаревшие сообщения, идемпотентность и новый экземпляр."
       ],
@@ -3224,6 +3630,14 @@
         "blob": "e657d666c27797c929c88eba4bec963be6d6ab89",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "e657d666c27797c929c88eba4bec963be6d6ab89",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-cancellation-guard.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3233,7 +3647,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены повторные задачи, архив, новая дата только после успешной реактивации и нового прекращения."
       ],
@@ -3277,6 +3691,14 @@
         "blob": "a0e2f7f06145dfbaa5a4ca4b06c4d9139ad70dfb",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "a0e2f7f06145dfbaa5a4ca4b06c4d9139ad70dfb",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-cancellation-retention.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3286,7 +3708,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Новый экземпляр при новом действующем основании, проверка прежних результатов, Reactivation Gate и новый tenant_id только после вывода из эксплуатации отражены."
       ],
@@ -3325,6 +3747,14 @@
         "blob": "49006aae306ae39d88e41f170f4d97a1607a3dad",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "49006aae306ae39d88e41f170f4d97a1607a3dad",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reactivation-cancellation-retry.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3334,7 +3764,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены идентификатор, существенность, контроль применения и инвариант."
       ],
@@ -3377,6 +3807,14 @@
         "blob": "addd6a69b4f45bc9d02959a5ce74817b8d98d304",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "addd6a69b4f45bc9d02959a5ce74817b8d98d304",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-correction-model.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3386,7 +3824,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: все строки переходов совпадают)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
@@ -3490,6 +3928,14 @@
         "blob": "bed339a7748768cd98c50aacec7c6dfe2471b2c7",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "bed339a7748768cd98c50aacec7c6dfe2471b2c7",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-correction-states.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3499,7 +3945,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Все 14 областей явно обозначены."
       ],
@@ -3542,6 +3988,22 @@
         "blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-correction-impact.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать шрифт и перенос подписи IA-V01–03."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать шрифт и перенос подписи IA-V01–03.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -3551,7 +4013,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлена зависимость обработки инцидента от подтверждения корректировки; уточнены идентичности."
       ],
@@ -3593,6 +4055,14 @@
         "blob": "7dc9757259b3fd7eeec6217e71ff9a63cf554bc4",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "7dc9757259b3fd7eeec6217e71ff9a63cf554bc4",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-correction-identity.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3602,7 +4072,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Явно указан условный пример и запрет ретроактивного доступа."
       ],
@@ -3638,6 +4108,14 @@
         "blob": "d590efa63447f5223b0cdd926f4e83e0e4c541f1",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "d590efa63447f5223b0cdd926f4e83e0e4c541f1",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-correction-history.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3647,7 +4125,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены обязательные защитные условия по CT-001."
       ],
@@ -3689,6 +4167,14 @@
         "blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-correction-reconciliation.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3698,7 +4184,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены обязательные защитные условия по CT-001."
       ],
@@ -3737,6 +4223,14 @@
         "blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-contract-correction-guard.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3746,7 +4240,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнена немедленная блокировка затронутого доступа."
       ],
@@ -3786,6 +4280,22 @@
         "blob": "f7d80347a4173133817e409ce3df3b9941a06501",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "f7d80347a4173133817e409ce3df3b9941a06501",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-model.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Уточнить независимость характеристик и условия доступа."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Уточнить независимость характеристик и условия доступа.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -3795,7 +4305,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены условия всех трёх режимов."
       ],
@@ -3837,6 +4347,14 @@
         "blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-access-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3846,7 +4364,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: все строки переходов совпадают)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
@@ -3926,6 +4444,14 @@
         "blob": "dd93c3cda924962f985c87710cdbcc84e26fde9e",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "dd93c3cda924962f985c87710cdbcc84e26fde9e",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-states.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3935,7 +4461,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Отделены отрицательный результат, юридическое прекращение и последующие действия."
       ],
@@ -3985,6 +4511,14 @@
         "blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-outcomes.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -3994,7 +4528,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнена применимость предыдущего результата при отрицательном заключении."
       ],
@@ -4033,6 +4567,14 @@
         "blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-version-history.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4042,7 +4584,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены остальные обязательные условия и последствия для всех состояний тенанта."
       ],
@@ -4085,6 +4627,22 @@
         "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-continuity.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Обозначить конкретный сценарий, не универсальное условие запуска."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Обозначить конкретный сценарий, не универсальное условие запуска.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -4094,7 +4652,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены адресные ограничения и защитные меры."
       ],
@@ -4130,6 +4688,14 @@
         "blob": "a42c16b5cc7ee681918cfbd468f26f21217659a6",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "a42c16b5cc7ee681918cfbd468f26f21217659a6",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-client-access.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4139,7 +4705,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены конфликтующие операции, основания отмены и сохранение ограничений."
       ],
@@ -4177,6 +4743,14 @@
         "blob": "1e3148d3026eeb259bc33bca1900f424c244f3e2",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "1e3148d3026eeb259bc33bca1900f424c244f3e2",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-reverification-version-guard.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4186,7 +4760,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены отсутствие объектов, момент изменения признака и актуальная область оценки."
       ],
@@ -4230,6 +4804,22 @@
         "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-state-compatibility-model.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "D2 — признак Пользователя."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "D2 — признак Пользователя.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -4239,7 +4829,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: ячейки и заголовки сверены, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
@@ -4339,6 +4929,14 @@
         "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-state-compatibility-matrix.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4348,7 +4946,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: ячейки и заголовки сверены, геометрия открыта)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
@@ -4436,6 +5034,14 @@
         "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-state-process-matrix.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4445,7 +5051,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: G1–G6 сверены, уточнение G2 внесено)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "G1–G6 присутствуют в правильном порядке; G2 не поясняет отдельное основание клиента/гостя, требуется уточнить подпись; G6 перечисляет identity, Employment, Grant, Permission.",
         "Подпись G2 дополнена по каноническому тексту; визуальная проверка открыта."
@@ -4482,6 +5088,22 @@
         "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-state-access-gates.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать термин «признак Пользователя» в G2."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать термин «признак Пользователя» в G2.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -4491,7 +5113,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: логические этапы сверены)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Шесть логических этапов соответствуют тексту; выявление расхождения подразумевается проверкой инвариантов, защитные действия предшествуют плану; запрет произвольного изменения состояний указан."
       ],
@@ -4523,6 +5145,14 @@
         "blob": "275c85b700355fec93bbed01a9df87260db90797",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "275c85b700355fec93bbed01a9df87260db90797",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-state-reconciliation.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4532,7 +5162,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены блокировка после барьера, условия отмены и неопределённость."
       ],
@@ -4575,6 +5205,14 @@
         "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-decommissioning-barriers.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4584,7 +5222,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: все строки переходов совпадают)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
@@ -4724,6 +5362,14 @@
         "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-decommissioning-states.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4733,7 +5379,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Исправлено расположение подписей; визуальный контроль открыт.",
         "Явно обозначены все 20 проверок и случай отсутствующей БД."
@@ -4780,6 +5426,22 @@
         "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-decommissioning-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Отделить подтверждение DC-V20 от предварительных проверок."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Отделить подтверждение DC-V20 от предварительных проверок.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -4789,7 +5451,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнена временная защита по обоснованной заявке и условие нового ID."
       ],
@@ -4831,6 +5493,14 @@
         "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-decommissioning-competition.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4840,7 +5510,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлено расположение подписей; визуальный контроль открыт.",
         "Уточнены непосредственная защита действия, идемпотентность и открытая реализация."
@@ -4877,6 +5547,14 @@
         "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-decommissioning-fencing.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4886,7 +5564,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлено расположение подписей; визуальный контроль открыт.",
         "Уточнены доказательства сохранности, неизвестность состояния ключей и повторное исполнение."
@@ -4927,6 +5605,14 @@
         "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-decommissioning-reconciliation.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4936,7 +5622,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены независимость архива, условия нового ID и обработка ошибочного удаления."
       ],
@@ -4979,6 +5665,14 @@
         "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
+        "result": "Passed (Пройдено)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-decommissioning-archive.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": []
       }
     },
     {
@@ -4988,7 +5682,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Разграничены B.1/B.2–B.3, BOOT, независимый контроль, параллельность и единственность назначения."
       ],
@@ -5028,6 +5722,22 @@
         "blob": "049e82ad1af426394b326560184af0a03b276070",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "049e82ad1af426394b326560184af0a03b276070",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-initial-administrator.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Добавить заголовок; унифицировать оформление."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Добавить заголовок; унифицировать оформление.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5037,7 +5747,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены условия H.2/H.3 и запрет прямого доступа."
       ],
@@ -5070,6 +5780,22 @@
         "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-document-access-channels.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5079,7 +5805,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены актуальность полномочий, область документов и резервный канал."
       ],
@@ -5113,6 +5839,22 @@
         "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-document-access-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5122,7 +5864,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
         "Уточнены условия удаления, временные копии и сроки аудита."
@@ -5161,6 +5903,22 @@
         "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-document-retention.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5170,7 +5928,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Разграничены цели приёмки и SLA, интервал измерения, ограничения настроек."
       ],
@@ -5204,6 +5962,22 @@
         "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-normative-policy.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5213,7 +5987,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
         "Уточнены отсчёт, получение пакета, прекращение задач и обязательные условия удаления."
@@ -5252,6 +6026,22 @@
         "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-normative-timeline.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Явно выделить Decommissioning Gate перед выводом; унифицировать оформление."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Явно выделить Decommissioning Gate перед выводом; унифицировать оформление.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5261,7 +6051,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены резервный канал, ответственные и пересчёт плановой даты."
       ],
@@ -5296,6 +6086,22 @@
         "blob": "3d729f89e2278cd96e4e82d923a70b19f6cb185e",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "3d729f89e2278cd96e4e82d923a70b19f6cb185e",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-notification-escalation.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5305,7 +6111,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Разграничены пять типов взаимодействий и защитные гарантии."
       ],
@@ -5341,6 +6147,22 @@
         "blob": "a589a5759c97f349b14d6426eda1de5c568daad4",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "a589a5759c97f349b14d6426eda1de5c568daad4",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-event-model.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Развести обычную и критическую обработку; унифицировать оформление."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Развести обычную и критическую обработку; унифицировать оформление.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5350,7 +6172,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены авторитетность, предварительность владельцев и источник C3."
       ],
@@ -5385,6 +6207,22 @@
         "blob": "a43f70f735d37575a593b5d4fb8edd6cb0b1239d",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "a43f70f735d37575a593b5d4fb8edd6cb0b1239d",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-event-ownership.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5394,7 +6232,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнена защита от частичного сбоя и внешние необратимые операции."
       ],
@@ -5429,6 +6267,22 @@
         "blob": "bb037ee9fec4e4b4ec5f367f9efcf275343cc5c9",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "bb037ee9fec4e4b4ec5f367f9efcf275343cc5c9",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-event-delivery.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5438,7 +6292,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Уточнены независимые версии, ошибки схем и восстановление проекций."
       ],
@@ -5473,6 +6327,22 @@
         "blob": "bc021b6908b3b2e8a16dd9dc55370d42bb0c23d2",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "bc021b6908b3b2e8a16dd9dc55370d42bb0c23d2",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-event-reconciliation.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Показать альтернативные результаты проверки; унифицировать оформление."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Показать альтернативные результаты проверки; унифицировать оформление.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5482,7 +6352,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Добавлены обратные стрелки и пояснение many-to-many."
       ],
@@ -5515,6 +6385,22 @@
         "blob": "be910e1528abb5506663b91429e7385b554b054f",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "be910e1528abb5506663b91429e7385b554b054f",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-traceability-chain.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5524,7 +6410,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
         "4 архитектурных, 3 покрытия, 6 выполнения — все 13 кодов и контекстных переводов совпадают с CT-001."
@@ -5580,6 +6466,22 @@
         "blob": "b2803411a64c59adc4e44307ff1f186acff55798",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "b2803411a64c59adc4e44307ff1f186acff55798",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-traceability-status.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5589,7 +6491,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Разграничены концептуальный этап, доказательства и допуск."
       ],
@@ -5623,6 +6525,22 @@
         "blob": "90bebff8ffd679477ab6a6c9413a6aabc901b8fd",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "90bebff8ffd679477ab6a6c9413a6aabc901b8fd",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-traceability-gate.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Разделить успешный и отрицательный результаты; унифицировать оформление."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Разделить успешный и отрицательный результаты; унифицировать оформление.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5632,7 +6550,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Логическое владение договорными фактами отделено от идентичностей, полномочий, эксплуатации, выдачи и аудита; физическая граница не утверждается."
       ],
@@ -5662,6 +6580,22 @@
         "blob": "7ac7931ec6f831d4b8c106ce9e9077d6c440c512",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "7ac7931ec6f831d4b8c106ce9e9077d6c440c512",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-ddd-boundary.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Выделить логическую границу; унифицировать оформление."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Выделить логическую границу; унифицировать оформление.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5671,7 +6605,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Исправлено двуязычное оформление; визуальный рендер не выполнен.",
         "Явно обозначены общий organization_id, разные договоры и открытая граница агрегата."
@@ -5707,6 +6641,22 @@
         "blob": "55bf4690412804eccc26238cd864c55340de35d7",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "55bf4690412804eccc26238cd864c55340de35d7",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-ddd-invariant.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Объединить отдельные договоры по organization_id; разделить статусы и пояснения."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Объединить отдельные договоры по organization_id; разделить статусы и пояснения.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5716,7 +6666,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "S1 и S2, пять критериев сравнения и открытый выбор соответствуют паспорту."
       ],
@@ -5746,6 +6696,22 @@
         "blob": "37f5427e0c742421ae0cd3434597e70039a72869",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "37f5427e0c742421ae0cd3434597e70039a72869",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/joining-ddd-service-options.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Параллельное сравнение S1/S2 без выбора; унифицировать оформление."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Параллельное сравнение S1/S2 без выбора; унифицировать оформление.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     },
     {
@@ -5755,7 +6721,7 @@
       "structural": "Passed (Пройдено)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: обзорный лист; детальная проверка открыта)",
+      "visual": "Partial (Частично: требуется исправление)",
       "findings": [
         "Четыре контекстные пары Terminated и Failed совпадают со справочником; английская и русская подписи отдельными строками."
       ],
@@ -5793,6 +6759,22 @@
         "blob": "92dc3065ed209610bc49466fdd7ec35b4a72fcba",
         "result": "Rendered (Визуализировано)",
         "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+      },
+      "visual_check": {
+        "blob": "92dc3065ed209610bc49466fdd7ec35b4a72fcba",
+        "result": "Partial (Частично: требуется исправление)",
+        "source": "PNG из GitHub, коммит 417f75b",
+        "png_path": "02-architecture/diagrams/png/status-formatting-standard.png",
+        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "findings": [
+          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+        ]
+      },
+      "correction_plan": {
+        "status": "Accepted (Согласовано)",
+        "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
+        "implementation": "Not Run (Не выполнено)",
+        "retest": "Retest Required (Требуется повторная проверка)"
       }
     }
   ],
@@ -5837,5 +6819,15 @@
         "height": 700
       }
     ]
+  },
+  "visual_review_summary": {
+    "total": 109,
+    "reviewed": 109,
+    "without_open_visual_findings": 68,
+    "corrections_accepted": 41,
+    "corrections_implemented": 0,
+    "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
+    "status": "Partial (Частично)",
+    "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка."
   }
 }
