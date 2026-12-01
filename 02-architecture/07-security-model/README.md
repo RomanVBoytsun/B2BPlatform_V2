@@ -33,3 +33,5 @@
 [Break Glass](13-break-glass.md) — BG-01–BG-20.
 
 [Compromise Recovery](14-compromise-recovery.md) — REC-01–REC-20.
+
+[Threat Model](15-threat-model.md) — TM-01–TM-20, предварительный реестр угроз и направления проверок. Концептуальный блок Technical Root of Trust завершён; технические гарантии остаются открытыми.

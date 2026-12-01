@@ -145,6 +145,6 @@ Detection → Containment (CE) → Impact Assessment → Recovery Planning → T
 
 ## Открытые вопросы
 
-Инструменты, физическое хранение копий, числовые RTO/RPO, сроки реагирования, алгоритмы, технический механизм пересоздания корня доверия и критерии PoC. Следующий вопрос — Threat Model технического корня доверия.
+Инструменты, физическое хранение копий, числовые RTO/RPO, сроки реагирования, алгоритмы, технический механизм пересоздания корня доверия и критерии PoC. [Threat Model — TM-01–TM-20](15-threat-model.md) согласована. Техническая детализация восстановления остаётся открытой.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [Break Glass](13-break-glass.md) · [Independent Audit](12-independent-audit.md) · [Trusted Deployment](11-trusted-deployment.md) · [Key Management](09-key-management.md) · [Secrets Management](08-secrets-management.md) · [CRIT](06-critical-operations.md) · [Модель безопасности](README.md)

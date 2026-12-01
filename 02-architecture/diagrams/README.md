@@ -109,3 +109,11 @@
 - [root-of-trust-recovery.svg](root-of-trust-recovery.svg) — концептуальная схема REC, не C4.
 - [recovery-gate.svg](recovery-gate.svg) — концептуальная схема REC, не C4.
 - [trusted-recovery-point.svg](trusted-recovery-point.svg) — концептуальная схема REC, не C4.
+
+## Модель угроз технического корня доверия
+
+- [threat-stride.svg](threat-stride.svg) — концептуальная схема TM, не C4.
+- [threat-trust-boundaries.svg](threat-trust-boundaries.svg) — концептуальная схема TM, не C4.
+- [threat-risk-lifecycle.svg](threat-risk-lifecycle.svg) — концептуальная схема TM, не C4.
+- [threat-prototype-limits.svg](threat-prototype-limits.svg) — концептуальная схема TM, не C4.
+- [threat-risk-matrix.svg](threat-risk-matrix.svg) — концептуальная схема TM, не C4.
