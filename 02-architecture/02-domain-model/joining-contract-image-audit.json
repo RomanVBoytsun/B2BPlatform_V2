@@ -2547,13 +2547,21 @@
     {
       "image": "../diagrams/joining-normative-policy.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "3acde90de0a1e925bd1140a8a4cf2c800d0383b3",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Нормативная политика выгрузки и хранения",
+        "Обязательные требования §11 и H",
+        "Настраиваемые параметры NR-01 и NR-02",
+        "Цели приёмки — не эксплуатационный SLA",
+        "Индивидуальные правовые основания",
+        "Применимая версия политики → расчёт сроков → контроль и аудит"
+      ]
     },
     {
       "image": "../diagrams/joining-normative-timeline.svg",
@@ -2571,68 +2579,126 @@
     {
       "image": "../diagrams/joining-notification-escalation.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "4faa748b4c47e03db2138d7af446ca973192b7a1",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Контроль доставки уведомления",
+        "Отправка уведомления: фиксируется первая дата",
+        "Явный отказ — немедленная проверка контактов",
+        "Нет подтверждения: через 5 рабочих дней — проверка контактов",
+        "Через 10 рабочих дней от первой отправки — эскалация",
+        "Каждые 30 календарных дней — пересмотр нерешённого случая",
+        "При подтверждении — 30 календарных дней от фактической доставки",
+        "До подтверждения доставки удаление заблокировано"
+      ]
     },
     {
       "image": "../diagrams/joining-event-model.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "6d684e21d86c50b671d11c09ad0ca6aa5d7aa01b",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Команда, факт и обработка",
+        "Команда — запрос операции",
+        "Доменная операция — проверки",
+        "Устойчивая фиксация авторитетного факта",
+        "Доменное событие — состоявшийся факт",
+        "Интеграционная публикация при необходимости",
+        "Обычная обработка: проекции, уведомления",
+        "Критическая обработка: актуальное основание, CRIT, fencing"
+      ]
     },
     {
       "image": "../diagrams/joining-event-ownership.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "922b7497833b37b742762bc6d90f18febcbe9db6",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Логические источники событий",
+        "Joining Contracts — договорное основание",
+        "Organization Registry — статус организации",
+        "Tenant Lifecycle — состояние тенанта",
+        "Authority &amp; Access — назначения и доступ",
+        "Contract Document Access — выдача документов",
+        "Retention &amp; Export Policy — нормативы",
+        "Обмен фактами без утверждения границ сервисов"
+      ]
     },
     {
       "image": "../diagrams/joining-event-delivery.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "8a3608d325451520b9735c928dbcd7f8554af464",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Устойчивая публикация и обработка",
+        "Атомарная фиксация состояния и обязательства публикации",
+        "Transactional Outbox / эквивалент",
+        "Повторяемая доставка",
+        "Durable Inbox / эквивалент",
+        "Проверка версии, области и обязательных условий",
+        "Устойчивая фиксация результата → подтверждение",
+        "Повторная доставка не создаёт повторного бизнес-эффекта"
+      ]
     },
     {
       "image": "../diagrams/joining-event-reconciliation.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "dbbb1b9f4a95d9756844f22c9faebdd0ce7b573f",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Повторы, версии и сверка",
+        "Получено событие",
+        "Проверка идентификатора, источника и области",
+        "Проверка версии и актуального основания",
+        "Повтор — без повторного эффекта",
+        "Устаревшее / пропуск — отклонение либо авторитетная сверка",
+        "Допустимое — проверка условий, исполнение, фиксация"
+      ]
     },
     {
       "image": "../diagrams/joining-traceability-chain.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "0e47ef31d66e36449e1b5fb28787d963986f87e4",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Двунаправленная трассируемость",
+        "Исходное требование",
+        "Правило JC и обоснование",
+        "Архитектурный артефакт / ADR",
+        "Контрольный сценарий / PoC",
+        "Доказательство и версия",
+        "Решение о готовности"
+      ]
     },
     {
       "image": "../diagrams/joining-traceability-status.svg",
@@ -2650,13 +2716,21 @@
     {
       "image": "../diagrams/joining-traceability-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "57c5dfb820c1c1bc84aa452f6cbd7185fd1dfdb9",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Контроль допуска",
+        "Требования и правила определены",
+        "Критерии проверки определены",
+        "Блокирующие неопределённости устранены",
+        "Обязательные проверки выполнены",
+        "Успех: решение о допуске; провал: блокировка области"
+      ]
     },
     {
       "image": "../diagrams/joining-ddd-boundary.svg",
