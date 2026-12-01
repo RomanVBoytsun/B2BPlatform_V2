@@ -37,3 +37,5 @@ DDD: границы доменных контекстов, ответствен�
 [Root Authority](../07-security-model/03-root-authority.md) и [подключение Клиента — вариант Б](../03-business-processes/02-client-onboarding.md) — согласованные правила ответственности.
 
 [Authority Bootstrap](../07-security-model/04-authority-bootstrap.md) — BOOT-01–BOOT-12.
+
+[Разделение обязанностей Владельца](../07-security-model/05-separation-of-duties.md) — согласованные SOD-01–SOD-12.

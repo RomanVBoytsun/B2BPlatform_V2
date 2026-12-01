@@ -13,3 +13,5 @@
 [Root Authority — ROOT-01–ROOT-21](03-root-authority.md) — корневые полномочия и разграничение ответственности.
 
 [Authority Bootstrap](04-authority-bootstrap.md) — согласованные BOOT-01–BOOT-12.
+
+[Separation of Duties — совместимость ролей Владельца](05-separation-of-duties.md) — SOD-01–SOD-12.
