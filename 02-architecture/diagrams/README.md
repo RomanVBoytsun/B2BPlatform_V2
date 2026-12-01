@@ -6,6 +6,8 @@
 - [business-model](business-model.svg)
 - [Обзор контекста (прежний эскиз L1)](c4-l1.svg) — не C4-представление.
 - [Обзор слоёв (прежний эскиз L2)](c4-l2.svg) — не C4-представление.
+- [Предварительная декомпозиция сервисов](service-decomposition.svg) — концептуальная схема ARCH-02.
+- [Эволюция сервисной архитектуры](service-evolution.svg) — Prototype → MVP → Production, сценарий развития.
 - [modular-evolution](modular-evolution.svg)
 - [context-map](context-map.svg)
 - [db-per-tenant](db-per-tenant.svg)

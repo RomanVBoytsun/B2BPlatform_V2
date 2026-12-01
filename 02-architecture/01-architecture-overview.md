@@ -57,9 +57,15 @@ ASR — предложенные идентификаторы трассируе
 | Prototype | Высокая пригодность | Высокая пригодность | Проверить |
 | Развитие | Среднее | Высокое | Высокое |
 
-ARCH-02 согласован. Предложение группировки: Platform Management (Registry, Joining Contracts, Lifecycle, Contract Access, Cross-Tenant Access); Tenant Business API (Directory, Service Contracts, Documents, Field Authorization). Возможное последующее выделение Registry, Lifecycle, Access, Directory, Contract, Document services. Группировка не утверждена.
+ARCH-02 согласован в уточнённой редакции: модульная распределённая архитектура, DDD-границы и рациональная крупнозернистая гранулярность с возможностью эволюционного выделения микросервисов. Текущая рабочая гипотеза — два крупных прикладных API (Platform Management API и Tenant Business API) с внутренними доменными модулями и общие инфраструктурные контейнеры. Это не утверждённая конечная декомпозиция.
 
-![Эволюция модулей](diagrams/modular-evolution.svg)
+![Предварительная декомпозиция сервисов](diagrams/service-decomposition.svg)
+
+Предварительные доменные модули и кандидаты на последующее выделение не являются утверждённым перечнем сервисов. Решение принимается после DDD Context Map и проектирования C4 L2.
+
+![Эволюция сервисной архитектуры](diagrams/service-evolution.svg)
+
+Подробные правила и критерии: [ARCH-02 — гранулярность сервисов](service-granularity.md).
 
 ## 7–13. Детализация
 
