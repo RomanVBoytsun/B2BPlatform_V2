@@ -211,3 +211,12 @@
 - [joining-reactivation-migration.svg](joining-reactivation-migration.svg) — концептуальная схема CT-001, не C4.
 - [joining-reactivation-operation-guard.svg](joining-reactivation-operation-guard.svg) — концептуальная схема CT-001, не C4.
 - [joining-reonboarding-after-decommission.svg](joining-reonboarding-after-decommission.svg) — концептуальная схема CT-001, не C4.
+
+## Итоговая матрица CT-001
+
+- [joining-independent-lifecycles.svg](joining-independent-lifecycles.svg) — концептуальная схема, не C4.
+- [joining-authoritative-view.svg](joining-authoritative-view.svg) — концептуальная схема, не C4.
+- [joining-correction-vs-amendment.svg](joining-correction-vs-amendment.svg) — концептуальная схема, не C4.
+- [joining-user-access-gate.svg](joining-user-access-gate.svg) — концептуальная схема, не C4.
+- [joining-business-command-gate.svg](joining-business-command-gate.svg) — концептуальная схема, не C4.
+- [joining-contract-transitions.svg](joining-contract-transitions.svg) — концептуальная схема, не C4.
