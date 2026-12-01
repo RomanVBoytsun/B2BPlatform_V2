@@ -1453,7 +1453,7 @@
       "source": "05-joining-contract.md",
       "blob": "bed339a7748768cd98c50aacec7c6dfe2471b2c7",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: все строки переходов совпадают)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -1542,7 +1542,12 @@
         "CC-T13",
         "Обязательные последствия урегулированы",
         "После начала применения простая отмена не допускается; история сохраняется."
-      ]
+      ],
+      "transition_check": {
+        "expected": 13,
+        "actual": 13,
+        "mismatches": []
+      }
     },
     {
       "image": "../diagrams/joining-contract-correction-impact.svg",
@@ -1734,7 +1739,7 @@
       "source": "05-joining-contract.md",
       "blob": "dd93c3cda924962f985c87710cdbcc84e26fde9e",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: все строки переходов совпадают)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -1799,7 +1804,12 @@
         "RV-T09",
         "Повтор необходимых действий",
         "Завершение процесса не означает положительный результат или снятие ограничений."
-      ]
+      ],
+      "transition_check": {
+        "expected": 9,
+        "actual": 9,
+        "mismatches": []
+      }
     },
     {
       "image": "../diagrams/joining-reverification-outcomes.svg",
@@ -2217,7 +2227,7 @@
       "source": "05-joining-contract.md",
       "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: все строки переходов совпадают)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
@@ -2342,7 +2352,12 @@
         "DC-T19",
         "Безопасная отмена подтверждена",
         "После защищённого исполнения отмена допускается только при доказанной обратимости."
-      ]
+      ],
+      "transition_check": {
+        "expected": 19,
+        "actual": 19,
+        "mismatches": []
+      }
     },
     {
       "image": "../diagrams/joining-decommissioning-gate.svg",
