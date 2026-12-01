@@ -633,14 +633,15 @@
     {
       "image": "../diagrams/joining-atomic-replacement.svg",
       "source": "05-joining-contract.md",
-      "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
-      "structural": "Passed (Пройдено)",
+      "blob": "1ff7d059f13eeb12846e901328956c09f0d9f00f",
+      "structural": "Retest Required (Требуется повторная проверка)",
       "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: просмотр оригинального PNG, требуется редакционная правка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
-        "Уточнены инварианты организации, отсутствие разрыва, сохранение БД, запрет частичного переключения."
+        "Уточнены инварианты организации, отсутствие разрыва, сохранение БД, запрет частичного переключения.",
+        "Статус Suspended / Приостановлен выделен в отдельные строки; явно сохранено условие уже приостановленного тенанта."
       ],
       "rule_references": [
         "JC-40–48, JC-59–60; JR-V01–10"
@@ -682,7 +683,8 @@
       "render_check": {
         "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json",
+        "current_result": "Retest Required (Требуется повторная проверка)"
       },
       "visual_check": {
         "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
