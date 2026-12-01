@@ -233,3 +233,12 @@
 - [joining-verification-actuality.svg](joining-verification-actuality.svg) — концептуальная схема CT-001/CRIT.
 - [joining-verification-approval-timeline.svg](joining-verification-approval-timeline.svg) — концептуальная схема CT-001/CRIT.
 - [joining-verification-actuality-gate.svg](joining-verification-actuality-gate.svg) — концептуальная схема CT-001/CRIT.
+
+## Позднее обнаружение пролонгации
+
+- [joining-late-renewal-timeline.svg](joining-late-renewal-timeline.svg) — концептуальная схема CT-001.
+- [joining-late-renewal-process.svg](joining-late-renewal-process.svg) — концептуальная схема CT-001.
+- [joining-late-renewal-correction.svg](joining-late-renewal-correction.svg) — концептуальная схема CT-001.
+- [joining-late-renewal-tenant.svg](joining-late-renewal-tenant.svg) — концептуальная схема CT-001.
+- [joining-late-renewal-deletion-guard.svg](joining-late-renewal-deletion-guard.svg) — концептуальная схема CT-001.
+- [joining-late-renewal-access.svg](joining-late-renewal-access.svg) — концептуальная схема CT-001.
