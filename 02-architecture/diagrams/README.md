@@ -262,3 +262,13 @@
 - [joining-reactivation-cancellation-guard.svg](joining-reactivation-cancellation-guard.svg) — концептуальная схема CT-001.
 - [joining-reactivation-cancellation-retention.svg](joining-reactivation-cancellation-retention.svg) — концептуальная схема CT-001.
 - [joining-reactivation-cancellation-retry.svg](joining-reactivation-cancellation-retry.svg) — концептуальная схема CT-001.
+
+## Универсальная корректировка договорных фактов
+
+- [joining-contract-correction-model.svg](joining-contract-correction-model.svg) — концептуальная схема CT-001.
+- [joining-contract-correction-states.svg](joining-contract-correction-states.svg) — концептуальная схема CT-001.
+- [joining-contract-correction-impact.svg](joining-contract-correction-impact.svg) — концептуальная схема CT-001.
+- [joining-contract-correction-identity.svg](joining-contract-correction-identity.svg) — концептуальная схема CT-001.
+- [joining-contract-correction-history.svg](joining-contract-correction-history.svg) — концептуальная схема CT-001.
+- [joining-contract-correction-reconciliation.svg](joining-contract-correction-reconciliation.svg) — концептуальная схема CT-001.
+- [joining-contract-correction-guard.svg](joining-contract-correction-guard.svg) — концептуальная схема CT-001.
