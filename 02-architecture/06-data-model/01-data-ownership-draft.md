@@ -22,3 +22,5 @@ ARCH-03/05 согласованы. Предварительный вариант
 Общая глобальная БД хозяйственных договоров отсутствует. [Вариант Б](../08-adr/02-owner-business-storage.md): отдельная Owner Business DB, раздельные credentials и pools, независимый backup/restore. Физические схемы и ERD не утверждены.
 
 ![Договорные области](../diagrams/owner-business-boundaries.svg)
+
+Согласно [OM-01–OM-09](../02-domain-model/03-organizational-model.md), обычная Tenant DB Владельца не создаётся. Owner Business DB остаётся отдельной логической БД.
