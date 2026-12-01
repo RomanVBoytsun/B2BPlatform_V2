@@ -5404,11 +5404,11 @@
     {
       "image": "../diagrams/joining-initial-administrator.svg",
       "source": "05-joining-contract.md",
-      "blob": "049e82ad1af426394b326560184af0a03b276070",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "dda6ece82c681fe07699ad002d44b8a3f4cfe73c",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Разграничены B.1/B.2–B.3, BOOT, независимый контроль, параллельность и единственность назначения."
       ],
@@ -5416,6 +5416,7 @@
         "JC-361–380"
       ],
       "status_labels": [
+        "Назначение первоначального администратора",
         "Проверка organization_id",
         "Действующее назначение?",
         "Да: проверить актуальность",
@@ -5432,48 +5433,32 @@
         "IAM и подготовка БД могут выполняться параллельно; собственный доступ — после активации.",
         "Конфликт назначения или изменение кандидатуры — проверка, без автоматической замены."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "049e82ad1af426394b326560184af0a03b276070",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "049e82ad1af426394b326560184af0a03b276070",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "049e82ad1af426394b326560184af0a03b276070",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-initial-administrator.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Добавить заголовок; унифицировать оформление."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Добавить заголовок; унифицировать оформление.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "049e82ad1af426394b326560184af0a03b276070",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-initial-administrator.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Добавить заголовок; унифицировать оформление."
+          ]
+        }
+      },
+      "previous_blob": "049e82ad1af426394b326560184af0a03b276070"
     },
     {
       "image": "../diagrams/joining-document-access-channels.svg",
       "source": "05-joining-contract.md",
-      "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "d08989525d5ab5121c61174a136ae9d8b4dd6531",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Уточнены условия H.2/H.3 и запрет прямого доступа."
       ],
@@ -5490,48 +5475,32 @@
         "Прямой доступ к архиву запрещён; центральная выдача не активирует тенант.",
         "Независимые клиентские основания сохраняются."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-document-access-channels.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-document-access-channels.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+          ]
+        }
+      },
+      "previous_blob": "5538281e2301d84c4ae95c3c357d952193fb0234"
     },
     {
       "image": "../diagrams/joining-document-access-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "b462b28c66dd826de5337b503104244b7a447090",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Уточнены актуальность полномочий, область документов и резервный канал."
       ],
@@ -5549,39 +5518,23 @@
         "Без действующей УЗ или штатной проверки — СТП с внешней проверкой.",
         "Защищённые внутренние материалы не раскрываются автоматически."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-document-access-gate.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-document-access-gate.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Унифицировать оформление с основным стилем CT-001 без изменения содержания."
+          ]
+        }
+      },
+      "previous_blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6"
     },
     {
       "image": "../diagrams/joining-document-retention.svg",
@@ -6506,7 +6459,7 @@
   ],
   "structural_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "P1/P2: изменены 23 SVG"
+    "reason": "P1/P2/P3: изменены 26 SVG"
   },
   "render_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
@@ -6540,10 +6493,10 @@
     "reviewed": 109,
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
-    "corrections_implemented": 23,
+    "corrections_implemented": 26,
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
     "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка.",
-    "png_pending": 23
+    "png_pending": 26
   }
 }
