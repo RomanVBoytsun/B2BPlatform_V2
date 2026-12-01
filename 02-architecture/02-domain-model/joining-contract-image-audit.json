@@ -17,90 +17,111 @@
     {
       "image": "../diagrams/joining-contract-verification.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "f6a729ea9867c119ddabdf9096c869792705202d",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Draft · организация · реквизиты · доказательства",
+        "PendingVerification"
+      ]
     },
     {
       "image": "../diagrams/joining-signing-evidence.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "37deec6b867b21e91f023acace4b3de2ac0c4bb5",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": []
     },
     {
       "image": "../diagrams/joining-contract-dates.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "8eac00e91a4fcc3ce35a987135217703304e9afd",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": []
     },
     {
       "image": "../diagrams/joining-effective-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "48143acaa0177cfefcd32410dc346a5683e63869",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "PendingEffective при ненаступивших условиях",
+        "Effective"
+      ]
     },
     {
       "image": "../diagrams/joining-provisioning-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "ef5159b65c187c6005d49b319f1dd3bdc432243a",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Effective",
+        "Provisioning Workflow",
+        "Tenant Active"
+      ]
     },
     {
       "image": "../diagrams/joining-term-types.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "de057c3f2dbb756e0210b531c33a0d08f94f9257",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": [
+        "Окончание срока → Expired",
+        "Effective до прекращения по основанию"
+      ]
     },
     {
       "image": "../diagrams/joining-term-change.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "7dfe295558a77349a8852d721d911af7d74902eb",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": []
     },
     {
       "image": "../diagrams/joining-continuity-options.svg",
       "source": "05-joining-contract.md",
-      "blob": null,
-      "structural": "Not Run (Не выполнено)",
+      "blob": "2f4d8f0e76bc54a4a4e78e4ea6a5478de36a2f7a",
+      "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Not Run (Не выполнено)",
+      "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
       "findings": [],
-      "rule_references": []
+      "rule_references": [],
+      "status_labels": []
     },
     {
       "image": "../diagrams/joining-amendment-versions.svg",
