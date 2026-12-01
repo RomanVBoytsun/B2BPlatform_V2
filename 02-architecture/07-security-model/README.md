@@ -11,3 +11,5 @@
 [Юридические и внутренние полномочия — AUTH-01–AUTH-15](02-authority-delegation.md) — согласованная концептуальная модель МЧД + IAD.
 
 [Root Authority — ROOT-01–ROOT-21](03-root-authority.md) — корневые полномочия и разграничение ответственности.
+
+[Authority Bootstrap](04-authority-bootstrap.md) — согласованные BOOT-01–BOOT-12.
