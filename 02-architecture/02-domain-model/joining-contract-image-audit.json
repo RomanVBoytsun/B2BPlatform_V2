@@ -499,21 +499,36 @@
     {
       "image": "../diagrams/joining-reactivation-states.svg",
       "source": "05-joining-contract.md",
-      "blob": "25727fcf226bf922f79ba94927df3bb288b29442",
+      "blob": "e2b49325180eae06e358da03905806901bf33639",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
+        "Независимые жизненные циклы",
+        "Договор CT-001",
         "Effective",
+        "Действующий",
         "Workflow — Pending",
+        "Ожидает выполнения",
+        "Заявка",
         "Workflow — InProgress",
+        "Выполняется",
+        "Подготовка",
         "Workflow — Completed",
+        "Завершён",
+        "Успешное завершение",
         "Tenant — Terminated",
+        "Эксплуатация прекращена",
+        "Доступ закрыт до Gate",
         "Tenant — Active",
-        "Состояние Reactivating не добавляется; права возникают после Active."
+        "Активный",
+        "Прежний tenant_id",
+        "Состояние Reactivating не добавляется; права возникают после перехода в активное состояние и обязательных проверок."
       ]
     },
     {
@@ -531,29 +546,62 @@
     {
       "image": "../diagrams/joining-reactivation-client-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "52d60c0a3834a40a0bb26f4d638f0308e2e3923c",
+      "blob": "a9346d8dbc0f2e3d7fea2b1a5303be0b2d88cca4",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
-        "Tenant Active"
+        "Клиентские доступы после реактивации",
+        "Tenant Active",
+        "Активный",
+        "Проверка связи, Grant, Employment, УЗ, ресурса и действия",
+        "К1",
+        "Основания действуют",
+        "Допуск после проверок",
+        "К2",
+        "Grant отозван",
+        "Нет доступа",
+        "К3",
+        "Связь закрыта",
+        "Нет доступа",
+        "К4",
+        "Employment прекращён",
+        "Нет доступа сотруднику",
+        "К5",
+        "Не подтверждено",
+        "Блокировка",
+        "Независимые отношения и собственные тенанты Клиентов не изменяются."
       ]
     },
     {
       "image": "../diagrams/joining-reactivation-migration.svg",
       "source": "05-joining-contract.md",
-      "blob": "77dda3ff38496983b1493b0e4d3b259452bbb5a1",
+      "blob": "d561f14b2cd7baf46b3fd24fb803b700ea24898e",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
-        "Отказ · Terminated"
+        "Результаты миграции",
+        "Миграция прежней БД",
+        "Проверка результата",
+        "Успех",
+        "Продолжить проверки",
+        "Устранимый сбой",
+        "Согласованное состояние и повтор",
+        "Нет безопасного пути",
+        "Terminated",
+        "Эксплуатация прекращена — отказ",
+        "Отказ не запускает автоматически удаление или создание нового тенанта."
       ]
     },
     {
@@ -571,17 +619,26 @@
     {
       "image": "../diagrams/joining-reonboarding-after-decommission.svg",
       "source": "05-joining-contract.md",
-      "blob": "e64c9588df876377672c39f95c93f149507e48bd",
+      "blob": "cc790b3464e079e18db1fcb64552fba97b352663",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлены подписи; визуальный рендер не выполнен."
+      ],
       "rule_references": [],
       "status_labels": [
-        "Повторное подключение после Decommissioned",
-        "Decommissioned · историческая запись · архив",
-        "Provisioning → Active · новая БД"
+        "Повторное подключение после вывода из эксплуатации",
+        "Organization ID сохраняется",
+        "Идентичность и история CT-001",
+        "Прежний tenant_id",
+        "Decommissioned",
+        "Выведен из эксплуатации · историческая запись · архив",
+        "Новый tenant_id",
+        "Provisioning → Active",
+        "Подготовка к эксплуатации → Активный · новая БД",
+        "Старая рабочая БД не восстанавливается из архива в MVP; Grant не переносятся автоматически."
       ]
     },
     {
