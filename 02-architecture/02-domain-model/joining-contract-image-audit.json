@@ -78,7 +78,12 @@
       "render_check": {
         "blob": "18aad5cbab7fdd12eb96dfa266d22265cdd81b59",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning.png",
+        "width": 960,
+        "height": 374,
+        "reported_png_sha256": "52f7c380b841e0ae4940ed8c827829e41992d410d3ac20f2b1487111d6643909",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "18aad5cbab7fdd12eb96dfa266d22265cdd81b59",
@@ -132,7 +137,12 @@
       "render_check": {
         "blob": "e9f550c2e0dfb1b40e4f405632802d000f084243",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-verification.png",
+        "width": 1120,
+        "height": 564,
+        "reported_png_sha256": "9122da4257a570ac7f5da82a9d47ded034a19ccd65328502887c12eaef30cd07",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "e9f550c2e0dfb1b40e4f405632802d000f084243",
@@ -182,7 +192,12 @@
       "render_check": {
         "blob": "37deec6b867b21e91f023acace4b3de2ac0c4bb5",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-signing-evidence.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "7f13884abab0e23c5721db09e15e0267d94f0a3a9aef673b3ebc3cd03edae255",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "37deec6b867b21e91f023acace4b3de2ac0c4bb5",
@@ -232,7 +247,12 @@
       "render_check": {
         "blob": "8eac00e91a4fcc3ce35a987135217703304e9afd",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-dates.png",
+        "width": 1120,
+        "height": 332,
+        "reported_png_sha256": "34bae571820ff1127960bc542f917a769b30c8ac37377cd8531797606d326eef",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "8eac00e91a4fcc3ce35a987135217703304e9afd",
@@ -286,7 +306,12 @@
       "render_check": {
         "blob": "21ac1291e760cbde511fe35f1d84eb98f9ebbf82",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-effective-gate.png",
+        "width": 1120,
+        "height": 564,
+        "reported_png_sha256": "a5127dbfeb4ebbf72510dcb025d62a760cbcdb9790a0203242f1449ba913dc39",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "21ac1291e760cbde511fe35f1d84eb98f9ebbf82",
@@ -355,7 +380,12 @@
       "render_check": {
         "blob": "ceaec9c8efc93b1061a5cf28968bbdeacc929641",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning-gate.png",
+        "width": 1120,
+        "height": 680,
+        "reported_png_sha256": "b3ef6421d60f3b9507da350807694af5b155a47f7be6eef20df7df0438d24e75",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "ceaec9c8efc93b1061a5cf28968bbdeacc929641",
@@ -422,7 +452,12 @@
       "render_check": {
         "blob": "f6936f1642f0445f15de468793a3dc6ed5c6dbe7",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-term-types.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "7da23dcfe9546585d5f1a0a5ccf46dc77494e8739986788edbdcb917a4441f92",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "f6936f1642f0445f15de468793a3dc6ed5c6dbe7",
@@ -472,7 +507,12 @@
       "render_check": {
         "blob": "7dfe295558a77349a8852d721d911af7d74902eb",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-term-change.png",
+        "width": 1120,
+        "height": 564,
+        "reported_png_sha256": "cd1a2bc6b2d43744a1b8526db8ac8ddba23ad46cb65e8b1cc467a9de561b95a1",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "7dfe295558a77349a8852d721d911af7d74902eb",
@@ -512,7 +552,12 @@
       "render_check": {
         "blob": "2f4d8f0e76bc54a4a4e78e4ea6a5478de36a2f7a",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-continuity-options.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "9e9582fe60f330d762480016eec9e040b919d887fd2286d7475ceafb5d5cfe55",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "2f4d8f0e76bc54a4a4e78e4ea6a5478de36a2f7a",
@@ -568,7 +613,12 @@
       "render_check": {
         "blob": "c539677d2ea38df255a74e2674029bf5372ae151",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-amendment-versions.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "0447aaa3139964e503bc086a27a8a90d02e03243b53125be4009ee8c1b625806",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "c539677d2ea38df255a74e2674029bf5372ae151",
@@ -620,7 +670,12 @@
       "render_check": {
         "blob": "8405f497806cfaa4416ec9926530a5c3a7057f7d",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-renewal-gate.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "1534fde95c6bfd7efb25c94d2d7f015f6e18edfecb8a5e9b2348940f4225ef72",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "8405f497806cfaa4416ec9926530a5c3a7057f7d",
@@ -637,7 +692,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены инварианты организации, отсутствие разрыва, сохранение БД, запрет частичного переключения.",
@@ -674,8 +729,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "В нижнем блоке Suspended помещён в строку пояснения; рекомендуется отдельная пара строк статуса. Верхние подписи расположены близко к границам, но не обрезаны.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
           "result": "Partial (Частично: просмотр оригинального PNG, требуется редакционная правка)",
@@ -685,7 +740,27 @@
           ]
         }
       },
-      "previous_blob": "1ff7d059f13eeb12846e901328956c09f0d9f00f"
+      "previous_blob": "1ff7d059f13eeb12846e901328956c09f0d9f00f",
+      "visual_check": {
+        "blob": "097286c6ab6d4bb6968f0c34dda25ce9fd087f7c",
+        "png_blob": "d82b38eac67277d4d0887718c541a097506de906",
+        "png_path": "../diagrams/png/joining-atomic-replacement.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
+      },
+      "render_check": {
+        "blob": "097286c6ab6d4bb6968f0c34dda25ce9fd087f7c",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-atomic-replacement.png",
+        "width": 1120,
+        "height": 564,
+        "reported_png_sha256": "5f0b270bb8fb61a09309bfafee120c8bf8fb6ef270b8d12d109e03ee512c78ad",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-replacement-scenarios.svg",
@@ -717,7 +792,12 @@
       "render_check": {
         "blob": "6af7b67351dac51430e57c72045bd93b0bb97e49",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-replacement-scenarios.png",
+        "width": 1120,
+        "height": 332,
+        "reported_png_sha256": "152ed2767458f5c316efbc43a5f0d73466db8615ec33496c4ea6c697e6aaf091",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "6af7b67351dac51430e57c72045bd93b0bb97e49",
@@ -770,7 +850,12 @@
       "render_check": {
         "blob": "97395f7e1a951b4ee64b62f891ccf6789cea4d8d",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-service-scope-change.png",
+        "width": 1120,
+        "height": 332,
+        "reported_png_sha256": "fe0cb0da7e9268c850fefb74c3072a7ac40d3bdfae57f6130c69a9c53fe59623",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "97395f7e1a951b4ee64b62f891ccf6789cea4d8d",
@@ -787,7 +872,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Три самостоятельных операции, признак и хранение БД отражены.",
@@ -815,8 +900,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Между русской строкой статуса и пояснением слишком малый вертикальный интервал (видимое сближение); увеличить отступ.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "326d24ac2709e67212fc9c53799f4beaef981ed4",
           "result": "Partial (Частично: требуется редакционная правка)",
@@ -827,7 +912,27 @@
           ]
         }
       },
-      "previous_blob": "326d24ac2709e67212fc9c53799f4beaef981ed4"
+      "previous_blob": "326d24ac2709e67212fc9c53799f4beaef981ed4",
+      "visual_check": {
+        "blob": "b3a86e02ddd61f1cadb724a9b685b8bc106be4e1",
+        "png_blob": "e1d7ab25dbb6942cf62a276a60af6fe4ca4009ec",
+        "png_path": "../diagrams/png/joining-termination-boundaries.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
+      },
+      "render_check": {
+        "blob": "b3a86e02ddd61f1cadb724a9b685b8bc106be4e1",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-termination-boundaries.png",
+        "width": 1120,
+        "height": 216,
+        "reported_png_sha256": "4d20159cb83cde74e3ac4fa798f9a3d040a29e15ec8e641e52d396cae33ced6d",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-planned-termination.svg",
@@ -873,7 +978,12 @@
       "render_check": {
         "blob": "42f1ee769a082db6b6376221c4211a7eae492867",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-planned-termination.png",
+        "width": 1120,
+        "height": 564,
+        "reported_png_sha256": "b78defb2a672d022e20b72cc73b60505c6e868bfeed7f80d528ca92fd976e530",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "42f1ee769a082db6b6376221c4211a7eae492867",
@@ -928,7 +1038,12 @@
       "render_check": {
         "blob": "53dae6ccf9dbfd01f2b67d17b3a7af93dce43ec9",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-termination-process.png",
+        "width": 1120,
+        "height": 680,
+        "reported_png_sha256": "2473aa696777a1c31fdb7373a748eb8362e75f8771ae148255f692505fdf55e2",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "53dae6ccf9dbfd01f2b67d17b3a7af93dce43ec9",
@@ -945,7 +1060,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены существующий рабочий тенант и отмена незавершённого подключения.",
@@ -973,8 +1088,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Русская строка статуса объединена с условием существования рабочего тенанта; выделить условие отдельно.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6",
           "result": "Partial (Частично: требуется редакционная правка)",
@@ -985,7 +1100,27 @@
           ]
         }
       },
-      "previous_blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6"
+      "previous_blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6",
+      "visual_check": {
+        "blob": "94b02469d95e0d3dff8a900a1ea256c076c8032e",
+        "png_blob": "99f4766df980cc0d4a7c5a5f8c0bec7c3d7420b0",
+        "png_path": "../diagrams/png/joining-termination-replacement-gate.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
+      },
+      "render_check": {
+        "blob": "94b02469d95e0d3dff8a900a1ea256c076c8032e",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-termination-replacement-gate.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "d24b8187d0c96b9f9d0578736a6963bc2fec612419e949810c611c92eec33a36",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-termination-organization.svg",
@@ -994,7 +1129,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Partial (Частично: требуется уточнение)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлены последствия для идентичностей, назначений и внешней записи профиля.",
@@ -1021,8 +1156,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Русская строка статуса объединена с пояснением о сохранении БД; разделить.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
+        "retest": "Partial (Частично: требуется уточнение)",
         "previous_visual_check": {
           "blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
           "result": "Partial (Частично: требуется редакционная правка)",
@@ -1033,7 +1168,29 @@
           ]
         }
       },
-      "previous_blob": "062c7d284ec80ffc5058100dea7bd72a1693629d"
+      "previous_blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
+      "visual_check": {
+        "blob": "db9636e823b59793806dce4eedb723932807139f",
+        "png_blob": "e0f667bae7c3df3ab054f12536efac16e2dc8e7f",
+        "png_path": "../diagrams/png/joining-termination-organization.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Partial (Частично: требуется уточнение)",
+        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": [
+          "Первоначальное замечание устранено. Терминология: «статус Пользователя прекращён» → «признак Пользователя снят»; «по статусу Пользователя» → «на основании признака Пользователя»."
+        ]
+      },
+      "render_check": {
+        "blob": "db9636e823b59793806dce4eedb723932807139f",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-termination-organization.png",
+        "width": 1120,
+        "height": 332,
+        "reported_png_sha256": "c81cc74b96ffb1b308c98f09e13f44b86aef0144780139ba5cdae9e4abfba978",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-client-access-cascade.svg",
@@ -1042,7 +1199,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлен четвёртый сценарий и уточнена область блокировки.",
@@ -1080,8 +1237,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Подписи в нижних боковых блоках близки к границам; увеличить горизонтальные поля переносом строки.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a",
           "result": "Partial (Частично: требуется редакционная правка)",
@@ -1092,7 +1249,27 @@
           ]
         }
       },
-      "previous_blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a"
+      "previous_blob": "d4f9f17eb3cb682cd4b33dd51e1aea5235b8ff0a",
+      "visual_check": {
+        "blob": "d6c4d01a87aa1115816bdb3c8311d5597cb42f4b",
+        "png_blob": "12549d450f9954eade6a5a3e4eeaa6f47d63fd23",
+        "png_path": "../diagrams/png/joining-client-access-cascade.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
+      },
+      "render_check": {
+        "blob": "d6c4d01a87aa1115816bdb3c8311d5597cb42f4b",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-client-access-cascade.png",
+        "width": 1120,
+        "height": 488,
+        "reported_png_sha256": "a9993025952ccdfe49937397c9f7fdc7c1d5faeac958234d8d54f1abdc6dc653",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-termination-access-revocation.svg",
@@ -1140,7 +1317,12 @@
       "render_check": {
         "blob": "02503c2ef2d9d42b1cf974fbd8bd17e137c5d4b3",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-termination-access-revocation.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "fd18c6ef044835f93eab3e597b78eeb9364078f2c31ba22e7aa9968df09a79f5",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "02503c2ef2d9d42b1cf974fbd8bd17e137c5d4b3",
@@ -1201,7 +1383,12 @@
       "render_check": {
         "blob": "3438b984c2323b79d733c7e74d3cf5d4319421c3",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-termination-retention.png",
+        "width": 1120,
+        "height": 796,
+        "reported_png_sha256": "43da6ef2b594164702e7343a3f0316d59513f741617ad51dfd6d7faedc85f33a",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "3438b984c2323b79d733c7e74d3cf5d4319421c3",
@@ -1254,7 +1441,12 @@
       "render_check": {
         "blob": "a62cb75d3e5640333d063d38855988dd8c3ab6ce",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-termination-export.png",
+        "width": 1120,
+        "height": 564,
+        "reported_png_sha256": "7c0e5d6fb0217addf30168157a2f265f9c13524a445b2c2bbdea3542f76cf056",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "a62cb75d3e5640333d063d38855988dd8c3ab6ce",
@@ -1271,7 +1463,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлен случай отменённого подключения без готовой БД.",
@@ -1303,8 +1495,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Русские строки Terminated и Decommissioned объединены с пояснениями о БД и tenant_id; разнести.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "8595238021eab0754e8b43872faf468f65a0037d",
           "result": "Partial (Частично: требуется редакционная правка)",
@@ -1315,7 +1507,27 @@
           ]
         }
       },
-      "previous_blob": "8595238021eab0754e8b43872faf468f65a0037d"
+      "previous_blob": "8595238021eab0754e8b43872faf468f65a0037d",
+      "visual_check": {
+        "blob": "de8951f1bbd59af981daea90c5e842b647bb8f89",
+        "png_blob": "1d4d6f1c90327643011f620894f99a22dd251c92",
+        "png_path": "../diagrams/png/joining-reactivation-scenarios.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
+      },
+      "render_check": {
+        "blob": "de8951f1bbd59af981daea90c5e842b647bb8f89",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-scenarios.png",
+        "width": 1120,
+        "height": 364,
+        "reported_png_sha256": "bc8f613a90ab17bd3be62555fb439e7b1e7602589e1193281f3783cb84092377",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-reactivation-process.svg",
@@ -1324,7 +1536,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены повторная проверка основания и момент предоставления признака Пользователя."
@@ -1357,8 +1569,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Увеличить нижний шрифт и отступ; разделить английские и русские статусы.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
           "result": "Partial (Частично: требуется исправление)",
@@ -1370,7 +1582,27 @@
           ]
         }
       },
-      "previous_blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c"
+      "previous_blob": "1454d2f432d7c4fad539d99ce09e38b09748fc1c",
+      "visual_check": {
+        "blob": "c2ba8bfd54263b4b74edb0f2471e247cbcd689aa",
+        "png_blob": "121da8f7c294e90ee5e763bb78cc771f6d3bbcfd",
+        "png_path": "../diagrams/png/joining-reactivation-process.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
+      },
+      "render_check": {
+        "blob": "c2ba8bfd54263b4b74edb0f2471e247cbcd689aa",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-process.png",
+        "width": 1120,
+        "height": 942,
+        "reported_png_sha256": "1fadb7ec264741fd506edf5c954f269c2dce677bdaf352f8927fffff4fef8c4b",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-reactivation-states.svg",
@@ -1424,7 +1656,12 @@
       "render_check": {
         "blob": "e2b49325180eae06e358da03905806901bf33639",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-states.png",
+        "width": 1120,
+        "height": 448,
+        "reported_png_sha256": "1618dff41d5dcbffcaca97a92fa3bf9e56047b43c8b026464c7f764155c2159d",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "e2b49325180eae06e358da03905806901bf33639",
@@ -1479,7 +1716,12 @@
       "render_check": {
         "blob": "0fd7cd2cd99b9e328ccbf63516be98e37021cf7a",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-authorities.png",
+        "width": 1120,
+        "height": 370,
+        "reported_png_sha256": "ab4d25b3d5601fd9b1b15bdf0e5d0e57c5a065c4c954014ef035e8b23dadacab",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "0fd7cd2cd99b9e328ccbf63516be98e37021cf7a",
@@ -1544,7 +1786,12 @@
       "render_check": {
         "blob": "ba0e4277f6359c74f3ce38dffe0ae0fc2adb5a1a",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-client-gate.png",
+        "width": 1120,
+        "height": 332,
+        "reported_png_sha256": "363474f70a68d8d04268bd1d1c9aac988e1838e83441a309368401f268f0669f",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "ba0e4277f6359c74f3ce38dffe0ae0fc2adb5a1a",
@@ -1601,7 +1848,12 @@
       "render_check": {
         "blob": "0ab24e366599a9ef9a4b69fb2b68c523687e5662",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-migration.png",
+        "width": 1120,
+        "height": 332,
+        "reported_png_sha256": "7b689746f9c670c1866311687713fc48ca09891ec07d05e8d85f8b6019ed5a85",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "0ab24e366599a9ef9a4b69fb2b68c523687e5662",
@@ -1657,7 +1909,12 @@
       "render_check": {
         "blob": "a2a10954fe3b850b075568d43e7461a17b5866d7",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-operation-guard.png",
+        "width": 1120,
+        "height": 480,
+        "reported_png_sha256": "eb25355925ef7c0888cbf889ae7a50bc38304167fe6866202111ffd5ac092582",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "a2a10954fe3b850b075568d43e7461a17b5866d7",
@@ -1713,7 +1970,12 @@
       "render_check": {
         "blob": "03b114faf473f050c58c999f41be72438a470b20",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reonboarding-after-decommission.png",
+        "width": 1120,
+        "height": 332,
+        "reported_png_sha256": "0e1533f2ca6ec42cca46049f30ac49b0a39fdc75ee74210903ac5d337546e2e0",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "03b114faf473f050c58c999f41be72438a470b20",
@@ -1758,7 +2020,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Показать независимые измерения без ложной последовательной зависимости.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "f5d058af93de9cca0feafada489d76a6508114d3",
@@ -1771,7 +2033,17 @@
           ]
         }
       },
-      "previous_blob": "f5d058af93de9cca0feafada489d76a6508114d3"
+      "previous_blob": "f5d058af93de9cca0feafada489d76a6508114d3",
+      "render_check": {
+        "blob": "ebea5b57f904a9f8848391f9a98eb7968574d6c2",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-independent-lifecycles.png",
+        "width": 1200,
+        "height": 620,
+        "reported_png_sha256": "3c05ed557bb0d3725dab5c92cfca6172b0ea981decc947d524be7aa7130d00d3",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-authoritative-view.svg",
@@ -1817,7 +2089,12 @@
       "render_check": {
         "blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-authoritative-view.png",
+        "width": 1200,
+        "height": 490,
+        "reported_png_sha256": "254c8c7a9e42db41ab0fd4e72e675bef9a88ff9038306f60ea0dde8b8bd3a5f8",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
@@ -1870,7 +2147,12 @@
       "render_check": {
         "blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-correction-vs-amendment.png",
+        "width": 1200,
+        "height": 360,
+        "reported_png_sha256": "db1a0ef280c24cad4752fd12567f818e9cee79707c2104d25e6d02eb8fbf496b",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
@@ -1930,7 +2212,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Разнести T05/T11/T12, сверить 12 переходов.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
@@ -1944,7 +2226,17 @@
         },
         "transition_check": "Все JC-T01–JC-T12 сверены с таблицей 05-joining-contract.md; исходные и целевые состояния сохранены; T12 — петля Effective."
       },
-      "previous_blob": "eee500de0d9d541695ac31dc8a5968376285508f"
+      "previous_blob": "eee500de0d9d541695ac31dc8a5968376285508f",
+      "render_check": {
+        "blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-transitions.png",
+        "width": 1200,
+        "height": 800,
+        "reported_png_sha256": "7eb3f3bd5700b942a6161b814a48608dbda9c5cb067f09799ee7754fa6ce8bc9",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-user-access-gate.svg",
@@ -1994,7 +2286,12 @@
       "render_check": {
         "blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-user-access-gate.png",
+        "width": 1200,
+        "height": 490,
+        "reported_png_sha256": "f9bfd586b4fbd25cedabedc2d26ad0f6a43c0f7e3d63d3ebfd7786e9cea46a9a",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
@@ -2040,7 +2337,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Явно показать аудит отказов и ошибок.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "ffcde3a73a9dacfab72f5880202d798623b5e7c6",
@@ -2053,7 +2350,17 @@
           ]
         }
       },
-      "previous_blob": "ffcde3a73a9dacfab72f5880202d798623b5e7c6"
+      "previous_blob": "ffcde3a73a9dacfab72f5880202d798623b5e7c6",
+      "render_check": {
+        "blob": "164010af87bd687f2251c3d1fa28b0c69da41eec",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-business-command-gate.png",
+        "width": 1200,
+        "height": 750,
+        "reported_png_sha256": "9f1f9c7875ccb35b1d2fae7cf2a4d84e884dd534c5a11ebc52ffcae6a84b1bf8",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-legal-facts-recognition.svg",
@@ -2088,7 +2395,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать термин «признак Пользователя».",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
@@ -2101,7 +2408,17 @@
           ]
         }
       },
-      "previous_blob": "1aa106546b25649542c91e745cd9f92e941ab1aa"
+      "previous_blob": "1aa106546b25649542c91e745cd9f92e941ab1aa",
+      "render_check": {
+        "blob": "e6d1ae8d3c13524ce21c441998a66692121ea11b",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-legal-facts-recognition.png",
+        "width": 1200,
+        "height": 725,
+        "reported_png_sha256": "21e9d4ad5a761a1e809366e47cf87d59c22d0ce71c53cca2d6389b1eaedff3db",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-legal-recognition-timeline.svg",
@@ -2137,7 +2454,12 @@
       "render_check": {
         "blob": "ca012be3f94d1f83fa5013c59c22bc68fc38eb86",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-legal-recognition-timeline.png",
+        "width": 1200,
+        "height": 350,
+        "reported_png_sha256": "2a764898c7f558b771872f2e4b25d6107768e2746757d9e6e316aed5d7602436",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "ca012be3f94d1f83fa5013c59c22bc68fc38eb86",
@@ -2186,7 +2508,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать термин «признак Пользователя».",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
@@ -2199,7 +2521,17 @@
           ]
         }
       },
-      "previous_blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45"
+      "previous_blob": "8dc98d87fa75d56a4c21053afb0ffd30d71ede45",
+      "render_check": {
+        "blob": "a959953e97da3010345d6f22d0091d224503b81e",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-legal-recognition-access.png",
+        "width": 1200,
+        "height": 475,
+        "reported_png_sha256": "d5206c7894bfe3941f74bb233f1ad3372a44f07d011435bb36a44a8e94d1f366",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-verification-result-model.svg",
@@ -2244,7 +2576,12 @@
       "render_check": {
         "blob": "1627cf5047b83b61110bc976a9fcd48d71f8f8db",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-verification-result-model.png",
+        "width": 1200,
+        "height": 628,
+        "reported_png_sha256": "64f2cbf4f2890638af7d2f6544bfebb4326488cbd3f157ed9d8ab8aeeee7d591",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "1627cf5047b83b61110bc976a9fcd48d71f8f8db",
@@ -2290,7 +2627,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Связать замещение V1 с новым V2, сохранив историю.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "7344a93d5a13152e6e6720ab29b4ceb2f6bfced8",
@@ -2303,7 +2640,17 @@
           ]
         }
       },
-      "previous_blob": "7344a93d5a13152e6e6720ab29b4ceb2f6bfced8"
+      "previous_blob": "7344a93d5a13152e6e6720ab29b4ceb2f6bfced8",
+      "render_check": {
+        "blob": "3be0309c86a69389daffb8f544f7da0391386d25",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-verification-actuality.png",
+        "width": 1200,
+        "height": 536,
+        "reported_png_sha256": "9d46e59f1b27b4511771c768d44612498aa711583287a51500d4e3e45f5bb2bb",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-verification-approval-timeline.svg",
@@ -2351,7 +2698,12 @@
       "render_check": {
         "blob": "aed906c6a6f93e6579029b58f65478be783428aa",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-verification-approval-timeline.png",
+        "width": 1200,
+        "height": 364,
+        "reported_png_sha256": "3ce7a9ebf457978bc287f89f4c923ffcebcd0f7f9e636686d8fea6c04b2a7478",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "aed906c6a6f93e6579029b58f65478be783428aa",
@@ -2406,7 +2758,12 @@
       "render_check": {
         "blob": "1d4502a6d8e71e0676aae856ddf4a07d717d5068",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-verification-actuality-gate.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "ed51b3dbb3917861c11d7a525dc6687a83cf05d07c8af90c00dd206afaeaa205",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "1d4502a6d8e71e0676aae856ddf4a07d717d5068",
@@ -2465,7 +2822,12 @@
       "render_check": {
         "blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-late-renewal-timeline.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "0368d596b7929afa208b6a3c3332d7ed83edcb5150576d8157c3f7b654e60778",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
@@ -2521,7 +2883,12 @@
       "render_check": {
         "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-late-renewal-process.png",
+        "width": 1200,
+        "height": 892,
+        "reported_png_sha256": "0b397ac360ccbfe18ffd014538b6b13b442ef9fcd241ebce9460d8d8be7bfdb3",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
@@ -2575,7 +2942,12 @@
       "render_check": {
         "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-late-renewal-correction.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "b54b6ddaa1a68a1c2f94e3bba534ddce65858d8d87088c886c8627a4d8ed6d4a",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
@@ -2638,7 +3010,12 @@
       "render_check": {
         "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-late-renewal-tenant.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "ff0bcf342658e7850b453a0648db533fedb877812bf278c61058bd6790fc6b84",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
@@ -2692,7 +3069,12 @@
       "render_check": {
         "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-late-renewal-deletion-guard.png",
+        "width": 1200,
+        "height": 364,
+        "reported_png_sha256": "442a255dcd249b903191ab37ff16c70465dc9502a84a008db5fa1267ce802d7e",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
@@ -2747,7 +3129,12 @@
       "render_check": {
         "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-late-renewal-access.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "d63631c2da703f20085c59f4856799581b8cc5fc57649e58f4c31a8c1dc4d611",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
@@ -2801,7 +3188,12 @@
       "render_check": {
         "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning-cancellation-gate.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "0114c02c6ac335e466317d78bff5c3e3b273e3c719fbff6c100ea22b19d57e6b",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
@@ -2865,13 +3257,14 @@
         "source": "svg-retest.zip: inspect перед успешным рендером"
       },
       "render_check": {
-        "index": 52,
         "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
-        "png_sha256": "ea08d91d0980544e4b4a473097a7207709bb54f201024fee0f1ae6048bad45d6",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning-cancellation-states.png",
         "width": 1200,
         "height": 650,
-        "result": "Rendered (Визуализировано)",
-        "source": "svg-retest.zip: SHA-256 и размеры PNG проверены непосредственно"
+        "reported_png_sha256": "ea08d91d0980544e4b4a473097a7207709bb54f201024fee0f1ae6048bad45d6",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
@@ -2923,7 +3316,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Устранить неоднозначные пересечения переходов.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6",
@@ -2936,7 +3329,17 @@
           ]
         }
       },
-      "previous_blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6"
+      "previous_blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6",
+      "render_check": {
+        "blob": "9472af87a773204e92be280a0d60f0cd36ce01e7",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-tenant-cancellation-lifecycle.png",
+        "width": 1200,
+        "height": 690,
+        "reported_png_sha256": "eed88d38cd8bb1e5e12ebf60ec68f73076ddba47f87a8d68f3e49926a6105228",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-provisioning-resource-compensation.svg",
@@ -2986,7 +3389,12 @@
       "render_check": {
         "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning-resource-compensation.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "987af89a404d642f6841a3e06391f031eff7845f836a05959d81d829e06539ea",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
@@ -3041,7 +3449,12 @@
       "render_check": {
         "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning-cancellation-access.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "802e6583743d2504c624844f5baac0a10170b533e8891264957c82f7764394f0",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
@@ -3087,7 +3500,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Разграничить состояния тенанта и процесса подключения.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "b7472a54db4ea61a74343b59d1f5caacc51b9085",
@@ -3100,7 +3513,17 @@
           ]
         }
       },
-      "previous_blob": "b7472a54db4ea61a74343b59d1f5caacc51b9085"
+      "previous_blob": "b7472a54db4ea61a74343b59d1f5caacc51b9085",
+      "render_check": {
+        "blob": "402038774aa709f8ef476d347ac50c39bfa12744",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning-cancellation-guard.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "cb950f6635dd0873cb24e7efe38dbbc7d2c24bc476f4f761d997574c889e4dc1",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-provisioning-restart.svg",
@@ -3149,7 +3572,12 @@
       "render_check": {
         "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-provisioning-restart.png",
+        "width": 1200,
+        "height": 364,
+        "reported_png_sha256": "d82221cbdf2706d7a8bf4f06fcb6f77a51615adc8f766ac1f08b18cd183f001b",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
@@ -3202,7 +3630,12 @@
       "render_check": {
         "blob": "6aa40f9938961e8b751e255d2db3bceca357f73b",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-cancellation-gate.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "0a88cbca1fcd328a7d5e358c86e1b87f56169aea34e98f4bb04cb8fd7619d822",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "6aa40f9938961e8b751e255d2db3bceca357f73b",
@@ -3266,13 +3699,14 @@
         "source": "svg-retest.zip: inspect перед успешным рендером"
       },
       "render_check": {
-        "index": 59,
         "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
-        "png_sha256": "9af3b29e0c1ba79f8abac0f5a2ff04a467a59a191cbe25c78204d44c79fde38b",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-cancellation-states.png",
         "width": 1200,
         "height": 700,
-        "result": "Rendered (Визуализировано)",
-        "source": "svg-retest.zip: SHA-256 и размеры PNG проверены непосредственно"
+        "reported_png_sha256": "9af3b29e0c1ba79f8abac0f5a2ff04a467a59a191cbe25c78204d44c79fde38b",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
@@ -3321,7 +3755,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Подписать три независимые группы состояний.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "b620e6e6b2e3d27b554b3ac85ed5e6c70e97ccdb",
@@ -3334,7 +3768,17 @@
           ]
         }
       },
-      "previous_blob": "b620e6e6b2e3d27b554b3ac85ed5e6c70e97ccdb"
+      "previous_blob": "b620e6e6b2e3d27b554b3ac85ed5e6c70e97ccdb",
+      "render_check": {
+        "blob": "0762fa3d991dbad2e7c95eb879ebf0e8dd31f0a5",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-cancellation-timeline.png",
+        "width": 1200,
+        "height": 526,
+        "reported_png_sha256": "a33b20c42d149f4fa25eb3fdb026ff4c620eb34430f19dde74a09bb7484fa0da",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-reactivation-migration-stop.svg",
@@ -3376,7 +3820,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Добавить наконечник и общую проверку целостности.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "33e58b488a91029ba91d2dc815083721bf27d033",
@@ -3389,7 +3833,17 @@
           ]
         }
       },
-      "previous_blob": "33e58b488a91029ba91d2dc815083721bf27d033"
+      "previous_blob": "33e58b488a91029ba91d2dc815083721bf27d033",
+      "render_check": {
+        "blob": "a95cbe6aa58b55228877f648bafac4de7a8e469c",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-migration-stop.png",
+        "width": 1200,
+        "height": 610,
+        "reported_png_sha256": "73edaab44eec45bd05d4c321d12c52ee93699c496c5100b9235063f02d0d9201",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-guard.svg",
@@ -3436,7 +3890,12 @@
       "render_check": {
         "blob": "e657d666c27797c929c88eba4bec963be6d6ab89",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-cancellation-guard.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "cb89a0b5d645b6243dbd67b2c581cd5ab3e1a88fd181caeac7b080f8293349dc",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "e657d666c27797c929c88eba4bec963be6d6ab89",
@@ -3497,7 +3956,12 @@
       "render_check": {
         "blob": "a0e2f7f06145dfbaa5a4ca4b06c4d9139ad70dfb",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-cancellation-retention.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "707d998febc5e9bb07b221d5ade39d1fadf9df045fedce3917948cf5258bfd86",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "a0e2f7f06145dfbaa5a4ca4b06c4d9139ad70dfb",
@@ -3553,7 +4017,12 @@
       "render_check": {
         "blob": "49006aae306ae39d88e41f170f4d97a1607a3dad",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reactivation-cancellation-retry.png",
+        "width": 1200,
+        "height": 760,
+        "reported_png_sha256": "d180460e3f471d5a4c00fca546e1f50d296de61a2acd3e57cf39b15e06032788",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "49006aae306ae39d88e41f170f4d97a1607a3dad",
@@ -3613,7 +4082,12 @@
       "render_check": {
         "blob": "addd6a69b4f45bc9d02959a5ce74817b8d98d304",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-correction-model.png",
+        "width": 1200,
+        "height": 760,
+        "reported_png_sha256": "20c4e1e9d8acd49d19128e632f7f3fa7f4490bc40fc97d2e9f4d2f1e7a7b1c65",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "addd6a69b4f45bc9d02959a5ce74817b8d98d304",
@@ -3734,7 +4208,12 @@
       "render_check": {
         "blob": "bed339a7748768cd98c50aacec7c6dfe2471b2c7",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-correction-states.png",
+        "width": 1200,
+        "height": 978,
+        "reported_png_sha256": "df8b8d137f694aef0ce59c39ac9381d88a79424dd56a729ffc1c5226d9d3923b",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "bed339a7748768cd98c50aacec7c6dfe2471b2c7",
@@ -3783,7 +4262,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать шрифт и перенос подписи IA-V01–03.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039",
@@ -3796,7 +4275,17 @@
           ]
         }
       },
-      "previous_blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039"
+      "previous_blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039",
+      "render_check": {
+        "blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-correction-impact.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "0b6139d9657046a6bc6e1f512abafddc25b71fad3ae7ad4556b6650fe6a7439a",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-contract-correction-identity.svg",
@@ -3846,7 +4335,12 @@
       "render_check": {
         "blob": "7dc9757259b3fd7eeec6217e71ff9a63cf554bc4",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-correction-identity.png",
+        "width": 1200,
+        "height": 628,
+        "reported_png_sha256": "2908f2b7e0e0c77bae8a6777dc2ac835778c32110e05791f0036ab54ed59fc05",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "7dc9757259b3fd7eeec6217e71ff9a63cf554bc4",
@@ -3899,7 +4393,12 @@
       "render_check": {
         "blob": "d590efa63447f5223b0cdd926f4e83e0e4c541f1",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-correction-history.png",
+        "width": 1200,
+        "height": 628,
+        "reported_png_sha256": "dac2c18bcf14699f8978fb3a4b0e1ee49b19574e0456f51df9234c81c7a910cc",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "d590efa63447f5223b0cdd926f4e83e0e4c541f1",
@@ -3958,7 +4457,12 @@
       "render_check": {
         "blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-correction-reconciliation.png",
+        "width": 1200,
+        "height": 628,
+        "reported_png_sha256": "a55891ce119e4adcd7a8a6a27967b4ba3ebe4cf46fb6641db353338e7fd33c19",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
@@ -4014,7 +4518,12 @@
       "render_check": {
         "blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-contract-correction-guard.png",
+        "width": 1200,
+        "height": 628,
+        "reported_png_sha256": "cec875dfc2463ced2fcaf5174109cc794d7849e955726fcfa67adaf045d668e5",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
@@ -4064,7 +4573,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Уточнить независимость характеристик и условия доступа.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "f7d80347a4173133817e409ce3df3b9941a06501",
@@ -4077,7 +4586,17 @@
           ]
         }
       },
-      "previous_blob": "f7d80347a4173133817e409ce3df3b9941a06501"
+      "previous_blob": "f7d80347a4173133817e409ce3df3b9941a06501",
+      "render_check": {
+        "blob": "c679c8be1594586c0837b905e6bb6dd19b4ba7e9",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-model.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "b9d43eacdfdcee8a084f2f194e1a15613ce8451d67b029388bc2e49ba9a9ac0c",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-reverification-access-gate.svg",
@@ -4127,7 +4646,12 @@
       "render_check": {
         "blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-access-gate.png",
+        "width": 1200,
+        "height": 364,
+        "reported_png_sha256": "f8b268d55cfe1a3484dda2daa72b4f59ec1700d07d3f4c2548bce5a1bc6f70ee",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
@@ -4224,7 +4748,12 @@
       "render_check": {
         "blob": "dd93c3cda924962f985c87710cdbcc84e26fde9e",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-states.png",
+        "width": 1200,
+        "height": 714,
+        "reported_png_sha256": "7c5df1a89f473d7b82538c1d2feaf08b2b825dd64d04b392d6ecc13cce87e638",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "dd93c3cda924962f985c87710cdbcc84e26fde9e",
@@ -4291,7 +4820,12 @@
       "render_check": {
         "blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-outcomes.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "8d1fe77edbf5096408ba69b99c69b3562b7b541198bd6ee3a8010b1bc2a564ed",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
@@ -4347,7 +4881,12 @@
       "render_check": {
         "blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-version-history.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "4e9138c0ca45db25e074bada04adef931558c0b79a7053c274f2241151ef6e2c",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
@@ -4397,7 +4936,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Обозначить конкретный сценарий, не универсальное условие запуска.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
@@ -4410,7 +4949,17 @@
           ]
         }
       },
-      "previous_blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724"
+      "previous_blob": "06dc9290a7ef9e6bc048d305e3e8de3b0441a724",
+      "render_check": {
+        "blob": "1fb4a6954b3a061fb563c6b5ec77480a719d6569",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-continuity.png",
+        "width": 1200,
+        "height": 640,
+        "reported_png_sha256": "1d231e4be7baa512d61589f04f980b2ed73d62ebfb02d692f4349702c8330531",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-reverification-client-access.svg",
@@ -4454,7 +5003,12 @@
       "render_check": {
         "blob": "a42c16b5cc7ee681918cfbd468f26f21217659a6",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-client-access.png",
+        "width": 1200,
+        "height": 364,
+        "reported_png_sha256": "fd012161832353bdfd5460d3d36a20718521d21fe8e8cd21b10ad37c30c90c50",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "a42c16b5cc7ee681918cfbd468f26f21217659a6",
@@ -4509,7 +5063,12 @@
       "render_check": {
         "blob": "1e3148d3026eeb259bc33bca1900f424c244f3e2",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-reverification-version-guard.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "07fd9b7ef2d55b3a647a122fd477f215d3ce1ba15837da70ca4ab1b68a4192bf",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "1e3148d3026eeb259bc33bca1900f424c244f3e2",
@@ -4558,7 +5117,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "D2 — признак Пользователя.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
@@ -4571,7 +5130,17 @@
           ]
         }
       },
-      "previous_blob": "682afdf16047866f37df58432a4bc7ea42c2f768"
+      "previous_blob": "682afdf16047866f37df58432a4bc7ea42c2f768",
+      "render_check": {
+        "blob": "48dedf098050b49339e13ef8d9304327920cb97c",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-state-compatibility-model.png",
+        "width": 1200,
+        "height": 496,
+        "reported_png_sha256": "24bfa17a7ca280afc7780b2408a4dde222dffc6f8a8fcfb0dc3f86bea6c516fa",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-state-compatibility-matrix.svg",
@@ -4679,7 +5248,12 @@
       "render_check": {
         "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-state-compatibility-matrix.png",
+        "width": 1480,
+        "height": 746,
+        "reported_png_sha256": "8841afc1a7d836c057cd1e4463b50520890a2dc12597623eabe768c872b61bfb",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
@@ -4784,7 +5358,12 @@
       "render_check": {
         "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-state-process-matrix.png",
+        "width": 1480,
+        "height": 674,
+        "reported_png_sha256": "fa34c34c3c00ae5bc21fde8896e350bc54003602948d7cfc51ccffea3b267419",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
@@ -4831,7 +5410,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать термин «признак Пользователя» в G2.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
@@ -4844,7 +5423,17 @@
           ]
         }
       },
-      "previous_blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2"
+      "previous_blob": "41f91d3baa7048160c7db31f1969ec46324dd8b2",
+      "render_check": {
+        "blob": "5b8c3a51db39896af1df06be488f4a392721c187",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-state-access-gates.png",
+        "width": 1200,
+        "height": 1024,
+        "reported_png_sha256": "0a9456cc084a12a26fe5c83a6a2127a3907a28a772325e5dac75a340dd472e84",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-state-reconciliation.svg",
@@ -4884,7 +5473,12 @@
       "render_check": {
         "blob": "275c85b700355fec93bbed01a9df87260db90797",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-state-reconciliation.png",
+        "width": 1200,
+        "height": 892,
+        "reported_png_sha256": "13ff60cc967248aa8de45fbb8ac905785fcdaee139537a76133b6b8fed3885f1",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "275c85b700355fec93bbed01a9df87260db90797",
@@ -4944,7 +5538,12 @@
       "render_check": {
         "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-decommissioning-barriers.png",
+        "width": 1200,
+        "height": 868,
+        "reported_png_sha256": "b13bb1739f97474dddb2577b1317389a6768bbe756c7943762cffd153794d6c6",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
@@ -5101,7 +5700,12 @@
       "render_check": {
         "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-decommissioning-states.png",
+        "width": 1200,
+        "height": 1374,
+        "reported_png_sha256": "5401685d859596c09b3857466bacd3e3dea8cb98412f2b67d548af0e2504c930",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
@@ -5155,7 +5759,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Отделить подтверждение DC-V20 от предварительных проверок.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
@@ -5168,7 +5772,17 @@
           ]
         }
       },
-      "previous_blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e"
+      "previous_blob": "7d6dfb71beef80e74936af1c9675b5d44d42393e",
+      "render_check": {
+        "blob": "05315c577e60a5850bd716dbe504287e5c76b5de",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-decommissioning-gate.png",
+        "width": 1200,
+        "height": 740,
+        "reported_png_sha256": "ca42688df6eb36d860ab82e9dd91f1d4b6e83d84da5d1821050b1b476a7bbb2f",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-decommissioning-competition.svg",
@@ -5218,7 +5832,12 @@
       "render_check": {
         "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-decommissioning-competition.png",
+        "width": 1200,
+        "height": 484,
+        "reported_png_sha256": "c5ef1e9fc3805d0a87b5b12b99d71babe917e7d6c11d376671866c3e58675a92",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
@@ -5272,7 +5891,12 @@
       "render_check": {
         "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-decommissioning-fencing.png",
+        "width": 1200,
+        "height": 484,
+        "reported_png_sha256": "c99c728aec9b30ea49b5118f51b8e56c3ccb227b2b17906c4b1d70d171659ce9",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
@@ -5330,7 +5954,12 @@
       "render_check": {
         "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-decommissioning-reconciliation.png",
+        "width": 1200,
+        "height": 356,
+        "reported_png_sha256": "a29395bfe3e76000806d70214335f024cf17e6d0f7a4d726c47c7868e87aa2d9",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
@@ -5390,7 +6019,12 @@
       "render_check": {
         "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
         "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-decommissioning-archive.png",
+        "width": 1200,
+        "height": 484,
+        "reported_png_sha256": "483353842d82f4799c1a3fed3ee3dfaeb75116e9e3c60cfb7a0c418ca9bcdd66",
+        "independent_hash_check": "Not Run (Не выполнено)"
       },
       "visual_check": {
         "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
@@ -5436,7 +6070,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Добавить заголовок; унифицировать оформление.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "049e82ad1af426394b326560184af0a03b276070",
@@ -5449,7 +6083,17 @@
           ]
         }
       },
-      "previous_blob": "049e82ad1af426394b326560184af0a03b276070"
+      "previous_blob": "049e82ad1af426394b326560184af0a03b276070",
+      "render_check": {
+        "blob": "dda6ece82c681fe07699ad002d44b8a3f4cfe73c",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-initial-administrator.png",
+        "width": 1200,
+        "height": 1000,
+        "reported_png_sha256": "883a90d0ce50025551c105e6d56ddfa1175b02ed0c67c2e0123394c6435405a7",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-document-access-channels.svg",
@@ -5478,7 +6122,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
@@ -5491,7 +6135,17 @@
           ]
         }
       },
-      "previous_blob": "5538281e2301d84c4ae95c3c357d952193fb0234"
+      "previous_blob": "5538281e2301d84c4ae95c3c357d952193fb0234",
+      "render_check": {
+        "blob": "d08989525d5ab5121c61174a136ae9d8b4dd6531",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-document-access-channels.png",
+        "width": 1200,
+        "height": 675,
+        "reported_png_sha256": "03a2dbd4e0fe22701478439a448a57033723ffea653710dc41a716ed943bfcf2",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-document-access-gate.svg",
@@ -5521,7 +6175,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
@@ -5534,7 +6188,17 @@
           ]
         }
       },
-      "previous_blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6"
+      "previous_blob": "782faaa7e6fd41a10ef86126b9f9f0f15544aaa6",
+      "render_check": {
+        "blob": "b462b28c66dd826de5337b503104244b7a447090",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-document-access-gate.png",
+        "width": 1200,
+        "height": 777,
+        "reported_png_sha256": "202b2b71f5ae4f2d750e592bcbe04a235b6a2b0ecd97e688a358026fec716d17",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-document-retention.svg",
@@ -5571,7 +6235,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
@@ -5584,7 +6248,17 @@
           ]
         }
       },
-      "previous_blob": "4d55bd08e780b55f6b63e57e35fa791458853732"
+      "previous_blob": "4d55bd08e780b55f6b63e57e35fa791458853732",
+      "render_check": {
+        "blob": "17aa82f9697ae0882e905eb4d8cc7d8ab46c1838",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-document-retention.png",
+        "width": 1200,
+        "height": 840,
+        "reported_png_sha256": "cb706df53818ffb2db993af70a5c924529a3a1fe424e11a33a60786c63800545",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-normative-policy.svg",
@@ -5614,7 +6288,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
@@ -5627,7 +6301,17 @@
           ]
         }
       },
-      "previous_blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9"
+      "previous_blob": "cdc4e197a8045e235f0fd88dbb29c2f5a11d3ca9",
+      "render_check": {
+        "blob": "6c219cfdea2f8cf6fa86675afb049ecf3cc46ce1",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-normative-policy.png",
+        "width": 1200,
+        "height": 627,
+        "reported_png_sha256": "e7216968d22ea670bd41735851d7549c454de7a952c124b94b35d7305c6a751e",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-normative-timeline.svg",
@@ -5665,7 +6349,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Явно выделить Decommissioning Gate перед выводом; унифицировать оформление.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
@@ -5678,7 +6362,17 @@
           ]
         }
       },
-      "previous_blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf"
+      "previous_blob": "9cc384202b544dabdca3febb01b9ac75a80cd9cf",
+      "render_check": {
+        "blob": "0b963c466e1c5ecbbd189e4046ff317f1532b47f",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-normative-timeline.png",
+        "width": 1200,
+        "height": 910,
+        "reported_png_sha256": "2cad2a72cf7b13c264a462b47eaeb8ac3c6e0a1d395facdc740fe6e1173243df",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-notification-escalation.svg",
@@ -5709,7 +6403,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "3d729f89e2278cd96e4e82d923a70b19f6cb185e",
@@ -5722,7 +6416,17 @@
           ]
         }
       },
-      "previous_blob": "3d729f89e2278cd96e4e82d923a70b19f6cb185e"
+      "previous_blob": "3d729f89e2278cd96e4e82d923a70b19f6cb185e",
+      "render_check": {
+        "blob": "84e0430314c3b0b5e4036d2276f9eef567f68818",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-notification-escalation.png",
+        "width": 1200,
+        "height": 760,
+        "reported_png_sha256": "81c4783c0a19d226c31ee8834de3cd393f0df4dd11103e08cc0a0c5be6644df4",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-event-model.svg",
@@ -5757,7 +6461,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Развести обычную и критическую обработку; унифицировать оформление.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "a589a5759c97f349b14d6426eda1de5c568daad4",
@@ -5770,7 +6474,17 @@
           ]
         }
       },
-      "previous_blob": "a589a5759c97f349b14d6426eda1de5c568daad4"
+      "previous_blob": "a589a5759c97f349b14d6426eda1de5c568daad4",
+      "render_check": {
+        "blob": "ba0a49f6841e0f284a89924e0c5183d84b55efc9",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-event-model.png",
+        "width": 1200,
+        "height": 696,
+        "reported_png_sha256": "88a90f27217b6211f4e616e38532ce2745bfa9aa477e06f732830767b5a89d1e",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-event-ownership.svg",
@@ -5801,7 +6515,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "a43f70f735d37575a593b5d4fb8edd6cb0b1239d",
@@ -5814,7 +6528,17 @@
           ]
         }
       },
-      "previous_blob": "a43f70f735d37575a593b5d4fb8edd6cb0b1239d"
+      "previous_blob": "a43f70f735d37575a593b5d4fb8edd6cb0b1239d",
+      "render_check": {
+        "blob": "fe86eddb382203658319c7908e9c8dab46b38787",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-event-ownership.png",
+        "width": 1200,
+        "height": 696,
+        "reported_png_sha256": "3f808a0b596711fd7963cd1184a1105a033abe405ab0e9080c9561cf31b7548b",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-event-delivery.svg",
@@ -5845,7 +6569,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "bb037ee9fec4e4b4ec5f367f9efcf275343cc5c9",
@@ -5858,7 +6582,17 @@
           ]
         }
       },
-      "previous_blob": "bb037ee9fec4e4b4ec5f367f9efcf275343cc5c9"
+      "previous_blob": "bb037ee9fec4e4b4ec5f367f9efcf275343cc5c9",
+      "render_check": {
+        "blob": "2214cf404972ce8e3430b0c1ecfc224c6d12236d",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-event-delivery.png",
+        "width": 1200,
+        "height": 680,
+        "reported_png_sha256": "856daab5f4998a06ace32de2fd65f37fffb87223a98fc81e3a36eb419aa635f4",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-event-reconciliation.svg",
@@ -5892,7 +6626,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Показать альтернативные результаты проверки; унифицировать оформление.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "bc021b6908b3b2e8a16dd9dc55370d42bb0c23d2",
@@ -5905,7 +6639,17 @@
           ]
         }
       },
-      "previous_blob": "bc021b6908b3b2e8a16dd9dc55370d42bb0c23d2"
+      "previous_blob": "bc021b6908b3b2e8a16dd9dc55370d42bb0c23d2",
+      "render_check": {
+        "blob": "0deacf0a0378064455f0e1a0d3f8bd09784c5c5e",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-event-reconciliation.png",
+        "width": 1200,
+        "height": 558,
+        "reported_png_sha256": "ce4ebae1367ec5d516eb1e7d58a6a43b1ed7eeaada7672f9f08263808afa546f",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-traceability-chain.svg",
@@ -5934,7 +6678,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "be910e1528abb5506663b91429e7385b554b054f",
@@ -5947,7 +6691,17 @@
           ]
         }
       },
-      "previous_blob": "be910e1528abb5506663b91429e7385b554b054f"
+      "previous_blob": "be910e1528abb5506663b91429e7385b554b054f",
+      "render_check": {
+        "blob": "b7615f88e230222d7e87cd7e43a17feaf3b2dc82",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-traceability-chain.png",
+        "width": 1200,
+        "height": 574,
+        "reported_png_sha256": "c29b186a765dd31f203a429d9653e57804bb8bf7b232b2cb87e76760673692d2",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-traceability-status.svg",
@@ -5999,7 +6753,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "b2803411a64c59adc4e44307ff1f186acff55798",
@@ -6012,7 +6766,17 @@
           ]
         }
       },
-      "previous_blob": "b2803411a64c59adc4e44307ff1f186acff55798"
+      "previous_blob": "b2803411a64c59adc4e44307ff1f186acff55798",
+      "render_check": {
+        "blob": "2734a9ab72e40869a507bbd3feb38a08451bb3f2",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-traceability-status.png",
+        "width": 1200,
+        "height": 540,
+        "reported_png_sha256": "4544c9865b81aa0456011333ea517f4e9f1ce620761d915c5ce4d33b0fc309fd",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-traceability-gate.svg",
@@ -6047,7 +6811,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Разделить успешный и отрицательный результаты; унифицировать оформление.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "90bebff8ffd679477ab6a6c9413a6aabc901b8fd",
@@ -6060,7 +6824,17 @@
           ]
         }
       },
-      "previous_blob": "90bebff8ffd679477ab6a6c9413a6aabc901b8fd"
+      "previous_blob": "90bebff8ffd679477ab6a6c9413a6aabc901b8fd",
+      "render_check": {
+        "blob": "de4e7ac03e643201a564683eefcce5bcebb8f63b",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-traceability-gate.png",
+        "width": 1200,
+        "height": 588,
+        "reported_png_sha256": "5e5faa0151fdb1945273ab4ac776bd21209b3389f617a9439757bf03d1b9f5d9",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-ddd-boundary.svg",
@@ -6102,7 +6876,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Выделить логическую границу; унифицировать оформление.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "7ac7931ec6f831d4b8c106ce9e9077d6c440c512",
@@ -6115,7 +6889,17 @@
           ]
         }
       },
-      "previous_blob": "7ac7931ec6f831d4b8c106ce9e9077d6c440c512"
+      "previous_blob": "7ac7931ec6f831d4b8c106ce9e9077d6c440c512",
+      "render_check": {
+        "blob": "617b95c6ad4388dcd4263c502140f963fa015c5d",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-ddd-boundary.png",
+        "width": 1200,
+        "height": 582,
+        "reported_png_sha256": "7baffb918ab411d33d6e613c93c47f929c914e797059cb3fb0189e9e61b7b886",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-ddd-invariant.svg",
@@ -6154,7 +6938,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Объединить отдельные договоры по organization_id; разделить статусы и пояснения.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "55bf4690412804eccc26238cd864c55340de35d7",
@@ -6167,7 +6951,17 @@
           ]
         }
       },
-      "previous_blob": "55bf4690412804eccc26238cd864c55340de35d7"
+      "previous_blob": "55bf4690412804eccc26238cd864c55340de35d7",
+      "render_check": {
+        "blob": "fe556eb1d0e75ec4a15ef1786e8d93be3bc85140",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-ddd-invariant.png",
+        "width": 1200,
+        "height": 408,
+        "reported_png_sha256": "1b0387736d87f81892471e20a744b4cc5c3b75fadebf4b95d2fb0bb1f37f8ac6",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/joining-ddd-service-options.svg",
@@ -6200,7 +6994,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Параллельное сравнение S1/S2 без выбора; унифицировать оформление.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "37f5427e0c742421ae0cd3434597e70039a72869",
@@ -6213,7 +7007,17 @@
           ]
         }
       },
-      "previous_blob": "37f5427e0c742421ae0cd3434597e70039a72869"
+      "previous_blob": "37f5427e0c742421ae0cd3434597e70039a72869",
+      "render_check": {
+        "blob": "9a7389e220533876b43b81669904e0b56ccb6d14",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "joining-ddd-service-options.png",
+        "width": 1200,
+        "height": 470,
+        "reported_png_sha256": "60bf7cfe4ce72e554f0ba7682b334cb0935d95c77551c822f603cbda955479c0",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     },
     {
       "image": "../diagrams/status-formatting-standard.svg",
@@ -6247,7 +7051,7 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать оформление с основным стилем CT-001 без изменения содержания.",
-        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
         "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "92dc3065ed209610bc49466fdd7ec35b4a72fcba",
@@ -6260,7 +7064,17 @@
           ]
         }
       },
-      "previous_blob": "92dc3065ed209610bc49466fdd7ec35b4a72fcba"
+      "previous_blob": "92dc3065ed209610bc49466fdd7ec35b4a72fcba",
+      "render_check": {
+        "blob": "0df065e5dae35893d947678e7eab60110e47c670",
+        "result": "Rendered (Визуализировано)",
+        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
+        "png": "status-formatting-standard.png",
+        "width": 1200,
+        "height": 350,
+        "reported_png_sha256": "29297fdf5b005ee2b0615f4938a3fbc3b3e416d5e9392f320c60bc9c44673207",
+        "independent_hash_check": "Not Run (Не выполнено)"
+      }
     }
   ],
   "structural_validation": {
@@ -6268,8 +7082,13 @@
     "reason": "Изменены 41 SVG"
   },
   "render_validation": {
-    "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "PNG изменённых SVG не обновлены"
+    "status": "Rendered (Визуализировано)",
+    "total": 109,
+    "rendered": 109,
+    "failed": 0,
+    "registry_blob_mismatches": 0,
+    "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+    "independent_png_hash_check": "Not Run (Не выполнено)"
   },
   "render_retest": {
     "source": "svg-retest.zip",
@@ -6300,14 +7119,17 @@
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
     "corrections_implemented": 41,
-    "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
+    "png_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
     "status": "Partial (Частично)",
-    "remaining": "Синхронное обновление PNG, структурная проверка, контрольные суммы, повторный визуальный аудит и нормативная сверка.",
-    "png_pending": 41,
+    "remaining": "Независимая проверка SHA-256 PNG, повторный визуальный аудит остальных 34 изображений, нормативная сверка и устранение дополнительных замечаний.",
+    "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
       "path": "../00-architecture-description-standard.md#оформление-и-публикация-концептуальных-схем",
       "scope": "Концептуальные схемы; CT-001 SVG/PNG и контроль публикации"
-    }
+    },
+    "retested": 7,
+    "retest_passed": 6,
+    "retest_findings": 1
   }
 }
