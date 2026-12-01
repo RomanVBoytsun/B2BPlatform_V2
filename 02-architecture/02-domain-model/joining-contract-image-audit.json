@@ -633,10 +633,10 @@
     {
       "image": "../diagrams/joining-atomic-replacement.svg",
       "source": "05-joining-contract.md",
-      "blob": "1ff7d059f13eeb12846e901328956c09f0d9f00f",
-      "structural": "Retest Required (Требуется повторная проверка)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
+      "blob": "097286c6ab6d4bb6968f0c34dda25ce9fd087f7c",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
       "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
@@ -664,42 +664,28 @@
         "Действующий",
         "Новое действующее основание",
         "Тот же tenant_id, organization_id и Tenant DB",
-        "Независимые права сохраняются; Suspended",
-        "Приостановлен — ограничение не снимается автоматически",
+        "Независимые права сохраняются",
+        "Если тенант уже находился в состоянии:",
+        "Suspended",
+        "Приостановлен",
+        "Ограничение не снимается автоматически",
         "Технический сбой не продлевает истёкший или прекращённый договор; частичное переключение не считается завершённым."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json",
-        "current_result": "Retest Required (Требуется повторная проверка)"
-      },
-      "visual_check": {
-        "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
-        "result": "Partial (Частично: просмотр оригинального PNG, требуется редакционная правка)",
-        "source": "svg-visual-audit.zip",
-        "findings": [
-          "В нижнем блоке Suspended помещён в строку пояснения; рекомендуется отдельная пара строк статуса. Верхние подписи расположены близко к границам, но не обрезаны."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "В нижнем блоке Suspended помещён в строку пояснения; рекомендуется отдельная пара строк статуса. Верхние подписи расположены близко к границам, но не обрезаны.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "28fdebd37a74ebbb2e5e62bfc948439d40ba3e96",
+          "result": "Partial (Частично: просмотр оригинального PNG, требуется редакционная правка)",
+          "source": "svg-visual-audit.zip",
+          "findings": [
+            "В нижнем блоке Suspended помещён в строку пояснения; рекомендуется отдельная пара строк статуса. Верхние подписи расположены близко к границам, но не обрезаны."
+          ]
+        }
+      },
+      "previous_blob": "1ff7d059f13eeb12846e901328956c09f0d9f00f"
     },
     {
       "image": "../diagrams/joining-replacement-scenarios.svg",
@@ -797,11 +783,11 @@
     {
       "image": "../diagrams/joining-termination-boundaries.svg",
       "source": "05-joining-contract.md",
-      "blob": "326d24ac2709e67212fc9c53799f4beaef981ed4",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется редакционная правка)",
+      "blob": "b3a86e02ddd61f1cadb724a9b685b8bc106be4e1",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Три самостоятельных операции, признак и хранение БД отражены.",
@@ -826,38 +812,22 @@
         "Архив по H.2",
         "Приостановление не прекращает договор автоматически; прекращение не удаляет БД."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
-      },
-      "structural_check": {
-        "blob": "326d24ac2709e67212fc9c53799f4beaef981ed4",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "326d24ac2709e67212fc9c53799f4beaef981ed4",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "326d24ac2709e67212fc9c53799f4beaef981ed4",
-        "result": "Partial (Частично: требуется редакционная правка)",
-        "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
-        "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
-        "findings": [
-          "Между русской строкой статуса и пояснением слишком малый вертикальный интервал (видимое сближение); увеличить отступ."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Между русской строкой статуса и пояснением слишком малый вертикальный интервал (видимое сближение); увеличить отступ.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "326d24ac2709e67212fc9c53799f4beaef981ed4",
+          "result": "Partial (Частично: требуется редакционная правка)",
+          "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
+          "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
+          "findings": [
+            "Между русской строкой статуса и пояснением слишком малый вертикальный интервал (видимое сближение); увеличить отступ."
+          ]
+        }
+      },
+      "previous_blob": "326d24ac2709e67212fc9c53799f4beaef981ed4"
     },
     {
       "image": "../diagrams/joining-planned-termination.svg",
@@ -971,11 +941,11 @@
     {
       "image": "../diagrams/joining-termination-replacement-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется редакционная правка)",
+      "blob": "94b02469d95e0d3dff8a900a1ea256c076c8032e",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Уточнены существующий рабочий тенант и отмена незавершённого подключения.",
@@ -994,52 +964,37 @@
         "Статус и tenant_id сохраняются",
         "Нет — прекращение статуса",
         "Terminated",
-        "Эксплуатация прекращена · если рабочий тенант существует",
+        "Эксплуатация прекращена",
+        "Если рабочий тенант существует",
         "При незавершённом подключении применяется контролируемая отмена JC-191–JC-215.",
         "Технический сбой не продлевает прекращённое основание.",
         "JoiningContractTerminated не является безусловной командой отключения."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6",
-        "result": "Partial (Частично: требуется редакционная правка)",
-        "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
-        "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
-        "findings": [
-          "Русская строка статуса объединена с условием существования рабочего тенанта; выделить условие отдельно."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Русская строка статуса объединена с условием существования рабочего тенанта; выделить условие отдельно.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6",
+          "result": "Partial (Частично: требуется редакционная правка)",
+          "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
+          "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
+          "findings": [
+            "Русская строка статуса объединена с условием существования рабочего тенанта; выделить условие отдельно."
+          ]
+        }
+      },
+      "previous_blob": "6b12c6e1d6192a09eb73a0cca582f5cfd8d140b6"
     },
     {
       "image": "../diagrams/joining-termination-organization.svg",
       "source": "05-joining-contract.md",
-      "blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
-      "formatting": "Partial (Частично: исправлены выявленные подписи)",
-      "visual": "Partial (Частично: требуется редакционная правка)",
+      "blob": "db9636e823b59793806dce4eedb723932807139f",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлены последствия для идентичностей, назначений и внешней записи профиля.",
@@ -1054,8 +1009,8 @@
         "Идентичность сохраняется; статус Пользователя прекращён",
         "Собственный Tenant A",
         "Terminated",
-        "Эксплуатация прекращена · БД сохранена",
-        "Доступ А, всех Клиентов и гостей закрыт",
+        "Эксплуатация прекращена",
+        "БД сохранена; доступ А, всех Клиентов и гостей закрыт",
         "Чужие активные тенанты",
         "А остаётся Клиентом по независимым основаниям",
         "Индивидуальные права проверяются",
@@ -1063,38 +1018,22 @@
         "Внешняя запись профиля по статусу Пользователя прекращается; независимые основания проверяются отдельно.",
         "Хозяйственные договоры не расторгаются автоматически."
       ],
-      "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
-        "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
-      },
-      "structural_check": {
-        "blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
-        "result": "Partial (Частично: требуется редакционная правка)",
-        "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
-        "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
-        "findings": [
-          "Русская строка статуса объединена с пояснением о сохранении БД; разделить."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Русская строка статуса объединена с пояснением о сохранении БД; разделить.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
+          "result": "Partial (Частично: требуется редакционная правка)",
+          "source": "svg-visual-audit.zip; SHA-256 и размер PNG проверены",
+          "scope": "Просмотр PNG в исходном разрешении: границы, подписи, читаемость, стрелки при наличии",
+          "findings": [
+            "Русская строка статуса объединена с пояснением о сохранении БД; разделить."
+          ]
+        }
+      },
+      "previous_blob": "062c7d284ec80ffc5058100dea7bd72a1693629d"
     },
     {
       "image": "../diagrams/joining-client-access-cascade.svg",
@@ -6752,7 +6691,7 @@
   ],
   "structural_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "P1: изменены 4 SVG"
+    "reason": "P1: изменены 8 SVG"
   },
   "render_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
@@ -6786,10 +6725,10 @@
     "reviewed": 109,
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
-    "corrections_implemented": 4,
+    "corrections_implemented": 8,
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
     "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка.",
-    "png_pending": 4
+    "png_pending": 8
   }
 }
