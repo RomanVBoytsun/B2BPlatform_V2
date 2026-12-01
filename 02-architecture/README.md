@@ -24,3 +24,5 @@
 [Вернуться в оглавление](../README.md)
 
 [Первичный архитектурный обзор v0.1 — Draft](01-architecture-overview.md) · [Графические схемы](diagrams/README.md)
+
+[Owner Business — вариант Б](08-adr/02-owner-business-storage.md) — согласованное уточнение логических областей и хранения.

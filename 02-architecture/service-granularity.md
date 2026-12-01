@@ -23,7 +23,9 @@
 
 ## 3. Текущая рабочая гипотеза
 
-На уровне крупных прикладных границ рассматриваются:
+На уровне крупных прикладных границ рассматриваются (схемы ниже предшествуют уточнению Owner Business):
+
+- **Owner Business:** CT-014/015 и отдельная Owner Business DB; исполняемая граница ещё не определена ([вариант Б](08-adr/02-owner-business-storage.md)).
 
 - **Platform Management API (Control Plane):** Registry, Joining Contracts, Tenant Lifecycle, Contract Access, Cross-Tenant Access и Guest Access.
 - **Tenant Business API (Tenant Data Plane):** Directory, Service Contracts, Documents и Field Authorization.
