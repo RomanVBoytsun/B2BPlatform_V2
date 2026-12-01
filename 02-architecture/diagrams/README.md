@@ -301,3 +301,13 @@
 - [joining-decommissioning-fencing.svg](joining-decommissioning-fencing.svg) — концептуальная схема CT-001.
 - [joining-decommissioning-reconciliation.svg](joining-decommissioning-reconciliation.svg) — концептуальная схема CT-001.
 - [joining-decommissioning-archive.svg](joining-decommissioning-archive.svg) — концептуальная схема CT-001.
+
+## Первичное назначение администратора
+
+- [joining-initial-administrator.svg](joining-initial-administrator.svg) — CT001-AUD-10.
+
+## Доступ бывшего Пользователя к документам
+
+- [Каналы получения](joining-document-access-channels.svg).
+- [Проверки выдачи](joining-document-access-gate.svg).
+- [Раздельные сроки хранения](joining-document-retention.svg).
