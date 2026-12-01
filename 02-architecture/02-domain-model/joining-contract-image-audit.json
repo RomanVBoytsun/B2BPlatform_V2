@@ -2347,18 +2347,21 @@
     {
       "image": "../diagrams/joining-decommissioning-gate.svg",
       "source": "05-joining-contract.md",
-      "blob": "d10586380770aa9fb69f20619648a03d54dd5ec0",
+      "blob": "eb92d7471adc1f2b77016cf20e72bdfb1b38efc8",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено расположение подписей; визуальный контроль открыт."
+      ],
       "rule_references": [],
       "status_labels": [
         "Decommissioning Gate",
         "Основание и состояние",
         "Нет действующего договора",
-        "Terminated — Эксплуатация прекращена",
+        "Terminated",
+        "Эксплуатация прекращена",
         "Уведомление и выгрузка",
         "Все обязательные условия H.2",
         "Архив и хранение",
@@ -2402,19 +2405,22 @@
     {
       "image": "../diagrams/joining-decommissioning-fencing.svg",
       "source": "05-joining-contract.md",
-      "blob": "6093b52480d468578cccefd84ef0d092584597f3",
+      "blob": "ad50ac7e0095ee94f26c2afc53d0a4e0cd84b7b7",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено расположение подписей; визуальный контроль открыт."
+      ],
       "rule_references": [],
       "status_labels": [
         "Fencing — защита от устаревшего исполнителя",
         "Команда удаления T-100 / V15",
         "Задержана после выдачи",
         "Реестр: T-100 / V16",
-        "Active — Активный; реактивация завершена",
+        "Active",
+        "Активный; реактивация завершена",
         "Защита необратимого действия",
         "Старая версия отклонена",
         "Проверка только при получении команды недостаточна."
@@ -2423,17 +2429,20 @@
     {
       "image": "../diagrams/joining-decommissioning-reconciliation.svg",
       "source": "05-joining-contract.md",
-      "blob": "d241f273fb8b8137a255f638276e07b0d8ddd0f0",
+      "blob": "e771d6f1b4af93b0cae62d701fe6e79579a6354e",
       "structural": "Partial (Частично: исходный SVG прочитан)",
       "semantic": "Not Run (Не выполнено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Partial (Частично: исправлены выявленные подписи)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
+      "findings": [
+        "Исправлено расположение подписей; визуальный контроль открыт."
+      ],
       "rule_references": [],
       "status_labels": [
         "Урегулирование неизвестного результата",
         "Команда отправлена; ответ потерян",
-        "ReconciliationRequired — Требуется урегулирование",
+        "ReconciliationRequired",
+        "Требуется урегулирование",
         "БД сохранилась",
         "Доказать целостность и обратимость",
         "БД удалена",
