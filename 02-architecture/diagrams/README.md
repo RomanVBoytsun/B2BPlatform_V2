@@ -317,3 +317,10 @@
 - [Нормативная политика](joining-normative-policy.svg).
 - [Контрольные сроки](joining-normative-timeline.svg).
 - [Контроль доставки](joining-notification-escalation.svg).
+
+## Согласованность доменных событий
+
+- [Команда, факт и обработка](joining-event-model.svg).
+- [Логические источники событий](joining-event-ownership.svg).
+- [Устойчивая публикация и обработка](joining-event-delivery.svg).
+- [Повторы, версии и сверка](joining-event-reconciliation.svg).
