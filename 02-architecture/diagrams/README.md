@@ -220,3 +220,9 @@
 - [joining-user-access-gate.svg](joining-user-access-gate.svg) — концептуальная схема, не C4.
 - [joining-business-command-gate.svg](joining-business-command-gate.svg) — концептуальная схема, не C4.
 - [joining-contract-transitions.svg](joining-contract-transitions.svg) — концептуальная схема, не C4.
+
+## CT-001 — юридические факты и признание основания
+
+- [joining-legal-facts-recognition.svg](joining-legal-facts-recognition.svg) — концептуальная схема CT-001.
+- [joining-legal-recognition-timeline.svg](joining-legal-recognition-timeline.svg) — концептуальная схема CT-001.
+- [joining-legal-recognition-access.svg](joining-legal-recognition-access.svg) — концептуальная схема CT-001.
