@@ -283,3 +283,11 @@
 - [joining-reverification-continuity.svg](joining-reverification-continuity.svg) — концептуальная схема CT-001.
 - [joining-reverification-client-access.svg](joining-reverification-client-access.svg) — концептуальная схема CT-001.
 - [joining-reverification-version-guard.svg](joining-reverification-version-guard.svg) — концептуальная схема CT-001.
+
+## Совместимость состояний CT-001
+
+- [joining-state-compatibility-model.svg](joining-state-compatibility-model.svg) — концептуальная схема CT-001.
+- [joining-state-compatibility-matrix.svg](joining-state-compatibility-matrix.svg) — концептуальная схема CT-001.
+- [joining-state-process-matrix.svg](joining-state-process-matrix.svg) — концептуальная схема CT-001.
+- [joining-state-access-gates.svg](joining-state-access-gates.svg) — концептуальная схема CT-001.
+- [joining-state-reconciliation.svg](joining-state-reconciliation.svg) — концептуальная схема CT-001.
