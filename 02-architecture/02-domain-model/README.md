@@ -53,3 +53,5 @@ DDD: границы доменных контекстов, ответствен�
 [Trusted Deployment](../07-security-model/11-trusted-deployment.md) — функциональная область, не утверждённый bounded context или микросервис.
 
 [Independent Audit](../07-security-model/12-independent-audit.md) — AUD-01–AUD-25, функциональная модель без утверждения отдельного сервиса.
+
+[Representation Policy](../07-security-model/16-representation-policy.md) — структурированная модель юридического представительства; границы агрегатов и сервисов открыты.

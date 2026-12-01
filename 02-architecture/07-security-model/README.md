@@ -35,3 +35,5 @@
 [Compromise Recovery](14-compromise-recovery.md) — REC-01–REC-20.
 
 [Threat Model](15-threat-model.md) — TM-01–TM-20, предварительный реестр угроз и направления проверок. Концептуальный блок Technical Root of Trust завершён; технические гарантии остаются открытыми.
+
+[Representation Policy](16-representation-policy.md) — REP-01–REP-15.

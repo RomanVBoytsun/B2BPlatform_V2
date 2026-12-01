@@ -46,7 +46,7 @@
 
 ## Открытые вопросы
 
-1. [Root Authority и ROOT-01–ROOT-21](03-root-authority.md) согласованы; следующий вопрос — Authority Bootstrap Владельца.
+1. [Root Authority и ROOT-01–ROOT-21](03-root-authority.md) согласованы; [Authority Bootstrap](04-authority-bootstrap.md) и [Representation Policy — REP-01–REP-15](16-representation-policy.md) согласованы; следующий вопрос — смена руководителя.
 2. Создание, импорт, проверка и отзыв МЧД.
 3. Создание и утверждение IAD.
 4. Иерархия, передача, финансовые и ресурсные ограничения.
@@ -54,3 +54,5 @@
 6. Владение данными, агрегаты, контракты, технические форматы, транзакционные гарантии отзыва и границы Authority & Access; состав MVP.
 
 [Авторизация](01-authorization-draft.md) · [Подписание](../02-domain-model/06-contract-signing.md) · [Организационная модель](../02-domain-model/03-organizational-model.md) · [К модели безопасности](README.md)
+
+Юридический порядок выдачи МЧД и внутренние основания IAD различаются согласно [REP-01–REP-15](16-representation-policy.md).

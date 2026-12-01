@@ -117,3 +117,10 @@
 - [threat-risk-lifecycle.svg](threat-risk-lifecycle.svg) — концептуальная схема TM, не C4.
 - [threat-prototype-limits.svg](threat-prototype-limits.svg) — концептуальная схема TM, не C4.
 - [threat-risk-matrix.svg](threat-risk-matrix.svg) — концептуальная схема TM, не C4.
+
+## Юридическое представительство
+
+- [representation-modes.svg](representation-modes.svg) — концептуальная схема REP, не C4.
+- [representation-authority-checks.svg](representation-authority-checks.svg) — концептуальная схема REP, не C4.
+- [representation-contract-signatures.svg](representation-contract-signatures.svg) — концептуальная схема REP, не C4.
+- [representation-signature-cardinality.svg](representation-signature-cardinality.svg) — концептуальная схема REP, не C4.
