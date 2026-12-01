@@ -272,3 +272,14 @@
 - [joining-contract-correction-history.svg](joining-contract-correction-history.svg) — концептуальная схема CT-001.
 - [joining-contract-correction-reconciliation.svg](joining-contract-correction-reconciliation.svg) — концептуальная схема CT-001.
 - [joining-contract-correction-guard.svg](joining-contract-correction-guard.svg) — концептуальная схема CT-001.
+
+## Повторная проверка действующего договора
+
+- [joining-reverification-model.svg](joining-reverification-model.svg) — концептуальная схема CT-001.
+- [joining-reverification-access-gate.svg](joining-reverification-access-gate.svg) — концептуальная схема CT-001.
+- [joining-reverification-states.svg](joining-reverification-states.svg) — концептуальная схема CT-001.
+- [joining-reverification-outcomes.svg](joining-reverification-outcomes.svg) — концептуальная схема CT-001.
+- [joining-reverification-version-history.svg](joining-reverification-version-history.svg) — концептуальная схема CT-001.
+- [joining-reverification-continuity.svg](joining-reverification-continuity.svg) — концептуальная схема CT-001.
+- [joining-reverification-client-access.svg](joining-reverification-client-access.svg) — концептуальная схема CT-001.
+- [joining-reverification-version-guard.svg](joining-reverification-version-guard.svg) — концептуальная схема CT-001.
