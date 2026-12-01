@@ -2,13 +2,13 @@
 
 DDD: границы доменных контекстов, ответственность, связи и Context Map.
 
-Статус карты: Draft v0.1; требуется переработка Context Map, определение bounded contexts, владения данными и отношений между контекстами.
+Статус карты: Draft (Черновик) v0.1; требуется переработка Context Map, определение bounded contexts, владения данными и отношений между контекстами.
 
 [Предварительная схема сервисов платформы](../diagrams/service-target-concept.svg) служит ориентиром по архитектурным контурам, но не заменяет DDD Context Map.
 
 [К разделу архитектуры](../README.md)
 
-[Context Map — Draft](01-context-map-draft.md)
+[Context Map — Draft (Черновик)](01-context-map-draft.md)
 
 ## Регламент проектирования
 
@@ -22,7 +22,7 @@ DDD: границы доменных контекстов, ответствен�
 
 [Организационная модель OM-01–OM-09](03-organizational-model.md) — согласована; OQ-CT-01 закрыт.
 
-[Терминология договорной модели](04-contract-terminology.md) — Accepted.
+[Терминология договорной модели](04-contract-terminology.md) — Accepted (Согласовано).
 
 [CT-001 — Договор присоединения](05-joining-contract.md) — вариант Б и JC-01–JC-20 согласованы; детальные переходы жизненного цикла и остальные вопросы в проработке.
 
@@ -78,4 +78,6 @@ DDD: границы доменных контекстов, ответствен�
 
 [JC-461–JC-490](05-joining-contract.md): AUD-14 — [трассируемость требований и PoC](joining-contract-traceability/README.md); 
 
-[JC-491–JC-510](05-joining-contract.md): AUD-15 — [DDD-паспорт Joining Contracts](contexts/joining-contracts/README.md), Draft (Черновик); следующий AUD-16.
+[JC-491–JC-510](05-joining-contract.md): AUD-15 — [DDD-паспорт Joining Contracts](contexts/joining-contracts/README.md), Draft (Черновик); 
+
+AUD-16 — [контекстный справочник статусов](joining-contract-statuses.md); текстовые исправления внесены, полный контроль изображений — AUD-17.
