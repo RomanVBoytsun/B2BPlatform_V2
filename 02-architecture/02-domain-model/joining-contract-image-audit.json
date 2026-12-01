@@ -1884,21 +1884,42 @@
     {
       "image": "../diagrams/joining-contract-transitions.svg",
       "source": "05-joining-contract.md",
-      "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
-      "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: идентификаторы и предполагаемые направления сверены; условия по таблице, геометрия открыта)",
-      "formatting": "Review (На рассмотрении)",
-      "visual": "Partial (Частично: требуется исправление)",
+      "blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225",
+      "structural": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: требуется повторная сверка)",
+      "formatting": "Retest Required (Требуется повторная проверка)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
+        "Штатные переходы CT-001",
         "Draft",
+        "Черновик",
         "PendingVerification",
+        "Ожидает проверки",
         "PendingEffective",
+        "Ожидает вступления в силу",
         "Effective",
+        "Действующий",
         "Cancelled",
+        "Регистрация отменена",
         "Expired",
-        "Terminated"
+        "Истёк срок действия",
+        "Terminated",
+        "Прекращён",
+        "T01",
+        "T03",
+        "T04",
+        "T08",
+        "T07",
+        "T05",
+        "T02",
+        "T06",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T10 не применяется к бессрочному договору. Из закрытых состояний штатного возврата нет."
       ],
       "transition_check": {
         "expected": 12,
@@ -1906,34 +1927,24 @@
         "mismatches": [],
         "method": "Сверка идентификаторов и ручная интерпретация путей SVG; условия переходов не полностью нанесены; визуальный контроль открыт."
       },
-      "structural_check": {
-        "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
-      },
-      "render_check": {
-        "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
-        "result": "Rendered (Визуализировано)",
-        "source": "Пользовательский архив svg-visual-audit.zip; размеры PNG и SHA-256 сверены с render-report.json"
-      },
-      "visual_check": {
-        "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
-        "result": "Partial (Частично: требуется исправление)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-contract-transitions.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
-        "findings": [
-          "Разнести T05/T11/T12, сверить 12 переходов."
-        ]
-      },
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Разнести T05/T11/T12, сверить 12 переходов.",
-        "implementation": "Not Run (Не выполнено)",
-        "retest": "Retest Required (Требуется повторная проверка)"
-      }
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
+        "previous_visual_check": {
+          "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
+          "result": "Partial (Частично: требуется исправление)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-contract-transitions.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": [
+            "Разнести T05/T11/T12, сверить 12 переходов."
+          ]
+        },
+        "transition_check": "Все JC-T01–JC-T12 сверены с таблицей 05-joining-contract.md; исходные и целевые состояния сохранены; T12 — петля Effective."
+      },
+      "previous_blob": "eee500de0d9d541695ac31dc8a5968376285508f"
     },
     {
       "image": "../diagrams/joining-user-access-gate.svg",
@@ -6495,7 +6506,7 @@
   ],
   "structural_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "P1/P2: изменены 22 SVG"
+    "reason": "P1/P2: изменены 23 SVG"
   },
   "render_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
@@ -6529,10 +6540,10 @@
     "reviewed": 109,
     "without_open_visual_findings": 68,
     "corrections_accepted": 41,
-    "corrections_implemented": 22,
+    "corrections_implemented": 23,
     "png_commit": "417f75b547ecd9503e31e79512882f3a060fa27d",
     "status": "Partial (Частично)",
     "remaining": "Исправления SVG, синхронное обновление PNG, контрольные суммы и нормативная сверка.",
-    "png_pending": 22
+    "png_pending": 23
   }
 }
