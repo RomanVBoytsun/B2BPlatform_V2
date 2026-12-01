@@ -2519,13 +2519,17 @@
     {
       "image": "../diagrams/joining-contract-correction-reconciliation.svg",
       "source": "05-joining-contract.md",
-      "blob": "eff44ebff4bd6e57913c864f81cb975aa17d760b",
+      "blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Уточнены обязательные защитные условия по CT-001."
+      ],
+      "rule_references": [
+        "JC-262–265, CC-V17–18"
+      ],
       "status_labels": [
         "Частичное применение корректировки",
         "Авторитетное основание исправлено",
@@ -2538,22 +2542,33 @@
         "Требуется сверка",
         "ReconciliationRequired",
         "Требуется урегулирование",
+        "Рабочий доступ — только после применимых проверок готовности и полномочий",
         "Completed",
         "Завершена",
-        "Все обязательные действия подтверждены",
+        "Все обязательные действия подтверждены · CC-V17–CC-V18",
+        "Самостоятельные защитные ограничения и независимые основания сохраняются.",
         "Сбой устранения последствий не возвращает ошибочное представление."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-contract-correction-guard.svg",
       "source": "05-joining-contract.md",
-      "blob": "23c3e0383eb63f3108676cdbf0790f50923b8fc0",
+      "blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
       "structural": "Partial (Частично: исходный SVG прочитан)",
-      "semantic": "Not Run (Не выполнено)",
+      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Not Run (Не выполнено)",
-      "findings": [],
-      "rule_references": [],
+      "findings": [
+        "Уточнены обязательные защитные условия по CT-001."
+      ],
+      "rule_references": [
+        "JC-254, JC-266–268"
+      ],
       "status_labels": [
         "Конкурентные корректировки",
         "Correction A",
@@ -2561,13 +2576,20 @@
         "Correction B",
         "Исходная версия V5",
         "Contract Correction Guard",
-        "Версия · конфликты · инварианты",
+        "Версия · конфликты · инварианты, включая JC-02",
         "A применена",
         "Новая версия V6",
         "B требует повторной оценки",
         "Актуальность подтверждения и отсутствие конфликта",
+        "CRIT-16–CRIT-19: повторная проверка при необходимости",
+        "Ошибочная завершённая корректировка исправляется новым связанным экземпляром.",
         "Параллельная подготовка допустима; last-write-wins запрещён."
-      ]
+      ],
+      "semantic_check": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "method": "Сверка подписей с CT-001",
+        "result": "Corrected (Исправлено)"
+      }
     },
     {
       "image": "../diagrams/joining-reverification-model.svg",
