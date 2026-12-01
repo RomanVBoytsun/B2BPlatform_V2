@@ -51,3 +51,5 @@ DDD: границы доменных контекстов, ответствен�
 [Service Identity](../07-security-model/10-service-identity.md) — согласованная функциональная модель, не решение о самостоятельном bounded context или микросервисе.
 
 [Trusted Deployment](../07-security-model/11-trusted-deployment.md) — функциональная область, не утверждённый bounded context или микросервис.
+
+[Independent Audit](../07-security-model/12-independent-audit.md) — AUD-01–AUD-25, функциональная модель без утверждения отдельного сервиса.

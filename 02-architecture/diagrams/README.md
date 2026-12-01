@@ -81,3 +81,11 @@
 - [deployment-identities.svg](deployment-identities.svg) — концептуальная схема TD, не C4.
 - [deployment-lifecycle.svg](deployment-lifecycle.svg) — концептуальная схема TD, не C4.
 - [deployment-drift.svg](deployment-drift.svg) — концептуальная схема TD, не C4.
+
+## Независимый аудит
+
+- [independent-audit.svg](independent-audit.svg) — концептуальная схема AUD, не C4.
+- [audit-storage-index.svg](audit-storage-index.svg) — концептуальная схема AUD, не C4.
+- [audit-outbox-delivery.svg](audit-outbox-delivery.svg) — концептуальная схема AUD, не C4.
+- [audit-integrity.svg](audit-integrity.svg) — концептуальная схема AUD, не C4.
+- [audit-organization-scope.svg](audit-organization-scope.svg) — концептуальная схема AUD, не C4.

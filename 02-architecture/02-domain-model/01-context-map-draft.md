@@ -36,3 +36,5 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 [ROOT-01–ROOT-21](../07-security-model/03-root-authority.md) и [вариант Б подключения Клиента](../03-business-processes/02-client-onboarding.md): централизованная идентичность, децентрализованное хозяйственное решение. Границы сервисов и авторитетное владение данными корневых полномочий требуют DDD-проработки.
 
 [Critical Operations Management](../07-security-model/06-critical-operations.md) — согласованная функциональная область координации критических операций; принадлежность bounded context, контракты и сервисная граница не утверждены.
+
+[Independent Audit](../07-security-model/12-independent-audit.md): Audit и Observability функционально разделены, авторитетное хранение отдельно от поискового представления; точные bounded contexts и сервисные границы открыты.
