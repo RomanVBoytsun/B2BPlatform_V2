@@ -226,3 +226,10 @@
 - [joining-legal-facts-recognition.svg](joining-legal-facts-recognition.svg) — концептуальная схема CT-001.
 - [joining-legal-recognition-timeline.svg](joining-legal-recognition-timeline.svg) — концептуальная схема CT-001.
 - [joining-legal-recognition-access.svg](joining-legal-recognition-access.svg) — концептуальная схема CT-001.
+
+## Срок подтверждения и актуальность результата
+
+- [joining-verification-result-model.svg](joining-verification-result-model.svg) — концептуальная схема CT-001/CRIT.
+- [joining-verification-actuality.svg](joining-verification-actuality.svg) — концептуальная схема CT-001/CRIT.
+- [joining-verification-approval-timeline.svg](joining-verification-approval-timeline.svg) — концептуальная схема CT-001/CRIT.
+- [joining-verification-actuality-gate.svg](joining-verification-actuality-gate.svg) — концептуальная схема CT-001/CRIT.

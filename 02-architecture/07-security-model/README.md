@@ -16,7 +16,7 @@
 
 [Separation of Duties — совместимость ролей Владельца](05-separation-of-duties.md) — SOD-01–SOD-12.
 
-[Critical Operations Management](06-critical-operations.md) — согласованные CRIT-01–CRIT-15 и матрица операций.
+[Critical Operations Management](06-critical-operations.md) — согласованные CRIT-01–CRIT-19 и матрица операций.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) — TRUST-01–TRUST-15.
 
@@ -45,3 +45,5 @@
 [IAD Lifecycle](19-iad-lifecycle.md) — IAD-01–IAD-30.
 
 [Internal Approval & Signing](20-internal-approval-signing.md) — WF-01–WF-30.
+
+[CRIT-16–CRIT-19](06-critical-operations.md): разграничение срока разрешения и применимости результата исполненной операции.
