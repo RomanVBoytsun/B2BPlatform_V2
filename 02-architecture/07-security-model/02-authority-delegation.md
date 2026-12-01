@@ -56,3 +56,5 @@
 [Авторизация](01-authorization-draft.md) · [Подписание](../02-domain-model/06-contract-signing.md) · [Организационная модель](../02-domain-model/03-organizational-model.md) · [К модели безопасности](README.md)
 
 Юридический порядок выдачи МЧД и внутренние основания IAD различаются согласно [REP-01–REP-15](16-representation-policy.md).
+
+[MC-01–MC-20](17-management-change.md): МЧД не отзываются автоматически при смене руководителя; Organization-based и Delegation-based IAD проверяются по самостоятельному основанию и зависимости. Детализация жизненных циклов открыта.

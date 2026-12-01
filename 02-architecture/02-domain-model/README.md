@@ -55,3 +55,5 @@ DDD: границы доменных контекстов, ответствен�
 [Independent Audit](../07-security-model/12-independent-audit.md) — AUD-01–AUD-25, функциональная модель без утверждения отдельного сервиса.
 
 [Representation Policy](../07-security-model/16-representation-policy.md) — структурированная модель юридического представительства; границы агрегатов и сервисов открыты.
+
+[Management Change](../07-security-model/17-management-change.md) — дифференцированная актуализация полномочий; границы агрегатов открыты.

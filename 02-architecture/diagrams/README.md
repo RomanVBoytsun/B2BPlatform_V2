@@ -124,3 +124,12 @@
 - [representation-authority-checks.svg](representation-authority-checks.svg) — концептуальная схема REP, не C4.
 - [representation-contract-signatures.svg](representation-contract-signatures.svg) — концептуальная схема REP, не C4.
 - [representation-signature-cardinality.svg](representation-signature-cardinality.svg) — концептуальная схема REP, не C4.
+
+## Смена руководителя
+
+- [management-change-impact.svg](management-change-impact.svg) — концептуальная схема MC, не C4.
+- [management-change-process.svg](management-change-process.svg) — концептуальная схема MC, не C4.
+- [management-change-dates.svg](management-change-dates.svg) — концептуальная схема MC, не C4.
+- [management-change-delegations.svg](management-change-delegations.svg) — концептуальная схема MC, не C4.
+- [management-change-administrator.svg](management-change-administrator.svg) — концептуальная схема MC, не C4.
+- [management-change-joint.svg](management-change-joint.svg) — концептуальная схема MC, не C4.

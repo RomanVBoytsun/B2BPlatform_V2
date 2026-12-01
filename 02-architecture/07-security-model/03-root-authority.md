@@ -45,3 +45,5 @@ Draft, PendingVerification, Active, Suspended, Expired, Terminated, Rejected. Su
 [Authority Bootstrap Владельца — BOOT-01–BOOT-12](04-authority-bootstrap.md) согласован; [совместимость ролей](05-separation-of-duties.md), [технический корень доверия](07-technical-root-of-trust.md) и [совместное представительство — REP-01–REP-15](16-representation-policy.md) согласованы; далее смена руководителя, влияние смены на МЧД/IAD, актуальность сведений, создание/импорт/отзыв МЧД. Смена руководителя сама по себе не является основанием автоматически аннулировать все юридические МЧД; правила прекращения IAD и МЧД прорабатываются отдельно. Физическое размещение, интеграции и API не определены.
 
 [МЧД и IAD](02-authority-delegation.md) · [Авторизация](01-authorization-draft.md) · [Подключение Клиентов](../03-business-processes/02-client-onboarding.md)
+
+[Management Change — MC-01–MC-20](17-management-change.md): согласована дифференцированная актуализация; следующий вопрос — жизненный цикл МЧД.
