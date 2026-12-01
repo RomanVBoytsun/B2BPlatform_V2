@@ -72,3 +72,12 @@
 - [service-tenant-scope.svg](service-tenant-scope.svg) — концептуальная схема SI, не C4.
 - [service-environment-isolation.svg](service-environment-isolation.svg) — концептуальная схема SI, не C4.
 - [service-identity-lifecycle.svg](service-identity-lifecycle.svg) — концептуальная схема SI, не C4.
+
+## Доверенное развёртывание
+
+- [trusted-deployment-pipeline.svg](trusted-deployment-pipeline.svg) — концептуальная схема TD, не C4.
+- [trusted-artifact-promotion.svg](trusted-artifact-promotion.svg) — концептуальная схема TD, не C4.
+- [deployment-gate.svg](deployment-gate.svg) — концептуальная схема TD, не C4.
+- [deployment-identities.svg](deployment-identities.svg) — концептуальная схема TD, не C4.
+- [deployment-lifecycle.svg](deployment-lifecycle.svg) — концептуальная схема TD, не C4.
+- [deployment-drift.svg](deployment-drift.svg) — концептуальная схема TD, не C4.

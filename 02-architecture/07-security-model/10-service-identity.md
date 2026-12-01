@@ -103,6 +103,6 @@ Registered, PendingActivation, Active, Suspended, Revoked, Decommissioned — к
 
 ## Открытые вопросы
 
-Протоколы конкретных связей, формат токенов, TTL и SLO отзыва, физическая топология IAM, обязательность mTLS, первоначальная аутентификация нагрузки, индивидуальный отзыв экземпляров, карта сред, PoC. Следующий вопрос — Trusted Deployment.
+Протоколы конкретных связей, формат токенов, TTL и SLO отзыва, физическая топология IAM, обязательность mTLS, первоначальная аутентификация нагрузки, индивидуальный отзыв экземпляров, карта сред, PoC. [Trusted Deployment — TD-01–TD-20](11-trusted-deployment.md) согласован; следующий вопрос — Independent Audit.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [Secrets Management](08-secrets-management.md) · [Key Management](09-key-management.md) · [Авторизация](01-authorization-draft.md) · [Модель безопасности](README.md)

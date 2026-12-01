@@ -131,3 +131,5 @@ Critical Operations Management — функциональная область �
 [SOD](05-separation-of-duties.md) · [Bootstrap](04-authority-bootstrap.md) · [Авторизация](01-authorization-draft.md) · [Модель безопасности](README.md)
 
 [Key Management](09-key-management.md) содержит классы-кандидаты операций с ключами; обязательные C3 и CE сохраняются, точные классы прикладных изменений и состав утверждающих уточняются.
+
+[Trusted Deployment](11-trusted-deployment.md): классы-кандидаты CI/CD, обязательный Deployment Gate, запрет развёртывания неподтверждённых артефактов; точные классы уточняются без ослабления CRIT.

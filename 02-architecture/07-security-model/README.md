@@ -25,3 +25,5 @@
 [Key Management](09-key-management.md) — KEY-01–KEY-20 и Envelope Encryption.
 
 [Service Identity](10-service-identity.md) — SI-01–SI-20.
+
+[Trusted Deployment](11-trusted-deployment.md) — TD-01–TD-20.
