@@ -43,3 +43,5 @@ DDD: границы доменных контекстов, ответствен�
 [Критические операции Владельца](../07-security-model/06-critical-operations.md) — CRIT-01–CRIT-15.
 
 [Технический корень доверия](../07-security-model/07-technical-root-of-trust.md) — TRUST-01–TRUST-15.
+
+[Secrets Management](../07-security-model/08-secrets-management.md) — SEC-01–SEC-20; не определяет самостоятельный bounded context или сервис.

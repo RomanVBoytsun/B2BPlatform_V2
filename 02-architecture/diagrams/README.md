@@ -46,3 +46,10 @@
 - [critical-operation-approval.svg](critical-operation-approval.svg) — концептуальная иллюстрация; не C4.
 - [critical-operation-lifecycle.svg](critical-operation-lifecycle.svg) — концептуальная иллюстрация; не C4.
 - [sod-role-matrix.svg](sod-role-matrix.svg) — концептуальная иллюстрация; не C4.
+
+## Управление секретами
+
+- [secrets-management.svg](secrets-management.svg) — концептуальная схема SEC, не C4.
+- [secrets-isolation.svg](secrets-isolation.svg) — концептуальная схема SEC, не C4.
+- [secrets-issuance.svg](secrets-issuance.svg) — концептуальная схема SEC, не C4.
+- [secrets-lifecycle.svg](secrets-lifecycle.svg) — концептуальная схема SEC, не C4.

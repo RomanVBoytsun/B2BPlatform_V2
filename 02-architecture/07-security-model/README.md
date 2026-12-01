@@ -19,3 +19,5 @@
 [Critical Operations Management](06-critical-operations.md) — согласованные CRIT-01–CRIT-15 и матрица операций.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) — TRUST-01–TRUST-15.
+
+[Secrets Management](08-secrets-management.md) — SEC-01–SEC-20.
