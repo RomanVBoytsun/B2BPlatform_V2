@@ -997,7 +997,7 @@
         {
           "id": "FIN-05.03",
           "title": "Проверка расширенного реестра 74 SVG",
-          "status": "In Progress (В работе)",
+          "status": "Passed (Пройдено)",
           "scope": "Структурный контроль; рендеринг и визуальная проверка отдельно"
         },
         {
@@ -1013,7 +1013,7 @@
         {
           "id": "FIN-05.06",
           "title": "Смысловая сверка и привязка доказательств к версиям",
-          "status": "Pending (Ожидает выполнения)"
+          "status": "In Progress (В работе)"
         }
       ],
       "inventory": {
@@ -1038,14 +1038,27 @@
         "warnings": 0
       },
       "render_evidence": {
-        "commit": "46d1e063551c0f108a461dd463fac36306e3bf19",
-        "run_id": 46866565103,
-        "artifact_id": 15596615851,
-        "total": 71,
-        "rendered": 71,
+        "commit": "4443a6f0aee03fb23c9c8137b362511093082663",
+        "run_id": 46869113362,
+        "artifact_id": 15596598311,
+        "total": 74,
+        "rendered": 74,
         "failed": 0,
-        "status": "Rendered (Визуализировано)",
-        "scope": "Предыдущие 71 SVG; не визуальное подтверждение"
+        "verified_png_sha256": 74
+      },
+      "review_progress": {
+        "overview_reviewed": 74,
+        "without_open_overview_findings": 74,
+        "remaining_overview": 0,
+        "corrections_retested_passed": [
+          "IMG-08",
+          "IMG-09",
+          "IMG-10",
+          "IMG-11",
+          "IMG-12"
+        ],
+        "corrections_retest_pending": [],
+        "scope": "Обзор всех 74 PNG и повторная визуальная проверка исправлений; индивидуальная проверка всех оригиналов и полная семантическая сверка не подтверждены"
       }
     }
   }

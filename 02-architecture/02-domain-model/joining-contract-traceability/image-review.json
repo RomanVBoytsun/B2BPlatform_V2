@@ -538,14 +538,13 @@
     "warnings": 0
   },
   "render_evidence": {
-    "commit": "f7b435a23e6e9d3b19c06d2f18f911bcb94285c7",
-    "run_id": 46868742412,
-    "artifact_id": 15595743601,
+    "commit": "4443a6f0aee03fb23c9c8137b362511093082663",
+    "run_id": 46869113362,
+    "artifact_id": 15596598311,
     "total": 74,
     "rendered": 74,
     "failed": 0,
-    "verified_png_sha256": 74,
-    "scope": "До исправлений IMG-11–12"
+    "verified_png_sha256": 74
   },
   "previous_render_evidence": {
     "commit": "46d1e063551c0f108a461dd463fac36306e3bf19",
@@ -559,17 +558,16 @@
   },
   "review_progress": {
     "overview_reviewed": 74,
-    "without_open_overview_findings": 72,
+    "without_open_overview_findings": 74,
     "remaining_overview": 0,
     "corrections_retested_passed": [
       "IMG-08",
       "IMG-09",
-      "IMG-10"
-    ],
-    "corrections_retest_pending": [
+      "IMG-10",
       "IMG-11",
       "IMG-12"
     ],
-    "scope": "Обзорный просмотр; полная семантическая сверка и индивидуальная проверка оригиналов не завершены"
+    "corrections_retest_pending": [],
+    "scope": "Обзор всех 74 PNG и повторная визуальная проверка исправлений; индивидуальная проверка всех оригиналов и полная семантическая сверка не подтверждены"
   }
 }
