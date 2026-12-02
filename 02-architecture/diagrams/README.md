@@ -429,4 +429,4 @@
 
 - [uc-registry-scope.svg](uc-registry-scope.svg) — структура исходных и профильных UC, Accepted (Согласовано), концептуально.
 
-- [uc-appendix-audit.svg](uc-appendix-audit.svg) — сверка A–H, Draft (Черновик).
+- [uc-appendix-audit.svg](uc-appendix-audit.svg) — сверка A–H, Accepted (Согласовано), первичная сверка.
