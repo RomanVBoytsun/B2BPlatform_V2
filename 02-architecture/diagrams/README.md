@@ -371,3 +371,6 @@
 - [ct-014-ddd-command-event.svg](ct-014-ddd-command-event.svg) — команда, проверка и доменное событие CT-014.
 
 - [ct-014-ddd-contracts.svg](ct-014-ddd-contracts.svg) — реестр логических контрактов IC-01–10.
+
+- [ct-014-ddd-transactions.svg](ct-014-ddd-transactions.svg) — локальные транзакции, Outbox / Inbox.
+- [ct-014-ddd-partial-acceptance.svg](ct-014-ddd-partial-acceptance.svg) — пример конкурентной частичной приёмки TX-06.
