@@ -182,3 +182,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Contract Management — состав работы с договорами](43-contract-management-coverage.md) — согласовано 03.12.2026.
 
 [Numbering Management — управление нумераторами](44-numbering-management.md) — согласовано для прототипа и целевой версии.
+
+[Document Template Management — управление шаблонами документов](45-document-template-management.md) — согласовано для прототипа.
