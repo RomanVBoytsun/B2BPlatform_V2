@@ -26,13 +26,13 @@
     {
       "id": "AU-T04",
       "title": "Классификация критичности",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "AU-T05",
       "title": "Независимость участников SOD",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -115,7 +115,7 @@
       "CRIT-09"
     ]
   },
-  "next_package": "AU-T04/05: критичность C0–C3/CE и независимость участников SOD",
+  "next_package": "AU-T06/07: жизненный цикл подтверждений, актуальность и отзыв полномочий",
   "verification_status": "Not Run (Не выполнено)",
   "permission_catalog": {
     "status": "Approved (Согласовано)",
@@ -460,5 +460,95 @@
       }
     ],
     "diagram": "td-02-authority-domains.svg"
+  },
+  "criticality": {
+    "status": "Approved (Согласовано)",
+    "scope": "Канонические классы сохраняются; индивидуальная классификация дополнительных операций открыта",
+    "classes": [
+      {
+        "id": "C0",
+        "control": "Информационный",
+        "application": "Просмотр договора и разрешённой истории"
+      },
+      {
+        "id": "C1",
+        "control": "Операционный",
+        "application": "Регистрация, штатное подключение"
+      },
+      {
+        "id": "C2",
+        "control": "Критический",
+        "application": "Подтверждение договора, соглашения, прекращения и готовности реактивации"
+      },
+      {
+        "id": "C3",
+        "control": "Особо критический",
+        "application": "Удаление рабочей БД, восстановление с заменой данных"
+      },
+      {
+        "id": "CE",
+        "control": "Экстренный защитный",
+        "application": "Немедленная защитная блокировка и последующий независимый контроль"
+      }
+    ],
+    "diagram": "td-02-criticality-sod.svg",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "sod": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AU-S01",
+        "criterion": "Статическая несовместимость ролей — SSD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S02",
+        "criterion": "Динамическая несовместимость действий — DSD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S03",
+        "criterion": "Независимость по person_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S04",
+        "criterion": "Запрет подтверждения собственной операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S05",
+        "criterion": "Запрет самостоятельного повышения привилегий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S06",
+        "criterion": "Запрет обхода через несколько учётных записей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S07",
+        "criterion": "Серверный контроль несовместимости",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S08",
+        "criterion": "Аудит решений и отказов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-S09",
+        "criterion": "Запрет исполнения при недостаточном составе независимых участников",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "SOD-01–SOD-12",
+      "CRIT-03–CRIT-05",
+      "CRIT-11–CRIT-15",
+      "JC-23",
+      "JC-24"
+    ]
   }
 }
