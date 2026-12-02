@@ -351,3 +351,8 @@
 ## CT-014 — исполнение ИТ-услуг
 
 - [ct-014-planned-execution.svg](ct-014-planned-execution.svg) — плановое и заявочное возникновение работ, общий процесс исполнения, результат, приёмка и отдельная финансовая передача (IT-73–84). Концептуальная схема, не C4 и не физическая декомпозиция сервисов.
+
+
+- [ct-014-execution-states.svg](ct-014-execution-states.svg) — независимые жизненные циклы Work Item, Task, Work Result и Acceptance.
+- [ct-014-workitem-task-result.svg](ct-014-workitem-task-result.svg) — связь работы, задач и фактического результата.
+- [ct-014-acceptance-settlement.svg](ct-014-acceptance-settlement.svg) — процесс приёмки и идемпотентная передача принятого объёма в финансовый контур.
