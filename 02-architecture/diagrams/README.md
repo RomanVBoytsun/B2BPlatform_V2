@@ -397,3 +397,6 @@
 
 - [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, Accepted (Согласовано).
 - [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg) — CT-005/010/011, Draft (Черновик).
+
+- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg) — CT-005/010/011, Accepted (Согласовано).
+- [unified-contract-model.svg](unified-contract-model.svg) — общая модель CT-001–015, Draft (Черновик).
