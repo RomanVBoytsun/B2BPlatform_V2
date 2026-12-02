@@ -12,13 +12,13 @@
     {
       "id": "AC-T02",
       "title": "Основания блокировки",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "AC-T03",
       "title": "Адресный отзыв",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -109,6 +109,124 @@
       "CRIT-11–CRIT-13"
     ]
   },
-  "next_package": "AC-T02/03: основания блокировки и адресный отзыв",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "AC-T04/05: каскадный отзыв и независимые основания доступа",
+  "verification_status": "Not Run (Не выполнено)",
+  "blocking_grounds": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "AC-B01",
+        "basis": "Прекращение договора без непрерывной замены",
+        "scope": "Соответствующий тенант",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B02",
+        "basis": "Приостановление эксплуатации тенанта",
+        "scope": "Рабочий доступ к тенанту",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B03",
+        "basis": "Утрата применимости договорного основания",
+        "scope": "Зависимые операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B04",
+        "basis": "Прекращение Employment",
+        "scope": "Полномочия сотрудника, связанные с Employment",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B05",
+        "basis": "Отзыв Permission / Grant",
+        "scope": "Соответствующие операции и ресурсы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B06",
+        "basis": "Инцидент безопасности",
+        "scope": "Скомпрометированная область",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B07",
+        "basis": "Нарушение изоляции данных",
+        "scope": "Затронутый контур",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B08",
+        "basis": "Несогласованность авторитетных состояний",
+        "scope": "Операции, для которых обязательные условия не подтверждены",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "JC-72–JC-90",
+      "JC-153",
+      "JC-260",
+      "JC-274–JC-278",
+      "JC-314–JC-320",
+      "CRIT-11–CRIT-13"
+    ]
+  },
+  "targeted_revocation": {
+    "status": "Approved (Согласовано)",
+    "fields": [
+      {
+        "id": "restriction_id",
+        "meaning": "Идентификатор ограничения"
+      },
+      {
+        "id": "restriction_type",
+        "meaning": "Вид ограничения"
+      },
+      {
+        "id": "basis_ref",
+        "meaning": "Основание применения"
+      },
+      {
+        "id": "organization_id",
+        "meaning": "Организация"
+      },
+      {
+        "id": "tenant_id",
+        "meaning": "Затронутый тенант"
+      },
+      {
+        "id": "subject_scope",
+        "meaning": "Затронутые субъекты"
+      },
+      {
+        "id": "resource_scope",
+        "meaning": "Затронутые ресурсы"
+      },
+      {
+        "id": "operation_scope",
+        "meaning": "Ограничиваемые операции"
+      },
+      {
+        "id": "applied_at",
+        "meaning": "Момент применения"
+      },
+      {
+        "id": "released_at",
+        "meaning": "Момент снятия"
+      }
+    ],
+    "diagram": "td-04-targeted-revocation.svg",
+    "scope": "Логические атрибуты; применимость и обязательность отдельных полей определяются видом ограничения",
+    "source_refs": [
+      "JC-75",
+      "JC-77",
+      "JC-87–JC-90",
+      "JC-188",
+      "JC-263",
+      "JC-292",
+      "JC-317"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
