@@ -78,6 +78,60 @@ def audit_md_json(root):
             ids = [r["id"] for r in data["records"]]
             if not unique(ids) or any(not token_present(i, text) for i in ids):
                 issues.append("Invalid primary record index")
+        # Compare the documented representation, rather than requiring overview
+        # documents to reproduce all machine-only fields.
+        table = [list(map(str.strip, line.split("|")[1:-1]))
+                 for line in text.splitlines() if line.startswith("|")]
+        expected, pattern, columns = [], None, []
+        if name == "traceability":
+            expected = [[r["rule_id"], "; ".join(r["scenario_references"]),
+                         "; ".join(r["acceptance_criteria"]), "; ".join(r["verification_methods"]),
+                         r["coverage_status"], r["verification_status"]] for r in data["records"]]
+            pattern, columns = r"JC-\d+", [0, 2, 3, 4, 6, 7]
+        elif name == "residual-guarantees":
+            expected = [[str(r[k]) for k in ("group_id", "total", "both", "control_only",
+                         "poc_only", "neither")] for r in data["groups"]]
+            pattern, columns = r"TG-\d+", list(range(6))
+        elif name == "technical-decisions":
+            expected = [[r["id"], r["title"], r["audit_priority"], ", ".join(r["scope_group_ids"]),
+                         "; ".join(r["open_topics"]), r["closure_criteria"], r["blocked_scope"]]
+                        for r in data["records"]]
+            pattern, columns = r"TD-\d+", list(range(7))
+        elif name == "transaction-audit":
+            expected = [[r["id"], r["pair"], r["expected"], r["logical_coordination_scope"],
+                         ", ".join(r["ctv_ids"]) + " / " + ", ".join(r["td_ids"]), r["evidence_plan"]]
+                        for r in data["records"]]
+            pattern, columns = r"TX-\d+", list(range(6))
+        elif name == "final-audit":
+            expected = [[r["id"], r["title"]] for r in data["records"]]
+            pattern, columns = r"FN-\d+", [0, 1]
+        elif name == "poc-audit":
+            expected = [[r["id"], r["original_criterion"]] for r in data["records"]]
+            pattern, columns = r"PoC-\d+", [0, 1]
+        if pattern:
+            for row in expected:
+                if not any(len(cells) > max(columns) and
+                           all(cells[col] == value for col, value in zip(columns, row))
+                           for cells in table):
+                    issues.append("Primary row mismatch: " + row[0])
+            extra = {cells[0] for cells in table if cells and re.fullmatch(pattern, cells[0])}
+            extra -= {row[0] for row in expected}
+            for identifier in sorted(extra):
+                issues.append("Unregistered primary row: " + identifier)
+        if name in ("security-audit", "ddd-audit"):
+            pattern = r"ST-\d+\.\d+" if name == "security-audit" else r"DD-\d+\.\d+"
+            for row in data["checks"]:
+                values = [row["criterion"]] if name == "ddd-audit" else [row["operation"], row["condition"]]
+                # Security uses either separate columns, a combined "operation: condition"
+                # cell, or a single cell when operation and condition are identical.
+                combined = ": ".join(values)
+                if not any(cells and cells[0] == row["id"] and
+                           (all(v in cells[1:] for v in values) or combined in cells[1:])
+                           for cells in table):
+                    issues.append("Audit check row mismatch: " + row["id"])
+            extra = {cells[0] for cells in table if cells and re.fullmatch(pattern, cells[0])}
+            for identifier in sorted(extra - {row["id"] for row in data["checks"]}):
+                issues.append("Unregistered audit check: " + identifier)
         errors.extend(name + ": " + i for i in issues)
         results.append({"pair":name,"criterion_fields":len(criteria),"errors":issues})
     if len(results) != 20:

@@ -913,6 +913,23 @@
         "topic_mismatches": 0,
         "criterion_row_mismatches": 0,
         "scope": "Точное совпадение идентификатора и текста критерия/заголовка в одной строке Markdown. Проверены TD-01–12; остальные поля, обратная полнота таблиц, смысловая эквивалентность не подтверждены."
+      },
+      "additional_row_recheck": {
+        "baseline_commit": "7f40da91afc1712a66beef38272dd0014ff94d96",
+        "pairs": 8,
+        "rows": {
+          "traceability": 510,
+          "residual_guarantees": 18,
+          "technical_decisions": 12,
+          "security_audit": 89,
+          "transaction_audit": 19,
+          "ddd_audit": 56,
+          "final_audit": 7,
+          "poc_audit": 8
+        },
+        "scope": "Построчное сопоставление выбранных полей и обратная проверка идентификаторов для явно представленных таблиц. Различия структуры представления ST/DD не являются расхождениями содержания. Не полная эквивалентность всех полей и не проверка всех сценариев.",
+        "unregistered_row_ids": 0,
+        "ci_status": "Pending (Ожидает выполнения)"
       }
     },
     "link_review": {
