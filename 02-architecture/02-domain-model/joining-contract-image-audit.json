@@ -8516,10 +8516,12 @@
       },
       "visual_check": {
         "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
+        "png_blob": "92efe5139e141793409b0a6537ebdd5769493fb0",
+        "png_path": "../diagrams/png/joining-decommissioning-barriers.png",
+        "source_commit": "a159a796caec734ffbe770394a1b6c49bd181de9",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-decommissioning-barriers.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -8531,6 +8533,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-decommissioning-barriers.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
+        "png_blob": "92efe5139e141793409b0a6537ebdd5769493fb0",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Разделены C3, защищённая граница допуска, фактическая необратимость и подтверждение результата; автоматическое удаление по сроку исключено."
       }
     },
     {
@@ -8542,7 +8562,9 @@
       "formatting": "Review (На рассмотрении)",
       "visual": "Passed (Пройдено)",
       "findings": [],
-      "rule_references": [],
+      "rule_references": [
+        "JC-331–332, JC-345–349; DC-T01–DC-T19"
+      ],
       "status_labels": [
         "Decommissioning Workflow — все 19 переходов",
         "Исходное состояние",
@@ -8696,10 +8718,12 @@
       },
       "visual_check": {
         "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
+        "png_blob": "8a9a4e4f033b424564c043fd664c2307492671aa",
+        "png_path": "../diagrams/png/joining-decommissioning-states.png",
+        "source_commit": "a159a796caec734ffbe770394a1b6c49bd181de9",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-decommissioning-states.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -8711,6 +8735,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-decommissioning-states.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
+        "png_blob": "8a9a4e4f033b424564c043fd664c2307492671aa",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все 19 переходов DC-T01–DC-T19, их условия и направления совпадают с нормативной таблицей."
       }
     },
     {
@@ -8904,10 +8946,12 @@
       },
       "visual_check": {
         "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
+        "png_blob": "8cd44ec05c84b2ecba06a6597b69c2e73eb1bc5d",
+        "png_path": "../diagrams/png/joining-decommissioning-competition.png",
+        "source_commit": "a159a796caec734ffbe770394a1b6c49bd181de9",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-decommissioning-competition.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -8919,6 +8963,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-decommissioning-competition.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
+        "png_blob": "8cd44ec05c84b2ecba06a6597b69c2e73eb1bc5d",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Временная защита обоснованной заявки, запрет удаления при действующем основании, обратимость и неопределённость результата; новый ID только после подтверждённого вывода."
       }
     },
     {
@@ -8981,10 +9043,12 @@
       },
       "visual_check": {
         "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
+        "png_blob": "fa4addd5c02986deb4708747d9194ec1eb05673a",
+        "png_path": "../diagrams/png/joining-decommissioning-fencing.png",
+        "source_commit": "a159a796caec734ffbe770394a1b6c49bd181de9",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-decommissioning-fencing.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -8996,6 +9060,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-decommissioning-fencing.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
+        "png_blob": "fa4addd5c02986deb4708747d9194ec1eb05673a",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Авторитетное состояние и версия проверяются непосредственно у необратимого действия; устаревшая команда отклоняется; физический механизм открыт для PoC."
       }
     },
     {
@@ -9062,10 +9144,12 @@
       },
       "visual_check": {
         "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
+        "png_blob": "3da5efdaba27c1fd745281a9d1983a833144fc23",
+        "png_path": "../diagrams/png/joining-decommissioning-reconciliation.png",
+        "source_commit": "a159a796caec734ffbe770394a1b6c49bd181de9",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-decommissioning-reconciliation.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -9077,6 +9161,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-decommissioning-reconciliation.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
+        "png_blob": "3da5efdaba27c1fd745281a9d1983a833144fc23",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Неизвестный результат не доказывает удаление или сохранность; три ветви урегулирования соответствуют тексту; до подтверждения нет активации и нового ID."
       }
     },
     {
@@ -9145,10 +9247,12 @@
       },
       "visual_check": {
         "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
+        "png_blob": "1567ee49108168b7a9008477c2a72c38f71fedb9",
+        "png_path": "../diagrams/png/joining-decommissioning-archive.png",
+        "source_commit": "a159a796caec734ffbe770394a1b6c49bd181de9",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-decommissioning-archive.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -9160,6 +9264,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-decommissioning-archive.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
+        "png_blob": "1567ee49108168b7a9008477c2a72c38f71fedb9",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Разделены рабочая БД и архив, подтверждение удаления рабочих ресурсов, новый ID, самостоятельный инцидент и запрет штатного восстановления из архива. Срок до 90 календарных дней соответствует тексту; начало отсчёта от Decommissioned уточняется нормативным текстом, не показано отдельно на схеме."
       }
     },
     {
@@ -10805,7 +10927,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Повторная визуальная проверка 6 PNG без исторической привязки; нормативная сверка 48 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 42 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
@@ -10818,8 +10940,8 @@
     "additional_corrections_total": 8,
     "additional_corrections_implemented": 8,
     "additional_retest_passed": 8,
-    "visual_png_binding_confirmed": 103,
-    "visual_png_binding_pending": 6
+    "visual_png_binding_confirmed": 109,
+    "visual_png_binding_pending": 0
   },
   "automated_validation": {
     "commit": "1ecd329cc2d614a2179acafc6b4bdf88ce544542",
