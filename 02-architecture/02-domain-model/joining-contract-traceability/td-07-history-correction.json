@@ -36,13 +36,13 @@
     {
       "id": "HF-T06",
       "title": "Исправление ошибок идентификации стороны",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "HF-T07",
       "title": "Восстановление согласованности проекций",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -150,7 +150,7 @@
     ],
     "scope": "Логические области, не отдельные физические хранилища; сохранение истории в пределах применимых правовых оснований и сроков."
   },
-  "next_package": "HF-T06/07: ошибки идентификации стороны и восстановление согласованности проекций",
+  "next_package": "HF-T08/09: аудит, сохранение исторических доказательств и техническая приёмка",
   "verification_status": "Not Run (Не выполнено)",
   "bitemporal_history": {
     "status": "Approved (Согласовано)",
@@ -309,6 +309,116 @@
       "JC-241–JC-270",
       "TD-01",
       "TD-02",
+      "TD-03"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "identity_correction": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "HF-E01",
+        "criterion": "Запрет произвольной замены organization_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E02",
+        "criterion": "Запрет автоматического переноса тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E03",
+        "criterion": "Запрет автоматического межтенантного переноса данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E04",
+        "criterion": "Незамедлительная защита при угрозе изоляции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E05",
+        "criterion": "Раздельная оценка юридических и технических последствий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E06",
+        "criterion": "Сохранение независимых оснований доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E07",
+        "criterion": "Восстановление доступа после обязательных проверок",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E08",
+        "criterion": "Сохранение истории ошибки и её урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-07-identity-correction.svg",
+    "source_refs": [
+      "CC-L04",
+      "CC-L05",
+      "CC-V09–CC-V13",
+      "JC-252–JC-265",
+      "JC-320",
+      "TD-02",
+      "TD-04"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "projection_reconciliation": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "HF-S01",
+        "criterion": "Определение авторитетного источника",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S02",
+        "criterion": "Сверка версий и принадлежности данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S03",
+        "criterion": "Регистрация выявленных расхождений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S04",
+        "criterion": "Применение необходимых защитных ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S05",
+        "criterion": "Контролируемое восстановление проекции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S06",
+        "criterion": "Запрет изменения юридического факта при восстановлении проекции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S07",
+        "criterion": "Соблюдение CRIT/SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S08",
+        "criterion": "Проверка и аудит результата урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-07-projection-reconciliation.svg",
+    "source_refs": [
+      "JC-321–JC-329",
+      "JC-450–JC-457",
+      "JC-502",
+      "JC-503",
       "TD-03"
     ],
     "verification_status": "Not Run (Не выполнено)"
