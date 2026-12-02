@@ -257,3 +257,7 @@ A02-01–07 согласованы и применены к CT-014, TX-02; AUD-0
 ## 02.12.2026 — CT014-AUD-03 / AUD-04
 
 A03-01–08 согласованы; применены базовые переходы, синхронизация названий SVG и порядок §7. [Матрица](../../02-architecture/02-domain-model/contexts/it-outsourcing/state-transitions.md). AUD-03 закрыт концептуально; детализация переходов, проверки и CI открыты. [AUD-04](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-04-aggregates-invariants.md) начат, A04-01–09 — Draft (Черновик).
+
+## 02.12.2026 — CT014-AUD-04 / единый пакет AUD-05–10
+
+A04-01–09 согласованы, применены к DDD-паспорту, CT-014 и TX; AUD-04 закрыт концептуально. [Протокол](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-04-aggregates-invariants.md). [Единый пакет AUD-05–10](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-05-10-proposals.md) — Draft (Черновик), 36 предложений. CI, визуальные проверки, технические испытания и окончательные границы открыты.
