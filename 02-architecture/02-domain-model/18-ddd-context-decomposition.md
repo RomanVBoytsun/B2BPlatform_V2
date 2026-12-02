@@ -1,12 +1,12 @@
 # DDD Context Map — пакет логической декомпозиции CT-001–015
 
-**Статус:** Draft (Черновик), DM-01–15 на согласование. Основание: DS-01–15 Accepted (Согласовано), [регламент DDD](00-ddd-design-standard.md), [действующая карта](01-context-map-draft.md). Только Identity & Employment и Authority & Access имеют ранее согласованный статус отдельных BC; новые области — кандидаты, не утверждённые BC или сервисы.
+**Статус:** Accepted (Согласовано), DM-01–15, 02.12.2026. Основание: DS-01–15 Accepted (Согласовано), [регламент DDD](00-ddd-design-standard.md), [действующая карта](01-context-map-draft.md). Только Identity & Employment и Authority & Access имеют ранее согласованный статус отдельных BC; новые области — кандидаты, не утверждённые BC или сервисы.
 
 ![Логические области ответственности](../diagrams/ddd-contract-domain-candidates.svg)
 
 ## 1. Предложения по всем разделам
 
-| ID | Раздел | Предложение |
+| ID | Раздел | Согласованное правило |
 |---|---|---|
 | DM-01 | Назначение | Сохранить три контура Control Plane, Owner Business и Tenant Business. Identity & Employment и Authority & Access — уже согласованные BC; остальные границы оценивать отдельно. |
 | DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access, Cross-Tenant Access, кандидаты согласно действующим паспортам. Не переносить хозяйственные данные в центральный контур. |
@@ -58,3 +58,5 @@
 - Logistics Post-MVP не переводится в MVP этим пакетом; специализированные операции — целевая модель.
 - Формальные upstream/downstream, Published Language/ACL, границы агрегатов, полные паспорта, C4 L2, CI и PoC открыты. Не изменять исходные 00/01.
 - Согласование DM-01–15 разрешает дальнейшую детализацию, но не является Architecture Accepted или Implementation Verified.
+
+[Паспорта DP-01–27](19-ddd-domain-passports.md) — Draft (Черновик).

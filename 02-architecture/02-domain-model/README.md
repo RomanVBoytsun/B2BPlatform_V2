@@ -135,4 +135,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Общая модель UM](14-unified-contract-model.md) · [Применимость AM](15-unified-model-applicability.md) · [Матрица CM](16-cross-contract-domain-matrix.md) · [Владение DS](17-data-ownership-source-of-truth.md) — Accepted (Согласовано); доказательства открыты.
 
-[DDD-декомпозиция DM-01–15](18-ddd-context-decomposition.md) — Draft (Черновик).
+[DDD-декомпозиция DM-01–15](18-ddd-context-decomposition.md) — Accepted (Согласовано).
+
+[Паспорта DP-01–27](19-ddd-domain-passports.md) — Draft (Черновик).

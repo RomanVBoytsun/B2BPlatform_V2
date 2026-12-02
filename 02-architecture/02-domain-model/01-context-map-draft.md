@@ -89,6 +89,8 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 ## Логическая декомпозиция CT-001–015
 
-[DM-01–15](18-ddd-context-decomposition.md) — Draft (Черновик). Общая карта остаётся Draft (Черновик); ранее согласованные BC сохраняются.
+[DM-01–15](18-ddd-context-decomposition.md) — Accepted (Согласовано). Общая карта остаётся Draft (Черновик); ранее согласованные BC сохраняются.
 
 ![Кандидаты областей](../diagrams/ddd-contract-domain-candidates.svg)
+
+[DP-01–27](19-ddd-domain-passports.md) — Draft (Черновик), 12 разделов.

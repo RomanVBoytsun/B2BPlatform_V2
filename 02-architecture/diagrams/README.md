@@ -413,4 +413,6 @@
 
 - [data-ownership-source-of-truth.svg](data-ownership-source-of-truth.svg) — логические контуры владения бизнес-фактами; Accepted (Согласовано).
 
-- [ddd-contract-domain-candidates.svg](ddd-contract-domain-candidates.svg) — логические области; Draft (Черновик).
+- [ddd-contract-domain-candidates.svg](ddd-contract-domain-candidates.svg) — логические области; Accepted (Согласовано), границы открыты.
+
+- [ddd-passport-scope.svg](ddd-passport-scope.svg) — 27 паспортов-кандидатов; Draft (Черновик).
