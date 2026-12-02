@@ -568,12 +568,14 @@
       "IMG-11",
       "IMG-12"
     ],
-    "corrections_retest_pending": [],
-    "scope": "Обзор всех 74 PNG и повторная визуальная проверка исправлений; индивидуальная проверка всех оригиналов и полная семантическая сверка не подтверждены"
+    "corrections_retest_pending": [
+      "IMG-13"
+    ],
+    "scope": "Ранее зарегистрированный обзор PNG; IMG-13 изменён, независимая визуальная перепроверка не подтверждена."
   },
   "semantic_progress": {
-    "reviewed_against_td": 4,
-    "without_detected_discrepancy": 3,
+    "reviewed_against_td": 74,
+    "without_detected_discrepancy": 73,
     "corrections": [
       {
         "id": "IMG-13",
@@ -587,6 +589,9 @@
         "retest": "Pending (Ожидает выполнения)"
       }
     ],
-    "scope": "Сверка с TD-01 и отдельными каноническими JC, не полная проверка всех применимых JC"
+    "scope": "Предварительный анализ подписей 74 SVG и выборочная сверка с TD, CT-001 и нормативными документами. Полная проверка графических переходов, всех применимых JC и независимый просмотр PNG не подтверждены.",
+    "baseline_commit": "3146e1bf400e1afe68e8e1dd7890fe5f8fcbc277",
+    "full_semantic_status": "In Progress (В работе)",
+    "ci_run": 46870412987
   }
 }
