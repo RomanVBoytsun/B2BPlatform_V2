@@ -12,13 +12,13 @@
     {
       "id": "TL-T02",
       "title": "Первичное подключение",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "TL-T03",
       "title": "Подготовка ресурсов и миграция БД",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -122,6 +122,93 @@
     ],
     "scope": "Концептуальная схема; None — отсутствие тенанта, не состояние зарегистрированного экземпляра; Decommissioned не возвращается штатным переходом."
   },
-  "next_package": "TL-T02/03: первичное подключение, ресурсы и миграция БД",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "TL-T04/05: первичный администратор и Activation Gate",
+  "verification_status": "Not Run (Не выполнено)",
+  "provisioning": {
+    "status": "Approved (Согласовано)",
+    "steps": [
+      "Подтверждённое действующее договорное основание",
+      "Проверка существующих тенантов и истории подключения",
+      "Provisioning Workflow",
+      "Параллельная подготовка БД и назначение либо проверка действующего администратора",
+      "Activation Gate",
+      "Активация при выполнении всех обязательных условий"
+    ],
+    "diagram": "td-05-provisioning-gate.svg",
+    "source_refs": [
+      "JC-19",
+      "JC-20",
+      "JC-29",
+      "JC-30",
+      "JC-93",
+      "JC-373",
+      "JC-374",
+      "TX-06",
+      "TX-07",
+      "TX-13"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "resource_migration": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-M01",
+        "criterion": "Идентификация фактически созданных ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M02",
+        "criterion": "Проверка поддерживаемой версии схемы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M03",
+        "criterion": "Проверка целостности данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M04",
+        "criterion": "Контролируемое выполнение миграций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M05",
+        "criterion": "Защита от повторного создания ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M06",
+        "criterion": "Восстановление согласованного состояния после сбоя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M07",
+        "criterion": "Изоляция БД при неподтверждённой целостности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M08",
+        "criterion": "Запрет активации при отсутствии безопасного пути миграции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M09",
+        "criterion": "Сохранение результатов и истории технических операций",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "JC-98–JC-104",
+      "JC-116",
+      "JC-119",
+      "JC-203–JC-206",
+      "JC-211–JC-215",
+      "JC-223–JC-227",
+      "JC-238",
+      "TX-06",
+      "TX-08"
+    ],
+    "scope": "Логические требования; физические механизмы и миграционные процедуры открыты"
+  }
 }
