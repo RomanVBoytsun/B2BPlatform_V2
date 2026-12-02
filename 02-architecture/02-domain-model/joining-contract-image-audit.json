@@ -3170,6 +3170,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "ebea5b57f904a9f8848391f9a98eb7968574d6c2",
+        "png_blob": "f0796f2e34c1db97170340a4f4f3d6c29a053070",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Пять независимых характеристик и совокупная проверка, отсутствие универсального Status соответствуют JC-08, JC-139–141, JC-302."
       }
     },
     {
@@ -3375,7 +3383,9 @@
       "formatting": "Passed (Пройдено)",
       "visual": "Passed (Пройдено)",
       "findings": [],
-      "rule_references": [],
+      "rule_references": [
+        "JC-T01–JC-T12; JC-121–123"
+      ],
       "status_labels": [
         "Штатные переходы CT-001",
         "Draft",
@@ -3488,6 +3498,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "ca6c4041ad00fa2df40a5b78b6fd10d5e0af3a1f",
+        "png_blob": "1df2cddb4b967cb643343e8b5f52ffc4da0f3e23",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все 12 направлений JC-T01–JC-T12 совпадают с таблицей; T10 не применяется к бессрочному договору; штатный возврат из закрытых состояний отсутствует."
       }
     },
     {
@@ -3676,6 +3694,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "164010af87bd687f2251c3d1fa28b0c69da41eec",
+        "png_blob": "6f18d29f2d69ef3ef705b8fabcb92ede7bb46a7d",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Логические проверки идентичности, полномочий, исходного состояния и инвариантов, защищённое исполнение и аудит включая ошибки и отказы; не сетевой протокол."
       }
     },
     {
@@ -3760,6 +3786,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "e6d1ae8d3c13524ce21c441998a66692121ea11b",
+        "png_blob": "58ccc4b590ffd24307db76e22a811bdbd03875e4",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Разграничение юридических фактов и системного признания, семь состояний, совокупная проверка допуска. C2 применяется по критичности конкретной операции, ранее исполненное подтверждение не требует автоматического повторения."
       }
     },
     {
@@ -3937,6 +3971,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "a959953e97da3010345d6f22d0091d224503b81e",
+        "png_blob": "9841c780b0bed68928dbd1fb513f461ddaa96f30",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Применимое основание, готовность тенанта, защитные условия и серверный контроль; блокировка не подменяет юридическое подтверждение. При клиентском доступе признак Пользователя относится к владельцу тенанта согласно G2."
       }
     },
     {
@@ -4120,6 +4162,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "3be0309c86a69389daffb8f544f7da0391386d25",
+        "png_blob": "ff7c96187e9083dff11160431b09ddf7917d2a12",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Четыре характеристики VA-01–04, новый связанный результат и сохранение исторического факта; Superseded при замещении результата."
       }
     },
     {
@@ -10983,7 +11033,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 35 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 29 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
