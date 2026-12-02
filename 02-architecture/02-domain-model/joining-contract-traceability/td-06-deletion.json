@@ -1,7 +1,7 @@
 {
   "id": "TD-06",
   "status": "Open (Открыто)",
-  "detail_status": "In Progress (В работе)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
   "topics": [
     {
       "id": "DL-T01",
@@ -48,13 +48,13 @@
     {
       "id": "DL-T08",
       "title": "Подтверждение вывода из эксплуатации",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DL-T09",
       "title": "Критерии технической приёмки",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -107,7 +107,7 @@
     ],
     "scope": "Концептуальная последовательность; DC-V20 и подтверждение фактических результатов относятся к завершению, а не предварительному допуску; неизвестность возможна и до установленной точки необратимости."
   },
-  "next_package": "DL-T08/09: подтверждение вывода из эксплуатации и техническая приёмка",
+  "next_package": "TD-07: История и корректировка фактов",
   "verification_status": "Not Run (Не выполнено)",
   "retention_policy": {
     "status": "Approved (Согласовано)",
@@ -407,5 +407,230 @@
       "LT-04"
     ],
     "verification_status": "Not Run (Не выполнено)"
+  },
+  "completion": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DL-C01",
+        "criterion": "Подтверждение удаления обязательных рабочих ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-C02",
+        "criterion": "Полнота доказательств исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-C03",
+        "criterion": "Отсутствие неурегулированных результатов удаления",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-C04",
+        "criterion": "Фиксация Decommissioned только после обязательных проверок",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-C05",
+        "criterion": "Независимое управление архивным хранением",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-C06",
+        "criterion": "Контроль уничтожения каждой копии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-C07",
+        "criterion": "Запрет автоматического восстановления прежней БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-C08",
+        "criterion": "Создание нового tenant_id только по самостоятельной процедуре подключения",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-06-completion-archive.svg",
+    "source_refs": [
+      "DC-V19",
+      "DC-V20",
+      "JC-350–JC-359",
+      "JC-422–JC-429",
+      "TX-12"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Основные инварианты",
+        "criterion_refs": [
+          "DL-I01",
+          "DL-I02",
+          "DL-I03",
+          "DL-I04",
+          "DL-I05",
+          "DL-I06",
+          "DL-I07"
+        ]
+      },
+      {
+        "scope": "Нормативы хранения",
+        "criterion_refs": [
+          "NR-01",
+          "NR-02",
+          "NR-03",
+          "NR-04",
+          "NR-05",
+          "NR-06",
+          "NR-07",
+          "NR-08"
+        ]
+      },
+      {
+        "scope": "Deletion Commit Barrier",
+        "criterion_refs": [
+          "DL-B01",
+          "DL-B02",
+          "DL-B03",
+          "DL-B04",
+          "DL-B05",
+          "DL-B06",
+          "DL-B07",
+          "DL-B08",
+          "DL-B09"
+        ]
+      },
+      {
+        "scope": "Точка необратимости",
+        "criterion_refs": [
+          "DL-P01",
+          "DL-P02",
+          "DL-P03",
+          "DL-P04",
+          "DL-P05",
+          "DL-P06",
+          "DL-P07"
+        ]
+      },
+      {
+        "scope": "Урегулирование результата",
+        "criterion_refs": [
+          "DL-U01",
+          "DL-U02",
+          "DL-U03",
+          "DL-U04",
+          "DL-U05",
+          "DL-U06",
+          "DL-U07",
+          "DL-U08"
+        ]
+      },
+      {
+        "scope": "Завершение вывода",
+        "criterion_refs": [
+          "DL-C01",
+          "DL-C02",
+          "DL-C03",
+          "DL-C04",
+          "DL-C05",
+          "DL-C06",
+          "DL-C07",
+          "DL-C08"
+        ]
+      },
+      {
+        "scope": "Decommissioning Gate",
+        "criterion_refs": [
+          "DC-V01",
+          "DC-V02",
+          "DC-V03",
+          "DC-V04",
+          "DC-V05",
+          "DC-V06",
+          "DC-V07",
+          "DC-V08",
+          "DC-V09",
+          "DC-V10",
+          "DC-V11",
+          "DC-V12",
+          "DC-V13",
+          "DC-V14",
+          "DC-V15",
+          "DC-V16",
+          "DC-V17",
+          "DC-V18",
+          "DC-V19",
+          "DC-V20"
+        ]
+      },
+      {
+        "scope": "Контрольные сценарии",
+        "criterion_refs": [
+          "DC-P01",
+          "DC-P02",
+          "DC-P03",
+          "DC-P04",
+          "DC-P05",
+          "DC-P06",
+          "DC-P07",
+          "DC-P08",
+          "DC-P09",
+          "DC-P10",
+          "DC-P11",
+          "DC-P12"
+        ]
+      },
+      {
+        "scope": "Конкурентная защита",
+        "criterion_refs": [
+          "TX-09",
+          "TX-10",
+          "TX-11",
+          "TX-12"
+        ]
+      }
+    ],
+    "reference_count": 83,
+    "poc_refs": [
+      "PoC-2",
+      "PoC-4",
+      "PoC-7"
+    ],
+    "scope": "83 ссылки, не 83 независимых испытания; канонические критерии, TX и PoC сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Доказана защищённость фактической точки необратимости",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Исключено исполнение устаревшим исполнителем",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены конкурентные сценарии удаления и реактивации",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверено урегулирование частичных и неизвестных результатов",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Зарегистрированы доказательства технических испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 83,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
   }
 }
