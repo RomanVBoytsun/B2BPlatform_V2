@@ -54,3 +54,5 @@ CT001-AUD-16 — Closed (Закрыт): контекстный справочн�
 CT001-AUD-17 — Closed (Закрыт): 109/109 изображений и нормативных сверок; итоговый CI — Passed, 0 ошибок и предупреждений.
 
 CT001-AUD-18 — Closed (Закрыт) в документационном объёме: 510/510 правил, 105 Mapped (Сопоставлено), 405 Partially Mapped (Частично сопоставлено), 510 Not Run (Не выполнено). CI коммита 2570d68c — Passed (Пройдено). [Реестр](../../02-architecture/02-domain-model/joining-contract-traceability/README.md). OQ-CT-02 остаётся открытым; технические решения и PoC не закрыты.
+
+CT001-AUD-19 — In Progress (В работе): [реестр TD-01–TD-12](../../02-architecture/02-domain-model/joining-contract-traceability/technical-decisions.md). Все технические решения и проверки остаются открытыми; OQ-CT-02 не закрыт.
