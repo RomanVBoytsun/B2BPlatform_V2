@@ -12,14 +12,16 @@
     {
       "id": "AU-T02",
       "title": "Каталог Permission",
-      "status": "Pending (Ожидает выполнения)",
-      "verification_status": "Not Run (Не выполнено)"
+      "status": "In Progress (В работе)",
+      "verification_status": "Not Run (Не выполнено)",
+      "approved_scope": "Формат и первоначальная матрица согласованы; расширение открыто"
     },
     {
       "id": "AU-T03",
       "title": "Матрица ролей и операций",
-      "status": "Pending (Ожидает выполнения)",
-      "verification_status": "Not Run (Не выполнено)"
+      "status": "In Progress (В работе)",
+      "verification_status": "Not Run (Не выполнено)",
+      "approved_scope": "Формат и первоначальная матрица согласованы; расширение открыто"
     },
     {
       "id": "AU-T04",
@@ -113,6 +115,142 @@
       "CRIT-09"
     ]
   },
-  "next_package": "AU-T02/03: каталог Permission и матрица ролей",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "AU-T02/03: расширение каталога на остальные операции и роли",
+  "verification_status": "Not Run (Не выполнено)",
+  "permission_catalog": {
+    "status": "Approved (Согласовано)",
+    "scope": "Начальный проектный каталог; полнота и окончательные коды не подтверждены",
+    "format": "ct001.<operation>",
+    "records": [
+      {
+        "code": "ct001.draft.create",
+        "title": "Создание черновика",
+        "role_candidates": [
+          "JC-R01"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.signing.register",
+        "title": "Регистрация подписания",
+        "role_candidates": [
+          "JC-R01"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.contract.verify",
+        "title": "Независимая проверка",
+        "role_candidates": [
+          "JC-R02"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.contract.return",
+        "title": "Возврат на доработку",
+        "role_candidates": [
+          "JC-R02"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.amendment.register",
+        "title": "Регистрация соглашения",
+        "role_candidates": [
+          "JC-R01"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.amendment.verify",
+        "title": "Подтверждение соглашения",
+        "role_candidates": [
+          "JC-R02"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.termination.register",
+        "title": "Регистрация прекращения",
+        "role_candidates": [
+          "JC-R01",
+          "JC-R03"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.termination.verify",
+        "title": "Подтверждение прекращения",
+        "role_candidates": [
+          "JC-R02"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.reactivation.verify",
+        "title": "Подтверждение готовности",
+        "role_candidates": [
+          "JC-R09"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.audit.read",
+        "title": "Просмотр защищённой истории",
+        "role_candidates": [
+          "JC-R10"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ]
+  },
+  "role_matrix": {
+    "status": "Approved (Согласовано)",
+    "scope": "Начальная функциональная матрица, не выдача Permission",
+    "records": [
+      {
+        "role": "JC-R01",
+        "registration": "Да",
+        "confirmation": "—",
+        "automatic_transitions": "—",
+        "audit": "—"
+      },
+      {
+        "role": "JC-R02",
+        "registration": "—",
+        "confirmation": "Да (C2)",
+        "automatic_transitions": "—",
+        "audit": "—"
+      },
+      {
+        "role": "JC-R03",
+        "registration": "Прекращение",
+        "confirmation": "—",
+        "automatic_transitions": "—",
+        "audit": "—"
+      },
+      {
+        "role": "JC-R09",
+        "registration": "—",
+        "confirmation": "Готовность (C2)",
+        "automatic_transitions": "—",
+        "audit": "—"
+      },
+      {
+        "role": "JC-R10",
+        "registration": "—",
+        "confirmation": "—",
+        "automatic_transitions": "—",
+        "audit": "Да"
+      },
+      {
+        "role": "JC-R11",
+        "registration": "—",
+        "confirmation": "—",
+        "automatic_transitions": "Да, на подтверждённых основаниях",
+        "audit": "—"
+      }
+    ]
+  }
 }
