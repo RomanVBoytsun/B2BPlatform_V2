@@ -96,7 +96,7 @@
         "TD-07"
       ],
       "scope": "Классы CC-L, IA-V, защитные ограничения, независимое подтверждение, устаревшие версии, последствия.",
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
       "responsible": null,
       "evidence": null
@@ -116,7 +116,7 @@
         "TD-10"
       ],
       "scope": "Адресный и каскадный отзыв; G/D.7; запрет автоматического восстановления, независимые основания.",
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
       "responsible": null,
       "evidence": null
@@ -206,7 +206,7 @@
     "Root Authority, Technical Root of Trust, МЧД/IAD, подписи, независимый аудит и компрометация — сверить с каноническими документами; не утверждать новые правовые нормы.",
     "Отдельно проверить правовую применимость, техническое исполнение и доказательство; класс C2 первого назначения Пользователя остаётся кандидатным."
   ],
-  "next_package": "ST-03/04: корректировки, повторная проверка, отзыв и восстановление полномочий.",
+  "next_package": "ST-05/06: административные назначения, восстановление административного доступа, защищённая выдача и изоляция документов.",
   "checks": [
     {
       "id": "ST-01.01",
@@ -273,7 +273,112 @@
       "operation": "Необратимая операция C3",
       "condition": "Все обязательные защитные условия",
       "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.01",
+      "operation": "Несущественная корректировка",
+      "condition": "CC-L01 / C1",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.02",
+      "operation": "Существенная договорная корректировка",
+      "condition": "CC-L02 / C2",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.03",
+      "operation": "Корректировка, затрагивающая доступ",
+      "condition": "CC-L03 / C2",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.04",
+      "operation": "Ошибка идентичности организации",
+      "condition": "CC-L04 / C3",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.05",
+      "operation": "Нарушение изоляции данных",
+      "condition": "CC-L05 / CRIT/REC",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.06",
+      "operation": "Оценка последствий",
+      "condition": "Проверка IA-V01–14",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.07",
+      "operation": "Устаревшее подтверждение",
+      "condition": "Запрет применения к новой версии",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.08",
+      "operation": "Отмена повторной проверки",
+      "condition": "Сохранение самостоятельных ограничений",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-03.09",
+      "operation": "Исправление юридического факта",
+      "condition": "Сохранение первоначальной истории",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.01",
+      "operation": "Адресный отзыв",
+      "condition": "Прекращение соответствующего полномочия",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.02",
+      "operation": "Каскадный отзыв",
+      "condition": "Проверка зависимых оснований",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.03",
+      "operation": "Независимые права",
+      "condition": "Сохранение самостоятельных действующих оснований",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.04",
+      "operation": "Восстановление доступа",
+      "condition": "Повторная проверка применимых условий",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.05",
+      "operation": "Ранее отозванные права",
+      "condition": "Запрет автоматического восстановления",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.06",
+      "operation": "Истечение полномочий",
+      "condition": "Запрет использования недействующего основания",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.07",
+      "operation": "Самостоятельные блокировки",
+      "condition": "Запрет автоматического снятия",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-04.08",
+      "operation": "Конкурентный отзыв",
+      "condition": "Проверка актуальности полномочий при исполнении",
+      "verification_status": "Not Run (Не выполнено)"
     }
   ],
-  "diagram": "security-operation-control.svg"
+  "diagram": "security-operation-control.svg",
+  "additional_diagrams": [
+    "security-access-restoration.svg"
+  ]
 }
