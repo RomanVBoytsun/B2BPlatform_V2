@@ -1125,11 +1125,11 @@
     {
       "image": "../diagrams/joining-termination-organization.svg",
       "source": "05-joining-contract.md",
-      "blob": "db9636e823b59793806dce4eedb723932807139f",
+      "blob": "58b65886f03fa66fdd599600e4f72cb4cfb60a71",
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Partial (Частично: требуется уточнение)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Исправлены подписи; визуальный рендер не выполнен.",
         "Добавлены последствия для идентичностей, назначений и внешней записи профиля.",
@@ -1141,7 +1141,7 @@
       "status_labels": [
         "Организация А после прекращения CT-001",
         "Организация А",
-        "Идентичность сохраняется; статус Пользователя прекращён",
+        "Идентичность сохраняется; признак Пользователя снят",
         "Собственный Tenant A",
         "Terminated",
         "Эксплуатация прекращена",
@@ -1150,14 +1150,14 @@
         "А остаётся Клиентом по независимым основаниям",
         "Индивидуальные права проверяются",
         "Account и Employment не прекращаются автоматически; действующее назначение администратора сохраняется.",
-        "Внешняя запись профиля по статусу Пользователя прекращается; независимые основания проверяются отдельно.",
+        "Внешняя запись профиля на основании признака Пользователя прекращается; независимые основания проверяются отдельно.",
         "Хозяйственные договоры не расторгаются автоматически."
       ],
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Русская строка статуса объединена с пояснением о сохранении БД; разделить.",
-        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Partial (Частично: требуется уточнение)",
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
           "result": "Partial (Частично: требуется редакционная правка)",
@@ -1166,31 +1166,25 @@
           "findings": [
             "Русская строка статуса объединена с пояснением о сохранении БД; разделить."
           ]
+        },
+        "additional_retest": {
+          "previous_visual_check": {
+            "blob": "db9636e823b59793806dce4eedb723932807139f",
+            "png_blob": "e0f667bae7c3df3ab054f12536efac16e2dc8e7f",
+            "png_path": "../diagrams/png/joining-termination-organization.png",
+            "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+            "source": "Повторный просмотр фактического PNG из GitHub",
+            "result": "Partial (Частично: требуется уточнение)",
+            "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+            "findings": [
+              "Первоначальное замечание устранено. Терминология: «статус Пользователя прекращён» → «признак Пользователя снят»; «по статусу Пользователя» → «на основании признака Пользователя»."
+            ]
+          },
+          "normative_basis": "05-joining-contract.md: строки 268, 302, 323",
+          "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)"
         }
       },
-      "previous_blob": "062c7d284ec80ffc5058100dea7bd72a1693629d",
-      "visual_check": {
-        "blob": "db9636e823b59793806dce4eedb723932807139f",
-        "png_blob": "e0f667bae7c3df3ab054f12536efac16e2dc8e7f",
-        "png_path": "../diagrams/png/joining-termination-organization.png",
-        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
-        "source": "Повторный просмотр фактического PNG из GitHub",
-        "result": "Partial (Частично: требуется уточнение)",
-        "scope": "Читаемость, разделение статусов и пояснений, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
-        "findings": [
-          "Первоначальное замечание устранено. Терминология: «статус Пользователя прекращён» → «признак Пользователя снят»; «по статусу Пользователя» → «на основании признака Пользователя»."
-        ]
-      },
-      "render_check": {
-        "blob": "db9636e823b59793806dce4eedb723932807139f",
-        "result": "Rendered (Визуализировано)",
-        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
-        "png": "joining-termination-organization.png",
-        "width": 1120,
-        "height": 332,
-        "reported_png_sha256": "c81cc74b96ffb1b308c98f09e13f44b86aef0144780139ba5cdae9e4abfba978",
-        "independent_hash_check": "Not Run (Не выполнено)"
-      }
+      "previous_blob": "db9636e823b59793806dce4eedb723932807139f"
     },
     {
       "image": "../diagrams/joining-client-access-cascade.svg",
@@ -2176,11 +2170,11 @@
     {
       "image": "../diagrams/joining-contract-transitions.svg",
       "source": "05-joining-contract.md",
-      "blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225",
+      "blob": "ca6c4041ad00fa2df40a5b78b6fd10d5e0af3a1f",
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Partial (Частично: требуется уточнение)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [],
       "rule_references": [],
       "status_labels": [
@@ -2222,8 +2216,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Разнести T05/T11/T12, сверить 12 переходов.",
-        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Partial (Частично: требуется уточнение)",
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "eee500de0d9d541695ac31dc8a5968376285508f",
           "result": "Partial (Частично: требуется исправление)",
@@ -2234,31 +2228,25 @@
             "Разнести T05/T11/T12, сверить 12 переходов."
           ]
         },
-        "transition_check": "Все JC-T01–JC-T12 сверены с таблицей 05-joining-contract.md; исходные и целевые состояния сохранены; T12 — петля Effective."
+        "transition_check": "Все JC-T01–JC-T12 сверены с таблицей 05-joining-contract.md; исходные и целевые состояния сохранены; T12 — петля Effective.",
+        "additional_retest": {
+          "previous_visual_check": {
+            "blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225",
+            "png_blob": "0f13a91f3d4658dc12778d3b05e3bfeb606c7e08",
+            "png_path": "../diagrams/png/joining-contract-transitions.png",
+            "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+            "source": "Повторный просмотр фактического PNG из GitHub",
+            "result": "Partial (Частично: требуется уточнение)",
+            "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+            "findings": [
+              "Все 12 переходов и петля T12 отображены. T10 и T11 имеют общий начальный участок; рекомендуется разнести точки выхода из Effective без изменения переходов."
+            ]
+          },
+          "normative_basis": "JC-T10, JC-T11",
+          "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)"
+        }
       },
-      "previous_blob": "eee500de0d9d541695ac31dc8a5968376285508f",
-      "render_check": {
-        "blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225",
-        "result": "Rendered (Визуализировано)",
-        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
-        "png": "joining-contract-transitions.png",
-        "width": 1200,
-        "height": 800,
-        "reported_png_sha256": "7eb3f3bd5700b942a6161b814a48608dbda9c5cb067f09799ee7754fa6ce8bc9",
-        "independent_hash_check": "Not Run (Не выполнено)"
-      },
-      "visual_check": {
-        "blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225",
-        "png_blob": "0f13a91f3d4658dc12778d3b05e3bfeb606c7e08",
-        "png_path": "../diagrams/png/joining-contract-transitions.png",
-        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
-        "source": "Повторный просмотр фактического PNG из GitHub",
-        "result": "Partial (Частично: требуется уточнение)",
-        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
-        "findings": [
-          "Все 12 переходов и петля T12 отображены. T10 и T11 имеют общий начальный участок; рекомендуется разнести точки выхода из Effective без изменения переходов."
-        ]
-      }
+      "previous_blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225"
     },
     {
       "image": "../diagrams/joining-user-access-gate.svg",
@@ -3340,11 +3328,11 @@
     {
       "image": "../diagrams/joining-tenant-cancellation-lifecycle.svg",
       "source": "05-joining-contract.md",
-      "blob": "9472af87a773204e92be280a0d60f0cd36ce01e7",
+      "blob": "761d941888031e24e502d65fc7cd6380d01da881",
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Partial (Частично: требуется уточнение)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Добавлены условия отсутствия записи и частичной БД."
       ],
@@ -3378,8 +3366,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Устранить неоднозначные пересечения переходов.",
-        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Partial (Частично: требуется уточнение)",
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6",
           "result": "Partial (Частично: требуется исправление)",
@@ -3389,31 +3377,25 @@
           "findings": [
             "Устранить неоднозначные пересечения переходов."
           ]
+        },
+        "additional_retest": {
+          "previous_visual_check": {
+            "blob": "9472af87a773204e92be280a0d60f0cd36ce01e7",
+            "png_blob": "150a419cba186afeea65a2581e2080cb31027fed",
+            "png_path": "../diagrams/png/joining-tenant-cancellation-lifecycle.png",
+            "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+            "source": "Повторный просмотр фактического PNG из GitHub",
+            "result": "Partial (Частично: требуется уточнение)",
+            "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+            "findings": [
+              "Восемь переходов сохранены, пересечения маршрутов устранены. Подпись JC-198 пересекается с вертикальным отрезком стрелки Provisioning → Terminated; перенести подпись вправо от линии."
+            ]
+          },
+          "normative_basis": "JC-198",
+          "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)"
         }
       },
-      "previous_blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6",
-      "render_check": {
-        "blob": "9472af87a773204e92be280a0d60f0cd36ce01e7",
-        "result": "Rendered (Визуализировано)",
-        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
-        "png": "joining-tenant-cancellation-lifecycle.png",
-        "width": 1200,
-        "height": 690,
-        "reported_png_sha256": "eed88d38cd8bb1e5e12ebf60ec68f73076ddba47f87a8d68f3e49926a6105228",
-        "independent_hash_check": "Not Run (Не выполнено)"
-      },
-      "visual_check": {
-        "blob": "9472af87a773204e92be280a0d60f0cd36ce01e7",
-        "png_blob": "150a419cba186afeea65a2581e2080cb31027fed",
-        "png_path": "../diagrams/png/joining-tenant-cancellation-lifecycle.png",
-        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
-        "source": "Повторный просмотр фактического PNG из GitHub",
-        "result": "Partial (Частично: требуется уточнение)",
-        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
-        "findings": [
-          "Восемь переходов сохранены, пересечения маршрутов устранены. Подпись JC-198 пересекается с вертикальным отрезком стрелки Provisioning → Terminated; перенести подпись вправо от линии."
-        ]
-      }
+      "previous_blob": "9472af87a773204e92be280a0d60f0cd36ce01e7"
     },
     {
       "image": "../diagrams/joining-provisioning-resource-compensation.svg",
@@ -4331,11 +4313,11 @@
     {
       "image": "../diagrams/joining-contract-correction-impact.svg",
       "source": "05-joining-contract.md",
-      "blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96",
+      "blob": "58fac83724c338bf348ea33446af2db9255dd64a",
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Partial (Частично: требуется уточнение)",
+      "visual": "Retest Required (Требуется повторная проверка)",
       "findings": [
         "Все 14 областей явно обозначены."
       ],
@@ -4349,11 +4331,12 @@
         "Договор и стороны",
         "IA-V01–03: условия · идентичность",
         "Другие основания",
-        "Тенант и статус",
-        "IA-V04/05/12: статус, состояние и готовность",
+        "Тенант и признак Пользователя",
+        "IA-V04/05/12: признак, состояние и готовность",
         "Хранение · архивирование · удаление",
         "Полномочия",
-        "IA-V06–08: администратор · Grant · клиентские связи",
+        "IA-V06–08: администратор · Grant",
+        "Клиентские связи и доступы",
         "Процессы и операции",
         "IA-V09–11: незавершённые процессы",
         "Совершённые операции · задания · интеграции",
@@ -4366,8 +4349,8 @@
       "correction_plan": {
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать шрифт и перенос подписи IA-V01–03.",
-        "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Partial (Частично: требуется уточнение)",
+        "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)",
+        "retest": "Retest Required (Требуется повторная проверка)",
         "previous_visual_check": {
           "blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039",
           "result": "Partial (Частично: требуется исправление)",
@@ -4377,31 +4360,25 @@
           "findings": [
             "Унифицировать шрифт и перенос подписи IA-V01–03."
           ]
+        },
+        "additional_retest": {
+          "previous_visual_check": {
+            "blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96",
+            "png_blob": "277f70563620a2d0de719b54798ba3ee9ad0ecfe",
+            "png_path": "../diagrams/png/joining-contract-correction-impact.png",
+            "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+            "source": "Повторный просмотр фактического PNG из GitHub",
+            "result": "Partial (Частично: требуется уточнение)",
+            "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+            "findings": [
+              "Исходное замечание к блоку «Договор и стороны» устранено. В блоке «Тенант и статус» уточнить контекстное наименование «Тенант и признак Пользователя», если подтверждается нормативной таблицей IA-V04/05/12; длинная подпись полномочий близка к правому краю, рекомендован перенос."
+            ]
+          },
+          "normative_basis": "IA-V04, IA-V05, IA-V06–08, IA-V12",
+          "implementation": "Corrected (Исправлено: SVG; PNG ожидает обновления)"
         }
       },
-      "previous_blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039",
-      "render_check": {
-        "blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96",
-        "result": "Rendered (Визуализировано)",
-        "source": "render-report.json, a794911860b449127fce1f324ff5ac6eee77f46c",
-        "png": "joining-contract-correction-impact.png",
-        "width": 1200,
-        "height": 496,
-        "reported_png_sha256": "0b6139d9657046a6bc6e1f512abafddc25b71fad3ae7ad4556b6650fe6a7439a",
-        "independent_hash_check": "Not Run (Не выполнено)"
-      },
-      "visual_check": {
-        "blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96",
-        "png_blob": "277f70563620a2d0de719b54798ba3ee9ad0ecfe",
-        "png_path": "../diagrams/png/joining-contract-correction-impact.png",
-        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
-        "source": "Повторный просмотр фактического PNG из GitHub",
-        "result": "Partial (Частично: требуется уточнение)",
-        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
-        "findings": [
-          "Исходное замечание к блоку «Договор и стороны» устранено. В блоке «Тенант и статус» уточнить контекстное наименование «Тенант и признак Пользователя», если подтверждается нормативной таблицей IA-V04/05/12; длинная подпись полномочий близка к правому краю, рекомендован перенос."
-        ]
-      }
+      "previous_blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96"
     },
     {
       "image": "../diagrams/joining-contract-correction-identity.svg",
@@ -7433,16 +7410,11 @@
   ],
   "structural_validation": {
     "status": "Retest Required (Требуется повторная проверка)",
-    "reason": "Изменены 41 SVG"
+    "reason": "Дополнительно изменены 4 SVG"
   },
   "render_validation": {
-    "status": "Rendered (Визуализировано)",
-    "total": 109,
-    "rendered": 109,
-    "failed": 0,
-    "registry_blob_mismatches": 0,
-    "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
-    "independent_png_hash_check": "Not Run (Не выполнено)"
+    "status": "Retest Required (Требуется повторная проверка)",
+    "reason": "Дополнительные исправления SVG; 4 PNG неактуальны"
   },
   "render_retest": {
     "source": "svg-retest.zip",
@@ -7475,8 +7447,8 @@
     "corrections_implemented": 41,
     "png_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
     "status": "Partial (Частично)",
-    "remaining": "Независимая проверка SHA-256 PNG, нормативная сверка и устранение восьми дополнительных замечаний.",
-    "png_pending": 0,
+    "remaining": "Четыре дополнительных исправления SVG; обновление PNG, структурная и визуальная проверка, независимый SHA-256 и нормативная сверка.",
+    "png_pending": 4,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
       "path": "../00-architecture-description-standard.md#оформление-и-публикация-концептуальных-схем",
@@ -7484,6 +7456,8 @@
     },
     "retested": 41,
     "retest_passed": 33,
-    "retest_findings": 8
+    "retest_findings": 8,
+    "additional_corrections_total": 8,
+    "additional_corrections_implemented": 4
   }
 }
