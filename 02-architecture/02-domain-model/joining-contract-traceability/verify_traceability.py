@@ -18,6 +18,7 @@ for r in records:
     if r["verification_status"].startswith("Passed") and not (r["evidence_references"] and r["verified_version"] and r["verified_at"] and r["responsible"]): errors.append(f"Missing evidence: {r['rule_id']}")
     if r["coverage_status"].startswith("Mapped") and not r["coverage_status"].startswith("Partially") and not (r["requirement_references"] and r["scenario_references"] and r["acceptance_criteria"]): errors.append(f"Incomplete mapping: {r['rule_id']}")
     if r["coverage_status"].startswith("Partially Mapped") and not r.get("coverage_note"): errors.append(f"Missing partial-coverage rationale: {r['rule_id']}")
+    if not all(r.get(k) for k in ("requirement_references", "scenario_references", "acceptance_criteria", "verification_methods")): errors.append(f"Incomplete individual record: {r['rule_id']}")
     for k in ("requirement_references", "decision_references", "artifact_references", "scenario_references", "evidence_references"):
         for ref in r[k]:
             if isinstance(ref, str) and ref.startswith(("./", "../")) and not (root / ref.split("#", 1)[0]).exists(): errors.append(f"Invalid local reference: {ref}")
@@ -25,7 +26,7 @@ def refs(items): return "; ".join(f"[{v.split('#')[-1]}]({v.split('#')[0]})" for
 def vals(items): return "; ".join(items) if items else "—"
 md = """# Трассируемость CT-001
 
-Сформировано из [traceability.json](traceability.json). Индивидуальные связи заполняются по пакетам; покрытие исходных требований и архитектурной детализации различается.
+Сформировано из [traceability.json](traceability.json). Индивидуальные записи JC-01–JC-510 заполнены; полнота прямого покрытия и выполнение проверок оцениваются отдельно.
 
 ## Сводка групп
 
@@ -37,9 +38,9 @@ md += """
 
 ## Индивидуальная трассировка
 
-Критерии описывают ожидаемый результат, но не свидетельствуют о выполнении теста. Mapped означает наличие источников, UC и критериев. Partially Mapped означает, что правило является архитектурной детализацией либо исходное требование покрывает его не полностью. Not Run сохраняется до регистрации доказательств.
+Критерии описывают ожидаемый результат, но не свидетельствуют о выполнении теста. Mapped означает сопоставление с исходными требованиями и наличие сценариев и критериев. Partially Mapped означает, что правило является архитектурной детализацией либо исходное требование покрывает его не полностью. Not Run сохраняется до регистрации доказательств.
 
-| Правило | Исходные требования | UC | Критерий приёмки | Метод проверки | PoC / ADR | Покрытие | Проверка |
+| Правило | Исходные требования | UC / контрольные сценарии | Критерий приёмки | Метод проверки | PoC / ADR | Покрытие | Проверка |
 |---|---|---|---|---|---|---|---|
 """
 md += "\n".join(f"| {r['rule_id']} | {refs(r['requirement_references'])} | {vals(r['scenario_references'])} | {vals(r['acceptance_criteria'])} | {vals(r['verification_methods'])} | {vals(r['poc_references'])} / {vals(r['adr_references'])} | {r['coverage_status']} | {r['verification_status']} |" for r in records) + "\n"
