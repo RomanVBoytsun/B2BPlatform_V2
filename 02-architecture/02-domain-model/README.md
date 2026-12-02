@@ -192,3 +192,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [My Tasks, Mail Client & Business Calendar — задачи, почта и производственный календарь](48-tasks-mail-calendar.md) — согласовано для прототипа.
 
 [Reference Data Management — справочники и классификаторы](49-reference-data-management.md) — согласовано, открытый каталог.
+
+[Integration Management — управление интеграциями](50-integration-management.md) — согласовано.
