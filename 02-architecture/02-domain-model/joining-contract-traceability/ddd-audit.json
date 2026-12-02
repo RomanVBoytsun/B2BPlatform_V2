@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "DD-R02: Context Map, ACL и Published Language",
+  "next_package": "DD-R03: сравнительная оценка S1/S2 по ARCH-02",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -881,7 +881,8 @@
   ],
   "additional_diagrams": [
     "ddd-audit-consistency.svg",
-    "ddd-audit-context-interaction.svg"
+    "ddd-audit-context-interaction.svg",
+    "ddd-audit-context-map.svg"
   ],
   "service_options": [
     {
@@ -1381,12 +1382,12 @@
     {
       "id": "DD-R02",
       "task": "Детализировать межконтекстные контракты и Context Map",
-      "status": "In Progress (В работе)"
+      "status": "Approved (Согласовано)"
     },
     {
       "id": "DD-R03",
       "task": "Сравнительная оценка S1/S2 по ARCH-02",
-      "status": "Pending (Ожидает выполнения)"
+      "status": "In Progress (В работе)"
     },
     {
       "id": "DD-R04",
@@ -1462,5 +1463,85 @@
     "Замена действующего договорного основания сохраняет транзакционный инвариант организации согласно JC-02/07.",
     "Владение юридическим фактом не означает владения тенантом, полномочиями или защищённым аудитом.",
     "Логическое владение не определяет автоматически физическое размещение данных."
+  ],
+  "context_interactions": [
+    {
+      "id": "CC-01",
+      "source": "Organization Registry",
+      "target": "Joining Contracts",
+      "subject": "Идентичность организации",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "CC-02",
+      "source": "Identity & Employment",
+      "target": "Joining Contracts",
+      "subject": "Идентичность участников",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "CC-03",
+      "source": "Authority & Access",
+      "target": "Joining Contracts",
+      "subject": "Актуальность полномочий",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "CC-04",
+      "source": "Joining Contracts",
+      "target": "Tenant Lifecycle",
+      "subject": "Применимое договорное основание",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "CC-05",
+      "source": "Tenant Lifecycle",
+      "target": "Joining Contracts",
+      "subject": "Результаты эксплуатации",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "CC-06",
+      "source": "Joining Contracts",
+      "target": "Contract Document Access",
+      "subject": "Договорные документы и основания выдачи",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "CC-07",
+      "source": "Joining Contracts",
+      "target": "Independent Audit",
+      "subject": "Юридические и административные факты",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "CC-08",
+      "source": "Critical Operations Management",
+      "target": "Joining Contracts",
+      "subject": "Независимые подтверждения",
+      "status": "Candidate (Кандидат)"
+    }
+  ],
+  "integration_principles": [
+    {
+      "mechanism": "Published Language",
+      "principle": "Согласованная семантика межконтекстных контрактов"
+    },
+    {
+      "mechanism": "ACL — Anti-Corruption Layer",
+      "principle": "При несовместимости доменных моделей, не обязательно для каждого взаимодействия"
+    },
+    {
+      "mechanism": "Версионность",
+      "principle": "Независимые версии контрактов"
+    },
+    {
+      "mechanism": "Авторизация",
+      "principle": "Проверка актуальных полномочий перед исполнением"
+    },
+    {
+      "mechanism": "Изоляция",
+      "principle": "Запрет прямого изменения чужих авторитетных данных"
+    }
   ]
 }
