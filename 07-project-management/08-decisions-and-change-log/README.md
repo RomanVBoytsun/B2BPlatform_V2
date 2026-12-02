@@ -301,3 +301,7 @@ UM-01–15 согласованы и применены в [общей моде�
 ## 02.12.2026 — унификация договорной модели
 
 UM-01–15 согласованы и применены. [Матрица применимости](../../02-architecture/02-domain-model/15-unified-model-applicability.md) — Draft (Черновик), AM-01–15. [Сквозная матрица](../../02-architecture/02-domain-model/16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15. Юридическая применимость, владельцы данных, Context Map, C4 L2, CI и PoC открыты.
+
+## 02.12.2026 — унификация договорной модели
+
+UM-01–15 согласованы и применены. [Матрица применимости](../../02-architecture/02-domain-model/15-unified-model-applicability.md) — Draft (Черновик), AM-01–15. [Сквозная матрица](../../02-architecture/02-domain-model/16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15. Юридическая применимость, владельцы данных, Context Map, C4 L2, CI и PoC открыты.

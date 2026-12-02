@@ -404,3 +404,6 @@
 - [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
 
 - [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
+
+- [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
+- [unified-contract-model.svg](unified-contract-model.svg) — общая концептуальная модель CT-001–015.

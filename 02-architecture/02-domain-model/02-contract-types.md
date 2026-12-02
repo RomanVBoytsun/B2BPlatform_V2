@@ -111,3 +111,7 @@ Owner Business размещается в отдельной логической
 [Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
 [Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), AM-01–15.
 [Сквозная матрица](16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15.
+
+[Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
+[Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), AM-01–15.
+[Сквозная матрица](16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15.

@@ -94,3 +94,7 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 ## Общая модель договоров CT-001–015
 
 [UM-01–15](14-unified-contract-model.md) — Accepted (Согласовано), без унификации юридической семантики. [Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик). [Сквозная матрица](16-cross-contract-domain-matrix.md) — Draft (Черновик), владельцы данных, источники истины, связи и трассировка.
+
+## Общая модель договоров CT-001–015
+
+[UM-01–15](14-unified-contract-model.md) — Accepted (Согласовано), общая логика без унификации юридической семантики. [Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), A/C/S/— по пяти логическим возможностям. [Сквозная матрица](16-cross-contract-domain-matrix.md) — Draft (Черновик), владельцы данных, источники истины, связи и трассировка.
