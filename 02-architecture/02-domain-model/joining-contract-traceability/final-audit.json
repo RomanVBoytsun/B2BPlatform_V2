@@ -37,13 +37,13 @@
     {
       "id": "FN-06",
       "title": "Соответствие документации, изображений и CI",
-      "status": "In Progress (В работе)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "FN-07",
       "title": "Итоговая матрица готовности и допуска",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "In Progress (В работе)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -221,7 +221,7 @@
       "current_linked_count": 74
     }
   },
-  "next_package": "FN-06: документация, ссылки, изображения и CI",
+  "next_package": "FN-07: итоговая матрица готовности и допуска",
   "technical_admission": "Not Confirmed (Не подтверждено)",
   "diagram": "final-audit-readiness.svg",
   "final_ctv_checks": [
@@ -689,5 +689,58 @@
     ],
     "diagram": "final-audit-evidence-gate.svg",
     "scope": "Обследованные реестры; записи пересекаются и не суммируются как независимые испытания. Отсутствие доказательств в реестре не доказывает их отсутствие вне него."
+  },
+  "documentation_integrity_review": {
+    "status": "Approved (Согласовано)",
+    "scope": "Согласован план контроля; выполнение не подтверждено",
+    "discovered_local_links": 58,
+    "discovered_svg": 21,
+    "checks": [
+      {
+        "id": "FN-06.01",
+        "criterion": "Проверить доступность всех локальных ссылок и якорей",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-06.02",
+        "criterion": "Проверить согласованность Markdown и JSON",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-06.03",
+        "criterion": "Проверить SVG и их визуальное отображение",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-06.04",
+        "criterion": "Проверить двуязычное оформление статусов",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-06.05",
+        "criterion": "Подтвердить CI итогового коммита",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-06.06",
+        "criterion": "Актуализировать навигацию и статусы AUD-19–24",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "ci": {
+      "commit": "8fe93e031055d0b6afd88ee8a2730ab9e98d8263",
+      "status": "Not Confirmed (Не подтверждено)",
+      "status_count": 0,
+      "workflow_run_count": 0,
+      "limitation": "API запусков ограничен PR; отсутствие записей не означает успех или провал"
+    },
+    "visual_review": "Pending (Ожидает выполнения)",
+    "link_review": "Incomplete (Не завершено)"
   }
 }
