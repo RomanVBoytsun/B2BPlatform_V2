@@ -12,13 +12,13 @@
     {
       "id": "DD-T02",
       "title": "Bounded Context и границы ответственности",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T03",
       "title": "Агрегаты и транзакционные инварианты",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -172,6 +172,179 @@
     ],
     "scope": "Концептуальные области и процессы, не утверждённые агрегаты, Bounded Context или микросервисы. Статус Пользователя учитывается независимо. Канонический CT-001 сохраняется единственным источником правил, DDD-паспорт Draft (Черновик)."
   },
-  "next_package": "DD-T02/03: Bounded Context, агрегаты и транзакционные инварианты",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "DD-T04/05: владение данными и доказательствами, доменные команды, события и проекции",
+  "verification_status": "Not Run (Не выполнено)",
+  "context_boundaries": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DD-B01",
+        "criterion": "Явное определение ответственности контекста",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B02",
+        "criterion": "Независимость жизненного цикла организации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B03",
+        "criterion": "Отделение эксплуатации тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B04",
+        "criterion": "Отделение идентичности и полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B05",
+        "criterion": "Независимость хозяйственных договоров",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B06",
+        "criterion": "Запрет прямого изменения чужих авторитетных данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B07",
+        "criterion": "Взаимодействие через согласованные контракты",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B08",
+        "criterion": "Разграничение контекста и функциональной области",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B09",
+        "criterion": "Независимость логических и физических границ",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-B10",
+        "criterion": "Актуализация DDD-паспорта при изменении границ",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-ddd-boundary.svg",
+    "source_refs": [
+      "JC-03–JC-08",
+      "JC-76–JC-77",
+      "JC-127",
+      "JC-139",
+      "JC-361",
+      "JC-368",
+      "JC-491–JC-497",
+      "JC-502–JC-510",
+      "AUD-23",
+      "TD-01",
+      "TD-02",
+      "TD-05",
+      "TD-11"
+    ],
+    "scope": "Joining Contracts отвечает за договорное основание, факты, соглашения, продление, замену, прекращение, корректировку и повторную проверку. Organization Registry, Identity & Employment, Authority & Access и Tenant Lifecycle сохраняют самостоятельную ответственность. Critical Operations Management, Contract Document Access, Retention & Export Policy и Independent Audit — функциональные области с уточняемыми границами. Логическая граница не утверждает отдельный сервис или окончательную Context Map.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "aggregate_invariants": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DD-A01",
+        "criterion": "Определение границ согласованности агрегатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A02",
+        "criterion": "Защита инварианта organization_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A03",
+        "criterion": "Атомарная непрерывная замена основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A04",
+        "criterion": "Контроль актуальности версий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A05",
+        "criterion": "Защита от конкурентных изменений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A06",
+        "criterion": "Независимость процессов корректировки и повторной проверки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A07",
+        "criterion": "Взаимодействие через определённые интерфейсы агрегатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A08",
+        "criterion": "Сохранение юридических фактов и истории",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A09",
+        "criterion": "Разграничение локальных и межконтекстных транзакций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-A10",
+        "criterion": "Подтверждение транзакционных гарантий посредством PoC",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "AG-01",
+        "name": "Joining Contract",
+        "scope": "Состояние и версия отдельного договора",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "AG-02",
+        "name": "Organization Contract Basis",
+        "scope": "Единственное действующее основание организации",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "AG-03",
+        "name": "Contract Correction",
+        "scope": "Жизненный цикл корректировки",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "AG-04",
+        "name": "Contract Reverification",
+        "scope": "Жизненный цикл повторной проверки",
+        "status": "Candidate (Кандидат)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-ddd-invariant.svg",
+    "source_refs": [
+      "JC-02",
+      "JC-07",
+      "JC-36",
+      "JC-41–JC-44",
+      "JC-142",
+      "JC-245–JC-246",
+      "JC-280–JC-282",
+      "JC-305",
+      "JC-499–JC-504",
+      "AG-01–AG-04",
+      "TD-03",
+      "TD-07",
+      "TX-01–TX-04",
+      "TX-19"
+    ],
+    "scope": "Согласован перечень кандидатов, не окончательные агрегаты. Инвариант организации защищён поверх отдельных contract_id. Непрерывная замена атомарна; сохраняются организация и тенант, версии и история. Физические транзакционные границы и PoC открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
