@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "Оценка 12 обязательных областей DDD-паспорта, семантическая проверка связей и CI",
+  "next_package": "DD-R01: агрегаты и авторитетное владение данными",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -1302,6 +1302,96 @@
       ],
       "unmapped_jc_ids": [],
       "status": "Candidate (Кандидатная связь)"
+    }
+  ],
+  "passport_assessment": {
+    "status": "Approved (Согласовано)",
+    "areas": [
+      {
+        "id": 1,
+        "area": "Назначение",
+        "assessment": "Conceptually Sufficient (Концептуально достаточно)"
+      },
+      {
+        "id": 2,
+        "area": "Границы",
+        "assessment": "Уточнить владение выдачей документов"
+      },
+      {
+        "id": 3,
+        "area": "Сущности",
+        "assessment": "Conceptually Sufficient (Концептуально достаточно)"
+      },
+      {
+        "id": 4,
+        "area": "Агрегаты",
+        "assessment": "Кандидаты определены"
+      },
+      {
+        "id": 5,
+        "area": "Данные",
+        "assessment": "Владение определено предварительно"
+      },
+      {
+        "id": 6,
+        "area": "Команды",
+        "assessment": "Детализировать владельцев"
+      },
+      {
+        "id": 7,
+        "area": "События",
+        "assessment": "Семантическая детализация"
+      },
+      {
+        "id": 8,
+        "area": "Контракты",
+        "assessment": "Оценка ACL и Published Language"
+      },
+      {
+        "id": 9,
+        "area": "Зависимости",
+        "assessment": "Детализация Context Map"
+      },
+      {
+        "id": 10,
+        "area": "Транзакции",
+        "assessment": "Подтверждение гарантий"
+      },
+      {
+        "id": 11,
+        "area": "Безопасность",
+        "assessment": "Conceptually Sufficient (Концептуально достаточно)"
+      },
+      {
+        "id": 12,
+        "area": "Сервисная граница",
+        "assessment": "S1/S2 — выбор открыт"
+      }
+    ],
+    "conceptually_sufficient": 3,
+    "requires_detail": 8,
+    "decision_open": 1
+  },
+  "residual_tasks": [
+    {
+      "id": "DD-R01",
+      "task": "Уточнить агрегаты и авторитетное владение данными",
+      "status": "Pending (Ожидает выполнения)"
+    },
+    {
+      "id": "DD-R02",
+      "task": "Детализировать межконтекстные контракты и Context Map",
+      "status": "Pending (Ожидает выполнения)"
+    },
+    {
+      "id": "DD-R03",
+      "task": "Сравнительная оценка S1/S2 по ARCH-02",
+      "status": "Pending (Ожидает выполнения)"
+    },
+    {
+      "id": "DD-R04",
+      "task": "Проверить готовность к C4 L2 без преждевременного утверждения сервисных границ",
+      "status": "Pending (Ожидает выполнения)"
     }
   ]
 }
