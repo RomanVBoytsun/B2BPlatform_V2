@@ -94,4 +94,6 @@
 
 Итоговая Context Map остаётся Draft (Черновик). Согласование BG/BC разрешает дальнейшую проверку кандидатов, не присваивает Architecture Accepted или Implementation Verified. Исходные требования 00/01 не изменяются.
 
-[Предложения BR по девяти блокерам](22-ddd-blocker-resolution.md) — Draft (Черновик).
+[Решения BR по девяти блокерам](22-ddd-blocker-resolution.md) — Accepted (Согласовано); BT открыты.
+
+[Сверка BV](23-ddd-blocker-verification.md) — Draft (Черновик).

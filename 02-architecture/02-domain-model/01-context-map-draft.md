@@ -105,4 +105,6 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 ![Группы оценки](../diagrams/ddd-boundary-assessment.svg)
 
-[BR-01-01–BR-09-03](22-ddd-blocker-resolution.md) — Draft (Черновик), решения по девяти блокерам.
+[BR-01-01–BR-09-03](22-ddd-blocker-resolution.md) — Accepted (Согласовано), решения по девяти блокерам.
+
+[Сверка BV-01–09](23-ddd-blocker-verification.md) — Draft (Черновик).

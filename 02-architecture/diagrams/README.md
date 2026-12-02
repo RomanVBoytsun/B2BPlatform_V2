@@ -421,4 +421,6 @@
 
 - [ddd-boundary-assessment.svg](ddd-boundary-assessment.svg) — 25 групп оценки границ; Accepted (Согласовано), блокеры открыты.
 
-- [ddd-blocker-resolution.svg](ddd-blocker-resolution.svg) — девять блокеров и критерий перехода; Draft (Черновик).
+- [ddd-blocker-resolution.svg](ddd-blocker-resolution.svg) — девять блокеров и критерий перехода; Accepted (Согласовано), BT открыты.
+
+- [ddd-blocker-verification.svg](ddd-blocker-verification.svg) — документальная сверка BT; Draft (Черновик).

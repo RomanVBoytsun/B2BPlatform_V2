@@ -143,4 +143,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Оценка границ BG/BC/BT](21-ddd-boundary-assessment.md) — Accepted (Согласовано), блокеры открыты.
 
-[Разрешение блокеров BR](22-ddd-blocker-resolution.md) — Draft (Черновик), 27 предложений.
+[Разрешение блокеров BR](22-ddd-blocker-resolution.md) — Accepted (Согласовано), 27 правил; BT открыты.
+
+[Сверка блокеров BV-01–09](23-ddd-blocker-verification.md) — Draft (Черновик).
