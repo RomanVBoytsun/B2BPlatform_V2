@@ -1,7 +1,7 @@
 {
   "id": "TD-03",
   "status": "Open (Открыто)",
-  "detail_status": "In Progress (В работе)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
   "topics": [
     {
       "id": "TX-T01",
@@ -48,13 +48,13 @@
     {
       "id": "TX-T08",
       "title": "Защищённая запись и отзыв доступа",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "TX-T09",
       "title": "Критерии технической приёмки",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -89,7 +89,7 @@
     ]
   },
   "source_audit": "transaction-audit.json",
-  "next_package": "TX-T08/09: защищённая запись, отзыв доступа и техническая приёмка",
+  "next_package": "TD-04: блокировка и отзыв доступа",
   "verification_status": "Not Run (Не выполнено)",
   "atomic_replacement": {
     "status": "Approved (Согласовано)",
@@ -401,5 +401,132 @@
       "ET-01",
       "ET-02"
     ]
+  },
+  "protected_write": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TX-W01",
+        "criterion": "Локальная проверка полномочий и версии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W02",
+        "criterion": "Единая транзакция проверки и защищённой записи",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W03",
+        "criterion": "Запрет записи после локального закрытия полномочия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W04",
+        "criterion": "Устойчивый перечень БД, участвующих в отзыве",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W05",
+        "criterion": "Подтверждение отзыва каждой затронутой БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W06",
+        "criterion": "Защита от конкурентной перепривязки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W07",
+        "criterion": "Недоступность БД не считается подтверждением отзыва",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W08",
+        "criterion": "Сохранение независимых оснований доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-write-revocation-transaction.svg",
+    "source_refs": [
+      "G.1–G.5",
+      "F.1",
+      "TX-05",
+      "TX-17",
+      "AT-01",
+      "AT-03"
+    ]
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "source": "transaction-audit.json",
+    "groups": [
+      {
+        "title": "Договорные транзакции",
+        "scenario_ids": [
+          "TX-01",
+          "TX-02",
+          "TX-03",
+          "TX-04",
+          "TX-19"
+        ]
+      },
+      {
+        "title": "Полномочия и отзыв",
+        "scenario_ids": [
+          "TX-05",
+          "TX-13",
+          "TX-17"
+        ]
+      },
+      {
+        "title": "Жизненный цикл тенанта",
+        "scenario_ids": [
+          "TX-06",
+          "TX-07",
+          "TX-08",
+          "TX-09",
+          "TX-10",
+          "TX-11",
+          "TX-12"
+        ]
+      },
+      {
+        "title": "События и согласованность",
+        "scenario_ids": [
+          "TX-14",
+          "TX-15",
+          "TX-16",
+          "TX-18"
+        ]
+      }
+    ],
+    "scenario_count": 19,
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Утверждение физических транзакционных границ",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверка конкурентных операций в обоих порядках исполнения",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Испытания повторов и частичных сбоев",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Регистрация доказательств",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "scenario_count": 19,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
   }
 }
