@@ -184,3 +184,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Numbering Management — управление нумераторами](44-numbering-management.md) — согласовано для прототипа и целевой версии.
 
 [Document Template Management — управление шаблонами документов](45-document-template-management.md) — согласовано для прототипа.
+
+[Users, Roles & Permissions — пользователи, роли и права доступа](46-users-roles-permissions.md) — функциональный состав прототипа согласован.
