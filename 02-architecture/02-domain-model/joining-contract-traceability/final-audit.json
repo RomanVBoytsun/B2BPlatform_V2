@@ -25,13 +25,13 @@
     {
       "id": "FN-04",
       "title": "Статусы ADR и 12 технических решений TD",
-      "status": "In Progress (В работе)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "FN-05",
       "title": "Доказательства, ответственные и проверенные версии",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "In Progress (В работе)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -221,7 +221,7 @@
       "current_linked_count": 74
     }
   },
-  "next_package": "FN-04: статусы ADR и технических решений",
+  "next_package": "FN-05: доказательства, ответственные и проверенные версии",
   "technical_admission": "Not Confirmed (Не подтверждено)",
   "diagram": "final-audit-readiness.svg",
   "final_ctv_checks": [
@@ -469,5 +469,133 @@
     "verified_count": 0,
     "admission_status": "Not Confirmed (Не подтверждено)",
     "diagram": "final-audit-poc-gates.svg"
+  },
+  "td_review": {
+    "status": "Approved (Согласовано)",
+    "source_blob": "1764f8ba4cbccb9a0df7a785cf7a7e7edf3c38ab",
+    "adr_roadmap_count": 21,
+    "td_count": 12,
+    "open_count": 12,
+    "priority_counts": {
+      "P1": 9,
+      "P2": 3
+    },
+    "dependency_count": 23,
+    "cycle_detected": false,
+    "waves": [
+      [
+        "TD-01"
+      ],
+      [
+        "TD-02"
+      ],
+      [
+        "TD-03",
+        "TD-04",
+        "TD-10",
+        "TD-11",
+        "TD-12"
+      ],
+      [
+        "TD-05",
+        "TD-07",
+        "TD-08"
+      ],
+      [
+        "TD-06"
+      ],
+      [
+        "TD-09"
+      ]
+    ],
+    "checks": [
+      {
+        "id": "FN-04.01",
+        "criterion": "Принять кандидатную последовательность детализации TD.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-04.02",
+        "criterion": "Сохранить предлагаемые ответственные роли без персональных назначений.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-04.03",
+        "criterion": "Оформлять окончательные решения через ADR.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-04.04",
+        "criterion": "Закрывать TD только после выполнения применимых критериев и подтверждения доказательств.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "roles": [
+      {
+        "id": "TD-01",
+        "proposed_role": "PO/BA + юрист",
+        "responsible": null
+      },
+      {
+        "id": "TD-02",
+        "proposed_role": "Архитектор безопасности",
+        "responsible": null
+      },
+      {
+        "id": "TD-03",
+        "proposed_role": "Технический руководитель",
+        "responsible": null
+      },
+      {
+        "id": "TD-04",
+        "proposed_role": "Архитектор безопасности",
+        "responsible": null
+      },
+      {
+        "id": "TD-05",
+        "proposed_role": "DevOps/DBA + технический руководитель",
+        "responsible": null
+      },
+      {
+        "id": "TD-06",
+        "proposed_role": "DevOps/DBA + архитектор безопасности",
+        "responsible": null
+      },
+      {
+        "id": "TD-07",
+        "proposed_role": "Главный архитектор + PO/BA",
+        "responsible": null
+      },
+      {
+        "id": "TD-08",
+        "proposed_role": "Технический руководитель",
+        "responsible": null
+      },
+      {
+        "id": "TD-09",
+        "proposed_role": "DevOps/DBA + юрист",
+        "responsible": null
+      },
+      {
+        "id": "TD-10",
+        "proposed_role": "PO/BA + DevOps/DBA",
+        "responsible": null
+      },
+      {
+        "id": "TD-11",
+        "proposed_role": "Технический руководитель",
+        "responsible": null
+      },
+      {
+        "id": "TD-12",
+        "proposed_role": "Главный архитектор",
+        "responsible": null
+      }
+    ],
+    "diagram": "final-audit-td-waves.svg"
   }
 }
