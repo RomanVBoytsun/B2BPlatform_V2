@@ -72,3 +72,5 @@ AUD-20, семантическая сверка, пакет 3: 95/95 сцена�
 AUD-20: [остаточные гарантии](../../02-architecture/02-domain-model/joining-contract-traceability/residual-guarantees.md) — 510 JC сопоставлены, 217 имеют контрольные и/или индивидуальные PoC-ссылки, 293 не имеют этих двух типов ссылок. Семантическая достаточность и выполнение открыты; отдельно проверить SC-V01–20.
 
 AUD-20, остаточные гарантии, пакет 1: [TG-01/02/05](../../02-architecture/02-domain-model/joining-contract-traceability/residual-review-01.md), 110/510 JC рассмотрены, 13 кандидатных групп CT-V, Markdown/JSON 110/110. Испытания не подтверждены. Следующий пакет — TG-06/09/10.
+
+AUD-20, остаточные гарантии, пакет 2: [TG-06/09/10](../../02-architecture/02-domain-model/joining-contract-traceability/residual-review-02.md), 190/510 JC рассмотрены, 27 кандидатных групп CT-V, Markdown/JSON 190/190. Испытания не подтверждены. Следующий пакет — TG-03/04/07/08.
