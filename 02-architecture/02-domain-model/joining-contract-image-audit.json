@@ -10918,6 +10918,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "81eddadc7fa13ac26805b1bcd675437e8ad4a7e7",
+        "svg_blob": "617b95c6ad4388dcd4263c502140f963fa015c5d",
+        "png_blob": "14b6e347b5b8b99b908e4007c2c6139e2112e4de",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Логические области ответственности соответствуют паспорту; владение выдачей документов остаётся открытым, физическое разделение не утверждено."
       }
     },
     {
@@ -11006,6 +11014,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "c578f23441110081d7725d402c0ef126716fcce7",
+        "svg_blob": "fe556eb1d0e75ec4a15ef1786e8d93be3bc85140",
+        "png_blob": "5ad40703a7d5ee6bd8ad6f58a8a27c21b5b0b9f9",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "JC-02/07 и JC-501: единственное действующее основание organization_id поверх отдельных contract_id, защищённая смена, граница агрегата открыта."
       }
     },
     {
@@ -11088,6 +11104,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "6bb889023d9a8b4716a045404d37d4571c3ea3c8",
+        "svg_blob": "9a7389e220533876b43b81669904e0b56ccb6d14",
+        "png_blob": "cc6165ebaab87dea6291deced232e21b8764ff20",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "S1 и S2 соответствуют оценке сервисной границы; критерии сравнения отражены, выбор и C4 L2 не предрешены."
       }
     },
     {
@@ -11171,6 +11195,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "1b01b5041010c98257f7e328575ff844ae3b08f7",
+        "svg_blob": "0df065e5dae35893d947678e7eab60110e47c670",
+        "png_blob": "d09927344116f51af8efb2e217f2e8bfa592b972",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "FMT-P03/06/07: английский код и русский перевод отдельными строками, Terminated и Failed имеют правильные контекстные переводы."
       }
     }
   ],
@@ -11227,7 +11259,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 5 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 1 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
