@@ -64,3 +64,5 @@ CT001-AUD-21 — In Progress (В работе): [матрица конфликт
 CT001-AUD-22 — In Progress (В работе): [безопасность и юридические доказательства](../../02-architecture/02-domain-model/joining-contract-traceability/security-audit.md). AUD-21 документационно согласован, технические гарантии и CI открыты; OQ-CT-02 не закрыт.
 
 CT001-AUD-23 — In Progress (В работе): [DDD, владение данными и межконтекстные контракты](../../02-architecture/02-domain-model/joining-contract-traceability/ddd-audit.md). Структура согласована; AUD-22 документационная оценка Ready for Review (Готово к рассмотрению), CI и визуальная проверка открыты. OQ-CT-02 не закрыт.
+
+CT001-AUD-24 — In Progress (В работе): [итоговая готовность, доказательства и допуск](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md). AUD-23 документационно согласован, технические гарантии и CI открыты. OQ-CT-02 не закрыт.
