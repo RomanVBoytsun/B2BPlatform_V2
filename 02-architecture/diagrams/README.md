@@ -369,3 +369,5 @@
 - [ct-014-ddd-aggregates.svg](ct-014-ddd-aggregates.svg) — десять согласованных кандидатов агрегатов и их владельцы, не схема микросервисов.
 
 - [ct-014-ddd-command-event.svg](ct-014-ddd-command-event.svg) — команда, проверка и доменное событие CT-014.
+
+- [ct-014-ddd-contracts.svg](ct-014-ddd-contracts.svg) — реестр логических контрактов IC-01–10.
