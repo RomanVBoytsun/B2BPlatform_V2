@@ -186,3 +186,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Document Template Management — управление шаблонами документов](45-document-template-management.md) — согласовано для прототипа.
 
 [Users, Roles & Permissions — пользователи, роли и права доступа](46-users-roles-permissions.md) — функциональный состав прототипа согласован.
+
+[Notifications & Chat — уведомления и чаты](47-notifications-and-chat.md) — согласовано для прототипа.
