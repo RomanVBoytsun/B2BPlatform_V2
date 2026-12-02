@@ -68,3 +68,6 @@ CT001-AUD-23 — In Progress (В работе): [DDD, владение данн�
 CT001-AUD-24 — In Progress (В работе): [итоговая готовность, доказательства и допуск](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md). AUD-23 документационно согласован, технические гарантии и CI открыты. OQ-CT-02 не закрыт.
 
 Итог AUD-24: FN-01–07 концептуально согласованы; [документационная оценка](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md) Ready for Review (Готово к рассмотрению). AUD-24 In Progress (В работе) до завершения FN-06. Технический допуск не подтверждён; OQ-CT-02 открыт. Далее TD-01.
+
+
+**Актуальное решение 02.12.2026:** FIN-01–06 завершены в документационном объёме; закрытие CT001-AUD-24 обусловлено успешным CI пакета закрытия. [Итог и остаточные задачи](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md). Технические TD/PoC и OQ-CT-02 остаются открытыми; следующий предмет — CT-014. Предыдущие записи отражают историю, а не текущую очередь аудита.

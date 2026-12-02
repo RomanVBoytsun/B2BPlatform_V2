@@ -96,3 +96,6 @@ AUD-21: LT-01–04 и условный fencing A согласованы. [Пак
 AUD-21: ET-01–05 согласованы. [Итоговая оценка](../../02-architecture/02-domain-model/joining-contract-traceability/transaction-documentation-assessment.md): 19/19 TX согласованы, 228 кандидатных JC, 18 переданных CT-V плюс CT-V26. Исправлен прежний подсчёт 17. CI и испытания открыты.
 
 CT001-AUD-22 — In Progress (В работе): [реестр безопасности](../../02-architecture/02-domain-model/joining-contract-traceability/security-audit.md), 8 групп ST, 33/33 CT-V распределены, Markdown/JSON 8/8. Следующий пакет ST-01/02.
+
+
+**Актуальное решение 02.12.2026:** FIN-01–06 завершены в документационном объёме; закрытие CT001-AUD-24 обусловлено успешным CI пакета закрытия. [Итог и остаточные задачи](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md). Технические TD/PoC и OQ-CT-02 остаются открытыми; следующий предмет — CT-014. Предыдущие записи отражают историю, а не текущую очередь аудита.
