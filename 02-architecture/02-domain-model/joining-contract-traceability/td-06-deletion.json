@@ -1,0 +1,112 @@
+{
+  "id": "TD-06",
+  "status": "Open (Открыто)",
+  "detail_status": "In Progress (В работе)",
+  "topics": [
+    {
+      "id": "DL-T01",
+      "title": "Концептуальная модель контролируемого удаления",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T02",
+      "title": "Основания удаления и нормативы хранения",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T03",
+      "title": "Заявка и независимые подтверждения",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T04",
+      "title": "Deletion Commit Barrier — граница начала защищённого исполнения",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T05",
+      "title": "Fencing — защита от устаревших исполнителей",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T06",
+      "title": "Точка необратимости",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T07",
+      "title": "Неопределённый результат удаления",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T08",
+      "title": "Подтверждение вывода из эксплуатации",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DL-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "deletion_model": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DL-I01",
+        "criterion": "Истечение срока хранения не разрешает автоматическое удаление",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-I02",
+        "criterion": "Подтверждение C3 не является точкой необратимости",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-I03",
+        "criterion": "Deletion Commit Barrier и фактическая точка необратимости разделены",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-I04",
+        "criterion": "До точки необратимости возможна контролируемая отмена при доказанной безопасности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-I05",
+        "criterion": "Неизвестный результат не считается успешным удалением",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-I06",
+        "criterion": "Архив не является основанием штатной реактивации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DL-I07",
+        "criterion": "Новый tenant_id не создаётся автоматически до подтверждения завершения вывода",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-06-deletion-lifecycle.svg",
+    "source_refs": [
+      "JC-331–JC-360",
+      "DC-V01–DC-V20",
+      "TX-09–TX-12",
+      "LT-03",
+      "LT-04"
+    ],
+    "scope": "Концептуальная последовательность; DC-V20 и подтверждение фактических результатов относятся к завершению, а не предварительному допуску; неизвестность возможна и до установленной точки необратимости."
+  },
+  "next_package": "DL-T02/03: нормативы хранения, основания удаления и независимые подтверждения",
+  "verification_status": "Not Run (Не выполнено)"
+}
