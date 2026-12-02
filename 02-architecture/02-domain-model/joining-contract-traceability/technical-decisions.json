@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "source": "traceability.json",
   "audit": "CT001-AUD-19",
   "status": "In Progress (В работе)",
@@ -7,7 +7,9 @@
     "Связи наследуются по тематическим группам и являются кандидатными, не индивидуально подтверждёнными.",
     "Ответственные и зависимости подлежат назначению; пустой список зависимостей не означает их отсутствие.",
     "Приоритеты аудита не изменяют нормативную классификацию операций.",
-    "Критерии закрытия предварительные; исходные критерии PoC не изменяются."
+    "Критерии закрытия предварительные; исходные критерии PoC не изменяются.",
+    "Дополнительные связи ADR/PoC сверены с §19–20 исходных требований; не доказательство реализации. Роли и зависимости предложены, персональные ответственные не назначены.",
+    "Индивидуально рассмотрен пакет JC-01–30; связи по TG остаются кандидатными. Отсутствие связи не означает неприменимость."
   ],
   "records": [
     {
@@ -271,7 +273,29 @@
       "blocked_scope": "Регистрация и юридические переходы",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "PO/BA + юрист",
+      "candidate_dependencies": [],
+      "individually_reviewed_rule_ids": [
+        "JC-02",
+        "JC-03",
+        "JC-09",
+        "JC-10",
+        "JC-12",
+        "JC-13",
+        "JC-21",
+        "JC-25",
+        "JC-26",
+        "JC-27",
+        "JC-28"
+      ],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-014",
+          "rationale": "Идентичность организации и исправление привязки"
+        }
+      ],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-02",
@@ -473,7 +497,26 @@
       "blocked_scope": "Критические операции",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "Архитектор безопасности",
+      "candidate_dependencies": [
+        "TD-01"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-14",
+        "JC-20",
+        "JC-22",
+        "JC-23",
+        "JC-24",
+        "JC-25"
+      ],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-005",
+          "rationale": "IAM, единый Realm и отзыв; PoC-3"
+        }
+      ],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-03",
@@ -845,7 +888,20 @@
       "blocked_scope": "Конкурентные изменения",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "Технический руководитель",
+      "candidate_dependencies": [
+        "TD-01",
+        "TD-02"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-02",
+        "JC-07",
+        "JC-28",
+        "JC-30"
+      ],
+      "additional_adr_candidates": [],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-04",
@@ -1089,7 +1145,36 @@
       "blocked_scope": "Доступ к рабочему пространству",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "Архитектор безопасности",
+      "candidate_dependencies": [
+        "TD-01",
+        "TD-02"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-11",
+        "JC-14",
+        "JC-20"
+      ],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-005",
+          "rationale": "IAM, единый Realm и отзыв; PoC-3"
+        },
+        {
+          "id": "ADR-006",
+          "rationale": "Каскад гостевого доступа и независимые основания"
+        },
+        {
+          "id": "ADR-016",
+          "rationale": "Договорная авторизация и generation"
+        },
+        {
+          "id": "ADR-019",
+          "rationale": "Смежный клиентский интерфейс; применимость по каскаду и доступу"
+        }
+      ],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-05",
@@ -1260,7 +1345,39 @@
       "blocked_scope": "Активация тенанта",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "DevOps/DBA + технический руководитель",
+      "candidate_dependencies": [
+        "TD-02",
+        "TD-03",
+        "TD-04"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-04",
+        "JC-15",
+        "JC-16",
+        "JC-18",
+        "JC-19",
+        "JC-20",
+        "JC-29",
+        "JC-30"
+      ],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-008",
+          "rationale": "Восстановление действующего тенанта; архив удалённого тенанта отдельно"
+        },
+        {
+          "id": "ADR-012",
+          "rationale": "Кандидатная инфраструктурная зависимость секретов"
+        }
+      ],
+      "additional_poc_candidates": [
+        {
+          "id": "PoC-5",
+          "rationale": "Восстановление действующего тенанта; не разрешает реактивацию Decommissioned. RTO ≤ 4 ч, RPO ≤ 1 ч."
+        }
+      ]
     },
     {
       "id": "TD-06",
@@ -1491,7 +1608,16 @@
       "blocked_scope": "Необратимое удаление",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "DevOps/DBA + архитектор безопасности",
+      "candidate_dependencies": [
+        "TD-03",
+        "TD-04",
+        "TD-05"
+      ],
+      "individually_reviewed_rule_ids": [],
+      "additional_adr_candidates": [],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-07",
@@ -1692,7 +1818,25 @@
       "blocked_scope": "Корректировки и история",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "Главный архитектор + PO/BA",
+      "candidate_dependencies": [
+        "TD-01",
+        "TD-02",
+        "TD-03"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-01",
+        "JC-05",
+        "JC-25"
+      ],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-014",
+          "rationale": "Идентичность организации и исправление привязки"
+        }
+      ],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-08",
@@ -1916,7 +2060,19 @@
       "blocked_scope": "Асинхронные взаимодействия",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "Технический руководитель",
+      "candidate_dependencies": [
+        "TD-03"
+      ],
+      "individually_reviewed_rule_ids": [],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-012",
+          "rationale": "Кандидатная инфраструктурная зависимость секретов"
+        }
+      ],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-09",
@@ -2025,7 +2181,20 @@
       "blocked_scope": "Архив и выдача документов",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "DevOps/DBA + юрист",
+      "candidate_dependencies": [
+        "TD-02",
+        "TD-06"
+      ],
+      "individually_reviewed_rule_ids": [],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-008",
+          "rationale": "Восстановление действующего тенанта; архив удалённого тенанта отдельно"
+        }
+      ],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-10",
@@ -2273,7 +2442,18 @@
       "blocked_scope": "Эксплуатационные нормативы",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "PO/BA + DevOps/DBA",
+      "candidate_dependencies": [
+        "TD-01",
+        "TD-02"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-27",
+        "JC-28"
+      ],
+      "additional_adr_candidates": [],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-11",
@@ -2432,7 +2612,30 @@
       "blocked_scope": "Внешние взаимодействия",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "Технический руководитель",
+      "candidate_dependencies": [
+        "TD-01",
+        "TD-02"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-21"
+      ],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-005",
+          "rationale": "IAM, единый Realm и отзыв; PoC-3"
+        },
+        {
+          "id": "ADR-012",
+          "rationale": "Кандидатная инфраструктурная зависимость секретов"
+        },
+        {
+          "id": "ADR-019",
+          "rationale": "Смежный клиентский интерфейс; применимость по каскаду и доступу"
+        }
+      ],
+      "additional_poc_candidates": []
     },
     {
       "id": "TD-12",
@@ -2509,7 +2712,65 @@
       "blocked_scope": "Финальная DDD-модель",
       "dependencies": [],
       "evidence_references": [],
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "proposed_responsible_role": "Главный архитектор",
+      "candidate_dependencies": [
+        "TD-01",
+        "TD-02"
+      ],
+      "individually_reviewed_rule_ids": [
+        "JC-03",
+        "JC-04",
+        "JC-06",
+        "JC-08",
+        "JC-09",
+        "JC-15",
+        "JC-16",
+        "JC-17"
+      ],
+      "additional_adr_candidates": [
+        {
+          "id": "ADR-014",
+          "rationale": "Идентичность организации и исправление привязки"
+        }
+      ],
+      "additional_poc_candidates": []
     }
-  ]
+  ],
+  "individual_review": {
+    "reviewed_rule_ids": [
+      "JC-01",
+      "JC-02",
+      "JC-03",
+      "JC-04",
+      "JC-05",
+      "JC-06",
+      "JC-07",
+      "JC-08",
+      "JC-09",
+      "JC-10",
+      "JC-11",
+      "JC-12",
+      "JC-13",
+      "JC-14",
+      "JC-15",
+      "JC-16",
+      "JC-17",
+      "JC-18",
+      "JC-19",
+      "JC-20",
+      "JC-21",
+      "JC-22",
+      "JC-23",
+      "JC-24",
+      "JC-25",
+      "JC-26",
+      "JC-27",
+      "JC-28",
+      "JC-29",
+      "JC-30"
+    ],
+    "status": "In Progress (В работе)",
+    "method": "Сверка текста канонических JC с тематикой TD; не проверка технической реализации"
+  }
 }
