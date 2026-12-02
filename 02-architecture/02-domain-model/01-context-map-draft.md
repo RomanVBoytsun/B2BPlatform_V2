@@ -52,3 +52,7 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 ## CT-014 — предварительное логическое разделение ответственности
 
 Согласованы принципы: плановое и заявочное возникновение работ; договор как авторитетный источник состава услуг; отдельный финансовый контур; логическое DDD-разделение без утверждения микросервисов. Кандидаты областей: Owner Business / Contract Management, Service Fulfilment, SLA Management, Service Acceptance, Financial Settlement. Это рабочая декомпозиция ответственности; окончательные Bounded Context, агрегаты, владение данными, Published Language и сервисные границы подлежат DDD-проработке. См. [CT-014](07-it-outsourcing-contract.md) и [схему исполнения](../diagrams/ct-014-service-fulfilment.svg).
+
+## CT-014 — согласованная модель исполнения
+
+Согласованы два инициирующих потока: плановые обязательства и заявочное/событийное исполнение. Договорная позиция непосредственно задаёт состав услуги и условия; глобальный каталог необязателен. Финансовый контур логически отделён от исполнения и получает подтверждённые данные через явный контракт. Кандидаты ответственности: Owner Business / Contract Management, Service Fulfilment, SLA Management, Service Acceptance, Financial Settlement. Это логическое разделение, не утверждение микросервисов. Подробности: [CT-014](07-it-outsourcing-contract.md), [модель исполнения](../diagrams/ct-014-execution-model.svg).
