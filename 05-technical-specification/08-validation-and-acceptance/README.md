@@ -7,3 +7,5 @@
 [К техническому заданию](../README.md)
 
 [Реестр аудита PoC-1–8 (CT001-AUD-20)](../../06-development/02-proof-of-concept/poc-audit.md) — документарная сверка, не подтверждение приёмки.
+
+[Матрица допуска компонентов по §23](../../06-development/02-proof-of-concept/poc-admission-matrix.md) — допуск Not Confirmed (Не подтверждено).
