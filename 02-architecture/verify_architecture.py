@@ -14,6 +14,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = ROOT / "02-architecture/02-domain-model"
 DIAGRAMS = DOMAIN.parent / "diagrams"
+sys.dont_write_bytecode = True
 sys.path.insert(0, str(DOMAIN))
 from verify_joining_images import inspect
 
