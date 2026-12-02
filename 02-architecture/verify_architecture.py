@@ -18,6 +18,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(DOMAIN))
 from verify_joining_images import inspect
 from verify_md_json import audit_md_json
+from verify_navigation import audit_navigation
 
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
@@ -170,11 +171,13 @@ def main():
         report["images"]=audit_images()
         report["links"]=audit_links()
         report["md_json"]=audit_md_json(ROOT)
+        files=[ROOT/p for p in git("ls-files","-z").decode("utf-8").split("\0") if p.lower().endswith(".md") and (ROOT/p).is_file()]
+        report["navigation"]=audit_navigation(ROOT,files,markdown)
         report["passed"]=not(report["dirty"] or report["images"]["failed"] or report["images"]["errors"] or report["links"]["errors"] or report["md_json"]["errors"])
     except (OSError,ValueError,KeyError,TypeError,ET.ParseError,subprocess.CalledProcessError) as exc:
         report.update(passed=False,fatal=str(exc))
     args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(json.dumps({k:v for k,v in report.items() if k not in ("images","links")},ensure_ascii=False))
+    print(json.dumps({k:v for k,v in report.items() if k not in ("images","links","navigation")},ensure_ascii=False))
     if "images" in report:
         print("Images:",report["images"]["passed"],"/",report["images"]["total"])
         for error in report["images"]["errors"]:
@@ -182,6 +185,9 @@ def main():
         print("Image warnings:",sum(len(x["warnings"]) for x in report["images"]["results"]))
     if "links" in report:
         print("Local links:",report["links"]["local_links"],"errors:",len(report["links"]["errors"]),"warnings:",len(report["links"]["warnings"]))
+    if "navigation" in report:
+        nav=report["navigation"]
+        print("Navigation:",json.dumps({k:v for k,v in nav.items() if k != "graph"},ensure_ascii=False))
     return 0 if report["passed"] else 1
 
 if __name__=="__main__":
