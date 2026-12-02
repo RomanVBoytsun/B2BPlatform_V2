@@ -43,7 +43,7 @@
         "CT-V10",
         "CT-V36"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -53,7 +53,7 @@
         "CT-V03",
         "CT-V44"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -375,6 +375,110 @@
       ]
     }
   ],
-  "next_package": "DD-01/02: идентичность, версионность и независимые жизненные циклы",
-  "diagram": "ddd-audit-boundaries.svg"
+  "next_package": "DD-03/04: процессы подключения, реактивации, согласованность состояний и владение данными",
+  "diagram": "ddd-audit-boundaries.svg",
+  "checks": [
+    {
+      "id": "DD-01.01",
+      "criterion": "Неизменность contract_id при пролонгации и корректировке того же договора",
+      "jc_refs": "JC-36, JC-257",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-01.02",
+      "criterion": "Новый contract_id при замене договора",
+      "jc_refs": "JC-41",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-01.03",
+      "criterion": "Самостоятельная идентичность дополнительных соглашений",
+      "jc_refs": "JC-03, JC-31–32",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-01.04",
+      "criterion": "Неизменность подписанных оригиналов",
+      "jc_refs": "JC-34",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-01.05",
+      "criterion": "Версионность применимых договорных условий",
+      "jc_refs": "JC-35",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-01.06",
+      "criterion": "Сохранение organization_id",
+      "jc_refs": "JC-06, JC-44, JC-92",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-01.07",
+      "criterion": "Разграничение прежнего и нового tenant_id",
+      "jc_refs": "JC-95, JC-115–118",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-02.01",
+      "criterion": "Независимость жизненных циклов договора, тенанта, статуса Пользователя и процессов",
+      "jc_refs": "JC-08–18, JC-139–141, JC-148",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-02.02",
+      "criterion": "Отсутствие универсального статуса организации",
+      "jc_refs": "JC-302",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-02.03",
+      "criterion": "Сохранение исходной даты прекращения эксплуатации при отмене реактивации",
+      "jc_refs": "JC-231–232",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "identity_matrix": [
+    {
+      "operation": "Пролонгация",
+      "contract_id": "Сохраняется",
+      "organization_id": "Сохраняется",
+      "tenant_id": "Сохраняется"
+    },
+    {
+      "operation": "Дополнительное соглашение",
+      "contract_id": "Сохраняется",
+      "organization_id": "Сохраняется",
+      "tenant_id": "Сохраняется"
+    },
+    {
+      "operation": "Непрерывная замена",
+      "contract_id": "Новый",
+      "organization_id": "Сохраняется",
+      "tenant_id": "Сохраняется"
+    },
+    {
+      "operation": "Реактивация существующего тенанта",
+      "contract_id": "По договорному основанию",
+      "organization_id": "Сохраняется",
+      "tenant_id": "Сохраняется"
+    },
+    {
+      "operation": "Повторное подключение после Decommissioned (Выведен из эксплуатации)",
+      "contract_id": "По договорному основанию",
+      "organization_id": "Сохраняется",
+      "tenant_id": "Новый"
+    }
+  ]
 }
