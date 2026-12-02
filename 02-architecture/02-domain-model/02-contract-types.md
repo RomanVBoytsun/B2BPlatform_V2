@@ -90,4 +90,6 @@ Owner Business размещается в отдельной логической
 
 [Последовательность проработки типов](contract-development-standard.md) — Accepted (Согласовано).
 
-[CT-002, CT-003, CT-012 — комплексная проработка](10-transport-contract-group.md) — Draft (Черновик).
+[CT-002, CT-003, CT-012 — комплексная проработка](10-transport-contract-group.md) — Accepted (Согласовано), TR/FF/WP-01–15; аудит открыт.
+
+[CT-004, CT-008 — ремонт и обслуживание](11-wagon-maintenance-contract-group.md) — Draft (Черновик).

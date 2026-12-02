@@ -277,3 +277,7 @@ A04-01–09 согласованы, применены к DDD-паспорту, 
 ## 02.12.2026 — CT-015 и перевозочная группа
 
 45 правил CT-015 согласованы; [модель](../../02-architecture/02-domain-model/08-onec-support-contract.md) актуализирована. [OB-C01–09](../../02-architecture/02-domain-model/09-owner-business-common-model.md) и [45 предложений CT-002/003/012](../../02-architecture/02-domain-model/10-transport-contract-group.md) — Draft (Черновик). Аудиты CT-014/015, рендер, CI и PoC открыты.
+
+## 02.12.2026 — Owner Business, перевозочная группа, ремонт и обслуживание
+
+OB-C01–09 и TR/FF/WP-01–15 согласованы и применены. [Owner Business](../../02-architecture/02-domain-model/09-owner-business-common-model.md), [перевозочная группа](../../02-architecture/02-domain-model/10-transport-contract-group.md). [CT-004/008](../../02-architecture/02-domain-model/11-wagon-maintenance-contract-group.md) — Draft (Черновик), 34 предложения. Аудиты, рендер, CI и PoC открыты.

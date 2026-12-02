@@ -389,4 +389,6 @@
 
 - [owner-business-ct014-ct015.svg](owner-business-ct014-ct015.svg) — кандидаты общих логических областей Owner Business; не C4 L2.
 
-- [transport-contract-group.svg](transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012; Draft (Черновик).
+- [transport-contract-group.svg](transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012; Accepted (Согласовано).
+
+- [wagon-maintenance-contract-group.svg](wagon-maintenance-contract-group.svg) — CT-004/008, самостоятельные услуги и общие инварианты; Draft (Черновик).

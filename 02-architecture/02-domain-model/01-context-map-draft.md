@@ -69,4 +69,8 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 ## CT-014 / CT-015 — совместная оценка
 
-Оба типа концептуально согласованы; [OB-C01–09](09-owner-business-common-model.md) — Draft (Черновик). [CT-002/003/012](10-transport-contract-group.md) — кандидаты Tenant Business, не утверждённые BC.
+Оба типа концептуально согласованы; [OB-C01–09](09-owner-business-common-model.md) — Accepted (Согласовано), логические общие возможности. [CT-002/003/012](10-transport-contract-group.md) — согласованная концептуальная модель Tenant Business, не утверждённые BC.
+
+## CT-004 / CT-008 — ремонт и обслуживание
+
+[Предложения WR/WC-01–15 и MW-01–04](11-wagon-maintenance-contract-group.md) — Draft (Черновик); общие кандидаты договорного ядра, реестра вагонов, приёмки и расчётов, специализированные факты ремонта и очистки. Авторитет операционной занятости и физические границы открыты.
