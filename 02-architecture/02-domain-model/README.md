@@ -180,3 +180,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Управление доверенностями — TD-P10](../41-prototype-technical-design.md) — согласовано включение в прототип, 14-й функциональный блок.
 
 [Contract Management — состав работы с договорами](43-contract-management-coverage.md) — согласовано 03.12.2026.
+
+[Numbering Management — управление нумераторами](44-numbering-management.md) — согласовано для прототипа и целевой версии.
