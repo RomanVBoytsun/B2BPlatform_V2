@@ -90,3 +90,5 @@ AUD-21, пакет 1: [договорные транзакции](../../02-archi
 AUD-21: вариант A согласован условно. [Пакет 2](../../02-architecture/02-domain-model/joining-contract-traceability/transaction-review-02.md), 8/19 групп детализированы, AT-01–03 ожидают согласования; испытания Not Run (Не выполнено). Следующий пакет — TX-06/07/08/09/10/11/12.
 
 AUD-21: AT-01–03 согласованы. [Пакет 3](../../02-architecture/02-domain-model/joining-contract-traceability/transaction-review-03.md): 15/19 групп детализированы, LT-01–04 и варианты fencing ожидают согласования. Испытания Not Run (Не выполнено), CI и визуальная проверка SVG не подтверждены. Следующий пакет — TX-14/15/16/18.
+
+AUD-21: LT-01–04 и условный fencing A согласованы. [Пакет 4](../../02-architecture/02-domain-model/joining-contract-traceability/transaction-review-04.md): 19/19 групп детализированы, 228 уникальных кандидатных JC, Markdown/JSON 19/19; ET-01–05 ожидают согласования. Испытания Not Run (Не выполнено), CI и визуальная проверка SVG не подтверждены. Следующий шаг — итоговая оценка AUD-21.
