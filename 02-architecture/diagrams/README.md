@@ -380,3 +380,5 @@
 - [ct-014-ddd-service-options.svg](ct-014-ddd-service-options.svg) — варианты сервисных границ и эволюция CT-014.
 
 - [ct-014-planned-obligation-identity.svg](ct-014-planned-obligation-identity.svg) — A02-05 / TX-02, уникальность планового обязательства при смене версии.
+
+- [ct-014-ddd-state-transitions.svg](ct-014-ddd-state-transitions.svg) — базовые переходы A03-02–05, отдельно от перечня состояний.

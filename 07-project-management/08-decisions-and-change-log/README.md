@@ -253,3 +253,7 @@ A01-01–05 согласованы; AUD-01 закрыт в объёме перв
 ## 02.12.2026 — CT014-AUD-02 / AUD-03
 
 A02-01–07 согласованы и применены к CT-014, TX-02; AUD-02 закрыт в документарном объёме. [Протокол](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-02-functional-coverage.md). AUD-03 начат, [A03-01–08](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-03-state-transitions.md) на согласовании. CI, рендер и испытания открыты.
+
+## 02.12.2026 — CT014-AUD-03 / AUD-04
+
+A03-01–08 согласованы; применены базовые переходы, синхронизация названий SVG и порядок §7. [Матрица](../../02-architecture/02-domain-model/contexts/it-outsourcing/state-transitions.md). AUD-03 закрыт концептуально; детализация переходов, проверки и CI открыты. [AUD-04](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-04-aggregates-invariants.md) начат, A04-01–09 — Draft (Черновик).
