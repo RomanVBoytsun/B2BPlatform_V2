@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "DD-R03: сравнительная оценка S1/S2 по ARCH-02",
+  "next_package": "DD-R04: оценка готовности C4 L2",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -882,7 +882,8 @@
   "additional_diagrams": [
     "ddd-audit-consistency.svg",
     "ddd-audit-context-interaction.svg",
-    "ddd-audit-context-map.svg"
+    "ddd-audit-context-map.svg",
+    "ddd-audit-service-evolution.svg"
   ],
   "service_options": [
     {
@@ -1387,12 +1388,12 @@
     {
       "id": "DD-R03",
       "task": "Сравнительная оценка S1/S2 по ARCH-02",
-      "status": "In Progress (В работе)"
+      "status": "Approved (Согласовано)"
     },
     {
       "id": "DD-R04",
       "task": "Проверить готовность к C4 L2 без преждевременного утверждения сервисных границ",
-      "status": "Pending (Ожидает выполнения)"
+      "status": "In Progress (В работе)"
     }
   ],
   "aggregate_candidates": [
@@ -1543,5 +1544,67 @@
       "mechanism": "Изоляция",
       "principle": "Запрет прямого изменения чужих авторитетных данных"
     }
-  ]
+  ],
+  "service_boundary_evaluation": {
+    "status": "Approved (Согласовано)",
+    "decision_scope": "Working Hypothesis (Рабочая гипотеза)",
+    "criteria": [
+      {
+        "criterion": "Независимое масштабирование",
+        "s1": "Ограничено",
+        "s2": "Возможно"
+      },
+      {
+        "criterion": "Изоляция отказов",
+        "s1": "Частичная",
+        "s2": "Потенциально выше"
+      },
+      {
+        "criterion": "Независимое развёртывание",
+        "s1": "Ограничено",
+        "s2": "Возможно"
+      },
+      {
+        "criterion": "Владение данными",
+        "s1": "Логически обособленное",
+        "s2": "Логически обособленное"
+      },
+      {
+        "criterion": "Транзакционная согласованность",
+        "s1": "Потенциально проще",
+        "s2": "Потенциально сложнее"
+      },
+      {
+        "criterion": "Границы безопасности",
+        "s1": "Требуют проверки",
+        "s2": "Требуют проверки"
+      },
+      {
+        "criterion": "Эксплуатационные затраты",
+        "s1": "Потенциально ниже",
+        "s2": "Потенциально выше"
+      },
+      {
+        "criterion": "Подтверждённая необходимость выделения",
+        "s1": "Не требуется",
+        "s2": "Пока отсутствует"
+      }
+    ],
+    "stages": [
+      {
+        "stage": "Prototype",
+        "hypothesis": "S1 — предпочтительная рабочая гипотеза"
+      },
+      {
+        "stage": "MVP",
+        "hypothesis": "S1 — рабочая гипотеза; проверка нагрузки, транзакций и изоляции"
+      },
+      {
+        "stage": "Production",
+        "hypothesis": "Повторная оценка S1/S2 по измеримой потребности"
+      }
+    ],
+    "final_boundary": "Open (Открыто)",
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
