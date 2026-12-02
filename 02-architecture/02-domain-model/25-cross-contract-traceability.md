@@ -1,56 +1,57 @@
 # Сквозная трассировка 225 ячеек — TRM
 
-**Статус:** Draft (Черновик), первичная индексация, не полная трассируемость. Базовый SHA 4a77961d4ed9e2ad0c902235766f6b7a15cbd4f8. Все 225 строк Partially Mapped (Частично сопоставлено); применимость унаследована из CM, кандидаты владельцев и VT — ориентиры, не подтверждённая семантическая связь. VT не выполнены. Для CT-001/014/015 точные ID предстоит извлечь из действующих паспортов. Сокращения CP/OB/TB — контуры; DP — паспорта; UM — группы правил.
+**Статус:** Draft (Черновик), первичная индексация, не полная трассируемость. Базовый SHA 4a77961d4ed9e2ad0c902235766f6b7a15cbd4f8. Все 225 строк Partially Mapped (Частично сопоставлено); применимость унаследована из CM, кандидаты владельцев и VT — ориентиры, не подтверждённая семантическая связь. VT не выполнены. Точные ссылки проверены для 224 строк; оставшиеся пробелы обозначены отдельно. Сокращения CP/OB/TB — контуры; DP — паспорта; UM — группы правил.
 
 [CM](16-cross-contract-domain-matrix.md) · [DP](19-ddd-domain-passports.md) · [VT](24-ddd-verification-register.md)
 
+
 | ID | CT | Раздел | Прим. | Контур | Кандидат владельца | Документ / правило | Общий ориентир | Кандидат VT | Статус |
 |---|---|---|---|---|---|---|---|---|---|
-| TRM-001-01 | CT-001 | Бизнес-модель | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-02 | CT-001 | Роли | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-03 | CT-001 | Юридические факты | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-04 | CT-001 | Жизненный цикл | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-05 | CT-001 | Безопасность | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-06 | CT-001 | Обязательства | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-07 | CT-001 | Исполнение | C | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-08 | CT-001 | SLA | — | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-09 | CT-001 | Приёмка | C | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-10 | CT-001 | Финансы | C | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-11 | CT-001 | Агрегаты | S | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-12 | CT-001 | Команды и события | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-13 | CT-001 | Транзакции | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-14 | CT-001 | Сервисные границы | S | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-15 | CT-001 | Аудит | A | CP | DP-04/05/06 (уточнить) | [уточнить точный ID](contexts/joining-contracts/README.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-01 | CT-014 | Бизнес-модель | A | OB | DP-09 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-02 | CT-014 | Роли | A | OB | DP-09 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-03 | CT-014 | Юридические факты | A | OB | DP-09 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-04 | CT-014 | Жизненный цикл | A | OB | DP-09 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-05 | CT-014 | Безопасность | A | OB | DP-02/06/09 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-06 | CT-014 | Обязательства | A | OB | DP-09/10 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-07 | CT-014 | Исполнение | A | OB | DP-10 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-08 | CT-014 | SLA | A | OB | DP-11 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-09 | CT-014 | Приёмка | A | OB | DP-12 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-10 | CT-014 | Финансы | A | OB | DP-13 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-11 | CT-014 | Агрегаты | A | OB | DP-09–13 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-12 | CT-014 | Команды и события | A | OB | DP-09–13 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-13 | CT-014 | Транзакции | A | OB | DP-09–13 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-14 | CT-014 | Сервисные границы | A | OB | DP-09–13 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-15 | CT-014 | Аудит | A | OB | DP-26 | [уточнить точный ID](07-it-outsourcing-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-01 | CT-015 | Бизнес-модель | A | OB | DP-09 | [уточнить точный ID](08-onec-support-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-02 | CT-015 | Роли | A | OB | DP-09 | [уточнить точный ID](08-onec-support-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-03 | CT-015 | Юридические факты | A | OB | DP-09 | [уточнить точный ID](08-onec-support-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-04 | CT-015 | Жизненный цикл | A | OB | DP-09 | [уточнить точный ID](08-onec-support-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-05 | CT-015 | Безопасность | A | OB | DP-02/06/09 | [уточнить точный ID](08-onec-support-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-06 | CT-015 | Обязательства | A | OB | DP-09/10; профиль DP-22 | [уточнить точный ID](08-onec-support-contract.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-07 | CT-015 | Исполнение | A | OB | DP-10; профиль DP-22 | [уточнить точный ID](08-onec-support-contract.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-08 | CT-015 | SLA | A | OB | DP-11 | [уточнить точный ID](08-onec-support-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-09 | CT-015 | Приёмка | A | OB | DP-12 | [уточнить точный ID](08-onec-support-contract.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-10 | CT-015 | Финансы | A | OB | DP-13 | [уточнить точный ID](08-onec-support-contract.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-11 | CT-015 | Агрегаты | A | OB | DP-09–13; профиль DP-22 | [уточнить точный ID](08-onec-support-contract.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-12 | CT-015 | Команды и события | A | OB | DP-09–13; профиль DP-22 | [уточнить точный ID](08-onec-support-contract.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-13 | CT-015 | Транзакции | A | OB | DP-09–13; профиль DP-22 | [уточнить точный ID](08-onec-support-contract.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-14 | CT-015 | Сервисные границы | A | OB | DP-09–13; профиль DP-22 | [уточнить точный ID](08-onec-support-contract.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-15 | CT-015 | Аудит | A | OB | DP-26 | [уточнить точный ID](08-onec-support-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-01 | CT-001 | Бизнес-модель | A | CP | DP-04/05/06 (уточнить) | [JC-02](05-joining-contract.md), [JC-29](05-joining-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-02 | CT-001 | Роли | A | CP | DP-04/05/06 (уточнить) | [JC-23](05-joining-contract.md), [JC-24](05-joining-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-03 | CT-001 | Юридические факты | A | CP | DP-04/05/06 (уточнить) | [JC-21](05-joining-contract.md), [JC-25](05-joining-contract.md), [JC-35](05-joining-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-04 | CT-001 | Жизненный цикл | A | CP | DP-04/05/06 (уточнить) | [JC-08](05-joining-contract.md), [JC-09](05-joining-contract.md), [JC-10](05-joining-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-05 | CT-001 | Безопасность | A | CP | DP-04/05/06 (уточнить) | [JC-14](05-joining-contract.md), [JC-74](05-joining-contract.md), [JC-75](05-joining-contract.md), [JC-80](05-joining-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-06 | CT-001 | Обязательства | A | CP | DP-04/05/06 (уточнить) | [JC-29](05-joining-contract.md), [JC-30](05-joining-contract.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-07 | CT-001 | Исполнение | C | CP | DP-04/05/06 (уточнить) | [JC-15](05-joining-contract.md), [JC-16](05-joining-contract.md), [JC-18](05-joining-contract.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-08 | CT-001 | SLA | — | CP | DP-04/05/06 (уточнить) | [JC-49](05-joining-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-09 | CT-001 | Приёмка | C | CP | DP-04/05/06 (уточнить) | [JC-22](05-joining-contract.md), [JC-25](05-joining-contract.md) | UM-09 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-10 | CT-001 | Финансы | C | CP | DP-04/05/06 (уточнить) | нет подтверждённого профильного правила | UM-10 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-11 | CT-001 | Агрегаты | S | CP | DP-04/05/06 (уточнить) | [JC-02](05-joining-contract.md), [JC-07](05-joining-contract.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-12 | CT-001 | Команды и события | A | CP | DP-04/05/06 (уточнить) | [JC-431](05-joining-contract.md), [JC-432](05-joining-contract.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-13 | CT-001 | Транзакции | A | CP | DP-04/05/06 (уточнить) | [JC-07](05-joining-contract.md), [JC-43](05-joining-contract.md), [JC-80](05-joining-contract.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-14 | CT-001 | Сервисные границы | S | CP | DP-04/05/06 (уточнить) | [DD-R04](contexts/joining-contracts/service-boundary-assessment.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-15 | CT-001 | Аудит | A | CP | DP-04/05/06 (уточнить) | [JC-50](05-joining-contract.md), [JC-85](05-joining-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-01 | CT-014 | Бизнес-модель | A | OB | DP-09 | [IT-01](07-it-outsourcing-contract.md), [IT-02](07-it-outsourcing-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-02 | CT-014 | Роли | A | OB | DP-09 | [IT-08](07-it-outsourcing-contract.md), [IT-21](07-it-outsourcing-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-03 | CT-014 | Юридические факты | A | OB | DP-09 | [IT-07](07-it-outsourcing-contract.md), [IT-11](07-it-outsourcing-contract.md), [IT-12](07-it-outsourcing-contract.md), [IT-13](07-it-outsourcing-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-04 | CT-014 | Жизненный цикл | A | OB | DP-09 | [IT-15](07-it-outsourcing-contract.md), [IT-19](07-it-outsourcing-contract.md), [IT-20](07-it-outsourcing-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-05 | CT-014 | Безопасность | A | OB | DP-02/06/09 | [IT-25](07-it-outsourcing-contract.md), [IT-27](07-it-outsourcing-contract.md), [IT-34](07-it-outsourcing-contract.md), [IT-35](07-it-outsourcing-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-06 | CT-014 | Обязательства | A | OB | DP-09/10 | [IT-37](07-it-outsourcing-contract.md), [IT-38](07-it-outsourcing-contract.md), [TX-02](contexts/it-outsourcing/transactions.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-07 | CT-014 | Исполнение | A | OB | DP-10 | [IT-39](07-it-outsourcing-contract.md), [IT-40](07-it-outsourcing-contract.md), [IT-41](07-it-outsourcing-contract.md), [TX-04](contexts/it-outsourcing/transactions.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-08 | CT-014 | SLA | A | OB | DP-11 | [IT-62](07-it-outsourcing-contract.md), [IT-63](07-it-outsourcing-contract.md), [IT-64](07-it-outsourcing-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-09 | CT-014 | Приёмка | A | OB | DP-12 | [IT-66](07-it-outsourcing-contract.md), [IT-67](07-it-outsourcing-contract.md), [TX-06](contexts/it-outsourcing/transactions.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-10 | CT-014 | Финансы | A | OB | DP-13 | [IT-68](07-it-outsourcing-contract.md), [IT-69](07-it-outsourcing-contract.md), [IT-71](07-it-outsourcing-contract.md), [TX-08](contexts/it-outsourcing/transactions.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-11 | CT-014 | Агрегаты | A | OB | DP-09–13 | [IT-DDD-01](contexts/it-outsourcing/README.md), [IT-DDD-04](contexts/it-outsourcing/README.md), [IT-DDD-06](contexts/it-outsourcing/README.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-12 | CT-014 | Команды и события | A | OB | DP-09–13 | [IT-DDD-11](contexts/it-outsourcing/commands-events.md), [IT-DDD-13](contexts/it-outsourcing/commands-events.md), [IT-DDD-16](contexts/it-outsourcing/commands-events.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-13 | CT-014 | Транзакции | A | OB | DP-09–13 | [IT-DDD-31](contexts/it-outsourcing/transactions.md), [IT-DDD-34](contexts/it-outsourcing/transactions.md), [IT-DDD-39](contexts/it-outsourcing/transactions.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-14 | CT-014 | Сервисные границы | A | OB | DP-09–13 | [IT-DDD-51](contexts/it-outsourcing/service-boundary-assessment.md), [IT-DDD-52](contexts/it-outsourcing/service-boundary-assessment.md), [IT-DDD-60](contexts/it-outsourcing/service-boundary-assessment.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-15 | CT-014 | Аудит | A | OB | DP-26 | [IT-DDD-40](contexts/it-outsourcing/transactions.md), [IT-36](07-it-outsourcing-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-01 | CT-015 | Бизнес-модель | A | OB | DP-09 | [1C-D01-01](08-onec-support-contract.md), [1C-D01-02](08-onec-support-contract.md), [1C-D01-03](08-onec-support-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-02 | CT-015 | Роли | A | OB | DP-09 | [1C-D02-01](08-onec-support-contract.md), [1C-D02-02](08-onec-support-contract.md), [1C-D02-03](08-onec-support-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-03 | CT-015 | Юридические факты | A | OB | DP-09 | [1C-D03-01](08-onec-support-contract.md), [1C-D03-02](08-onec-support-contract.md), [1C-D03-03](08-onec-support-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-04 | CT-015 | Жизненный цикл | A | OB | DP-09 | [1C-D04-01](08-onec-support-contract.md), [1C-D04-02](08-onec-support-contract.md), [1C-D04-03](08-onec-support-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-05 | CT-015 | Безопасность | A | OB | DP-02/06/09 | [1C-D05-01](08-onec-support-contract.md), [1C-D05-02](08-onec-support-contract.md), [1C-D05-03](08-onec-support-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-06 | CT-015 | Обязательства | A | OB | DP-09/10; профиль DP-22 | [1C-D06-01](08-onec-support-contract.md), [1C-D06-02](08-onec-support-contract.md), [1C-D06-03](08-onec-support-contract.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-07 | CT-015 | Исполнение | A | OB | DP-10; профиль DP-22 | [1C-D07-01](08-onec-support-contract.md), [1C-D07-02](08-onec-support-contract.md), [1C-D07-03](08-onec-support-contract.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-08 | CT-015 | SLA | A | OB | DP-11 | [1C-D08-01](08-onec-support-contract.md), [1C-D08-02](08-onec-support-contract.md), [1C-D08-03](08-onec-support-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-09 | CT-015 | Приёмка | A | OB | DP-12 | [1C-D09-01](08-onec-support-contract.md), [1C-D09-02](08-onec-support-contract.md), [1C-D09-03](08-onec-support-contract.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-10 | CT-015 | Финансы | A | OB | DP-13 | [1C-D10-01](08-onec-support-contract.md), [1C-D10-02](08-onec-support-contract.md), [1C-D10-03](08-onec-support-contract.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-11 | CT-015 | Агрегаты | A | OB | DP-09–13; профиль DP-22 | [1C-D11-01](08-onec-support-contract.md), [1C-D11-02](08-onec-support-contract.md), [1C-D11-03](08-onec-support-contract.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-12 | CT-015 | Команды и события | A | OB | DP-09–13; профиль DP-22 | [1C-D12-01](08-onec-support-contract.md), [1C-D12-02](08-onec-support-contract.md), [1C-D12-03](08-onec-support-contract.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-13 | CT-015 | Транзакции | A | OB | DP-09–13; профиль DP-22 | [1C-D13-01](08-onec-support-contract.md), [1C-D13-02](08-onec-support-contract.md), [1C-D13-03](08-onec-support-contract.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-14 | CT-015 | Сервисные границы | A | OB | DP-09–13; профиль DP-22 | [1C-D14-01](08-onec-support-contract.md), [1C-D14-02](08-onec-support-contract.md), [1C-D14-03](08-onec-support-contract.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-15 | CT-015 | Аудит | A | OB | DP-26 | [1C-D15-01](08-onec-support-contract.md), [1C-D15-02](08-onec-support-contract.md), [1C-D15-03](08-onec-support-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-002-01 | CT-002 | Бизнес-модель | A | TB | DP-09 | [TR-01](10-transport-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-002-02 | CT-002 | Роли | A | TB | DP-09 | [TR-02](10-transport-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
 | TRM-002-03 | CT-002 | Юридические факты | A | TB | DP-09 | [TR-03](10-transport-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
@@ -232,24 +233,4 @@
 | TRM-011-14 | CT-011 | Сервисные границы | S | TB | DP-09–13; профиль DP-21 | [DS-14](13-wagon-storage-disposal-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
 | TRM-011-15 | CT-011 | Аудит | A | TB | DP-26 | [DS-15](13-wagon-storage-disposal-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
 
-## Правила следующего пакета TR-01–15
-
-- TRM-R01 — Бизнес-модель: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R02 — Роли: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R03 — Юридические факты: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R04 — Жизненный цикл: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R05 — Безопасность: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R06 — Обязательства: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R07 — Исполнение: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R08 — SLA: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R09 — Приёмка: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R10 — Финансы: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R11 — Агрегаты: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R12 — Команды и события: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R13 — Транзакции: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R14 — Сервисные границы: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-- TRM-R15 — Аудит: сверить каждую строку с точным исходным требованием или согласованным расширением; подтвердить владельца, применимость, UC, инвариант, команду/событие (если применимо), TD/PoC, критерий и доказательство; неприменимость обосновать отдельно.
-
-Не считать ссылку на документ доказательством полноты. Для CT-001 SLA — предварительная неприменимость хозяйственного SLA, не технических SLO. Варианты CT-014/015 и CT-002–013 не расширяют MVP автоматически. Существующие CC/IC/RC и CT-001/014 traceability сохраняются. JSON содержит те же 225 строк и пробелы; источник, UC и доказательство не выдуманы.
-
-[Проверка точных ссылок и предложения TM-01–15](26-traceability-verification.md).
+[Согласованные критерии TM](26-traceability-verification.md) · [Пакет семантической проверки SV](27-semantic-traceability-review.md).

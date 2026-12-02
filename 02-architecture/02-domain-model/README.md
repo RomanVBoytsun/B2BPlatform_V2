@@ -151,4 +151,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Сквозная трассировка TRM](25-cross-contract-traceability.md) — Draft (Черновик).
 
-[TM-01–15 — проверка трассировки](26-traceability-verification.md) — Draft (Черновик).
+[TM-01–15 — проверка трассировки](26-traceability-verification.md) — Accepted (Согласовано).
+
+[SV-01–15](27-semantic-traceability-review.md) — Draft (Черновик).
