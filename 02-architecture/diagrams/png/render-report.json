@@ -570,14 +570,15 @@
     {
       "index": 48,
       "image": "../diagrams/joining-late-renewal-tenant.svg",
-      "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+      "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-late-renewal-tenant.png",
       "width": 1200,
       "height": 496,
-      "png_sha256": "ff0bcf342658e7850b453a0648db533fedb877812bf278c61058bd6790fc6b84"
+      "png_sha256": "9106bb71935a98d36cd2d127660ceff89c51c2351bd2aa8a8a55b8fdf85dda6f",
+      "source_commit": "e7e806bd3c8fde22f5db0ab0719431ce60953b69"
     },
     {
       "index": 49,

@@ -4671,13 +4671,14 @@
     {
       "image": "../diagrams/joining-late-renewal-tenant.svg",
       "source": "05-joining-contract.md",
-      "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+      "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
       "structural": "Passed (Пройдено)",
-      "semantic": "Partial (Частично: содержание сверено; визуальный контроль открыт)",
+      "semantic": "Passed (Пройдено)",
       "formatting": "Review (На рассмотрении)",
       "visual": "Passed (Пройдено)",
       "findings": [
-        "Шесть вариантов состояния и отсутствия тенанта соответствуют таблице; автоматической активации нет."
+        "Шесть вариантов состояния и отсутствия тенанта соответствуют таблице; автоматической активации нет.",
+        "Замечание Terminated устранено, условие существующей рабочей БД указано."
       ],
       "rule_references": [
         "JC-181–185"
@@ -4698,6 +4699,7 @@
         "Terminated",
         "Эксплуатация прекращена",
         "Reactivation Gate; прежний tenant_id",
+        "При существующей рабочей БД",
         "Decommissioned",
         "Выведен из эксплуатации",
         "Новый tenant_id",
@@ -4711,49 +4713,37 @@
         "result": "No discrepancy found (Расхождений не обнаружено)"
       },
       "structural_check": {
-        "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
-        "result": "Passed (Пройдено)",
-        "errors": [],
-        "warnings": [],
-        "source": "Локальный отчёт svg-audit.json; сверено с реестром main"
+        "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
+        "result": "Review (На рассмотрении)",
+        "source": "Проверка исходника; автоматическая проверка ожидается"
       },
       "render_check": {
-        "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+        "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
         "result": "Rendered (Визуализировано)",
-        "source": "render-report.json, 56c9db9025a60c18c15e9661e7709d6ff0c017d4",
+        "source": "PNG и SVG опубликованы пользователем в e7e806bd3c8fde22f5db0ab0719431ce60953b69",
         "png": "joining-late-renewal-tenant.png",
         "width": 1200,
         "height": 496,
-        "reported_png_sha256": "ff0bcf342658e7850b453a0648db533fedb877812bf278c61058bd6790fc6b84",
-        "independent_hash_check": "Passed (Пройдено)",
-        "actual_png_sha256": "ff0bcf342658e7850b453a0648db533fedb877812bf278c61058bd6790fc6b84",
-        "actual_png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
+        "actual_png_blob": "a101af114820284692f3de5a73cf694aebb5377b",
+        "actual_png_sha256": "9106bb71935a98d36cd2d127660ceff89c51c2351bd2aa8a8a55b8fdf85dda6f",
+        "reported_png_sha256": "9106bb71935a98d36cd2d127660ceff89c51c2351bd2aa8a8a55b8fdf85dda6f",
         "actual_dimensions": [
           1200,
           496
         ],
-        "hash_check_commit": "1ecd329cc2d614a2179acafc6b4bdf88ce544542",
-        "hash_check_source": "Локальный отчёт пользователя architecture-audit(2).json; независимый пересчёт SHA-256 валидатором verify_architecture.py; сверено с реестром"
+        "independent_hash_check": "Passed (Пройдено)",
+        "hash_check_commit": "e7e806bd3c8fde22f5db0ab0719431ce60953b69",
+        "hash_check_source": "Пересчёт SHA-256 фактического PNG из GitHub"
       },
       "visual_check": {
-        "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
-        "png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
+        "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
+        "png_blob": "a101af114820284692f3de5a73cf694aebb5377b",
         "png_path": "../diagrams/png/joining-late-renewal-tenant.png",
-        "source_commit": "e2712fb3ef4d3e7b57ff71c2c9d3f726a4d18dd2",
+        "source_commit": "e7e806bd3c8fde22f5db0ab0719431ce60953b69",
         "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
+        "scope": "Читаемость, геометрия и исправление Terminated",
         "findings": []
-      },
-      "automated_validation": {
-        "commit": "1ecd329cc2d614a2179acafc6b4bdf88ce544542",
-        "svg_blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
-        "png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
-        "errors": [],
-        "warnings": [
-          "Visual evidence missing PNG blob binding"
-        ],
-        "result": "Passed (Пройдено)"
       },
       "visual_check_history": [
         {
@@ -4763,13 +4753,33 @@
           "png_path": "02-architecture/diagrams/png/joining-late-renewal-tenant.png",
           "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
           "findings": []
+        },
+        {
+          "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+          "png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
+          "png_path": "../diagrams/png/joining-late-renewal-tenant.png",
+          "source_commit": "e2712fb3ef4d3e7b57ff71c2c9d3f726a4d18dd2",
+          "source": "Повторный просмотр фактического PNG из GitHub",
+          "result": "Passed (Пройдено)",
+          "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
+          "findings": []
         }
       ],
-      "semantic_recheck_pending": {
-        "svg_blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
-        "png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
-        "result": "Finding open (Замечание открыто)",
-        "notes": "Уточнить подпись Terminated: прежний tenant_id при существующей рабочей БД."
+      "semantic_recheck_history": [
+        {
+          "svg_blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+          "png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
+          "result": "Finding open (Замечание открыто)",
+          "notes": "Уточнить подпись Terminated: прежний tenant_id при существующей рабочей БД."
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
+        "png_blob": "a101af114820284692f3de5a73cf694aebb5377b",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Условие существующей рабочей БД явно добавлено к сохранению прежнего tenant_id; соответствует JC-181–185."
       }
     },
     {
@@ -11259,7 +11269,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 1 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Нормативная сверка 109/109; замечание Terminated устранено; ожидается итоговая проверка CI.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
