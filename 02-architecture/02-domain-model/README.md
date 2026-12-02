@@ -88,3 +88,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 
 [CT-014 — плановое и заявочное исполнение IT-73–84](07-it-outsourcing-contract.md#77-детализация-потоков-исполнения--accepted-согласовано-02122026) — согласованные правила возникновения плановых работ, обработки обращений, Work Item/Task, Work Result, Acceptance и передачи в отдельный финансовый контур. [Схема](../diagrams/ct-014-planned-execution.svg).
+
+
+[CT-014 — жизненные циклы Work Item, Task, Work Result и Acceptance](07-it-outsourcing-contract.md#773-независимые-жизненные-циклы-исполнения--accepted-согласовано) — согласованные состояния, независимость объектов, команды/события и приёмка; схемы: [состояния](../diagrams/ct-014-execution-states.svg), [связь объектов](../diagrams/ct-014-workitem-task-result.svg), [приёмка и расчёты](../diagrams/ct-014-acceptance-settlement.svg).
