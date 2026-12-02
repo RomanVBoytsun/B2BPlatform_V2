@@ -384,3 +384,5 @@
 - [ct-014-ddd-state-transitions.svg](ct-014-ddd-state-transitions.svg) — базовые переходы A03-02–05, отдельно от перечня состояний.
 
 - [ct-014-ddd-acceptance-boundary.svg](ct-014-ddd-acceptance-boundary.svg) — A04-06, авторитетный контроль совокупной приёмки по связанным версиям.
+
+- [ct-014-traceability.svg](ct-014-traceability.svg) — цепочка требований, UC, критериев и доказательств.

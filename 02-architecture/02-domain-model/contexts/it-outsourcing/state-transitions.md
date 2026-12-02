@@ -42,3 +42,34 @@ Acceptance: Pending (Ожидает) → Accepted (Принято), PartiallyAcc
 Общее ядро обращений — кандидат: Registered (Зарегистрировано), ClarificationRequired (Требуется уточнение), Accepted (Принято), Rejected (Отклонено), Closed (Закрыто). Не является исчерпывающим автоматом; типоспецифические переходы и дополнительный объём требуют уточнения.
 
 Для каждого перехода необходимо дополнить матрицу командами, событиями, полномочиями, предусловиями, отказами и тестовыми критериями (A03-07). Согласование команд — AUD-05; проверка конкурентных операций — AUD-06; полномочий — AUD-07; трассировка и испытания — AUD-09. SLA и финансовые жизненные циклы — отдельные пакеты. Все испытания Not Run (Не выполнено).
+
+## 4. Базовое сопоставление команд и событий — A05-06
+
+Кандидатные имена, общие предусловия: авторитетное основание, полномочие, версия, инвариант. При нарушении — отказ без успешного события, аудит по политике. Критерий: допустимый переход фиксируется один раз, недопустимый не меняет состояние. Конкретные Permission и негативные тесты открыты.
+
+| Переход | Команда | Событие | Специальное предусловие |
+|---|---|---|---|
+| Draft → PendingVerification | SubmitContractForVerification | ContractSubmittedForVerification | Сведения представлены |
+| PendingVerification → Draft | ReturnContractForClarification | ContractReturnedForClarification | Отрицательная проверка |
+| PendingVerification → Registered | RegisterContract | ContractRegistered | Подтверждён факт заключения |
+| Registered → Effective | ActivateContract | ContractActivated | Наступило юридическое основание |
+| Registered / Effective → Terminated | TerminateContract | ContractTerminated | Подтверждено прекращение |
+| Draft / PendingVerification → Cancelled | CancelContractPreparation | ContractPreparationCancelled | Юридический факт не подтверждён |
+| Generated → Ready | MarkWorkItemReady | WorkItemReadied | Проверено основание |
+| Ready → Assigned | AssignWorkItem | WorkItemAssigned | Ответственный назначен |
+| Assigned → InProgress | StartWorkItem | WorkItemStarted | Исполнение начато |
+| InProgress → Completed | CompleteWorkItem | WorkItemCompleted | TX-04 |
+| Незавершённый WorkItem → Cancelled | CancelWorkItem | WorkItemCancelled | Основание отмены |
+| Created → Assigned | AssignTask | TaskAssigned | Исполнитель назначен |
+| Assigned → InProgress | StartTask | TaskStarted | Начало задачи |
+| InProgress → Blocked | BlockTask | TaskBlocked | Причина и зависимость |
+| Blocked → InProgress | ResumeTask | TaskResumed | Причина устранена |
+| InProgress → Done | CompleteTask | TaskCompleted | Факт выполнения |
+| Незавершённая Task → Cancelled | CancelTask | TaskCancelled | Причина отмены |
+| Draft → Submitted | SubmitWorkResult | WorkResultSubmitted | Версия и доказательства |
+| Корректирующая версия | CorrectWorkResult | WorkResultCorrected | Исходный факт сохранён; принятые факты отдельно |
+| Отзыв представления | WithdrawWorkResult | WorkResultWithdrawn | Нет обхода принятого факта |
+| Pending → Accepted | AcceptResult | ResultAccepted | TX-06, полный объём |
+| Pending → PartiallyAccepted | PartiallyAcceptResult | ResultPartiallyAccepted | TX-06, договор разрешает |
+| Pending → Rejected | RejectResult | ResultRejected | Мотивировка и договорный порядок |
+| Pending → Rework | ReturnResultForRework | ResultReturnedForRework | Замечания и связь с результатом |

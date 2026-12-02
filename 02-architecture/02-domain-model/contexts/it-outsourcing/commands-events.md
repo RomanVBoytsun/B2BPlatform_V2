@@ -95,3 +95,28 @@
 ## 3. Следующий пакет
 
 [Межконтекстные контракты](context-contracts.md) согласованы на логическом уровне. Следующий пакет — транзакции и конкурентные операции. Физические протоколы и микросервисы не утверждены.
+
+## 4. Уточнения A05-01–06 — Accepted (Согласовано)
+
+Дополнительные концептуальные операции; названия являются кандидатами технического контракта. ConfirmContractRegistration — альтернативное имя RegisterContract, не второй юридический факт.
+
+| Команда | Событие |
+|---|---|
+| SubmitContractForVerification | ContractSubmittedForVerification |
+| ReturnContractForClarification | ContractReturnedForClarification |
+| CancelContractPreparation | ContractPreparationCancelled |
+| MarkWorkItemReady | WorkItemReadied |
+| GenerateRequestedWorkItem | WorkItemGenerated |
+| ReassignTask | TaskReassigned |
+| StartTask | TaskStarted |
+| CancelTask | TaskCancelled |
+| PrepareWorkResult | WorkResultPrepared |
+| WithdrawWorkResult | WorkResultWithdrawn |
+| SubmitAcceptedVolume | AcceptedVolumeSubmitted |
+| ReconcileHandoff | SettlementHandoffConfirmed / SettlementHandoffRejected |
+| RequestClarification | RequestClarificationRequired |
+| ResubmitRequest | RequestResubmitted |
+| ReferAdditionalScopeForApproval | AdditionalScopeApprovalRequested |
+| CloseRequest | RequestClosed |
+
+Различаются command_id, event_id, business_operation_id, correlation_id, causation_id; версия/порядковый номер ограничены авторитетным потоком. Время факта отдельно от времени регистрации. Повтор не создаёт эффекта, конфликт содержимого и несовместимость версии — безопасный отказ или отложенная обработка со сверкой; не гарантируется глобальный порядок. [Базовая матрица переходов](state-transitions.md). Специализированные автоматы и финальные API открыты.
