@@ -1,6 +1,8 @@
 # TD-12 — DDD, агрегаты и сервисные границы
 
-Статус Open (Открыто). Детализация In Progress (В работе). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [DDD-паспорт Joining Contracts](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [JSON](td-12-ddd-boundaries.json).
+Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
+
+Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [DDD-паспорт Joining Contracts](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [JSON](td-12-ddd-boundaries.json).
 
 ## Структура детализации
 

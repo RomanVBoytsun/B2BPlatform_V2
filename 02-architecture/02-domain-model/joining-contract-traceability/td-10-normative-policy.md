@@ -1,6 +1,8 @@
 # TD-10 — нормативы, TTL, SLA/SLO
 
-Статус Open (Открыто). Детализация In Progress (В работе). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [TD-01](td-01-legal-facts.md) · [TD-02](td-02-authorization.md) · [TD-04](td-04-access-revocation.md) · [TD-06](td-06-deletion.md) · [TD-08](td-08-domain-events.md) · [TD-09](td-09-storage-archive.md) · [JSON](td-10-normative-policy.json).
+Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
+
+Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [TD-01](td-01-legal-facts.md) · [TD-02](td-02-authorization.md) · [TD-04](td-04-access-revocation.md) · [TD-06](td-06-deletion.md) · [TD-08](td-08-domain-events.md) · [TD-09](td-09-storage-archive.md) · [JSON](td-10-normative-policy.json).
 
 ## Структура детализации
 
@@ -250,4 +252,4 @@ SLI (измеряемый показатель), SLO (цель качества)
 - [ ] Подтверждены исходные нормативы и результаты технических испытаний
 - [ ] Эксплуатационные SLA согласованы самостоятельно при необходимости
 
-9/9 направлений согласованы документационно; Ready for Review (Готово к рассмотрению). TD-10 остаётся Open (Открыто). Новые числовые значения, SLA, физические механизмы, доказательства, CI и визуальная проверка открыты. Далее TD-11: Интеграции. FN-06 остаётся открытым.
+9/9 направлений согласованы документационно; Ready for Review (Готово к рассмотрению). TD-10 остаётся Open (Открыто). Новые числовые значения, SLA, физические механизмы, доказательства, CI и визуальная проверка открыты. Исторический следующий этап — TD-11: Интеграции. FN-06 остаётся открытым.
