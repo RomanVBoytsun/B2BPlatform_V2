@@ -174,7 +174,7 @@
         "TD-10"
       ],
       "scope": "Версии нормативных политик, уведомления, выгрузки, ПДн, учёт копий и подтверждение уничтожения.",
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
       "responsible": null,
       "evidence": null
@@ -195,7 +195,7 @@
         "TD-11"
       ],
       "scope": "WORM, независимый аудит, доказательства, CRIT/SOD при replay; история событий не заменяет защищённый аудит.",
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
       "responsible": null,
       "evidence": null
@@ -206,7 +206,7 @@
     "Root Authority, Technical Root of Trust, МЧД/IAD, подписи, независимый аудит и компрометация — сверить с каноническими документами; не утверждать новые правовые нормы.",
     "Отдельно проверить правовую применимость, техническое исполнение и доказательство; класс C2 первого назначения Пользователя остаётся кандидатным."
   ],
-  "next_package": "ST-07/08: хранение, уничтожение, нормативы, WORM, защищённый аудит и критические события.",
+  "next_package": "Итоговая оценка AUD-22: полнота покрытия 33 CT-V, индивидуальная трассировка и сверка с канонической моделью безопасности.",
   "checks": [
     {
       "id": "ST-01.01",
@@ -571,12 +571,146 @@
       "condition": "Фиксация запросов, выдачи, отказов и уничтожения",
       "jc_refs": "JC-399",
       "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.01",
+      "operation": "Версионность нормативных политик",
+      "condition": "Версионность нормативных политик",
+      "jc_refs": "JC-401–406",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.02",
+      "operation": "Наступление срока не разрешает автоматическое удаление",
+      "condition": "Наступление срока не разрешает автоматическое удаление",
+      "jc_refs": "JC-407–409",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.03",
+      "operation": "Подтверждение доставки уведомлений",
+      "condition": "Подтверждение доставки уведомлений",
+      "jc_refs": "JC-410–415",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.04",
+      "operation": "Полнота и целостность выгрузки",
+      "condition": "Полнота и целостность выгрузки",
+      "jc_refs": "JC-416–419",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.05",
+      "operation": "Разграничение нормативов и SLA",
+      "condition": "Разграничение нормативов и SLA",
+      "jc_refs": "JC-420–421",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.06",
+      "operation": "Соблюдение сроков хранения и уничтожения ПДн",
+      "condition": "Соблюдение сроков хранения и уничтожения ПДн",
+      "jc_refs": "JC-422–424",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.07",
+      "operation": "Учёт всех копий данных",
+      "condition": "Учёт всех копий данных",
+      "jc_refs": "JC-425",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.08",
+      "operation": "Подтверждение уничтожения каждой копии",
+      "condition": "Подтверждение уничтожения каждой копии",
+      "jc_refs": "JC-426–427",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.09",
+      "operation": "Документированное основание продления хранения",
+      "condition": "Документированное основание продления хранения",
+      "jc_refs": "JC-428",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.10",
+      "operation": "Независимые сроки хранения документов и аудита",
+      "condition": "Независимые сроки хранения документов и аудита",
+      "jc_refs": "JC-429–430",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.01",
+      "operation": "Авторитетность и устойчивость фиксации факта",
+      "condition": "Авторитетность и устойчивость фиксации факта",
+      "jc_refs": "JC-431–436",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.02",
+      "operation": "Идентификация, версионность и корреляция",
+      "condition": "Идентификация, версионность и корреляция",
+      "jc_refs": "JC-437–440",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.03",
+      "operation": "Минимизация данных и изоляция тенантов",
+      "condition": "Минимизация данных и изоляция тенантов",
+      "jc_refs": "JC-441–442",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.04",
+      "operation": "Идемпотентность и актуальность событий",
+      "condition": "Идемпотентность и актуальность событий",
+      "jc_refs": "JC-443–446",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.05",
+      "operation": "Обязательность CRIT/SOD",
+      "condition": "Обязательность CRIT/SOD",
+      "jc_refs": "JC-447–450",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.06",
+      "operation": "Контролируемая обработка и replay",
+      "condition": "Контролируемая обработка и replay",
+      "jc_refs": "JC-451–455",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.07",
+      "operation": "Независимость юридических фактов от проекций",
+      "condition": "Независимость юридических фактов от проекций",
+      "jc_refs": "JC-456",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.08",
+      "operation": "Разделение истории событий и защищённого аудита",
+      "condition": "Разделение истории событий и защищённого аудита",
+      "jc_refs": "JC-457",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.09",
+      "operation": "Подтверждение технических гарантий",
+      "condition": "Подтверждение технических гарантий",
+      "jc_refs": "JC-458–460",
+      "verification_status": "Not Run (Не выполнено)"
     }
   ],
   "diagram": "security-operation-control.svg",
   "additional_diagrams": [
     "security-access-restoration.svg",
     "security-admin-assignment.svg",
-    "security-document-delivery.svg"
+    "security-document-delivery.svg",
+    "security-audit-event-separation.svg"
   ]
 }
