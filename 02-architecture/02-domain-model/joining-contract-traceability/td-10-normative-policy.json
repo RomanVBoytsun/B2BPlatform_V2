@@ -12,13 +12,13 @@
     {
       "id": "NP-T02",
       "title": "Реестр нормативов и версионность",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "NP-T03",
       "title": "Сроки действия договорных оснований",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -176,6 +176,201 @@
     ],
     "scope": "Логическая модель, не новый независимый источник истины и не решение о физическом сервисе. Девять категорий различаются по семантике, могут пересекаться по назначению. Существующие нормативы не меняются; новые значения и технические гарантии открыты."
   },
-  "next_package": "NP-T02/03: реестр нормативов, версионность и договорные сроки",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "NP-T04/05: сроки разрешений CRIT/SOD, TTL кешей, токенов и полномочий",
+  "verification_status": "Not Run (Не выполнено)",
+  "policy_registry": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-R01",
+        "criterion": "Уникальная идентификация нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R02",
+        "criterion": "Сохранение канонического реестра NR-01–16",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R03",
+        "criterion": "Сохранение истории версий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R04",
+        "criterion": "Однозначность применимой версии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R05",
+        "criterion": "Контроль допустимости изменения параметра",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R06",
+        "criterion": "Запрет ослабления обязательных нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R07",
+        "criterion": "Прослеживаемость расчёта срока до версии политики",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R08",
+        "criterion": "Контролируемый пересчёт ранее установленных сроков",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R09",
+        "criterion": "Аудит изменения нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R10",
+        "criterion": "Запрет автоматического предоставления полномочий при изменении политики",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "logical_fields": [
+      {
+        "id": "policy_id",
+        "meaning": "Постоянный идентификатор политики"
+      },
+      {
+        "id": "policy_version",
+        "meaning": "Версия политики"
+      },
+      {
+        "id": "parameter_code",
+        "meaning": "Код параметра"
+      },
+      {
+        "id": "value",
+        "meaning": "Значение"
+      },
+      {
+        "id": "unit",
+        "meaning": "Единица измерения"
+      },
+      {
+        "id": "scope",
+        "meaning": "Область применения"
+      },
+      {
+        "id": "effective_from",
+        "meaning": "Начало действия версии"
+      },
+      {
+        "id": "effective_to",
+        "meaning": "Окончание действия, если применимо"
+      },
+      {
+        "id": "basis_ref",
+        "meaning": "Основание установления или изменения"
+      },
+      {
+        "id": "configurable",
+        "meaning": "Допустимость настройки"
+      }
+    ],
+    "canonical_norm_refs": [
+      "NR-01",
+      "NR-02",
+      "NR-03",
+      "NR-04",
+      "NR-05",
+      "NR-06",
+      "NR-07",
+      "NR-08",
+      "NR-09",
+      "NR-10",
+      "NR-11",
+      "NR-12",
+      "NR-13",
+      "NR-14",
+      "NR-15",
+      "NR-16"
+    ],
+    "diagram": "td-10-policy-versioning.svg",
+    "source_refs": [
+      "JC-401–JC-406",
+      "JC-429",
+      "TD-06",
+      "TD-09"
+    ],
+    "scope": "Логическая модель; не новый реестр-источник истины. Однозначность применимой версии определяется областью, временем и основанием. Пересчёт ранее установленных сроков только по применимому основанию, без автоматического ослабления требований или сброса сроков.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "contract_deadlines": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-L01",
+        "criterion": "Раздельный учёт юридических и системных дат",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L02",
+        "criterion": "Контроль наступления условий вступления в силу",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L03",
+        "criterion": "Обязательная дата окончания срочного договора",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L04",
+        "criterion": "Отсутствие установленной даты окончания бессрочного договора",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L05",
+        "criterion": "Проверка условий автоматической пролонгации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L06",
+        "criterion": "Учёт подтверждённых отказов от продления",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L07",
+        "criterion": "Контроль непрерывной замены договорного основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L08",
+        "criterion": "Запрет предоставления доступа задним числом",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L09",
+        "criterion": "Проверка актуальности основания при автоматическом исполнении",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L10",
+        "criterion": "Сохранение истории изменения договорных сроков",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_term_types": [
+      "JT-01",
+      "JT-02",
+      "JT-03"
+    ],
+    "diagram": "../../diagrams/joining-term-types.svg",
+    "source_refs": [
+      "JC-27–JC-28",
+      "JC-35–JC-69",
+      "JC-150",
+      "JC-154",
+      "JC-166–JC-168",
+      "TD-01",
+      "TD-07"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
