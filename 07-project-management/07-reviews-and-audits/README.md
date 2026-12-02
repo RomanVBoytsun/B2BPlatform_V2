@@ -40,3 +40,7 @@ AUD-18 не изменяет согласованные архитектурны
 ### Заключительный контроль
 
 Architecture audit коммита [73067cf0](https://github.com/RomanVBoytsun/B2BPlatform_V2/commit/73067cf07b62730f22ffadae5b03583abeba20b8) — Passed (Пройдено). Служебная актуализация статусов прошла [Architecture audit](https://github.com/RomanVBoytsun/B2BPlatform_V2/actions/runs/46827497075). AUD-18 закрыт в документационном объёме. Тексты всех 510 JC сохранены без изменений; исходные требования не изменены. [Остаточные пробелы](../../02-architecture/02-domain-model/joining-contract-traceability/remaining-gaps.md) остаются открытыми для технической детализации и испытаний.
+
+## CT001-AUD-19 — реестр открытых технических решений
+
+Статус: In Progress (В работе). Сформирован [реестр TD-01–TD-12](../../02-architecture/02-domain-model/joining-contract-traceability/technical-decisions.md). Групповые кандидатные связи перенесены из трассируемости; индивидуальная применимость, зависимости, ответственные и технические доказательства открыты. Канонические JC и критерии PoC не изменены.
