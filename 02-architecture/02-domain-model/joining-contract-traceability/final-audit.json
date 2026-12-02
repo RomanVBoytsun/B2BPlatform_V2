@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audit": "CT001-AUD-24",
-  "status": "In Progress (В работе)",
+  "status": "Closed (Закрыт)",
   "scope": "Итоговая документационная и техническая оценка без изменения JC и исходных критериев PoC",
   "records": [
     {
@@ -221,7 +221,7 @@
       "current_linked_count": 74
     }
   },
-  "next_package": "FIN-07/08: CI пакета закрытия; затем CT-014",
+  "next_package": "CT-014: бизнес-модель и договорные роли",
   "technical_admission": "Not Confirmed (Не подтверждено)",
   "diagram": "final-audit-readiness.svg",
   "final_ctv_checks": [
@@ -815,15 +815,15 @@
     "diagram": "final-audit-admission.svg"
   },
   "documentation_assessment": {
-    "status": "Ready for Review (Готово к рассмотрению)",
+    "status": "Completed (Завершено)",
     "directions_approved": 7,
-    "ci": "Not Confirmed (Не подтверждено)",
+    "ci": "Passed (Пройдено)",
     "visual_review": "Not Confirmed (Не подтверждено)",
     "link_review": "Incomplete (Не завершено)",
     "technical_admission": "Not Confirmed (Не подтверждено)"
   },
   "final_review": {
-    "status": "In Progress (В работе)",
+    "status": "Completed (Завершено)",
     "stages": [
       {
         "id": "FIN-01",
@@ -864,12 +864,14 @@
       {
         "id": "FIN-07",
         "title": "Контроль CI итогового коммита",
-        "status": "Pending (Ожидает выполнения)"
+        "status": "Completed (Завершено)",
+        "closure_scope": "Документационное закрытие по успешному CI пакета 08f9034."
       },
       {
         "id": "FIN-08",
         "title": "Итоговое заключение CT-001",
-        "status": "Pending (Ожидает выполнения)"
+        "status": "Completed (Завершено)",
+        "closure_scope": "Документационное закрытие по успешному CI пакета 08f9034."
       }
     ],
     "td_snapshot": {
@@ -886,7 +888,7 @@
         "final-audit: текущий этап"
       ]
     },
-    "scope": "Документационная сверка; техническое закрытие, CI и визуальная проверка не подтверждены",
+    "scope": "Документационный аудит закрыт в согласованном фиксированном объёме; технические и остаточные задачи открыты.",
     "md_json_review": {
       "status": "In Progress (В работе)",
       "pairs": 20,
@@ -1223,7 +1225,7 @@
         "run_id": 46873626335,
         "status": "Passed (Пройдено)"
       },
-      "status": "Ready for Review (Готово к рассмотрению)",
+      "status": "Closed (Закрыт)",
       "condition": "Успешный CI пакета закрытия; не требуется новый цикл проверки неизменённых материалов",
       "residual_tasks": [
         {
@@ -1253,7 +1255,12 @@
       ],
       "technical_admission": "Not Confirmed (Не подтверждено)",
       "next_contract": "CT-014",
-      "next_contract_basis": "Следующий по согласованному порядку функциональных групп реестра; CT-015 рассматривается совместно по общим правилам без автоматического утверждения."
+      "next_contract_basis": "Следующий по согласованному порядку функциональных групп реестра; CT-015 рассматривается совместно по общим правилам без автоматического утверждения.",
+      "closure_ci": {
+        "commit": "08f90340e850b854948e6bb15699b1d62710c42e",
+        "run_id": 46875142659,
+        "status": "Passed (Пройдено)"
+      }
     }
   }
 }

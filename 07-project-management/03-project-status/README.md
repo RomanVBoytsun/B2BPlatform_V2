@@ -8,4 +8,4 @@
 
 ## Текущая работа
 
-CT-001: документационный пакет закрытия подготовлен; технический допуск Not Confirmed (Не подтверждено). [Итог и остаточные задачи](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md). После успешного CI переход к CT-014 — договор ИТ-аутсорсинга; затем CT-015. [Реестр типов](../../02-architecture/02-domain-model/02-contract-types.md).
+CT-001: документационный аудит Closed (Закрыт), CI 46875142659 Passed (Пройдено); технический допуск Not Confirmed (Не подтверждено). [Итог и остаточные задачи](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md). Текущая задача — [CT-014](../../02-architecture/02-domain-model/07-it-outsourcing-contract.md) — договор ИТ-аутсорсинга; затем CT-015. [Реестр типов](../../02-architecture/02-domain-model/02-contract-types.md).
