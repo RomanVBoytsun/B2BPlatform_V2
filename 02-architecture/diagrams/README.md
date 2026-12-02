@@ -437,3 +437,4 @@
 
 - [fnd-resolution-workflow.svg](fnd-resolution-workflow.svg) — согласованный порядок устранения несоответствий.
 - [contract-tariff-price-list.svg](contract-tariff-price-list.svg) — условия тарификации и прайс-листы договора.
+- [document-approval-signatory.svg](document-approval-signatory.svg) — согласование, утверждение, юридическое подписание и публикация документов.
