@@ -98,3 +98,6 @@ Owner Business размещается в отдельной логической
 
 [CT-004 / CT-008 — ремонт и обслуживание вагонов](11-wagon-maintenance-contract-group.md) — Accepted (Согласовано), WR/WC-01–15 и MW-01–04; технические нормативы и проверки открыты.
 [CT-006 / CT-007 / CT-013 / CT-009 — управление вагонным парком](12-wagon-fleet-contract-group.md) — Draft (Черновик), 60 предложений.
+
+[CT-006/007/013/009 — управление вагонным парком](12-wagon-fleet-contract-group.md) — Accepted (Согласовано), LS/RI/RO/SA-01–15.
+[CT-005/010/011 — отстой и выбытие подвижного состава](13-wagon-storage-disposal-contract-group.md) — Draft (Черновик), 45 предложений.
