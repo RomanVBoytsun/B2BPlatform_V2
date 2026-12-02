@@ -289,3 +289,7 @@ WR/WC-01–15 и MW-01–04 согласованы и применены. [CT-00
 ## 02.12.2026 — управление парком, отстой и выбытие
 
 LS/RI/RO/SA-01–15 согласованы и применены. [Пакет](../../02-architecture/02-domain-model/12-wagon-fleet-contract-group.md). [CT-005/010/011](../../02-architecture/02-domain-model/13-wagon-storage-disposal-contract-group.md) — 45 предложений Draft (Черновик). Правовые основания, источники титула, метрология, разрешения, рендер, CI и PoC открыты.
+
+## 02.12.2026 — договоры отстоя/выбытия и общая модель
+
+ST/SC/DS-01–15 согласованы и применены. [CT-005/010/011](../../02-architecture/02-domain-model/13-wagon-storage-disposal-contract-group.md). [Общая модель CT-001–015](../../02-architecture/02-domain-model/14-unified-contract-model.md) — 45 предложений UM-01–15 Draft (Черновик). Аудиты, правовая проверка, рендер, CI и PoC открыты.
