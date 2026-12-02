@@ -434,3 +434,5 @@
 - [rv-acceptance-chain.svg](rv-acceptance-chain.svg) — согласованная цепочка доказательств RV.
 
 - [ev-evidence-workflow.svg](ev-evidence-workflow.svg) — согласованный процесс формирования доказательств.
+
+- [fnd-resolution-workflow.svg](fnd-resolution-workflow.svg) — согласованный порядок устранения несоответствий.
