@@ -1,0 +1,137 @@
+{
+  "id": "TD-08",
+  "status": "Open (Открыто)",
+  "detail_status": "In Progress (В работе)",
+  "topics": [
+    {
+      "id": "EV-T01",
+      "title": "Концептуальная модель взаимодействия",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T02",
+      "title": "Реестр событий и авторитетные источники",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T03",
+      "title": "Контракты сообщений и версионность",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T04",
+      "title": "Transactional Outbox / Inbox",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T05",
+      "title": "Брокер сообщений и гарантии доставки",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T06",
+      "title": "Порядок обработки и дедупликация",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T07",
+      "title": "Retry, DLQ и Replay",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T08",
+      "title": "Безопасность критических взаимодействий",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "interaction_model": {
+    "status": "Approved (Согласовано)",
+    "types": [
+      {
+        "name": "Command (Команда)",
+        "purpose": "Запрос изменения состояния"
+      },
+      {
+        "name": "Domain Event (Доменное событие)",
+        "purpose": "Фиксация состоявшегося факта"
+      },
+      {
+        "name": "Integration Event (Интеграционное событие)",
+        "purpose": "Передача необходимых сведений между контекстами"
+      },
+      {
+        "name": "Query (Запрос)",
+        "purpose": "Получение сведений"
+      },
+      {
+        "name": "Execution Result (Результат исполнения)",
+        "purpose": "Сообщение о результате операции"
+      }
+    ],
+    "checks": [
+      {
+        "id": "EV-I01",
+        "criterion": "Событие публикуется после устойчивой фиксации факта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I02",
+        "criterion": "Каждый тип события имеет авторитетный источник",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I03",
+        "criterion": "Повторная доставка не создаёт повторного бизнес-эффекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I04",
+        "criterion": "Порядок доставки не заменяет проверку версии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I05",
+        "criterion": "Событие не является универсальным разрешением на операцию",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I06",
+        "criterion": "Защитная блокировка не зависит исключительно от асинхронной доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I07",
+        "criterion": "Replay не обходит CRIT/SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I08",
+        "criterion": "История событий не заменяет защищённый аудит",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-08-interaction-model.svg",
+    "source_refs": [
+      "JC-431–JC-460",
+      "TD-03",
+      "ET-01–ET-05"
+    ],
+    "scope": "Логическая модель; не предписание брокера, микросервисов или физической топологии. Не всякая команда создаёт факт или событие; событие публикуется только при устойчивой фиксации соответствующего факта."
+  },
+  "next_package": "EV-T02/03: реестр событий, авторитетные источники и контракты сообщений",
+  "verification_status": "Not Run (Не выполнено)"
+}
