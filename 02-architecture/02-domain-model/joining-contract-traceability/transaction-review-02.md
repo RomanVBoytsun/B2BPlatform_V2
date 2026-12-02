@@ -1,6 +1,6 @@
 # AUD-21 — пакет 2: полномочия и защищённая запись
 
-Статус: Draft (Черновик). [Матрица](transaction-audit.md) · [G](../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md). Все испытания Not Run (Не выполнено). G.1/G.4 — согласованные требования, предлагаемые физические механизмы остаются открытыми.
+Статус предложений AT-01–03: Accepted (Согласовано) 02.12.2026. [Матрица](transaction-audit.md) · [G](../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md). Все испытания Not Run (Не выполнено). G.1/G.4 — согласованные требования, физическая реализация и доказательства остаются открытыми.
 
 ![Локальная запись и многобазовый отзыв](../../diagrams/joining-write-revocation-transaction.svg)
 
