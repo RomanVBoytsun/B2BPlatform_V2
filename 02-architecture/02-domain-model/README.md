@@ -91,3 +91,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 
 [CT-014 — жизненные циклы Work Item, Task, Work Result и Acceptance](07-it-outsourcing-contract.md#773-независимые-жизненные-циклы-исполнения--accepted-согласовано) — согласованные состояния, независимость объектов, команды/события и приёмка; схемы: [состояния](../diagrams/ct-014-execution-states.svg), [связь объектов](../diagrams/ct-014-workitem-task-result.svg), [приёмка и расчёты](../diagrams/ct-014-acceptance-settlement.svg).
+
+
+[CT-014 — договорные услуги, SLA и расчётные правила IT-55–72](07-it-outsourcing-contract.md#8-договорные-услуги-и-операционные-модели--accepted-согласовано-02122026) — согласованы договорная позиция и её версии, типы обращений и приоритет, воспроизводимый SLA, приёмка, финансовые документы и последствия прекращения договора. Схемы: [позиция и версии](../diagrams/ct-014-service-position-versioning.svg), [SLA](../diagrams/ct-014-sla-event-model.svg), [финансовые документы](../diagrams/ct-014-financial-document-flow.svg).
