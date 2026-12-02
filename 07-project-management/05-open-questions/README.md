@@ -58,3 +58,5 @@ CT001-AUD-18 — Closed (Закрыт) в документационном об�
 CT001-AUD-19 — In Progress (В работе): [реестр TD-01–TD-12](../../02-architecture/02-domain-model/joining-contract-traceability/technical-decisions.md). Все технические решения и проверки остаются открытыми; OQ-CT-02 не закрыт.
 
 CT001-AUD-20 — In Progress (В работе): [итоговая документационная оценка](../../06-development/02-proof-of-concept/poc-documentation-assessment.md), Ready for Review (Готово к рассмотрению). PoC, подтверждение CI и технические решения открыты; OQ-CT-02 не закрыт.
+
+CT001-AUD-21 — In Progress (В работе): [матрица конфликтующих операций](../../02-architecture/02-domain-model/joining-contract-traceability/transaction-audit.md). Транзакционные механизмы, fencing и доказательства открыты; OQ-CT-02 не закрыт.
