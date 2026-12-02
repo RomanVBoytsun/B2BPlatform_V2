@@ -206,7 +206,7 @@
     "Root Authority, Technical Root of Trust, МЧД/IAD, подписи, независимый аудит и компрометация — сверить с каноническими документами; не утверждать новые правовые нормы.",
     "Отдельно проверить правовую применимость, техническое исполнение и доказательство; класс C2 первого назначения Пользователя остаётся кандидатным."
   ],
-  "next_package": "ST-R03/04: каноническая сверка и негативные сценарии; ST-R05: CI и визуальная проверка.",
+  "next_package": "ST-R03: завершение канонической сверки H.1–H.3 и иных политик; ST-R05: CI и визуальная проверка.",
   "checks": [
     {
       "id": "ST-01.01",
@@ -1552,6 +1552,104 @@
       ],
       "unmapped_jc_ids": [],
       "status": "Candidate (Кандидатная связь)"
+    }
+  ],
+  "negative_scenarios": [
+    {
+      "id": "SN-01",
+      "scenario": "Самоподтверждение C2",
+      "expected": "Отказ",
+      "refs": "CRIT-03, CRIT-05",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-02",
+      "scenario": "Недостаточное число независимых участников C3",
+      "expected": "Отказ",
+      "refs": "CRIT-04",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-03",
+      "scenario": "Отзыв полномочий перед исполнением",
+      "expected": "Блокирование",
+      "refs": "CRIT-09, AUTH-06",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-04",
+      "scenario": "МЧД без необходимого Permission",
+      "expected": "Отказ",
+      "refs": "AUTH-04",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-05",
+      "scenario": "Повышение привилегий через CE",
+      "expected": "Запрет",
+      "refs": "CRIT-12",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-06",
+      "scenario": "Повторный штатный Bootstrap",
+      "expected": "Запрет",
+      "refs": "BOOT-10",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-07",
+      "scenario": "Устаревшее подтверждение",
+      "expected": "Отказ для новой операции; не аннулировать автоматически правомерно завершённый результат",
+      "refs": "CRIT-06–09, CRIT-16–19",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-08",
+      "scenario": "Доступ к документам другой организации",
+      "expected": "Отказ",
+      "refs": "JC-385",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-09",
+      "scenario": "Уничтожение защищённого аудита администратором",
+      "expected": "Запрет",
+      "refs": "TRUST-11",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-10",
+      "scenario": "Обход CRIT при replay",
+      "expected": "Запрет",
+      "refs": "JC-450, JC-453",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-11",
+      "scenario": "Компрометация рабочего контура",
+      "expected": "Проверка независимости доверия и аудита",
+      "refs": "TRUST-03, TRUST-12, TRUST-15",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-12",
+      "scenario": "Независимое основание при каскадном отзыве",
+      "expected": "Сохранение действующих независимых прав",
+      "refs": "JC-188, JC-263, JC-317",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
     }
   ]
 }
