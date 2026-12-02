@@ -1,0 +1,118 @@
+{
+  "id": "TD-02",
+  "status": "Open (Открыто)",
+  "detail_status": "In Progress (В работе)",
+  "topics": [
+    {
+      "id": "AU-T01",
+      "title": "Модель авторизации",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T02",
+      "title": "Каталог Permission",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T03",
+      "title": "Матрица ролей и операций",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T04",
+      "title": "Классификация критичности",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T05",
+      "title": "Независимость участников SOD",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T06",
+      "title": "Жизненный цикл подтверждений",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T07",
+      "title": "Актуальность и отзыв полномочий",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T08",
+      "title": "Полномочия автоматических исполнителей",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AU-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "authorization_model": {
+    "status": "Approved (Согласовано)",
+    "levels": [
+      {
+        "name": "Identity",
+        "meaning": "Идентификация субъекта"
+      },
+      {
+        "name": "Permission",
+        "meaning": "Разрешение на операцию"
+      },
+      {
+        "name": "Authority",
+        "meaning": "Организационные полномочия"
+      },
+      {
+        "name": "Scope",
+        "meaning": "Область действия полномочий"
+      },
+      {
+        "name": "Business Rules",
+        "meaning": "Допустимость бизнес-операции"
+      },
+      {
+        "name": "CRIT / SOD",
+        "meaning": "Критичность и независимость участников"
+      },
+      {
+        "name": "Execution",
+        "meaning": "Повторная проверка и исполнение"
+      }
+    ],
+    "rules": [
+      "Системная роль не заменяет организационные полномочия.",
+      "Permission не отменяет доменные ограничения.",
+      "Администратор не получает автоматически договорные полномочия.",
+      "Независимость участников определяется по person_id, а не по учётной записи.",
+      "Перед исполнением критической операции повторно проверяются обязательные условия.",
+      "Отказ на любом обязательном уровне запрещает выполнение операции."
+    ],
+    "diagram": "td-02-authorization-layers.svg",
+    "source_refs": [
+      "JC-23",
+      "JC-24",
+      "JC-123",
+      "JC-124",
+      "JC-125",
+      "JC-126",
+      "JC-143",
+      "JC-159",
+      "CRIT-03",
+      "CRIT-05",
+      "CRIT-09"
+    ]
+  },
+  "next_package": "AU-T02/03: каталог Permission и матрица ролей",
+  "verification_status": "Not Run (Не выполнено)"
+}
