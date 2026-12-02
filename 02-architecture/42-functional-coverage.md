@@ -75,3 +75,5 @@
 | Высокая доступность и промышленная отказоустойчивость | Нет | Да |
 
 Источники: [границы прототипа](02-domain-model/40-prototype-scope.md), [технический проект](41-prototype-technical-design.md), [реестр договоров](02-domain-model/02-contract-types.md), [маршруты согласования](07-security-model/20-internal-approval-signing.md). Детализация и оценка разработки выполняются отдельно.
+
+[Детальная договорная функциональность](02-domain-model/43-contract-management-coverage.md) — согласовано 03.12.2026.
