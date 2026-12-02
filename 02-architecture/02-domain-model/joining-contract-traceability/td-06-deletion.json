@@ -12,13 +12,13 @@
     {
       "id": "DL-T02",
       "title": "Основания удаления и нормативы хранения",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DL-T03",
       "title": "Заявка и независимые подтверждения",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -107,6 +107,106 @@
     ],
     "scope": "Концептуальная последовательность; DC-V20 и подтверждение фактических результатов относятся к завершению, а не предварительному допуску; неизвестность возможна и до установленной точки необратимости."
   },
-  "next_package": "DL-T02/03: нормативы хранения, основания удаления и независимые подтверждения",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "DL-T04/05: Deletion Commit Barrier и Fencing",
+  "verification_status": "Not Run (Не выполнено)",
+  "retention_policy": {
+    "status": "Approved (Согласовано)",
+    "canonical_norm_refs": [
+      "NR-01",
+      "NR-02",
+      "NR-03",
+      "NR-04",
+      "NR-05",
+      "NR-06",
+      "NR-07",
+      "NR-08"
+    ],
+    "source": "../05-joining-contract.md",
+    "steps": [
+      {
+        "stage": "Terminated (Эксплуатация прекращена)",
+        "condition": "Начало отсчёта NR-01"
+      },
+      {
+        "stage": "Первая задача рассмотрения удаления",
+        "condition": "365 дней; настраиваемый срок"
+      },
+      {
+        "stage": "Уведомление бывшего Пользователя",
+        "condition": "Подтверждение фактической доставки"
+      },
+      {
+        "stage": "Окно подачи запросов",
+        "condition": "30 календарных дней от подтверждённой доставки"
+      },
+      {
+        "stage": "Завершение обязательных выгрузок",
+        "condition": "Подтверждение получения или истечение срока получения"
+      },
+      {
+        "stage": "Decommissioning Gate",
+        "condition": "Обязательные проверки и независимое C3"
+      },
+      {
+        "stage": "Decommissioned (Выведен из эксплуатации)",
+        "condition": "После защищённого исполнения и подтверждения результатов"
+      }
+    ],
+    "diagram": "td-06-retention-approval.svg",
+    "source_refs": [
+      "JC-333",
+      "JC-401–JC-430",
+      "DC-V06–DC-V13"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "deletion_request": {
+    "status": "Approved (Согласовано)",
+    "fields": [
+      {
+        "id": "deletion_request_id",
+        "meaning": "Идентификатор заявки"
+      },
+      {
+        "id": "organization_id",
+        "meaning": "Организация"
+      },
+      {
+        "id": "tenant_id",
+        "meaning": "Удаляемый тенант"
+      },
+      {
+        "id": "operation_version",
+        "meaning": "Версия операции"
+      },
+      {
+        "id": "resource_refs",
+        "meaning": "Перечень затронутых ресурсов"
+      },
+      {
+        "id": "policy_version",
+        "meaning": "Версия применяемых нормативов"
+      },
+      {
+        "id": "evidence_refs",
+        "meaning": "Подтверждающие документы и результаты проверок"
+      },
+      {
+        "id": "approval_refs",
+        "meaning": "Независимые подтверждения C3"
+      }
+    ],
+    "approval_class": "C3",
+    "approval_principle": "Три независимых person_id; применимые полномочия и SOD; актуальная версия операции; существенные изменения требуют повторной проверки и применимых подтверждений.",
+    "diagram": "td-06-retention-approval.svg",
+    "source_refs": [
+      "JC-335",
+      "JC-336",
+      "JC-339",
+      "JC-358",
+      "DC-V14–DC-V16",
+      "TD-02"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
