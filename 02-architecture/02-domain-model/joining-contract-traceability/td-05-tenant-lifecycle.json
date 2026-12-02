@@ -1,0 +1,127 @@
+{
+  "id": "TD-05",
+  "status": "Open (Открыто)",
+  "detail_status": "In Progress (В работе)",
+  "topics": [
+    {
+      "id": "TL-T01",
+      "title": "Модель жизненного цикла тенанта",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T02",
+      "title": "Первичное подключение",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T03",
+      "title": "Подготовка ресурсов и миграция БД",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T04",
+      "title": "Назначение первичного администратора",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T05",
+      "title": "Activation Gate — условия активации",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T06",
+      "title": "Reactivation Gate — условия реактивации",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T07",
+      "title": "Отмена и компенсации",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T08",
+      "title": "Повторное исполнение и восстановление после сбоев",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "tenant_lifecycle": {
+    "status": "Approved (Согласовано)",
+    "states": [
+      {
+        "id": "None",
+        "name_ru": "Тенант отсутствует"
+      },
+      {
+        "id": "Provisioning",
+        "name_ru": "Подготовка к эксплуатации"
+      },
+      {
+        "id": "Active",
+        "name_ru": "Активный"
+      },
+      {
+        "id": "Suspended",
+        "name_ru": "Приостановлен"
+      },
+      {
+        "id": "Terminated",
+        "name_ru": "Эксплуатация прекращена"
+      },
+      {
+        "id": "Decommissioned",
+        "name_ru": "Выведен из эксплуатации"
+      }
+    ],
+    "identity_rules": [
+      {
+        "scenario": "Первичное подключение",
+        "tenant_identity": "Новый tenant_id"
+      },
+      {
+        "scenario": "Повтор подготовки ресурсов",
+        "tenant_identity": "Существующий tenant_id, если уже зарегистрирован и не Decommissioned"
+      },
+      {
+        "scenario": "Реактивация Terminated",
+        "tenant_identity": "Существующий tenant_id"
+      },
+      {
+        "scenario": "Подключение после Decommissioned",
+        "tenant_identity": "Новый tenant_id"
+      }
+    ],
+    "rules": [
+      "Жизненные циклы договора, тенанта и процессов независимы.",
+      "До завершения реактивации тенант остаётся Terminated (Эксплуатация прекращена).",
+      "Техническая ошибка не прекращает юридическое действие договора.",
+      "Неудачная реактивация не запускает автоматически удаление БД или создание нового тенанта.",
+      "Рабочий доступ открывается только после обязательных проверок."
+    ],
+    "diagram": "td-05-tenant-lifecycle.svg",
+    "source_refs": [
+      "JC-15–JC-20",
+      "JC-29",
+      "JC-30",
+      "JC-91–JC-120",
+      "JC-191–JC-215",
+      "JC-216–JC-240"
+    ],
+    "scope": "Концептуальная схема; None — отсутствие тенанта, не состояние зарегистрированного экземпляра; Decommissioned не возвращается штатным переходом."
+  },
+  "next_package": "TL-T02/03: первичное подключение, ресурсы и миграция БД",
+  "verification_status": "Not Run (Не выполнено)"
+}
