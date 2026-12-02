@@ -103,20 +103,12 @@ Owner Business размещается в отдельной логической
 [CT-005/010/011 — отстой и выбытие подвижного состава](13-wagon-storage-disposal-contract-group.md) — Accepted (Согласовано), ST/SC/DS-01–15.
 
 [CT-005/010/011 — отстой и выбытие подвижного состава](13-wagon-storage-disposal-contract-group.md) — Accepted (Согласовано), ST/SC/DS-01–15.
-[Общая модель договоров CT-001–015](14-unified-contract-model.md) — Draft (Черновик), UM-01–15.
 
-[Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
-[Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), AM-01–15.
 
-[Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
-[Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), AM-01–15.
-[Сквозная матрица](16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15.
 
-[Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
-[Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), AM-01–15.
-[Сквозная матрица](16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15.
 
-[Матрица применимости](15-unified-model-applicability.md) — Accepted (Согласовано), AM-01–15.
-[Сквозная матрица](16-cross-contract-domain-matrix.md) — Accepted (Согласовано), CM-01–15.
 
-[Владельцы данных и источники истины CT-001–015](17-data-ownership-source-of-truth.md) — Draft (Черновик), DS-01–15.
+
+[Общая модель UM](14-unified-contract-model.md) · [Применимость AM](15-unified-model-applicability.md) · [Матрица CM](16-cross-contract-domain-matrix.md) · [Владение DS](17-data-ownership-source-of-truth.md) — Accepted (Согласовано); доказательства открыты.
+
+[DDD-декомпозиция DM-01–15](18-ddd-context-decomposition.md) — Draft (Черновик).

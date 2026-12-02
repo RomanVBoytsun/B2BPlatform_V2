@@ -313,3 +313,7 @@ UM-01–15, AM-01–15 и CM-01–15 согласованы. [Матрица 15 
 ## 02.12.2026 — сквозная договорная модель
 
 UM-01–15, AM-01–15 и CM-01–15 согласованы. Матрица 15×15 сохранена. [Владельцы данных и источники истины](../../02-architecture/02-domain-model/17-data-ownership-source-of-truth.md) — DS-01–15, 45 предложений Draft (Черновик). Физические БД, Context Map, C4 L2, CI и PoC открыты.
+
+## 02.12.2026 — владение данными и DDD-декомпозиция
+
+DS-01-01–DS-15-03 согласованы; [модель](../../02-architecture/02-domain-model/17-data-ownership-source-of-truth.md). Устаревшие повторные записи Context Map консолидированы. [DM-01–15](../../02-architecture/02-domain-model/18-ddd-context-decomposition.md) — Draft (Черновик). Новые BC, физические сервисы, источники титула, CI и PoC открыты.
