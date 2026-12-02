@@ -12,13 +12,13 @@
     {
       "id": "TX-T02",
       "title": "Атомарная замена договора",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "TX-T03",
       "title": "Контроль версий",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -89,6 +89,95 @@
     ]
   },
   "source_audit": "transaction-audit.json",
-  "next_package": "TX-T02/03: атомарная замена договора и контроль версий",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "TX-T04/05: идемпотентность и конкурентная защита",
+  "verification_status": "Not Run (Не выполнено)",
+  "atomic_replacement": {
+    "status": "Approved (Согласовано)",
+    "scope": "Вариант A, при подтверждении единой авторитетной реляционной БД договоров; физический механизм открыт",
+    "criteria": [
+      {
+        "id": "TX-B01",
+        "criterion": "Не более одного действующего основания на организацию",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B02",
+        "criterion": "Отсутствие промежуточного зафиксированного разрыва при непрерывной замене",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B03",
+        "criterion": "Полный откат незавершённой авторитетной транзакции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B04",
+        "criterion": "Повтор команды не создаёт вторую замену",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B05",
+        "criterion": "Устаревшее событие прекращения не отменяет новое действующее основание",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-03-atomic-replacement.svg",
+    "source_refs": [
+      "TX-01",
+      "TX-02",
+      "TX-03",
+      "TX-14",
+      "TX-15",
+      "JC-42",
+      "JC-44",
+      "JC-142",
+      "JC-305"
+    ]
+  },
+  "version_control": {
+    "status": "Approved (Согласовано)",
+    "scope": "Логические категории, не утверждённые поля API или БД",
+    "fields": [
+      {
+        "id": "contract_version",
+        "meaning": "Договор"
+      },
+      {
+        "id": "basis_version",
+        "meaning": "Действующее договорное основание"
+      },
+      {
+        "id": "operation_version",
+        "meaning": "Параметры операции"
+      },
+      {
+        "id": "workflow_version",
+        "meaning": "Состояние процесса"
+      },
+      {
+        "id": "aggregate_version",
+        "meaning": "Версия агрегата, отражаемая в событии"
+      },
+      {
+        "id": "schema_version",
+        "meaning": "Формат сообщения"
+      }
+    ],
+    "rules": [
+      "Проверка актуальности на защищённой границе фиксации.",
+      "Несовместимый устаревший результат не применяется; история сохраняется.",
+      "Версия схемы и версия агрегата имеют независимую семантику."
+    ],
+    "source_refs": [
+      "TX-04",
+      "TX-11",
+      "TX-15",
+      "TX-19",
+      "JC-157",
+      "JC-267",
+      "JC-294",
+      "JC-321"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
