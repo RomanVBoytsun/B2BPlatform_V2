@@ -21,11 +21,11 @@ for r in records:
     for k in ("requirement_references", "decision_references", "artifact_references", "scenario_references", "evidence_references"):
         for ref in r[k]:
             if isinstance(ref, str) and ref.startswith(("./", "../")) and not (root / ref.split("#", 1)[0]).exists(): errors.append(f"Invalid local reference: {ref}")
-def refs(items): return "; ".join(f"[{v.split('#')[-1]}]({v})" for v in items) if items else "—"
+def refs(items): return "; ".join(f"[{v.split('#')[-1]}]({v.split('#')[0]})" for v in items) if items else "—"
 def vals(items): return "; ".join(items) if items else "—"
 md = """# Трассируемость CT-001
 
-Сформировано из [traceability.json](traceability.json). Индивидуальная трассировка JC-01–JC-30 заполнена; покрытие архитектурной детализации и исходных требований различается. Остальные группы остаются предварительными.
+Сформировано из [traceability.json](traceability.json). Индивидуальные связи заполняются по пакетам; покрытие исходных требований и архитектурной детализации различается.
 
 ## Сводка групп
 

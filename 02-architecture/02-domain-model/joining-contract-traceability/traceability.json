@@ -24,7 +24,7 @@
       "scenario_hint": "UC-01/02",
       "poc_hint": "PoC-2, PoC-7",
       "adr_hint": "ADR-003, ADR-018",
-      "status": "Draft (Черновик)"
+      "status": "Partially Mapped (Частично сопоставлено)"
     },
     {
       "id": "TG-03",
@@ -35,7 +35,7 @@
       "scenario_hint": "UC-10, UC-17–19",
       "poc_hint": "PoC-3, PoC-7",
       "adr_hint": "ADR-002, ADR-018",
-      "status": "Draft (Черновик)"
+      "status": "Partially Mapped (Частично сопоставлено)"
     },
     {
       "id": "TG-04",
@@ -46,7 +46,7 @@
       "scenario_hint": "UC-16, UC-18/20",
       "poc_hint": "PoC-4, PoC-7",
       "adr_hint": "ADR-004, ADR-021",
-      "status": "Draft (Черновик)"
+      "status": "Partially Mapped (Частично сопоставлено)"
     },
     {
       "id": "TG-05",
@@ -1165,7 +1165,7 @@
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§19",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§19",
         "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
       ],
       "decision_references": [],
@@ -1201,1981 +1201,3149 @@
       "trace_id": "TR-JC-31",
       "rule_id": "JC-31",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Дополнительное соглашение регистрируется в составе действующего договора."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-32",
       "rule_id": "JC-32",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Два соглашения имеют разные идентификаторы и ссылку на один contract_id."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-33",
       "rule_id": "JC-33",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Неподписанное или независимо не подтверждённое соглашение не применяется."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-34",
       "rule_id": "JC-34",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Изменение условий не меняет подписанный оригинал и его контрольную сумму."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-35",
       "rule_id": "JC-35",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Сохраняются старая и новая версии условий; применимость определяется датой и проверками."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-36",
       "rule_id": "JC-36",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Продление сохраняет contract_id."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-37",
       "rule_id": "JC-37",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Автопролонгация фиксируется только при подтверждённом юридическом основании."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-38",
       "rule_id": "JC-38",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "При исчерпании лимита или действительном отказе автопролонгация не фиксируется."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-39",
       "rule_id": "JC-39",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "При неподтверждённом обязательном условии продление не фиксируется."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-40",
       "rule_id": "JC-40",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Новый договор, включая замену бессрочного, регистрируется и проверяется до прекращения прежнего без второго Effective."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-41",
       "rule_id": "JC-41",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Замена создаёт новый contract_id с самостоятельным основанием."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-42",
       "rule_id": "JC-42",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Разрыв или недопустимое пересечение исключает непрерывную замену."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-43",
       "rule_id": "JC-43",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/03-technical-requirements.md#§14"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "При конкурентной замене или сбое не фиксируются частичный результат или два Effective."
+      ],
+      "verification_methods": [
+        "Конкурентный интеграционный тест с инъекцией сбоя и проверкой инварианта."
+      ],
+      "poc_references": [
+        "PoC-2"
+      ],
+      "adr_references": [
+        "ADR-003"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-44",
       "rule_id": "JC-44",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§5",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-13",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При непрерывной замене organization_id и tenant_id неизменны."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-45",
       "rule_id": "JC-45",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Непрерывная замена не создаёт новый Provisioning Workflow."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-46",
       "rule_id": "JC-46",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-16",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Действующие независимые назначения и полномочия сохраняются."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-47",
       "rule_id": "JC-47",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.7",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Отозванные полномочия не восстанавливаются, ограничения безопасности не снимаются."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-48",
       "rule_id": "JC-48",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/03-technical-requirements.md#§13",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.7",
+        "../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md#G.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Затронутые основания доступа пересмотрены; независимые основания не изменены."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-49",
       "rule_id": "JC-49",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Контроль сроков учитывает вид договора, продление, замену и условия прекращения."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-50",
       "rule_id": "JC-50",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/03-technical-requirements.md#§16",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§19"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Аудит содержит изменение, продление, замену и результаты проверок; технические гарантии проверяются отдельно."
+      ],
+      "verification_methods": [
+        "Проверка полноты и корреляции записей аудита."
+      ],
+      "poc_references": [
+        "PoC-2"
+      ],
+      "adr_references": [
+        "ADR-003"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-51",
       "rule_id": "JC-51",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Поддерживаются три согласованных вида договора по сроку."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-52",
       "rule_id": "JC-52",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Вид договора явно указан и соответствует подтверждённым юридическим условиям."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-53",
       "rule_id": "JC-53",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "У бессрочного договора отсутствует дата окончания."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-54",
       "rule_id": "JC-54",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Срочный договор без даты окончания отклоняется, а не признаётся бессрочным."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-55",
       "rule_id": "JC-55",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Для бессрочного договора не создаются задачи периодического продления."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-56",
       "rule_id": "JC-56",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Бессрочный договор не становится Expired при сохранении бессрочных условий."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-57",
       "rule_id": "JC-57",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Вид меняется только после проверки надлежаще оформленного соглашения."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-58",
       "rule_id": "JC-58",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Изменение вида сохраняет contract_id и не создаёт новый тенант."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-59",
       "rule_id": "JC-59",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Замена бессрочного договора без подтверждённого основания прекращения прежнего блокируется."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-60",
       "rule_id": "JC-60",
       "group_id": "TG-02",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
+      "acceptance_criteria": [
+        "Два Effective для одного organization_id невозможны независимо от вида договора."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-61",
       "rule_id": "JC-61",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Прекращение фиксируется только при применимом юридическом основании."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-62",
       "rule_id": "JC-62",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Истечение срока и иное прекращение отражаются разными состояниями Expired и Terminated."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-63",
       "rule_id": "JC-63",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Основания прекращения проверяются с учётом вида договора."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-64",
       "rule_id": "JC-64",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Условная дата сама по себе не прекращает бессрочный договор."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-65",
       "rule_id": "JC-65",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Contract Termination отделён от состояния договора и технического прекращения тенанта."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-66",
       "rule_id": "JC-66",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Будущее прекращение не меняет текущий Effective до наступления основания."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-67",
       "rule_id": "JC-67",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Ручное подтверждение выполняет другой уполномоченный person_id; самоподтверждение отклонено."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-68",
       "rule_id": "JC-68",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Наступление подтверждённого срока не требует повторного ручного подтверждения."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-69",
       "rule_id": "JC-69",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Юридическая дата прекращения и дата применения последствий хранятся отдельно."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-70",
       "rule_id": "JC-70",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Перед прекращением проверено наличие непрерывного нового основания."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-71",
       "rule_id": "JC-71",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Непрерывная замена не прекращает статус Пользователя."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-72",
       "rule_id": "JC-72",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При отсутствии действующего договорного основания статус Пользователя прекращён."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-73",
       "rule_id": "JC-73",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/03-technical-requirements.md#§13",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.7"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "После прекращения статуса доступ к собственному тенанту заблокирован согласно правилам отзыва."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-74",
       "rule_id": "JC-74",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§9",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.7"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-07/08",
+        "UC-10",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Все клиентские и гостевые доступы к прекращённому тенанту блокируются независимо от состояния хозяйственных договоров."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-75",
       "rule_id": "JC-75",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Независимые доступы к другим тенантам и собственному тенанту сохраняются при действующих основаниях."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-76",
       "rule_id": "JC-76",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Прекращение CT-001 не изменяет автоматически юридическое состояние хозяйственных договоров."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-77",
       "rule_id": "JC-77",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Организация, учётные записи и Employment не удаляются автоматически."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-78",
       "rule_id": "JC-78",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/f-cross-tenant-card-editing.md#F.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-15",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Право внешней записи профиля по прекратившемуся статусу Пользователя закрывается."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-79",
       "rule_id": "JC-79",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/03-technical-requirements.md#§13",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.7",
+        "../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md#G.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-10",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Ранее выданные токены и сессии не дают новых разрешений после отзыва в пределах SLO; начатые операции обрабатываются по D.7/G."
+      ],
+      "verification_methods": [
+        "PoC-3: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-3"
+      ],
+      "adr_references": [
+        "ADR-002"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-80",
       "rule_id": "JC-80",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/03-technical-requirements.md#§13",
+        "../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md#G.1",
+        "../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md#G.2",
+        "../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md#G.4"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Защищённая запись при конкурентном прекращении проверяется по актуальному основанию и не фиксируется при недопустимом доступе."
+      ],
+      "verification_methods": [
+        "Конкурентный интеграционный тест с инъекцией сбоя и проверкой инварианта."
+      ],
+      "poc_references": [
+        "PoC-8"
+      ],
+      "adr_references": [
+        "ADR-017"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-81",
       "rule_id": "JC-81",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-19"
+      ],
+      "acceptance_criteria": [
+        "При Terminated рабочая БД сохраняется до отдельной процедуры удаления."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-82",
       "rule_id": "JC-82",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-19"
+      ],
+      "acceptance_criteria": [
+        "Удаление допускается после обязательных проверок готовности, уведомлений, выгрузок и бэкапа."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-83",
       "rule_id": "JC-83",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-19"
+      ],
+      "acceptance_criteria": [
+        "Выгрузка предоставляется бывшему Пользователю через СТП без рабочего доступа."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-84",
       "rule_id": "JC-84",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/03-technical-requirements.md#§16",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.1",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-19"
+      ],
+      "acceptance_criteria": [
+        "Аудит связывает прекращение, отзыв доступа и хранение с основаниями и исполнителями."
+      ],
+      "verification_methods": [
+        "Проверка полноты и корреляции записей аудита."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-85",
       "rule_id": "JC-85",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/03-technical-requirements.md#§13",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§19",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.7",
+        "../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md#G.5"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "PoC проверяет блокировку, сохранение независимых оснований и идемпотентность обработки."
+      ],
+      "verification_methods": [
+        "PoC-7: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-7"
+      ],
+      "adr_references": [
+        "ADR-021"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-86",
       "rule_id": "JC-86",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Все Клиенты прекращённого тенанта и их сотрудники теряют доступ к нему."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-87",
       "rule_id": "JC-87",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/03-technical-requirements.md#§13",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.7"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Отзыв ограничен затронутым тенантом и связанными основаниями."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-88",
       "rule_id": "JC-88",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Статус Клиента другого Исполнителя сохраняется при действующем независимом основании."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-89",
       "rule_id": "JC-89",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Клиент прекращённого тенанта сохраняет собственный статус Пользователя при действующем CT-001."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-90",
       "rule_id": "JC-90",
       "group_id": "TG-03",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При отсутствии всех оснований доступ закрыт; идентичность и исторические записи сохраняются по правилам хранения."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-91",
       "rule_id": "JC-91",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Повторное присоединение без подтверждённого действующего договора запрещено."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-92",
       "rule_id": "JC-92",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§5",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-13",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При повторном присоединении используется существующий organization_id."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-93",
       "rule_id": "JC-93",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "Существующая Terminated БД направляется на реактивацию, Decommissioned — на новое подключение."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-94",
       "rule_id": "JC-94",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При существующей Terminated БД применяется реактивация прежнего тенанта."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-95",
       "rule_id": "JC-95",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "После реактивации tenant_id неизменен."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-96",
       "rule_id": "JC-96",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/03-technical-requirements.md#§14"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Реактивация имеет самостоятельные состояния и историю попыток."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-97",
       "rule_id": "JC-97",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "До успешного перехода Active тенант остаётся Terminated; старые сессии не открывают доступ."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-98",
       "rule_id": "JC-98",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§19"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Неподдерживаемая схема блокирует активацию до безопасной миграции."
+      ],
+      "verification_methods": [
+        "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-4"
+      ],
+      "adr_references": [
+        "ADR-021"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-99",
       "rule_id": "JC-99",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Неподтверждённая целостность данных блокирует Active."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-100",
       "rule_id": "JC-100",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/03-technical-requirements.md#§14"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При необходимости выполняется контролируемая миграция на поддерживаемую схему."
+      ],
+      "verification_methods": [
+        "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-4"
+      ],
+      "adr_references": [
+        "ADR-004"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-101",
       "rule_id": "JC-101",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§19"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "После частичной неуспешной миграции повтор допускается после восстановления согласованного состояния."
+      ],
+      "verification_methods": [
+        "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-4"
+      ],
+      "adr_references": [
+        "ADR-021"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-102",
       "rule_id": "JC-102",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§19"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Без безопасного пути миграции оформляется отказ; тенант остаётся Terminated."
+      ],
+      "verification_methods": [
+        "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-4"
+      ],
+      "adr_references": [
+        "ADR-021"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-103",
       "rule_id": "JC-103",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-19"
+      ],
+      "acceptance_criteria": [
+        "Отказ не запускает удаление рабочей БД."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-104",
       "rule_id": "JC-104",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "Отказ не создаёт новый тенант; новый tenant_id допускается после Decommissioned."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-105",
       "rule_id": "JC-105",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-03",
+        "UC-16",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Перед реактивацией проверено действующее назначение администратора."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-106",
       "rule_id": "JC-106",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-03",
+        "UC-16",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При действующем администраторе второе назначение не создаётся."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-107",
       "rule_id": "JC-107",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/appendices/c-administrator-recovery.md#C"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-16",
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При утрате назначения выполняется установленная процедура восстановления."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-108",
       "rule_id": "JC-108",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Сохранённые назначения, Employment, УЗ и основания полномочий проверены."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-109",
       "rule_id": "JC-109",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Индивидуально отозванные полномочия не восстанавливаются автоматически."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-110",
       "rule_id": "JC-110",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Истёкшие полномочия не восстанавливаются автоматически."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-111",
       "rule_id": "JC-111",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Клиентский доступ возобновляется при Active и действующих клиентских и индивидуальных основаниях."
+      ],
+      "verification_methods": [
+        "PoC-7: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-7"
+      ],
+      "adr_references": [
+        "ADR-021"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-112",
       "rule_id": "JC-112",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "Независимые доступы Клиентов к другим Исполнителям не меняются."
+      ],
+      "verification_methods": [
+        "PoC-7: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-7"
+      ],
+      "adr_references": [
+        "ADR-021"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-113",
       "rule_id": "JC-113",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-19"
+      ],
+      "acceptance_criteria": [
+        "Конкурентные реактивация и удаление одной рабочей БД не могут обе успешно завершиться."
+      ],
+      "verification_methods": [
+        "Конкурентный интеграционный тест с инъекцией сбоя и проверкой инварианта."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-114",
       "rule_id": "JC-114",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18"
+      ],
+      "acceptance_criteria": [
+        "При невыполнении любого обязательного условия Reactivation Gate переход Active запрещён."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-115",
       "rule_id": "JC-115",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "После Decommissioned создаётся новый tenant_id при прежнем organization_id."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-116",
       "rule_id": "JC-116",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "Новый тенант создаётся на актуальной поддерживаемой схеме."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-117",
       "rule_id": "JC-117",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "Архив не восстанавливается автоматически как рабочая БД."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
     },
     {
       "trace_id": "TR-JC-118",
       "rule_id": "JC-118",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/appendices/d-client-authorization.md#D.8",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.3"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "Локальные клиентские связи и Grant прежнего удалённого тенанта автоматически не переносятся."
+      ],
+      "verification_methods": [
+        "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-119",
       "rule_id": "JC-119",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/03-technical-requirements.md#§14",
+        "../../../01-requirements/03-technical-requirements.md#§16",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.1"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "Аудит содержит повторное присоединение, реактивацию, миграции и результаты проверок."
+      ],
+      "verification_methods": [
+        "Проверка полноты и корреляции записей аудита."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-120",
       "rule_id": "JC-120",
       "group_id": "TG-04",
-      "requirement_references": [],
-      "decision_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§11",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§19",
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.2"
+      ],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "scenario_references": [
+        "UC-18",
+        "UC-19",
+        "UC-20"
+      ],
+      "acceptance_criteria": [
+        "PoC проверяет реактивацию, изоляцию, идемпотентность и конфликт с удалением."
+      ],
+      "verification_methods": [
+        "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+      ],
+      "poc_references": [
+        "PoC-4"
+      ],
+      "adr_references": [
+        "ADR-021"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Исходные пункты и UC задают смежное основание; правило представляет согласованную детализацию CT-001 либо неполное прямое покрытие исходным сценарием. Доказательство отсутствует."
     },
     {
       "trace_id": "TR-JC-121",
@@ -11778,6 +12946,6 @@
       "responsible": null
     }
   ],
-  "notes": "TG-01 (JC-01–JC-30): индивидуальные ссылки на требования и UC, критерии приёмки и методы проверки внесены. Partially Mapped отмечает архитектурные уточнения или неполное прямое покрытие исходным требованием. TG-02–TG-18 остаются предварительными. Not Run означает отсутствие зарегистрированного выполнения; Passed не присваивается без доказательств.",
+  "notes": "JC-01–JC-120: индивидуальная трассировка заполнена. Частичное сопоставление означает неполное прямое покрытие исходными требованиями или UC; CT-001 остаётся источником согласованной детализации. Проверки реализации не зарегистрированы.",
   "baseline_rule_version_note": "Обновлён после служебного изменения заголовка канонического CT-001; набор и тексты JC-01–JC-510 не изменялись."
 }
