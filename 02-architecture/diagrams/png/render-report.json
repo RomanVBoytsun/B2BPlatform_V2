@@ -222,14 +222,14 @@
     {
       "index": 19,
       "image": "../diagrams/joining-termination-organization.svg",
-      "blob": "db9636e823b59793806dce4eedb723932807139f",
+      "blob": "58b65886f03fa66fdd599600e4f72cb4cfb60a71",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-termination-organization.png",
       "width": 1120,
       "height": 332,
-      "png_sha256": "c81cc74b96ffb1b308c98f09e13f44b86aef0144780139ba5cdae9e4abfba978"
+      "png_sha256": "a86ea4ea234b28092e1aa8c8e1c0354470b7061614126bd885839c7ab8ddccbb"
     },
     {
       "index": 20,
@@ -414,14 +414,14 @@
     {
       "index": 35,
       "image": "../diagrams/joining-contract-transitions.svg",
-      "blob": "f4ed9fd7cf99c6762a763a2b65ba79c54fb9f225",
+      "blob": "ca6c4041ad00fa2df40a5b78b6fd10d5e0af3a1f",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-contract-transitions.png",
       "width": 1200,
       "height": 800,
-      "png_sha256": "7eb3f3bd5700b942a6161b814a48608dbda9c5cb067f09799ee7754fa6ce8bc9"
+      "png_sha256": "f594883e6d95bc47df8b0aa39cce1a9d4679c30c13739c84d2c867d2f4e00714"
     },
     {
       "index": 36,
@@ -630,14 +630,14 @@
     {
       "index": 53,
       "image": "../diagrams/joining-tenant-cancellation-lifecycle.svg",
-      "blob": "9472af87a773204e92be280a0d60f0cd36ce01e7",
+      "blob": "761d941888031e24e502d65fc7cd6380d01da881",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-tenant-cancellation-lifecycle.png",
       "width": 1200,
       "height": 690,
-      "png_sha256": "eed88d38cd8bb1e5e12ebf60ec68f73076ddba47f87a8d68f3e49926a6105228"
+      "png_sha256": "ecf13a1fa727770fef82f6abd42b2a9905de74e2ef29241d089a23b45ee8b582"
     },
     {
       "index": 54,
@@ -798,14 +798,14 @@
     {
       "index": 67,
       "image": "../diagrams/joining-contract-correction-impact.svg",
-      "blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96",
+      "blob": "58fac83724c338bf348ea33446af2db9255dd64a",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-contract-correction-impact.png",
       "width": 1200,
       "height": 496,
-      "png_sha256": "0b6139d9657046a6bc6e1f512abafddc25b71fad3ae7ad4556b6650fe6a7439a"
+      "png_sha256": "026a2eb2a946c8af183a121129aa2c721014bc53be58a7835065235102f024e9"
     },
     {
       "index": 68,
@@ -1038,14 +1038,14 @@
     {
       "index": 87,
       "image": "../diagrams/joining-decommissioning-gate.svg",
-      "blob": "05315c577e60a5850bd716dbe504287e5c76b5de",
+      "blob": "1501e484bfd57d7160937893e68635e0e5db0f48",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-decommissioning-gate.png",
       "width": 1200,
-      "height": 740,
-      "png_sha256": "ca42688df6eb36d860ab82e9dd91f1d4b6e83d84da5d1821050b1b476a7bbb2f"
+      "height": 895,
+      "png_sha256": "fada9db0a7354e7a814eacc4fcfdf881468726be888edf24ad3b6ba1f65214c6"
     },
     {
       "index": 88,
@@ -1134,14 +1134,14 @@
     {
       "index": 95,
       "image": "../diagrams/joining-document-retention.svg",
-      "blob": "17aa82f9697ae0882e905eb4d8cc7d8ab46c1838",
+      "blob": "bfdf966100630f21bb53ac05e817bd331acd1cb9",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-document-retention.png",
       "width": 1200,
-      "height": 840,
-      "png_sha256": "cb706df53818ffb2db993af70a5c924529a3a1fe424e11a33a60786c63800545"
+      "height": 770,
+      "png_sha256": "d849f3ee2562530db6cd19eeaa1da3ca3934aa18c0dbed0c960cd64b2287a6d2"
     },
     {
       "index": 96,
@@ -1182,14 +1182,14 @@
     {
       "index": 99,
       "image": "../diagrams/joining-event-model.svg",
-      "blob": "ba0a49f6841e0f284a89924e0c5183d84b55efc9",
+      "blob": "41b2963c9a9e0ee0a4e5acef11da2d9f6aa7e5dd",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-event-model.png",
       "width": 1200,
-      "height": 696,
-      "png_sha256": "88a90f27217b6211f4e616e38532ce2745bfa9aa477e06f732830767b5a89d1e"
+      "height": 750,
+      "png_sha256": "9266bf7e0dee233a159a3ceff2a8c3781a68640734c115517d2c6c18ca6c4454"
     },
     {
       "index": 100,
@@ -1254,14 +1254,14 @@
     {
       "index": 105,
       "image": "../diagrams/joining-traceability-gate.svg",
-      "blob": "de4e7ac03e643201a564683eefcce5bcebb8f63b",
+      "blob": "d337f9ededdaf7e014c50526560a34bf0617455b",
       "errors": [],
       "visual": "Not Run (Не выполнено)",
       "render": "Rendered (Визуализировано)",
       "png": "joining-traceability-gate.png",
       "width": 1200,
-      "height": 588,
-      "png_sha256": "5e5faa0151fdb1945273ab4ac776bd21209b3389f617a9439757bf03d1b9f5d9"
+      "height": 694,
+      "png_sha256": "7893f1bb98ceb289b7aef171df6598c28b64da892d503b7913be2771e1febec2"
     },
     {
       "index": 106,
