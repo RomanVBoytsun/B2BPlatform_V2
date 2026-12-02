@@ -19,13 +19,13 @@
     {
       "id": "FN-03",
       "title": "Готовность восьми PoC и 95 сценариев",
-      "status": "In Progress (В работе)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "FN-04",
       "title": "Статусы ADR и 12 технических решений TD",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "In Progress (В работе)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -221,7 +221,7 @@
       "current_linked_count": 74
     }
   },
-  "next_package": "FN-03: готовность PoC и согласование детализированных проверок FN-02",
+  "next_package": "FN-04: статусы ADR и технических решений",
   "technical_admission": "Not Confirmed (Не подтверждено)",
   "diagram": "final-audit-readiness.svg",
   "final_ctv_checks": [
@@ -232,7 +232,7 @@
       "jc_ids": [
         "JC-145"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -245,7 +245,7 @@
         "JC-299",
         "JC-300"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -263,7 +263,7 @@
         "JC-468",
         "JC-469"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -287,7 +287,7 @@
         "JC-488",
         "JC-489"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -302,8 +302,172 @@
         "JC-484",
         "JC-490"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
-  ]
+  ],
+  "poc_review": {
+    "status": "Approved (Согласовано)",
+    "source_blob": "06bb33f1202a5a0b97d1a4d5d639e1f7be78d7ed",
+    "records": [
+      {
+        "id": "PoC-1",
+        "scope": "JWT → Gateway → нужная БД → ответ; подмена tenant_id и IDOR",
+        "scenarios": 8,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      },
+      {
+        "id": "PoC-2",
+        "scope": "Provisioning + ошибки отдельных шагов + retry / компенсация",
+        "scenarios": 10,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      },
+      {
+        "id": "PoC-3",
+        "scope": "Единая идентичность, замена учётной записи, Keycloak Organizations, гостевой доступ и договорная авторизация.",
+        "scenarios": 22,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      },
+      {
+        "id": "PoC-4",
+        "scope": "Миграции 10+ БД, включая давно Terminated, с drift detection",
+        "scenarios": 10,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      },
+      {
+        "id": "PoC-5",
+        "scope": "Восстановление одного действующего тенанта без влияния на соседей",
+        "scenarios": 8,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      },
+      {
+        "id": "PoC-6",
+        "scope": "Сопоставление, параллельные заявки, спорные реквизиты и исправление ошибочной склейки по B.3–B.4 и A.",
+        "scenarios": 12,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      },
+      {
+        "id": "PoC-7",
+        "scope": "Блокировка Исполнителя, клиент одновременно другого Исполнителя, реактивация",
+        "scenarios": 11,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      },
+      {
+        "id": "PoC-8",
+        "scope": "Запись в собственный профиль в чужом тенанте. Изоляция полей, версии, склейка и смена статуса по F.5.",
+        "scenarios": 14,
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_count": 0,
+        "missing_artifacts": [
+          "environment_and_iac",
+          "automated_checks",
+          "measurements",
+          "limitations",
+          "report",
+          "adr_links"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "id": "FN-03.01",
+        "criterion": "Приоритетное выполнение PoC-1/2 как обязательного условия приёмки проектирования.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-03.02",
+        "criterion": "Подготовка отчётов с результатами PoC-3–8.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-03.03",
+        "criterion": "Отдельная программа испытаний остаточных гарантий CT-001 без изменения исходных критериев PoC.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-03.04",
+        "criterion": "Не подтверждать допуск без достаточных доказательств.",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "stages": [
+      "Документационная подготовка: 95 сценариев разработаны",
+      "Согласование сценариев и назначение ответственных",
+      "Подготовка стенда, IaC и автоматизированных проверок",
+      "Испытания и регистрация доказательств",
+      "Проверка отчётов и связанных ADR",
+      "Допуск по §23 — Not Confirmed (Не подтверждено)"
+    ],
+    "scenario_count": 95,
+    "verified_count": 0,
+    "admission_status": "Not Confirmed (Не подтверждено)",
+    "diagram": "final-audit-poc-gates.svg"
+  }
 }
