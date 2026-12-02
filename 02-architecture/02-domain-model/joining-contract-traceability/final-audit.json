@@ -1146,6 +1146,43 @@
         },
         "technical_admission": "Not Confirmed (Не подтверждено)"
       }
+    },
+    "traceability_recheck": {
+      "baseline_commit": "cfdcbc531815e73594c451aaaec6247d96925175",
+      "canonical": 510,
+      "trace": 510,
+      "residual": 510,
+      "ctv_groups": 74,
+      "ctv_linked": 74,
+      "missing_rule_ids": [],
+      "missing_ctv_ids": [],
+      "security_ddd_final_group_set_mismatches": 0,
+      "invalid_residual_poc_ids": [],
+      "criterion_mismatches": 0,
+      "method_mismatches": 0,
+      "coverage_mismatches": 0,
+      "uc_mismatches": 0,
+      "existing_uc_normalized": [
+        "JC-335",
+        "JC-339",
+        "JC-340",
+        "JC-341",
+        "JC-342",
+        "JC-343",
+        "JC-344",
+        "JC-345",
+        "JC-347",
+        "JC-348",
+        "JC-349",
+        "JC-350",
+        "JC-351",
+        "JC-353",
+        "JC-354",
+        "JC-355",
+        "JC-357",
+        "JC-358"
+      ],
+      "scope": "Структурная сверка идентификаторов, точного совпадения критериев, методов, UC и статусов; не подтверждение семантической достаточности всех связей. Контрольные сценарии не являются UC."
     }
   }
 }

@@ -11286,8 +11286,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P03"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V50",
@@ -11432,9 +11431,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P02",
-          "DC-P03"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V50",
@@ -11473,8 +11470,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P02"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V51",
@@ -11512,8 +11508,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P01"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V51",
@@ -11554,8 +11549,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P04"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V51",
@@ -11596,8 +11590,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P04"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V51",
@@ -11637,8 +11630,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P05"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V51",
@@ -11676,8 +11668,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P08"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V52",
@@ -11751,8 +11742,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P08"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V52",
@@ -11793,8 +11783,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P06"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V52",
@@ -11832,8 +11821,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P06"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V52",
@@ -11873,8 +11861,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P09"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V53",
@@ -11912,8 +11899,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P10"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V53",
@@ -11985,8 +11971,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P10"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V53",
@@ -12027,8 +12012,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P11"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V53",
@@ -12066,8 +12050,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P12"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V53",
@@ -12139,8 +12122,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P07"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V52",
@@ -12178,8 +12160,7 @@
         ],
         "existing_uc": [
           "UC-19",
-          "UC-20",
-          "DC-P03"
+          "UC-20"
         ],
         "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
         "proposed_check_id": "CT-V52",
