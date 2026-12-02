@@ -407,3 +407,6 @@
 
 - [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
 - [unified-contract-model.svg](unified-contract-model.svg) — общая концептуальная модель CT-001–015.
+
+- [unified-model-applicability.svg](unified-model-applicability.svg) — стартовая матрица общих возможностей CT-001–015.
+- [cross-contract-domain-matrix.svg](cross-contract-domain-matrix.svg) — матрица 15 типов × 15 разделов, предварительная применимость.

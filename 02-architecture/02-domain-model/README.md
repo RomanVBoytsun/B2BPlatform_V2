@@ -127,7 +127,7 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [CT-005/010/011 — отстой и выбытие подвижного состава](13-wagon-storage-disposal-contract-group.md) — Accepted (Согласовано), ST/SC/DS-01–15; аудит открыт.
 
-[Общая модель договоров CT-001–015](14-unified-contract-model.md) — Draft (Черновик), 45 предложений по 15 разделам.
+[Общая модель договоров CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
 
 [Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
 [Матрица применимости общих возможностей](15-unified-model-applicability.md) — Draft (Черновик), 45 предложений AM-01–15.
@@ -139,3 +139,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
 [Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), AM-01–15.
 [Сквозная матрица](16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15.
+
+[Матрица применимости](15-unified-model-applicability.md) — Accepted (Согласовано), AM-01–15; доказательства открыты.
+[Сквозная матрица](16-cross-contract-domain-matrix.md) — Accepted (Согласовано), CM-01–15; заполнение доказательств продолжается.
