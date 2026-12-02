@@ -38,13 +38,13 @@
     {
       "id": "AU-T06",
       "title": "Жизненный цикл подтверждений",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "AU-T07",
       "title": "Актуальность и отзыв полномочий",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -115,7 +115,7 @@
       "CRIT-09"
     ]
   },
-  "next_package": "AU-T06/07: жизненный цикл подтверждений, актуальность и отзыв полномочий",
+  "next_package": "AU-T08/09: автоматические исполнители и техническая приёмка",
   "verification_status": "Not Run (Не выполнено)",
   "permission_catalog": {
     "status": "Approved (Согласовано)",
@@ -549,6 +549,186 @@
       "CRIT-11–CRIT-15",
       "JC-23",
       "JC-24"
+    ]
+  },
+  "approval_lifecycle": {
+    "status": "Approved (Согласовано)",
+    "scope": "Логическая модель заявки и подтверждения, не утверждение физической схемы или точных переходов",
+    "states": [
+      {
+        "id": "Draft",
+        "name_ru": "Черновик"
+      },
+      {
+        "id": "PendingApproval",
+        "name_ru": "Ожидает подтверждения"
+      },
+      {
+        "id": "Approved",
+        "name_ru": "Подтверждено"
+      },
+      {
+        "id": "Executing",
+        "name_ru": "Выполняется"
+      },
+      {
+        "id": "Completed",
+        "name_ru": "Завершено"
+      }
+    ],
+    "alternative_states": [
+      {
+        "id": "Rejected",
+        "name_ru": "Отклонено"
+      },
+      {
+        "id": "Expired",
+        "name_ru": "Истёк срок действия"
+      },
+      {
+        "id": "Cancelled",
+        "name_ru": "Отменено"
+      },
+      {
+        "id": "Invalidated",
+        "name_ru": "Утратило силу"
+      },
+      {
+        "id": "Failed",
+        "name_ru": "Ошибка выполнения"
+      },
+      {
+        "id": "ReconciliationRequired",
+        "name_ru": "Требуется сверка"
+      }
+    ],
+    "fields": [
+      {
+        "id": "approval_id",
+        "meaning": "Идентификатор подтверждения"
+      },
+      {
+        "id": "operation_id",
+        "meaning": "Подтверждаемая операция"
+      },
+      {
+        "id": "operation_version",
+        "meaning": "Версия параметров операции"
+      },
+      {
+        "id": "initiator_person_id",
+        "meaning": "Инициатор"
+      },
+      {
+        "id": "approver_person_ids",
+        "meaning": "Независимые утверждающие"
+      },
+      {
+        "id": "criticality_class",
+        "meaning": "Класс критичности"
+      },
+      {
+        "id": "approved_at",
+        "meaning": "Момент подтверждения"
+      },
+      {
+        "id": "expires_at",
+        "meaning": "Срок действия разрешения"
+      },
+      {
+        "id": "policy_version",
+        "meaning": "Версия применимой политики"
+      },
+      {
+        "id": "execution_result_id",
+        "meaning": "Связанный результат исполнения"
+      }
+    ],
+    "diagram": "td-02-approval-lifecycle.svg",
+    "source_refs": [
+      "CRIT-06",
+      "CRIT-07",
+      "CRIT-08",
+      "CRIT-09",
+      "CRIT-10",
+      "CRIT-14",
+      "CRIT-16",
+      "CRIT-17",
+      "CRIT-18",
+      "CRIT-19",
+      "JC-156–JC-170"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "authority_revocation": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "AU-R01",
+        "event": "Отзыв Permission",
+        "reaction": "Запрет дальнейшего исполнения в затронутой области",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-R02",
+        "event": "Прекращение Employment",
+        "reaction": "Повторная проверка незавершённых операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-R03",
+        "event": "Утрата организационных полномочий",
+        "reaction": "Запрет зависимых операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-R04",
+        "event": "Изменение существенных параметров",
+        "reaction": "Аннулирование подтверждений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-R05",
+        "event": "Истечение разрешения",
+        "reaction": "Запрет нового исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-R06",
+        "event": "Компрометация полномочий",
+        "reaction": "Немедленная защитная блокировка",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-R07",
+        "event": "Изменение применимой политики",
+        "reaction": "Оценка актуальности подтверждений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AU-R08",
+        "event": "Восстановление полномочий",
+        "reaction": "Без автоматического восстановления отозванных разрешений",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "scope": "Адресные ограничения зависимых операций; самостоятельные основания и история сохраняются",
+    "source_refs": [
+      "CRIT-07",
+      "CRIT-08",
+      "CRIT-09",
+      "CRIT-11",
+      "CRIT-12",
+      "CRIT-13",
+      "CRIT-16–CRIT-19",
+      "JC-153",
+      "JC-159",
+      "JC-163–JC-165",
+      "JC-187",
+      "JC-263",
+      "JC-276",
+      "JC-291",
+      "JC-297"
     ]
   }
 }
