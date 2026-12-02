@@ -153,4 +153,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [TM-01–15 — проверка трассировки](26-traceability-verification.md) — Accepted (Согласовано).
 
-[SV-01–15](27-semantic-traceability-review.md) — Draft (Черновик).
+[SV-01–15](27-semantic-traceability-review.md) — Accepted (Согласовано).
+
+[RA-01–15](28-requirement-uc-audit.md) — Draft (Черновик).

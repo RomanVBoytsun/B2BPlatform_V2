@@ -113,4 +113,6 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 [Трассировка TRM](25-cross-contract-traceability.md) — Draft (Черновик).
 
-[TM](26-traceability-verification.md) — Accepted (Согласовано); [SV](27-semantic-traceability-review.md) — Draft (Черновик).
+[TM](26-traceability-verification.md) — Accepted (Согласовано); [SV](27-semantic-traceability-review.md) — Accepted (Согласовано).
+
+[RA-01–15](28-requirement-uc-audit.md) — Draft (Черновик).

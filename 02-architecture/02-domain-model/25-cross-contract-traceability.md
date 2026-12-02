@@ -1,6 +1,6 @@
 # Сквозная трассировка 225 ячеек — TRM
 
-**Статус:** Draft (Черновик), первичная индексация, не полная трассируемость. Базовый SHA 4a77961d4ed9e2ad0c902235766f6b7a15cbd4f8. Все 225 строк Partially Mapped (Частично сопоставлено); применимость унаследована из CM, кандидаты владельцев и VT — ориентиры, не подтверждённая семантическая связь. VT не выполнены. Точные ссылки проверены для 224 строк; оставшиеся пробелы обозначены отдельно. Сокращения CP/OB/TB — контуры; DP — паспорта; UM — группы правил.
+**Статус:** Draft (Черновик), первичная индексация, не полная трассируемость. Базовый SHA 4a77961d4ed9e2ad0c902235766f6b7a15cbd4f8. 222 строки Partially Mapped (Частично сопоставлено), 3 Not Applicable (Не применяется); применимость унаследована из CM, кандидаты владельцев и VT — ориентиры, не подтверждённая семантическая связь. VT не выполнены. Точные ссылки проверены для 224 строк; оставшиеся пробелы обозначены отдельно. Сокращения CP/OB/TB — контуры; DP — паспорта; UM — группы правил.
 
 [CM](16-cross-contract-domain-matrix.md) · [DP](19-ddd-domain-passports.md) · [VT](24-ddd-verification-register.md)
 
@@ -14,9 +14,9 @@
 | TRM-001-05 | CT-001 | Безопасность | A | CP | DP-04/05/06 (уточнить) | [JC-14](05-joining-contract.md), [JC-74](05-joining-contract.md), [JC-75](05-joining-contract.md), [JC-80](05-joining-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-001-06 | CT-001 | Обязательства | A | CP | DP-04/05/06 (уточнить) | [JC-29](05-joining-contract.md), [JC-30](05-joining-contract.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-001-07 | CT-001 | Исполнение | C | CP | DP-04/05/06 (уточнить) | [JC-15](05-joining-contract.md), [JC-16](05-joining-contract.md), [JC-18](05-joining-contract.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-08 | CT-001 | SLA | — | CP | DP-04/05/06 (уточнить) | [JC-49](05-joining-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-09 | CT-001 | Приёмка | C | CP | DP-04/05/06 (уточнить) | [JC-22](05-joining-contract.md), [JC-25](05-joining-contract.md) | UM-09 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-10 | CT-001 | Финансы | C | CP | DP-04/05/06 (уточнить) | нет подтверждённого профильного правила | UM-10 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-08 | CT-001 | SLA | — | CP | — (хозяйственная возможность) | [JC-49](05-joining-contract.md) | UM-08 | — | Not Applicable (Не применяется) |
+| TRM-001-09 | CT-001 | Приёмка | — | CP | — (хозяйственная возможность) | [JC-22](05-joining-contract.md), [JC-25](05-joining-contract.md) | UM-09 | — | Not Applicable (Не применяется) |
+| TRM-001-10 | CT-001 | Финансы | — | CP | — (хозяйственная возможность) | нет подтверждённого профильного правила | UM-10 | — | Not Applicable (Не применяется) |
 | TRM-001-11 | CT-001 | Агрегаты | S | CP | DP-04/05/06 (уточнить) | [JC-02](05-joining-contract.md), [JC-07](05-joining-contract.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-001-12 | CT-001 | Команды и события | A | CP | DP-04/05/06 (уточнить) | [JC-431](05-joining-contract.md), [JC-432](05-joining-contract.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-001-13 | CT-001 | Транзакции | A | CP | DP-04/05/06 (уточнить) | [JC-07](05-joining-contract.md), [JC-43](05-joining-contract.md), [JC-80](05-joining-contract.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
@@ -234,3 +234,5 @@
 | TRM-011-15 | CT-011 | Аудит | A | TB | DP-26 | [DS-15](13-wagon-storage-disposal-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
 
 [Согласованные критерии TM](26-traceability-verification.md) · [Пакет семантической проверки SV](27-semantic-traceability-review.md).
+
+[Аудит исходных требований и UC](28-requirement-uc-audit.md) · [Обратный индекс](28-requirement-uc-index.json).
