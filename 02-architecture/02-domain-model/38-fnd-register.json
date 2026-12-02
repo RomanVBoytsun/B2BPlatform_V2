@@ -1,6 +1,28 @@
 {
   "status": "Accepted (Согласовано)",
-  "records": [],
+  "records": [
+    {
+      "id": "FND-001",
+      "ev": [
+        "EV-01",
+        "EV-02"
+      ],
+      "rv": [
+        "RV-01.4",
+        "RV-02.1"
+      ],
+      "source": "34-uc-appendix-audit.json#reverse_uc.UC-18",
+      "expected": "Подтверждённая связь с применимым исходным требованием",
+      "actual": "В обратном индексе A–H UC-18 имеет пустой список; части I–IV ещё не проверены",
+      "severity": "P2 (предварительно)",
+      "resolution": "Проверить исходный UC-18 и части I–IV; если A–H неприменимы, зафиксировать обоснование, иначе дополнить связь",
+      "status": "Open (Открыто) — кандидат, не подтверждённый дефект",
+      "evidence": [
+        "34-uc-appendix-audit.json: reverse_uc.UC-18"
+      ],
+      "commit_sha": null
+    }
+  ],
   "fields": [
     "id",
     "ev",
