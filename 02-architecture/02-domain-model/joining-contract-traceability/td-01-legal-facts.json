@@ -1,6 +1,6 @@
 {
   "id": "TD-01",
-  "status": "In Progress (В работе)",
+  "status": "Open (Открыто)",
   "scope": "Логическая детализация; не утверждение физической модели или юридическое заключение",
   "topics": [
     {
@@ -644,5 +644,7 @@
     "verification_status": "Not Run (Не выполнено)",
     "ci": "Not Confirmed (Не подтверждено)",
     "visual_review": "Not Confirmed (Не подтверждено)"
-  }
+  },
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "verification_status": "Not Run (Не выполнено)"
 }
