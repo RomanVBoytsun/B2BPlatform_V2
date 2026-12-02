@@ -377,3 +377,7 @@ AH-A–AH-H и [RV-01–15](../../02-architecture/02-domain-model/35-comprehensi
 ## 03.12.2026 — исполнение EV и FND
 
 [Практический порядок EV и FND](../../02-architecture/02-domain-model/38-fnd-register.md) согласованы. [Первичные структурные результаты](../../02-architecture/02-domain-model/39-ev-initial-results.md); FND-001 требует проверки, техническая реализация не подтверждена.
+
+## 03.12.2026 — контроль EV
+
+Все 15 направлений дальнейшей проверки согласованы. FND-001 закрыт документарно, CI bf07901 success; 76 паспортов / 1140 разделов MD/JSON без расхождений. [Результаты](../../02-architecture/02-domain-model/39-ev-initial-results.md). Новые проверки CI и PoC не подтверждены.
