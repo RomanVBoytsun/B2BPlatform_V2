@@ -1175,7 +1175,9 @@
         "JC-501"
       ],
       "additional_adr_candidates": [],
-      "additional_poc_candidates": []
+      "additional_poc_candidates": [],
+      "detail_reference": "td-03-transactions.md",
+      "detail_status": "In Progress (В работе)"
     },
     {
       "id": "TD-04",
