@@ -308,11 +308,11 @@
     },
     {
       "image": "joining-contract-traceability/td-07-correction-workflow.svg",
-      "blob": "90f89443494330ca6d390f18c690358bab8c9807",
+      "blob": "ec5830a9bd89cd091d10e327316d0ee822268155",
       "visual_status": "Not Run (Не выполнено)",
       "semantic_status": "Not Run (Не выполнено)",
       "render_status": "Not Run (Не выполнено)",
-      "previous_blob": "d50f9c799478a1b618a9691e4519ba9582a9c9fb"
+      "previous_blob": "90f89443494330ca6d390f18c690358bab8c9807"
     },
     {
       "image": "joining-contract-traceability/td-07-history-model.svg",
@@ -537,13 +537,13 @@
     "warnings": 0
   },
   "render_evidence": {
-    "commit": "9717a3f40a24c629796f58b9051ba7012d2bc084",
-    "run_id": 46866936498,
-    "artifact_id": 15595913464,
+    "commit": "d90be486f82c2ff1418987c88301e10efb585b50",
+    "run_id": 46868163528,
+    "artifact_id": 15597655966,
     "total": 74,
     "rendered": 74,
     "failed": 0,
-    "scope": "Историческое доказательство до исправлений IMG-08–10"
+    "scope": "До повторного исправления IMG-10"
   },
   "previous_render_evidence": {
     "commit": "46d1e063551c0f108a461dd463fac36306e3bf19",
@@ -556,14 +556,16 @@
     "scope": "Предыдущие 71 SVG; не визуальное подтверждение"
   },
   "review_progress": {
-    "overview_reviewed": 53,
-    "without_visible_findings": 50,
-    "corrections_applied": [
+    "overview_reviewed": 62,
+    "without_open_overview_findings": 61,
+    "remaining_overview": 12,
+    "corrections_retested_passed": [
       "IMG-08",
-      "IMG-09",
+      "IMG-09"
+    ],
+    "corrections_retest_pending": [
       "IMG-10"
     ],
-    "remaining_overview": 21,
-    "scope": "Обзорный просмотр; полный визуальный контроль не завершён"
+    "scope": "Обзорный просмотр; полная визуальная и семантическая проверка не завершена"
   }
 }
