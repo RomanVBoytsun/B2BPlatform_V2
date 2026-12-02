@@ -45,10 +45,22 @@ def audit_images():
         errors.append("Registry and render image sets differ")
     if report["total"] != len(records) or report["rendered"] != len(records) or report["failed"]:
         errors.append("Render totals inconsistent")
-    canonical = DOMAIN / "05-joining-contract.md"
-    refs = set(re.findall(r"!\[[^\]]*\]\((\.\./diagrams/[^)]+\.svg)\)", canonical.read_text(encoding="utf-8")))
+    # The registry includes CT-001 and its related DDD/status documents.
+    # Resolve links relative to their actual source, not just CT-001.
+    refs = set()
+    for source in sorted({rec["source"] for rec in records.values()}):
+        owner = (DOMAIN / source).resolve()
+        if not owner.is_relative_to(DOMAIN.resolve()) or not owner.exists():
+            errors.append("Invalid registry source: " + source)
+            continue
+        docs = sorted(owner.rglob("*.md")) if owner.is_dir() else [owner]
+        for doc in docs:
+            for ref in re.findall(r"!\[[^\]]*\]\(([^)]+\.svg)\)", doc.read_text(encoding="utf-8")):
+                target = (doc.parent / ref).resolve()
+                if target.is_relative_to(DIAGRAMS.resolve()):
+                    refs.add("../diagrams/" + target.relative_to(DIAGRAMS.resolve()).as_posix())
     if refs != set(records):
-        errors.append("Canonical SVG references and registry differ: " + repr(sorted(refs ^ set(records))))
+        errors.append("Source SVG references and registry differ: " + repr(sorted(refs ^ set(records))))
     for name, rec in records.items():
         item = {"image": name, "errors": [], "warnings": []}
         e = item["errors"]
@@ -162,6 +174,9 @@ def main():
     print(json.dumps({k:v for k,v in report.items() if k not in ("images","links")},ensure_ascii=False))
     if "images" in report:
         print("Images:",report["images"]["passed"],"/",report["images"]["total"])
+        for error in report["images"]["errors"]:
+            print("Image registry error:",error)
+        print("Image warnings:",sum(len(x["warnings"]) for x in report["images"]["results"]))
     if "links" in report:
         print("Local links:",report["links"]["local_links"],"errors:",len(report["links"]["errors"]),"warnings:",len(report["links"]["warnings"]))
     return 0 if report["passed"] else 1
