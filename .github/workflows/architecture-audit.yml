@@ -30,3 +30,27 @@ jobs:
           path: architecture-audit.json
           if-no-files-found: error
           retention-days: 30
+
+  render-traceability:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2 fonts-dejavu
+          python -m pip install CairoSVG==2.7.1
+      - name: Render traceability SVGs
+        run: python 02-architecture/02-domain-model/render_traceability_ci.py --output traceability-render
+      - name: Preserve PNG and rendering evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: traceability-render
+          path: traceability-render/
+          if-no-files-found: error
+          retention-days: 30

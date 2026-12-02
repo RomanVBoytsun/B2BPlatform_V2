@@ -500,5 +500,13 @@
       "semantic_status": "Not Run (Не выполнено)",
       "render_status": "Not Run (Не выполнено)"
     }
-  ]
+  ],
+  "structural_evidence": {
+    "commit": "ca93c5a14eaa1f92a4444b740b56bc9395492074",
+    "run_id": 46866276868,
+    "status": "Passed (Пройдено)",
+    "total": 71,
+    "passed": 71,
+    "warnings": 0
+  }
 }
