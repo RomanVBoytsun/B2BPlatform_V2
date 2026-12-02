@@ -2763,7 +2763,9 @@
           "rationale": "Кандидатная инфраструктурная зависимость секретов"
         }
       ],
-      "additional_poc_candidates": []
+      "additional_poc_candidates": [],
+      "detail_reference": "td-08-domain-events.md",
+      "detail_status": "In Progress (В работе)"
     },
     {
       "id": "TD-09",
