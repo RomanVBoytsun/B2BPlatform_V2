@@ -436,3 +436,4 @@
 - [ev-evidence-workflow.svg](ev-evidence-workflow.svg) — согласованный процесс формирования доказательств.
 
 - [fnd-resolution-workflow.svg](fnd-resolution-workflow.svg) — согласованный порядок устранения несоответствий.
+- [contract-tariff-price-list.svg](contract-tariff-price-list.svg) — условия тарификации и прайс-листы договора.
