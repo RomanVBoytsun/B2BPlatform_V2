@@ -3710,7 +3710,9 @@
           "rationale": "Идентичность организации и исправление привязки"
         }
       ],
-      "additional_poc_candidates": []
+      "additional_poc_candidates": [],
+      "detail_reference": "td-12-ddd-boundaries.md",
+      "detail_status": "In Progress (В работе)"
     }
   ],
   "individual_review": {
