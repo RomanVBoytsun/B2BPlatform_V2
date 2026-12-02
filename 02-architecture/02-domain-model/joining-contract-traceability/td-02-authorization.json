@@ -12,16 +12,16 @@
     {
       "id": "AU-T02",
       "title": "Каталог Permission",
-      "status": "In Progress (В работе)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
-      "approved_scope": "Формат и первоначальная матрица согласованы; расширение открыто"
+      "approved_scope": "Проектный каталог из 26 кодов и 11 функциональных ролей; полнота и окончательные назначения открыты"
     },
     {
       "id": "AU-T03",
       "title": "Матрица ролей и операций",
-      "status": "In Progress (В работе)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
-      "approved_scope": "Формат и первоначальная матрица согласованы; расширение открыто"
+      "approved_scope": "Проектный каталог из 26 кодов и 11 функциональных ролей; полнота и окончательные назначения открыты"
     },
     {
       "id": "AU-T04",
@@ -115,11 +115,11 @@
       "CRIT-09"
     ]
   },
-  "next_package": "AU-T02/03: расширение каталога на остальные операции и роли",
+  "next_package": "AU-T04/05: критичность C0–C3/CE и независимость участников SOD",
   "verification_status": "Not Run (Не выполнено)",
   "permission_catalog": {
     "status": "Approved (Согласовано)",
-    "scope": "Начальный проектный каталог; полнота и окончательные коды не подтверждены",
+    "scope": "26 проектных кодов согласованы; полнота каталога и окончательные назначения не подтверждены",
     "format": "ct001.<operation>",
     "records": [
       {
@@ -202,12 +202,141 @@
           "JC-R10"
         ],
         "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.contract.read",
+        "title": "Просмотр договора",
+        "role_candidates": [],
+        "scope_note": "По области доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.draft.update",
+        "title": "Редактирование черновика",
+        "role_candidates": [
+          "JC-R01"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.registration.cancel",
+        "title": "Отмена регистрации",
+        "role_candidates": [
+          "JC-R01",
+          "JC-R03"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.evidence.append",
+        "title": "Дополнение доказательств",
+        "role_candidates": [
+          "JC-R01"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.correction.request",
+        "title": "Инициирование корректировки",
+        "role_candidates": [
+          "JC-R03"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.correction.verify",
+        "title": "Подтверждение корректировки",
+        "role_candidates": [
+          "JC-R02"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.reverification.request",
+        "title": "Инициирование повторной проверки",
+        "role_candidates": [
+          "JC-R03"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.reverification.verify",
+        "title": "Подтверждение результатов",
+        "role_candidates": [
+          "JC-R02"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.provisioning.execute",
+        "title": "Техническое подключение",
+        "role_candidates": [
+          "JC-R08",
+          "JC-R11"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.reactivation.execute",
+        "title": "Техническая реактивация",
+        "role_candidates": [
+          "JC-R08",
+          "JC-R11"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.effective.apply",
+        "title": "Вступление в силу",
+        "role_candidates": [
+          "JC-R11"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.renewal.apply",
+        "title": "Автоматическая пролонгация",
+        "role_candidates": [
+          "JC-R11"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.replacement.apply",
+        "title": "Непрерывная замена",
+        "role_candidates": [
+          "JC-R11"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.expiration.apply",
+        "title": "Истечение срока",
+        "role_candidates": [
+          "JC-R11"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.termination.apply",
+        "title": "Применение подтверждённого прекращения",
+        "role_candidates": [
+          "JC-R11"
+        ],
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "code": "ct001.change.request",
+        "title": "Запрос договорных изменений",
+        "role_candidates": [],
+        "scope_note": "Уполномоченный представитель Пользователя; конкретная роль открыта",
+        "verification_status": "Not Run (Не выполнено)"
       }
     ]
   },
   "role_matrix": {
     "status": "Approved (Согласовано)",
-    "scope": "Начальная функциональная матрица, не выдача Permission",
+    "scope": "11 функциональных ролей рассмотрены; не выдача Permission",
     "records": [
       {
         "role": "JC-R01",
@@ -251,6 +380,85 @@
         "automatic_transitions": "Да, на подтверждённых основаниях",
         "audit": "—"
       }
-    ]
+    ],
+    "functional_roles": [
+      {
+        "id": "JC-R01",
+        "meaning": "Регистрация"
+      },
+      {
+        "id": "JC-R02",
+        "meaning": "Независимая проверка"
+      },
+      {
+        "id": "JC-R03",
+        "meaning": "Сопровождение договора"
+      },
+      {
+        "id": "JC-R04",
+        "meaning": "Юридическое представительство Владельца"
+      },
+      {
+        "id": "JC-R05",
+        "meaning": "Юридическое представительство Пользователя"
+      },
+      {
+        "id": "JC-R06",
+        "meaning": "Администрирование платформы"
+      },
+      {
+        "id": "JC-R07",
+        "meaning": "Управление сотрудниками Пользователя"
+      },
+      {
+        "id": "JC-R08",
+        "meaning": "Технические операции"
+      },
+      {
+        "id": "JC-R09",
+        "meaning": "Независимая техническая проверка"
+      },
+      {
+        "id": "JC-R10",
+        "meaning": "Аудит"
+      },
+      {
+        "id": "JC-R11",
+        "meaning": "Автоматическое исполнение"
+      }
+    ],
+    "authority_domains": [
+      {
+        "name": "Договорный",
+        "role_range": "JC-R01–03",
+        "meaning": "Регистрация, сопровождение, проверка"
+      },
+      {
+        "name": "Юридический",
+        "role_range": "JC-R04–05",
+        "meaning": "Юридическое представительство"
+      },
+      {
+        "name": "Административный",
+        "role_range": "JC-R06–07",
+        "meaning": "Управление системой и сотрудниками"
+      },
+      {
+        "name": "Технический",
+        "role_range": "JC-R08–09",
+        "meaning": "Исполнение и независимая проверка"
+      },
+      {
+        "name": "Контрольный",
+        "role_range": "JC-R10",
+        "meaning": "Независимый аудит"
+      },
+      {
+        "name": "Автоматический",
+        "role_range": "JC-R11",
+        "meaning": "Служебные операции"
+      }
+    ],
+    "diagram": "td-02-authority-domains.svg"
   }
 }
