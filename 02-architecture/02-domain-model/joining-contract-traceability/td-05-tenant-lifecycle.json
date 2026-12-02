@@ -24,13 +24,13 @@
     {
       "id": "TL-T04",
       "title": "Назначение первичного администратора",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "TL-T05",
       "title": "Activation Gate — условия активации",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -122,7 +122,7 @@
     ],
     "scope": "Концептуальная схема; None — отсутствие тенанта, не состояние зарегистрированного экземпляра; Decommissioned не возвращается штатным переходом."
   },
-  "next_package": "TL-T04/05: первичный администратор и Activation Gate",
+  "next_package": "TL-T06/07: Reactivation Gate, отмена и компенсации",
   "verification_status": "Not Run (Не выполнено)",
   "provisioning": {
     "status": "Approved (Согласовано)",
@@ -210,5 +210,148 @@
       "TX-08"
     ],
     "scope": "Логические требования; физические механизмы и миграционные процедуры открыты"
+  },
+  "initial_administrator": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-A01",
+        "criterion": "Назначение в пределах organization_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A02",
+        "criterion": "Независимая проверка кандидатуры и основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A03",
+        "criterion": "Запрет самоназначения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A04",
+        "criterion": "Принятие приглашения и настройка MFA при новом назначении",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A05",
+        "criterion": "Проверка Account и Employment",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A06",
+        "criterion": "Защита от конкурентного назначения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A07",
+        "criterion": "Повторное использование действующего назначения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A08",
+        "criterion": "Независимость административных и хозяйственных полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "procedures": [
+      {
+        "condition": "Нет назначения в истории",
+        "procedure": "B.1 для первого назначения Пользователя; B.2–B.3 для первого назначения Клиента"
+      },
+      {
+        "condition": "Действующее назначение",
+        "procedure": "Проверка актуальности и повторное использование"
+      },
+      {
+        "condition": "Назначение утрачено",
+        "procedure": "Восстановление по C"
+      }
+    ],
+    "diagram": "../../diagrams/joining-initial-administrator.svg",
+    "source_refs": [
+      "JC-361–JC-380",
+      "B.1–B.4",
+      "C.1–C.5",
+      "TX-13",
+      "AT-02"
+    ],
+    "open": [
+      "Окончательный класс CRIT: C2 остаётся кандидатом",
+      "Состав подтверждений и возможность совместного подтверждения с CT-001",
+      "Физическая атомарность IAM и параметры приглашения B.1"
+    ]
+  },
+  "activation_gate": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-G01",
+        "criterion": "Действующий подтверждённый договор CT-001",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G02",
+        "criterion": "Актуальная версия процесса подключения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G03",
+        "criterion": "Подтверждённая готовность БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G04",
+        "criterion": "Поддерживаемая версия схемы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G05",
+        "criterion": "Подтверждённая целостность данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G06",
+        "criterion": "Действующее административное назначение",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G07",
+        "criterion": "Отсутствие конфликтующих операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G08",
+        "criterion": "Отсутствие применимых защитных ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G09",
+        "criterion": "Выполнение обязательных проверок безопасности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G10",
+        "criterion": "Повторная проверка актуальности перед активацией",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-05-provisioning-gate.svg",
+    "source_refs": [
+      "JC-20",
+      "JC-29",
+      "JC-30",
+      "JC-192",
+      "JC-197",
+      "JC-210",
+      "JC-373",
+      "JC-374",
+      "TX-06",
+      "TX-07",
+      "TX-13",
+      "B.1"
+    ],
+    "scope": "Все применимые условия; логическая контрольная модель, не утверждённый физический механизм. Active не заменяет индивидуальную авторизацию."
   }
 }
