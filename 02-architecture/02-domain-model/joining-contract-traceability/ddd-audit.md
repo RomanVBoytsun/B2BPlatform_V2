@@ -1,5 +1,7 @@
 # CT001-AUD-23 — DDD, владение данными и межконтекстные контракты
 
+Режим MD/JSON: обзорное представление; индивидуальные записи и связи — в связанном JSON.
+
 Статус: In Progress (В работе). Структура согласована пользователем; проверки Not Run (Не выполнено). [CT-001](../05-joining-contract.md) · [DDD-паспорт](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [Передача AUD-20](../../../06-development/02-proof-of-concept/poc-documentation-assessment.md) · [AUD-22](security-audit.md) · [JSON](ddd-audit.json).
 
 | ID | Направление | CT-V |

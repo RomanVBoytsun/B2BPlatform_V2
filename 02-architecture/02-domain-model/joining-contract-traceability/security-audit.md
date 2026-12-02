@@ -1,5 +1,7 @@
 # CT001-AUD-22 — безопасность, полномочия и юридические доказательства
 
+Режим MD/JSON: обзорное представление; индивидуальные записи и связи — в связанном JSON.
+
 Статус: In Progress (В работе). Кандидатная структура; испытания Not Run (Не выполнено). [CT-001](../05-joining-contract.md) · [CT-V](residual-guarantees.md) · [TD](technical-decisions.md) · [Итоги AUD-21](transaction-documentation-assessment.md) · [Передача AUD-20](../../../06-development/02-proof-of-concept/poc-documentation-assessment.md).
 
 | ID | Область | CT-V | TD | Предмет проверки |
