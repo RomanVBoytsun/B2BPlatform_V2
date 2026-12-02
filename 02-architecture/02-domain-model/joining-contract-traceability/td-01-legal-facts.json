@@ -1,0 +1,116 @@
+{
+  "id": "TD-01",
+  "status": "In Progress (В работе)",
+  "scope": "Логическая детализация; не утверждение физической модели или юридическое заключение",
+  "topics": [
+    {
+      "id": "LF-T01",
+      "title": "Модель юридического факта",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T02",
+      "title": "Юридические и системные даты",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T03",
+      "title": "Доказательства бумажного подписания",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T04",
+      "title": "Доказательства подписания через Диадок",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T05",
+      "title": "Независимое подтверждение C2",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T06",
+      "title": "Противоречивые юридические основания",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T07",
+      "title": "Прекращение и пролонгация",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T08",
+      "title": "Корректировка юридических фактов",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "fields": [
+    {
+      "id": "legal_fact_id",
+      "meaning": "Уникальный идентификатор факта"
+    },
+    {
+      "id": "contract_id",
+      "meaning": "Связанный договор"
+    },
+    {
+      "id": "fact_type",
+      "meaning": "Вид юридического факта LF-01–11"
+    },
+    {
+      "id": "occurred_at",
+      "meaning": "Дата или момент наступления"
+    },
+    {
+      "id": "discovered_at",
+      "meaning": "Момент обнаружения"
+    },
+    {
+      "id": "registered_at",
+      "meaning": "Момент регистрации"
+    },
+    {
+      "id": "confirmed_at",
+      "meaning": "Момент подтверждения"
+    },
+    {
+      "id": "applied_at",
+      "meaning": "Момент применения последствий"
+    },
+    {
+      "id": "evidence_refs",
+      "meaning": "Ссылки на доказательства"
+    },
+    {
+      "id": "contract_version",
+      "meaning": "Связанная версия договора"
+    }
+  ],
+  "diagram": "td-01-legal-fact-timeline.svg",
+  "source_jc": [
+    "JC-25",
+    "JC-69",
+    "JC-146",
+    "JC-149",
+    "JC-150",
+    "JC-151",
+    "JC-153",
+    "JC-154",
+    "JC-155"
+  ],
+  "next_package": "LF-T03/04: доказательства подписания"
+}
