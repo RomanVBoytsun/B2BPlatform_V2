@@ -1,0 +1,17 @@
+{
+  "status": "Accepted (Согласовано)",
+  "records": [],
+  "fields": [
+    "id",
+    "ev",
+    "rv",
+    "source",
+    "expected",
+    "actual",
+    "severity",
+    "resolution",
+    "status",
+    "evidence",
+    "commit_sha"
+  ]
+}
