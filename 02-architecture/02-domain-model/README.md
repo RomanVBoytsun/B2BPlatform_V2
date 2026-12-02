@@ -196,3 +196,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Integration Management — управление интеграциями](50-integration-management.md) — согласовано.
 
 [Functional Grouping — функциональная группировка и расширение охвата](51-functional-grouping-and-coverage.md) — согласовано; границы новых контекстов открыты.
+
+[Модульная функциональная архитектура — 50 блоков](52-modular-functional-architecture.md) — согласовано.
