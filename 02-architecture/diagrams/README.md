@@ -356,3 +356,10 @@
 - [ct-014-execution-states.svg](ct-014-execution-states.svg) — независимые жизненные циклы Work Item, Task, Work Result и Acceptance.
 - [ct-014-workitem-task-result.svg](ct-014-workitem-task-result.svg) — связь работы, задач и фактического результата.
 - [ct-014-acceptance-settlement.svg](ct-014-acceptance-settlement.svg) — процесс приёмки и идемпотентная передача принятого объёма в финансовый контур.
+
+
+## CT-014 — договорные услуги, SLA и расчёты
+
+- [ct-014-service-position-versioning.svg](ct-014-service-position-versioning.svg) — договорная позиция как источник обязательств, вспомогательная библиотека шаблонов и версии условий.
+- [ct-014-sla-event-model.svg](ct-014-sla-event-model.svg) — журнал событий SLA, паузы и воспроизводимость расчёта.
+- [ct-014-financial-document-flow.svg](ct-014-financial-document-flow.svg) — принятый объём, расчёт, акт/счёт, оплата и корректировки.
