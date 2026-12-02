@@ -102,3 +102,7 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 ## Общая модель CT-001–015
 
 [UM-01–15](14-unified-contract-model.md) — Accepted (Согласовано). [Матрица применимости](15-unified-model-applicability.md) — Accepted (Согласовано) как стартовая классификация. [Сквозная матрица 15 × 15](16-cross-contract-domain-matrix.md) — Accepted (Согласовано), заполнение доказательств открыто.
+
+## Владельцы данных и источники истины
+
+[Пакет DS-01–15](17-data-ownership-source-of-truth.md) — Draft (Черновик). Логические контуры не определяют физические хранилища.
