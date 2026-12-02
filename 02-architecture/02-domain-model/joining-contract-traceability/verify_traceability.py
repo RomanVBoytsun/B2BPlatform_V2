@@ -44,6 +44,26 @@ md += """
 |---|---|---|---|---|---|---|---|
 """
 md += "\n".join(f"| {r['rule_id']} | {refs(r['requirement_references'])} | {vals(r['scenario_references'])} | {vals(r['acceptance_criteria'])} | {vals(r['verification_methods'])} | {vals(r['poc_references'])} / {vals(r['adr_references'])} | {r['coverage_status']} | {r['verification_status']} |" for r in records) + "\n"
+# Generate and verify the reverse index.
+reverse = {}
+for r in records:
+    for field in ("requirement_references", "scenario_references", "poc_references", "adr_references"):
+        for ref in r[field]:
+            reverse.setdefault(ref, set()).add(r["rule_id"])
+rev = "# Обратная трассируемость CT-001\n\nСформировано из traceability.json. Связи не подтверждают выполнение проверок.\n\n| Источник / сценарий / PoC / ADR | Количество JC | Правила |\n|---|---:|---|\n"
+rev += "\n".join(f"| {k} | {len(v)} | {', '.join(sorted(v, key=lambda x: int(x.split('-')[1])))} |" for k, v in sorted(reverse.items())) + "\n"
+rev_target = root / "reverse-traceability.md"
+if "--generate" in sys.argv:
+    rev_target.write_text(rev, encoding="utf-8")
+elif not rev_target.exists() or rev_target.read_text(encoding="utf-8") != rev:
+    errors.append("Reverse index and JSON disagree")
+control_ids = set(re.findall(r"^\|\s*([A-Z]+-P\d+)\s*\|", canonical.read_text(encoding="utf-8"), re.M))
+linked = {s for r in records for s in r["scenario_references"]}
+for missing in sorted(control_ids - linked):
+    errors.append(f"Unlinked CT-001 control scenario: {missing}")
+for r in records:
+    if r["coverage_status"].startswith("Partially") and not r["decision_references"]:
+        errors.append(f"Missing decision reference: {r['rule_id']}")
 target = root / "traceability.md"
 if "--generate" in sys.argv: target.write_text(md, encoding="utf-8")
 elif target.read_text(encoding="utf-8") != md: errors.append("Markdown and JSON disagree")
