@@ -382,7 +382,9 @@
         "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
         "../../../01-requirements/01-business-model-and-organization-identity.md#§5"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -399,13 +401,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Основание — единый organization_id и разграничение идентичности и договора. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "§4–5 сохраняют идентичность при сопоставлении; замена CT-001 как отдельная операция не описана. Критерий сверён с каноническим JC-06. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-07",
@@ -451,7 +453,9 @@
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
         "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -469,13 +473,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Разделение следует из независимости ролей, договора и жизненного цикла тенанта. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "§3/10 разделяют договорное основание и эксплуатацию; формальная независимость жизненных циклов — детализация. Критерий сверён с каноническим JC-08. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-09",
@@ -542,7 +546,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Подключение обусловлено подтверждённым и вступившим в силу договором. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "Критерий сверён с каноническим JC-10; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-11",
@@ -551,7 +555,9 @@
       "requirement_references": [
         "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -567,13 +573,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Приостановка доступа и прекращение договорного основания — разные операции. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "§10 сохраняет признак и данные при Suspended, но не устанавливает явно неизменность юридического состояния. Критерий сверён с каноническим JC-11. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-12",
@@ -583,7 +589,9 @@
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
         "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -600,13 +608,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Разделение состояний — уточнение договорного и tenant lifecycle. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "§3/10 не определяют раздельные состояния Expired и Terminated договора. Критерий сверён с каноническим JC-12. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-13",
@@ -675,7 +683,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "UC-01/02 связывает вход с готовностью БД, активацией и назначением. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "Критерий сверён с каноническим JC-14; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-15",
@@ -684,7 +692,9 @@
       "requirement_references": [
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -700,13 +710,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Проверяется независимость юридического основания и технического подключения. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "B.1 описывает подключение, но не инвариант неизменности юридического состояния при создании тенанта. Критерий сверён с каноническим JC-15. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-16",
@@ -717,7 +727,9 @@
         "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02",
         "../../../01-requirements/04-design-validation-and-acceptance.md#UC-18"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -734,13 +746,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "B.1 и UC задают последовательность подключения; независимые состояния детализированы в CT-001. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "B.1 и UC описывают подключение, но не отдельный автомат Provisioning. Критерий сверён с каноническим JC-16. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-17",
@@ -784,7 +796,9 @@
         "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -801,13 +815,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Ошибка подключения и жизненный цикл договора независимы. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "B.1 и §10 не задают юридический эффект ошибки первого подключения. Критерий сверён с каноническим JC-18. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-19",
@@ -817,7 +831,9 @@
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
         "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -826,7 +842,7 @@
         "UC-18"
       ],
       "acceptance_criteria": [
-        "Повтор после сбоя использует действующее основание и не создаёт второй tenant_id, процесс или ресурсы."
+        "Повтор подключения при сохранённом действующем основании не требует нового договора; повтор не создаёт дубликатов тенанта и ресурсов."
       ],
       "verification_methods": [
         "PoC-2: повтор после сбоя, идемпотентность и отсутствие дубликатов; выполнение не подтверждено."
@@ -838,13 +854,13 @@
         "ADR-003"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Критерии повторов и компенсаций проверяются PoC-2; доказательство не представлено. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "PoC-2 требует безопасный повтор без дубликатов, но не формулирует явно отсутствие нового договора. Критерий сверён с каноническим JC-19. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-20",
@@ -882,7 +898,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "UC-01/02 связывает вход с готовностью БД, активацией и назначением. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "Критерий сверён с каноническим JC-20; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-21",
@@ -892,7 +908,9 @@
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
         "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -900,7 +918,7 @@
         "UC-01/02"
       ],
       "acceptance_criteria": [
-        "Хранятся реквизиты и доказательства подписания бумажного договора или договора в ЭДО; подписание внутри платформы не предполагается."
+        "Для CT-001 применяются бумажный носитель и Контур.Диадок по согласованным SM; собственное подписание на платформе исключено."
       ],
       "verification_methods": [
         "Проверка PaperSigning/DiadocSigning и состава доказательств."
@@ -908,13 +926,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "В MVP подписание вне платформы прямо задано §3; способы отражены в SM-01–SM-03. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "§3 предусматривает бумагу или ЭДО сторон; выбор Контур.Диадок согласован архитектурно, не установлен исходным требованием. Критерий сверён с каноническим JC-21. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-22",
@@ -1028,7 +1046,9 @@
         "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.1",
         "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -1044,13 +1064,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§3 задаёт основание проверки; H.1 — аудит. Неизменяемость требует технического подтверждения. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "§3 требует факт и основание проверки; конкретные версии, доказательства и состав аудита детализированы CT-001. Критерий сверён с каноническим JC-25. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-26",
@@ -1060,7 +1080,9 @@
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -1068,7 +1090,7 @@
         "UC-01/02"
       ],
       "acceptance_criteria": [
-        "Отрицательная проверка блокирует Effective и Provisioning; результат и причина отказа сохраняются."
+        "Отрицательный результат блокирует признание Effective; регистрация возвращается на доработку или отменяется по предусмотренному основанию. Независимые действующие основания сохраняются."
       ],
       "verification_methods": [
         "Негативный тест проверки; отсутствие события запуска Provisioning."
@@ -1076,13 +1098,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Действующее основание возможно только после проверки и вступления в силу. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "§3/B.1 исключают неподтверждённое основание; возврат на доработку или отмена регистрации — отдельная детализация. Критерий сверён с каноническим JC-26. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-27",
@@ -1185,7 +1207,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "B.1 и UC-01/02 связывают подключение с действующим основанием; PoC-2 проверяет Provisioning. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "Критерий сверён с каноническим JC-29; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-30",
@@ -1196,7 +1218,9 @@
         "../../../01-requirements/04-design-validation-and-acceptance.md#§19",
         "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
       ],
-      "decision_references": [],
+      "decision_references": [
+        "../05-joining-contract.md"
+      ],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
@@ -1217,13 +1241,13 @@
         "ADR-003"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Идемпотентность и защита от дубликатов — критерии PoC-2; результаты не представлены. Проверка реализации не выполнена; статус Not Run сохранён."
+      "coverage_note": "PoC-2 требует идемпотентное подключение; сопряжение фиксации Effective с запуском процесса требует адресной проверки. Критерий сверён с каноническим JC-30. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-31",
@@ -2657,7 +2681,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-72; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-73",
@@ -2692,7 +2716,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-73; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-74",
@@ -2763,7 +2787,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-75; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-76",
@@ -2840,7 +2864,8 @@
       "group_id": "TG-03",
       "requirement_references": [
         "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
-        "../../../01-requirements/appendices/f-cross-tenant-card-editing.md#F.1"
+        "../../../01-requirements/appendices/f-cross-tenant-card-editing.md#F.1",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§7"
       ],
       "decision_references": [
         "../05-joining-contract.md"
@@ -2867,7 +2892,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-78; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-79",
@@ -2983,7 +3008,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-81; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-82",
@@ -3018,7 +3043,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-82; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-83",
@@ -3053,7 +3078,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-83; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-84",
@@ -3163,7 +3188,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-86; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-87",
@@ -3232,7 +3257,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-88; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-89",
@@ -3252,7 +3277,7 @@
         "UC-18"
       ],
       "acceptance_criteria": [
-        "Клиент прекращённого тенанта сохраняет собственный статус Пользователя при действующем CT-001."
+        "Клиент прекращённого тенанта сохраняет собственный статус Пользователя при действующем собственном основании и выполнении применимых условий; прекращение чужого тенанта его не отменяет."
       ],
       "verification_methods": [
         "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
@@ -3266,7 +3291,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-89; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-90",
@@ -3337,7 +3362,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-91; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-92",
@@ -3373,7 +3398,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-92; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-93",
@@ -3441,7 +3466,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-94; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-95",
@@ -3474,7 +3499,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-95; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-96",
@@ -3541,7 +3566,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-97; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-98",
@@ -3579,7 +3604,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-98; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-99",
@@ -3612,7 +3637,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-99; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-100",
@@ -3650,7 +3675,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-100; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-101",
@@ -3688,7 +3713,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-101; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-102",
@@ -3726,7 +3751,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-102; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-103",
@@ -3761,7 +3786,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-103; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-104",
@@ -3796,7 +3821,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-104; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-105",
@@ -3942,7 +3967,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-108; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-109",
@@ -3976,7 +4001,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-109; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-110",
@@ -4048,7 +4073,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-111; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-112",
@@ -4086,7 +4111,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-112; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-113",
@@ -4121,7 +4146,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-113; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-114",
@@ -4190,7 +4215,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-115; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-116",
@@ -4224,7 +4249,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-116; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-117",
@@ -4260,7 +4285,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты и UC содержат соответствующее требование; критерий сформирован. Выполнение не зарегистрировано."
+      "coverage_note": "Критерий сверён с каноническим JC-117; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-118",
@@ -4628,7 +4653,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-127; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-128",
@@ -4658,13 +4683,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. Проверка реализации не зарегистрирована."
+      "coverage_note": "§3 защищает копию договора и описывает ведение Владельцем, но разрешённое центральное представление Пользователя детализировано CT-001. Критерий сверён с каноническим JC-128. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-129",
@@ -4694,13 +4719,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. Проверка реализации не зарегистрирована."
+      "coverage_note": "§3 запрещает удаление копии Пользователем; запрет прямой записи авторитетной карточки детализирован CT-001. Критерий сверён с каноническим JC-129. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-130",
@@ -5148,7 +5173,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-141; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-142",
@@ -5560,13 +5585,13 @@
         "ADR-002"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10/13 требуют блокировку, но приоритет достоверного юридического факта перед внутренним оформлением определён CT-001. Критерий сверён с каноническим JC-153. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-154",
@@ -6752,7 +6777,7 @@
         "UC-20"
       ],
       "acceptance_criteria": [
-        "После Decommissioned создаётся новый tenant_id; прежняя рабочая БД не восстанавливается автоматически."
+        "При повторном присоединении после Decommissioned создаётся новый tenant_id; прежняя рабочая БД штатно не восстанавливается."
       ],
       "verification_methods": [
         "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
@@ -6770,7 +6795,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-185; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-186",
@@ -6808,7 +6833,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-186; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-187",
@@ -6846,7 +6871,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-187; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-188",
@@ -6878,13 +6903,13 @@
         "ADR-021"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10 сохраняет независимые отношения при прекращении/реактивации; последствия корректировки детализированы CT-001. Критерий сверён с каноническим JC-188. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-189",
@@ -7038,7 +7063,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-192; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-193",
@@ -7301,7 +7326,9 @@
         "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
         "../../../01-requirements/03-technical-requirements.md#§14",
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
-        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.4"
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.4",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§5"
       ],
       "decision_references": [
         "../05-joining-contract.md"
@@ -7326,13 +7353,13 @@
         "ADR-003"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§4–5 задают устойчивую идентичность, но отдельная отмена Provisioning не описана. Критерий сверён с каноническим JC-199. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-200",
@@ -7575,13 +7602,13 @@
         "ADR-003"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§11/H.2 задают ручное удаление; эффект отмены Provisioning требует отдельной проверки. Критерий сверён с каноническим JC-205. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-206",
@@ -7690,13 +7717,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. Проверка реализации не зарегистрирована."
+      "coverage_note": "§6/B.1 задают независимое назначение; его сохранение при отмене подключения детализировано CT-001. Критерий сверён с каноническим JC-208. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-209",
@@ -7733,7 +7760,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-209; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-210",
@@ -8058,7 +8085,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-217; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-218",
@@ -8208,13 +8235,13 @@
         "ADR-021"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10 сохраняет Terminated до успешной реактивации; отмена как отдельный процесс не описана. Критерий сверён с каноническим JC-221. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-222",
@@ -8247,13 +8274,13 @@
         "ADR-021"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10 сохраняет tenant_id при реактивации; правило отмены детализировано CT-001. Критерий сверён с каноническим JC-222. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-223",
@@ -8403,13 +8430,13 @@
         "ADR-004"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10 требует отказ при неподтверждённой целостности; изоляция и фиксация при отмене требуют адресного сценария. Критерий сверён с каноническим JC-226. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-227",
@@ -8443,13 +8470,13 @@
         "ADR-021"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательство выполнения. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10 запрещает удаление вследствие отказа; самостоятельная отмена реактивации детализирована CT-001. Критерий сверён с каноническим JC-227. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-228",
@@ -8660,7 +8687,7 @@
         "UC-19"
       ],
       "acceptance_criteria": [
-        "Действующий договор и незавершённые конфликтующие операции блокируют удаление БД."
+        "При действующем основании или незавершённой конфликтующей операции начало удаления рабочей БД запрещено."
       ],
       "verification_methods": [
         "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
@@ -8668,13 +8695,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. Проверка реализации не зарегистрирована."
+      "coverage_note": "§11/H.2 запрещают удаление при незавершённой реактивации; полный набор конфликтующих операций и действующее основание детализированы. Критерий сверён с каноническим JC-233. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-234",
@@ -8740,13 +8767,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные требования и UC задают соответствующее ограничение; критерий сформирован. Проверка реализации не зарегистрирована."
+      "coverage_note": "§6/10/B.1 задают независимость оснований, но не сценарий отмены реактивации. Критерий сверён с каноническим JC-235. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-236",
@@ -9583,13 +9610,13 @@
         "ADR-020"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "A.2/A.3 описывают исправление привязки Клиента, не произвольное изменение стороны CT-001. Критерий сверён с каноническим JC-258. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-259",
@@ -9624,13 +9651,13 @@
         "ADR-020"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "§5/A.3 задают разделение данных, но не специальную корректировку договора. Критерий сверён с каноническим JC-259. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-260",
@@ -9665,13 +9692,13 @@
         "ADR-020"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "§5/A.3 задают изоляцию и исправление привязки, специальная защита при корректировке детализирована. Критерий сверён с каноническим JC-260. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-261",
@@ -10280,13 +10307,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "§3/10/13 задают условия доступа; неприменимость основания в ходе повторной проверки детализирована. Критерий сверён с каноническим JC-276. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-277",
@@ -10780,13 +10807,13 @@
         "ADR-021"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10 требует реактивацию через проверки; повторная проверка договора как отдельный процесс отсутствует. Критерий сверён с каноническим JC-290. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-291",
@@ -10858,13 +10885,13 @@
         "ADR-021"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10 сохраняет независимые связи при прекращении; повторная проверка детализирована. Критерий сверён с каноническим JC-292. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-293",
@@ -11385,7 +11412,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-306; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-307",
@@ -11466,7 +11493,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-308; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-309",
@@ -11539,13 +11566,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "§13/D.1 требуют авторизацию; формальная матрица согласованности введена CT-001. Критерий сверён с каноническим JC-310. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-311",
@@ -11665,13 +11692,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "§10/13 задают проверки доступа, формальная классификация переходных комбинаций введена CT-001. Критерий сверён с каноническим JC-313. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-314",
@@ -11755,7 +11782,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-315; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-316",
@@ -11797,7 +11824,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-316; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-317",
@@ -11839,7 +11866,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-317; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-318",
@@ -12293,7 +12320,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-328; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-329",
@@ -12488,7 +12515,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-333; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-334",
@@ -12520,13 +12547,13 @@
         "ADR-018"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "§11/H.2 задают условия ручного удаления, полный DC-V включает дополнительные согласованные проверки. Критерий сверён с каноническим JC-334. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-335",
@@ -12820,13 +12847,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "H.2 запрещает удаление при незавершённой реактивации; полный набор конфликтующих процессов — детализация. Критерий сверён с каноническим JC-342. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-343",
@@ -12866,7 +12893,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-343; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-344",
@@ -13127,7 +13154,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-350; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-351",
@@ -13158,13 +13185,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "§11/H.2 связывают Decommissioned с удалением БД; полный набор подтверждённых результатов определяется DC-V. Критерий сверён с каноническим JC-351. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-352",
@@ -13186,7 +13213,7 @@
         "UC-20"
       ],
       "acceptance_criteria": [
-        "До подтверждённого Decommissioned новый tenant_id автоматически не создаётся."
+        "Новый tenant_id при повторном подключении не создаётся до подтверждённого Decommissioned."
       ],
       "verification_methods": [
         "Сценарный тест указанного критерия с отрицательной ветвью по применимости."
@@ -13200,7 +13227,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-352; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-353",
@@ -13237,7 +13264,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-353; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-354",
@@ -13274,7 +13301,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-354; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-355",
@@ -13378,13 +13405,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. Проверка реализации не зарегистрирована."
+      "coverage_note": "§11 требует идемпотентность удаления и реактивации; отмена удаления детализирована CT-001. Критерий сверён с каноническим JC-357. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-358",
@@ -13543,7 +13570,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-361; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-362",
@@ -13584,7 +13611,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-362; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-363",
@@ -13628,7 +13655,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-363; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-364",
@@ -13670,7 +13697,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-364; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-365",
@@ -13695,7 +13722,7 @@
         "UC-16"
       ],
       "acceptance_criteria": [
-        "Первое назначение Клиента выполняется по предусмотренным B.2–B.3 правилам с учётом согласованной архитектуры."
+        "Первое назначение Клиента выполняется по B.2–B.3 с учётом согласованного варианта Б; повторное назначение при наличии действующего администратора исключено."
       ],
       "verification_methods": [
         "Сценарный тест указанного критерия с отрицательной ветвью по применимости."
@@ -13713,7 +13740,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "B.2–B.3 — исходная база; применим утверждённый вариант Б клиентского подключения. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-365; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-366",
@@ -13757,7 +13784,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-366; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-367",
@@ -13800,7 +13827,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-367; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-368",
@@ -13976,7 +14003,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-371; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-372",
@@ -14064,7 +14091,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-373; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-374",
@@ -14108,7 +14135,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-374; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-375",
@@ -14151,7 +14178,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-375; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-376",
@@ -14188,13 +14215,13 @@
         "ADR-015"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "§6/B.1/C задают переиспользование и восстановление; специальное правило реактивации детализировано. Критерий сверён с каноническим JC-376. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-377",
@@ -14237,7 +14264,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-377; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-378",
@@ -14279,7 +14306,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-378; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-379",
@@ -14315,13 +14342,13 @@
         "ADR-015"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходное требование содержит соответствующее ограничение; сформирован индивидуальный критерий. PoC/ADR — кандидаты на применимость, не результаты. Проверка реализации не зарегистрирована."
+      "coverage_note": "B.3/H.1 требуют историю назначения и аудит; полный набор версий, проверки и приглашения детализирован. Критерий сверён с каноническим JC-379. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-380",
@@ -14401,7 +14428,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-381; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-382",
@@ -14549,13 +14576,13 @@
         "ADR-018"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "§12 задаёт изоляцию, H.3 выдачу архива; центральная выдача CT-001 детализирована. Критерий сверён с каноническим JC-385. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-386",
@@ -14594,7 +14621,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-386; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-387",
@@ -14666,13 +14693,13 @@
         "ADR-018"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "H.2/H.3 предусматривают СТП для выгрузки и архива; центральные документы без штатного доступа — детализация. Критерий сверён с каноническим JC-388. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-389",
@@ -14789,7 +14816,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-391; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-392",
@@ -14828,7 +14855,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-392; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-393",
@@ -14867,7 +14894,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-393; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-394",
@@ -14906,7 +14933,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-394; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-395",
@@ -14946,7 +14973,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-395; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-396",
@@ -14986,7 +15013,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-396; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-397",
@@ -15064,7 +15091,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-398; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-399",
@@ -15097,13 +15124,13 @@
         "ADR-018"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "H.3 фиксирует запрос, решение, выдачу и удаление копии; полный аудит отказов всех каналов детализирован. Критерий сверён с каноническим JC-399. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-400",
@@ -15410,7 +15437,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-407; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-408",
@@ -15447,7 +15474,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-408; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-409",
@@ -15485,7 +15512,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-409; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-410",
@@ -15524,7 +15551,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-410; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-411",
@@ -15546,7 +15573,7 @@
         "UC-20"
       ],
       "acceptance_criteria": [
-        "Окно подачи запроса отсчитывается от подтверждённой фактической доставки; исходные 30 дней не подменены датой отправки."
+        "Окно подачи запроса — 30 календарных дней от подтверждённой фактической доставки, а не отправки."
       ],
       "verification_methods": [
         "Проверка нормативного реестра и контрольный сценарий с граничными сроками или отказом по применимости."
@@ -15562,7 +15589,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-411; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-412",
@@ -15601,7 +15628,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-412; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-413",
@@ -15626,7 +15653,7 @@
         "NR-P05"
       ],
       "acceptance_criteria": [
-        "Проверка контактов и эскалация выполняются в предусмотренном H.2 порядке."
+        "Явный отказ доставки вызывает немедленную проверку контактов; отсутствие подтверждения — проверку через 5 рабочих дней и эскалацию через 10 рабочих дней от первой отправки."
       ],
       "verification_methods": [
         "Проверка нормативного реестра и контрольный сценарий с граничными сроками или отказом по применимости."
@@ -15642,7 +15669,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-413; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-414",
@@ -15681,7 +15708,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-414; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-415",
@@ -15703,7 +15730,7 @@
         "UC-20"
       ],
       "acceptance_criteria": [
-        "Незавершённые случаи пересматриваются с установленной периодичностью."
+        "Незавершённый случай пересматривается каждые 30 календарных дней с фиксацией следующего действия и даты."
       ],
       "verification_methods": [
         "Проверка нормативного реестра и контрольный сценарий с граничными сроками или отказом по применимости."
@@ -15719,7 +15746,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-415; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-416",
@@ -15757,7 +15784,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-416; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-417",
@@ -15795,7 +15822,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-417; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-418",
@@ -15835,7 +15862,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-418; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-419",
@@ -15873,7 +15900,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-419; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-420",
@@ -15911,7 +15938,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-420; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-421",
@@ -15947,7 +15974,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-421; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-422",
@@ -15984,7 +16011,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-422; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-423",
@@ -16022,7 +16049,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-423; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-424",
@@ -16060,7 +16087,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-424; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-425",
@@ -16099,7 +16126,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-425; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-426",
@@ -16138,7 +16165,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-426; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-427",
@@ -16177,7 +16204,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-427; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-428",
@@ -16216,7 +16243,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-428; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-429",
@@ -16278,7 +16305,7 @@
         "NR-P11"
       ],
       "acceptance_criteria": [
-        "Приёмочные сценарии проверяют сроки, уведомления, блокировки, полноту пакета, повтор и подтверждения уничтожения."
+        "Контрольные сценарии и приёмочные испытания подтверждают применимые нормативы; результаты фиксируются отдельно и не предполагаются выполненными."
       ],
       "verification_methods": [
         "Проверка нормативного реестра и контрольный сценарий с граничными сроками или отказом по применимости."
@@ -16294,7 +16321,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-430; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-431",
@@ -16514,7 +16541,8 @@
       "group_id": "TG-16",
       "requirement_references": [
         "../../../01-requirements/03-technical-requirements.md#§14",
-        "../../../01-requirements/04-design-validation-and-acceptance.md#§20"
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§20",
+        "../../../01-requirements/03-technical-requirements.md#§15"
       ],
       "decision_references": [
         "../05-joining-contract.md"
@@ -16549,7 +16577,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-436; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-437",
@@ -16692,7 +16720,8 @@
       "requirement_references": [
         "../../../01-requirements/03-technical-requirements.md#§17",
         "../../../01-requirements/04-design-validation-and-acceptance.md#§20",
-        "../../../01-requirements/04-design-validation-and-acceptance.md#§23"
+        "../../../01-requirements/04-design-validation-and-acceptance.md#§23",
+        "../../../01-requirements/03-technical-requirements.md#§14"
       ],
       "decision_references": [
         "../05-joining-contract.md"
@@ -16707,7 +16736,7 @@
         "UC-20"
       ],
       "acceptance_criteria": [
-        "Идентификаторы корреляции и причинной связи позволяют восстановить цепочку взаимодействий."
+        "correlation_id и causation_id позволяют проследить связь и причину события; формальные контракты остаются открытыми."
       ],
       "verification_methods": [
         "Интеграционный тест события и отказного сценария; EV-P по применимости."
@@ -16717,13 +16746,13 @@
         "ADR-011"
       ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "§14/17/ADR-011 требуют correlation_id; самостоятельный causation_id введён CT-001. Критерий сверён с каноническим JC-440. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-441",
@@ -16764,7 +16793,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-441; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-442",
@@ -16854,7 +16883,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-443; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-444",
@@ -17257,7 +17286,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Исходные пункты содержат соответствующее требование; индивидуальный критерий сформирован. PoC/ADR — кандидаты на применимость, не доказательства. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-452; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-453",
@@ -18168,13 +18197,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§18–23 по применимости — исходная рамка приёмки; TR-P — собственные контрольные сценарии CT-001, не исходные UC. Проверка не зарегистрирована."
+      "coverage_note": "§19/23 задают PoC и отчёты, индивидуальный реестр применимости JC — детализация. Критерий сверён с каноническим JC-474. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-475",
@@ -18204,13 +18233,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§18–23 по применимости — исходная рамка приёмки; TR-P — собственные контрольные сценарии CT-001, не исходные UC. Проверка не зарегистрирована."
+      "coverage_note": "§20/23 задают ADR и связи с проверками, индивидуальный реестр зависимостей JC — детализация. Критерий сверён с каноническим JC-475. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-476",
@@ -18243,13 +18272,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§18–23 по применимости — исходная рамка приёмки; TR-P — собственные контрольные сценарии CT-001, не исходные UC. Проверка не зарегистрирована."
+      "coverage_note": "§19/22/23 задают критерии и согласование, запрет изменения критериев без согласования формализован CT-001. Критерий сверён с каноническим JC-476. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-477",
@@ -18284,7 +18313,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§18–23 по применимости — исходная рамка приёмки; TR-P — собственные контрольные сценарии CT-001, не исходные UC. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-477; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-478",
@@ -18468,13 +18497,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§18–23 по применимости — исходная рамка приёмки; TR-P — собственные контрольные сценарии CT-001, не исходные UC. Проверка не зарегистрирована."
+      "coverage_note": "§22/23 требуют пересмотр ADR и повтор после провала, общее правило повторной проверки при существенном изменении детализировано. Критерий сверён с каноническим JC-482. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-483",
@@ -18971,7 +19000,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§12/20/23 по применимости — исходная рамка; конкретные требования паспорта установлены согласованным регламентом DDD и CT-001. DDD-P — контроль паспорта, не UC исходной постановки. Проверка не зарегистрирована."
+      "coverage_note": "Критерий сверён с каноническим JC-495; исходные требования содержат соответствующее ограничение. Mapped означает документарное сопоставление, не полноту исполнения сценария. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-496",
@@ -19222,7 +19251,7 @@
         "DDD-P03"
       ],
       "acceptance_criteria": [
-        "Для авторитетных данных указан логический владелец либо открыт вопрос."
+        "Логический владелец каждого авторитетного набора данных определён; отсутствие решения фиксируется как открытый пробел, а не выполненный критерий."
       ],
       "verification_methods": [
         "Документарное ревью DDD-паспорта по указанному DDD-P и действующему регламенту."
@@ -19230,13 +19259,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§12/20/23 по применимости — исходная рамка; конкретные требования паспорта установлены согласованным регламентом DDD и CT-001. DDD-P — контроль паспорта, не UC исходной постановки. Проверка не зарегистрирована."
+      "coverage_note": "§12 задаёт контексты и изоляцию, окончательное владение конкретными данными Joining Contracts открыто. Критерий сверён с каноническим JC-502. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-503",
@@ -19335,7 +19364,7 @@
         "DDD-P09"
       ],
       "acceptance_criteria": [
-        "Межконтекстные зависимости и контракты документированы или отмечены как открытые."
+        "Межконтекстные зависимости и контракты документированы; отсутствующая детализация фиксируется как открытый пробел, а не выполненный критерий."
       ],
       "verification_methods": [
         "Документарное ревью DDD-паспорта по указанному DDD-P и действующему регламенту."
@@ -19343,13 +19372,13 @@
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Mapped (Сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "§12/20/23 по применимости — исходная рамка; конкретные требования паспорта установлены согласованным регламентом DDD и CT-001. DDD-P — контроль паспорта, не UC исходной постановки. Проверка не зарегистрирована."
+      "coverage_note": "§12/20/23 задают архитектурные артефакты и протоколы; конкретные межконтекстные контракты Joining Contracts открыты. Критерий сверён с каноническим JC-505. Статус уточнён консервативно; архитектурное правило не изменено. Проверка не зарегистрирована."
     },
     {
       "trace_id": "TR-JC-506",
