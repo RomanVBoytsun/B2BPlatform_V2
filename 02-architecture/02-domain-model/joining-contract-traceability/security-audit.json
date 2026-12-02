@@ -206,175 +206,203 @@
     "Root Authority, Technical Root of Trust, МЧД/IAD, подписи, независимый аудит и компрометация — сверить с каноническими документами; не утверждать новые правовые нормы.",
     "Отдельно проверить правовую применимость, техническое исполнение и доказательство; класс C2 первого назначения Пользователя остаётся кандидатным."
   ],
-  "next_package": "Итоговая оценка AUD-22: полнота покрытия 33 CT-V, индивидуальная трассировка и сверка с канонической моделью безопасности.",
+  "next_package": "Завершение содержательной трассировки, сверки канонических политик и негативных сценариев; CI и визуальная проверка.",
   "checks": [
     {
       "id": "ST-01.01",
       "operation": "Регистрация договора",
       "condition": "Подтверждаемое юридическое основание",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-21–29, JC-124–126"
     },
     {
       "id": "ST-01.02",
       "operation": "Признание действующим",
       "condition": "Независимая проверка, актуальность доказательств",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-26–29, JC-146–154, JC-166–167"
     },
     {
       "id": "ST-01.03",
       "operation": "Прекращение договора",
       "condition": "Наличие юридического основания",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-61–71"
     },
     {
       "id": "ST-01.04",
       "operation": "Пролонгация",
       "condition": "Подтверждённые условия продления",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-37, JC-49, JC-171–178"
     },
     {
       "id": "ST-01.05",
       "operation": "Запоздалое получение сведений",
       "condition": "Сохранение истории без доступа задним числом",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-150, JC-154, JC-178–179"
     },
     {
       "id": "ST-02.01",
       "operation": "Подтверждение C2",
       "condition": "Независимость физических лиц",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-23, JC-125–126"
     },
     {
       "id": "ST-02.02",
       "operation": "Исполнение операции",
       "condition": "Действующие применимые Permission и разрешение",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-127–133, JC-156–159"
     },
     {
       "id": "ST-02.03",
       "operation": "Изменение параметров",
       "condition": "Соответствие подтверждённой версии",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-157, JC-164, JC-267, JC-294"
     },
     {
       "id": "ST-02.04",
       "operation": "Истечение разрешения C2",
       "condition": "Запрет исполнения ранее неисполненной операции",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-158–159"
     },
     {
       "id": "ST-02.05",
       "operation": "Отложенное применение",
       "condition": "Актуальность ранее полученного результата",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-160–168"
     },
     {
       "id": "ST-02.06",
       "operation": "Необратимая операция C3",
       "condition": "Все обязательные защитные условия",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-251, JC-358"
     },
     {
       "id": "ST-03.01",
       "operation": "Несущественная корректировка",
       "condition": "CC-L01 / C1",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-244, JC-251"
     },
     {
       "id": "ST-03.02",
       "operation": "Существенная договорная корректировка",
       "condition": "CC-L02 / C2",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-249–252"
     },
     {
       "id": "ST-03.03",
       "operation": "Корректировка, затрагивающая доступ",
       "condition": "CC-L03 / C2",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-250–252, JC-261–263"
     },
     {
       "id": "ST-03.04",
       "operation": "Ошибка идентичности организации",
       "condition": "CC-L04 / C3",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-258–260"
     },
     {
       "id": "ST-03.05",
       "operation": "Нарушение изоляции данных",
       "condition": "CC-L05 / CRIT/REC",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-259–260"
     },
     {
       "id": "ST-03.06",
       "operation": "Оценка последствий",
       "condition": "Проверка IA-V01–14",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-189–190, JC-252–253, JC-264–265"
     },
     {
       "id": "ST-03.07",
       "operation": "Устаревшее подтверждение",
       "condition": "Запрет применения к новой версии",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-267, JC-283–286, JC-294"
     },
     {
       "id": "ST-03.08",
       "operation": "Отмена повторной проверки",
       "condition": "Сохранение самостоятельных ограничений",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-295–297"
     },
     {
       "id": "ST-03.09",
       "operation": "Исправление юридического факта",
       "condition": "Сохранение первоначальной истории",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-173–178, JC-245–248, JC-268–270"
     },
     {
       "id": "ST-04.01",
       "operation": "Адресный отзыв",
       "condition": "Прекращение соответствующего полномочия",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-46–48, JC-78–79"
     },
     {
       "id": "ST-04.02",
       "operation": "Каскадный отзыв",
       "condition": "Проверка зависимых оснований",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-72–75, JC-86–90"
     },
     {
       "id": "ST-04.03",
       "operation": "Независимые права",
       "condition": "Сохранение самостоятельных действующих оснований",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-188, JC-292, JC-317"
     },
     {
       "id": "ST-04.04",
       "operation": "Восстановление доступа",
       "condition": "Повторная проверка применимых условий",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-181–187, JC-306–317"
     },
     {
       "id": "ST-04.05",
       "operation": "Ранее отозванные права",
       "condition": "Запрет автоматического восстановления",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-187"
     },
     {
       "id": "ST-04.06",
       "operation": "Истечение полномочий",
       "condition": "Запрет использования недействующего основания",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-186–187, JC-313–315"
     },
     {
       "id": "ST-04.07",
       "operation": "Самостоятельные блокировки",
       "condition": "Запрет автоматического снятия",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-183, JC-263, JC-291, JC-297"
     },
     {
       "id": "ST-04.08",
       "operation": "Конкурентный отзыв",
       "condition": "Проверка актуальности полномочий при исполнении",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-293, JC-313–315, JC-319"
     },
     {
       "id": "ST-05.01",
@@ -712,5 +740,714 @@
     "security-admin-assignment.svg",
     "security-document-delivery.svg",
     "security-audit-event-separation.svg"
+  ],
+  "ctv_traceability": [
+    {
+      "id": "CT-V04",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-10",
+        "JC-13",
+        "JC-26",
+        "JC-27",
+        "JC-28",
+        "JC-29",
+        "JC-146",
+        "JC-147",
+        "JC-149",
+        "JC-150",
+        "JC-151",
+        "JC-152",
+        "JC-153",
+        "JC-154"
+      ],
+      "check_ids": [
+        "ST-01.01",
+        "ST-01.02",
+        "ST-01.05"
+      ],
+      "unmapped_jc_ids": [
+        "JC-10",
+        "JC-13"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V14",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-171",
+        "JC-172",
+        "JC-173",
+        "JC-174",
+        "JC-175",
+        "JC-176",
+        "JC-177",
+        "JC-178"
+      ],
+      "check_ids": [
+        "ST-01.04",
+        "ST-01.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V17",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-189",
+        "JC-190"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-189",
+        "JC-190"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V28",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-61",
+        "JC-62",
+        "JC-63",
+        "JC-64",
+        "JC-65",
+        "JC-66",
+        "JC-67",
+        "JC-68",
+        "JC-69",
+        "JC-70",
+        "JC-71"
+      ],
+      "check_ids": [
+        "ST-01.03"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V06",
+      "group": "ST-02",
+      "jc_ids": [
+        "JC-21",
+        "JC-22",
+        "JC-23",
+        "JC-24",
+        "JC-33",
+        "JC-124",
+        "JC-125",
+        "JC-126",
+        "JC-143"
+      ],
+      "check_ids": [
+        "ST-02.01"
+      ],
+      "unmapped_jc_ids": [
+        "JC-21",
+        "JC-22",
+        "JC-24",
+        "JC-33",
+        "JC-124",
+        "JC-143"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V09",
+      "group": "ST-02",
+      "jc_ids": [
+        "JC-121",
+        "JC-122",
+        "JC-123",
+        "JC-127",
+        "JC-128",
+        "JC-129",
+        "JC-130",
+        "JC-131",
+        "JC-132",
+        "JC-133"
+      ],
+      "check_ids": [
+        "ST-02.02"
+      ],
+      "unmapped_jc_ids": [
+        "JC-121",
+        "JC-122",
+        "JC-123"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V11",
+      "group": "ST-02",
+      "jc_ids": [
+        "JC-156",
+        "JC-157",
+        "JC-158",
+        "JC-159",
+        "JC-160",
+        "JC-161",
+        "JC-162",
+        "JC-163",
+        "JC-164",
+        "JC-165",
+        "JC-166",
+        "JC-167",
+        "JC-168"
+      ],
+      "check_ids": [
+        "ST-02.02",
+        "ST-02.03",
+        "ST-02.04",
+        "ST-02.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V19",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-249",
+        "JC-250",
+        "JC-251",
+        "JC-252",
+        "JC-253",
+        "JC-267"
+      ],
+      "check_ids": [
+        "ST-03.01",
+        "ST-03.02",
+        "ST-03.03",
+        "ST-03.06",
+        "ST-03.07"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V21",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-258",
+        "JC-259",
+        "JC-260"
+      ],
+      "check_ids": [
+        "ST-03.04",
+        "ST-03.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V22",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-261",
+        "JC-262",
+        "JC-263",
+        "JC-264",
+        "JC-265",
+        "JC-268",
+        "JC-269",
+        "JC-270"
+      ],
+      "check_ids": [
+        "ST-03.03",
+        "ST-03.06",
+        "ST-03.09"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V23",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-271",
+        "JC-272",
+        "JC-273",
+        "JC-274",
+        "JC-275",
+        "JC-276",
+        "JC-277",
+        "JC-278"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-271",
+        "JC-272",
+        "JC-273",
+        "JC-274",
+        "JC-275",
+        "JC-276",
+        "JC-277",
+        "JC-278"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V24",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-280",
+        "JC-281",
+        "JC-282",
+        "JC-283",
+        "JC-284",
+        "JC-285",
+        "JC-286",
+        "JC-294"
+      ],
+      "check_ids": [
+        "ST-03.07"
+      ],
+      "unmapped_jc_ids": [
+        "JC-280",
+        "JC-281",
+        "JC-282"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V25",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-287",
+        "JC-288",
+        "JC-289",
+        "JC-290",
+        "JC-291",
+        "JC-292"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-287",
+        "JC-288",
+        "JC-289",
+        "JC-290",
+        "JC-291",
+        "JC-292"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V26",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-293",
+        "JC-295",
+        "JC-296",
+        "JC-297"
+      ],
+      "check_ids": [
+        "ST-03.08"
+      ],
+      "unmapped_jc_ids": [
+        "JC-293"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V08",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-46",
+        "JC-47",
+        "JC-48"
+      ],
+      "check_ids": [
+        "ST-04.01"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V15",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-179",
+        "JC-181",
+        "JC-182",
+        "JC-183",
+        "JC-185",
+        "JC-186",
+        "JC-187",
+        "JC-188"
+      ],
+      "check_ids": [
+        "ST-04.03",
+        "ST-04.04",
+        "ST-04.05",
+        "ST-04.06",
+        "ST-04.07"
+      ],
+      "unmapped_jc_ids": [
+        "JC-179"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V29",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-72",
+        "JC-73",
+        "JC-74",
+        "JC-75",
+        "JC-78",
+        "JC-79",
+        "JC-86",
+        "JC-87",
+        "JC-88",
+        "JC-89",
+        "JC-90"
+      ],
+      "check_ids": [
+        "ST-04.01",
+        "ST-04.02"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V47",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-306",
+        "JC-307",
+        "JC-308",
+        "JC-310",
+        "JC-311",
+        "JC-312",
+        "JC-313",
+        "JC-314",
+        "JC-315",
+        "JC-316",
+        "JC-317"
+      ],
+      "check_ids": [
+        "ST-04.03",
+        "ST-04.04",
+        "ST-04.06",
+        "ST-04.08"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V34",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-105",
+        "JC-106",
+        "JC-107",
+        "JC-108",
+        "JC-109",
+        "JC-110",
+        "JC-111",
+        "JC-112"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-105",
+        "JC-106",
+        "JC-107",
+        "JC-108",
+        "JC-109",
+        "JC-110",
+        "JC-111",
+        "JC-112"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V39",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-207",
+        "JC-208",
+        "JC-209"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-207",
+        "JC-208",
+        "JC-209"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V54",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-361",
+        "JC-362",
+        "JC-363",
+        "JC-364",
+        "JC-365",
+        "JC-366",
+        "JC-367",
+        "JC-376",
+        "JC-377"
+      ],
+      "check_ids": [
+        "ST-05.01",
+        "ST-05.02",
+        "ST-05.03",
+        "ST-05.04",
+        "ST-05.05",
+        "ST-05.12",
+        "ST-05.13"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V55",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-368",
+        "JC-369",
+        "JC-370",
+        "JC-371",
+        "JC-372",
+        "JC-378"
+      ],
+      "check_ids": [
+        "ST-05.06",
+        "ST-05.07",
+        "ST-05.08",
+        "ST-05.09",
+        "ST-05.13"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V30",
+      "group": "ST-06",
+      "jc_ids": [
+        "JC-76",
+        "JC-77",
+        "JC-81",
+        "JC-82",
+        "JC-83"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-76",
+        "JC-77",
+        "JC-81",
+        "JC-82",
+        "JC-83"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V57",
+      "group": "ST-06",
+      "jc_ids": [
+        "JC-381",
+        "JC-382",
+        "JC-383",
+        "JC-384",
+        "JC-385",
+        "JC-386",
+        "JC-387",
+        "JC-388",
+        "JC-389",
+        "JC-390"
+      ],
+      "check_ids": [
+        "ST-06.01",
+        "ST-06.02",
+        "ST-06.03",
+        "ST-06.04",
+        "ST-06.05",
+        "ST-06.06"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V58",
+      "group": "ST-06",
+      "jc_ids": [
+        "JC-391",
+        "JC-392",
+        "JC-393",
+        "JC-394",
+        "JC-395",
+        "JC-396"
+      ],
+      "check_ids": [
+        "ST-06.07",
+        "ST-06.08",
+        "ST-06.09",
+        "ST-06.10",
+        "ST-06.11",
+        "ST-06.12"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V59",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-397",
+        "JC-398",
+        "JC-399",
+        "JC-400"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-397",
+        "JC-398",
+        "JC-399",
+        "JC-400"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V60",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-401",
+        "JC-402",
+        "JC-403",
+        "JC-404",
+        "JC-405",
+        "JC-406"
+      ],
+      "check_ids": [
+        "ST-07.01"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V61",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-407",
+        "JC-408",
+        "JC-409",
+        "JC-410",
+        "JC-411",
+        "JC-412",
+        "JC-413",
+        "JC-414",
+        "JC-415"
+      ],
+      "check_ids": [
+        "ST-07.02",
+        "ST-07.03"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V62",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-416",
+        "JC-417",
+        "JC-418",
+        "JC-419",
+        "JC-420",
+        "JC-421"
+      ],
+      "check_ids": [
+        "ST-07.04",
+        "ST-07.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V63",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-422",
+        "JC-423",
+        "JC-424",
+        "JC-425",
+        "JC-426",
+        "JC-427",
+        "JC-428",
+        "JC-429",
+        "JC-430"
+      ],
+      "check_ids": [
+        "ST-07.06",
+        "ST-07.07",
+        "ST-07.08",
+        "ST-07.09",
+        "ST-07.10"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V12",
+      "group": "ST-08",
+      "jc_ids": [
+        "JC-25",
+        "JC-50",
+        "JC-144",
+        "JC-155",
+        "JC-169",
+        "JC-170"
+      ],
+      "check_ids": [],
+      "unmapped_jc_ids": [
+        "JC-25",
+        "JC-50",
+        "JC-144",
+        "JC-155",
+        "JC-169",
+        "JC-170"
+      ],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V67",
+      "group": "ST-08",
+      "jc_ids": [
+        "JC-447",
+        "JC-448",
+        "JC-449",
+        "JC-450",
+        "JC-453"
+      ],
+      "check_ids": [
+        "ST-08.05",
+        "ST-08.06"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V68",
+      "group": "ST-08",
+      "jc_ids": [
+        "JC-456",
+        "JC-457",
+        "JC-460"
+      ],
+      "check_ids": [
+        "ST-08.07",
+        "ST-08.08",
+        "ST-08.09"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    }
   ]
 }
