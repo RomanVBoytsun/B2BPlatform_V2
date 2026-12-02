@@ -4428,10 +4428,12 @@
       },
       "visual_check": {
         "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
+        "png_blob": "e844c3ed1e3ddf1ceedea065b276fc11e5fa73ef",
+        "png_path": "../diagrams/png/joining-late-renewal-process.png",
+        "source_commit": "e2712fb3ef4d3e7b57ff71c2c9d3f726a4d18dd2",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-late-renewal-process.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -4443,6 +4445,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-late-renewal-process.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
+        "png_blob": "e844c3ed1e3ddf1ceedea065b276fc11e5fa73ef",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "C2, LC-V01–12, оценка последствий и последовательность корректировки согласуются с текстом."
       }
     },
     {
@@ -4505,10 +4525,12 @@
       },
       "visual_check": {
         "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
+        "png_blob": "4738cce2675bdcac987729e32b33b9d34a5baf94",
+        "png_path": "../diagrams/png/joining-late-renewal-correction.png",
+        "source_commit": "e2712fb3ef4d3e7b57ff71c2c9d3f726a4d18dd2",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-late-renewal-correction.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -4520,6 +4542,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-late-renewal-correction.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
+        "png_blob": "4738cce2675bdcac987729e32b33b9d34a5baf94",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Специальная операция, сохранение contract_id, историческая корректировка без автоматического доступа."
       }
     },
     {
@@ -4591,10 +4631,12 @@
       },
       "visual_check": {
         "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+        "png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
+        "png_path": "../diagrams/png/joining-late-renewal-tenant.png",
+        "source_commit": "e2712fb3ef4d3e7b57ff71c2c9d3f726a4d18dd2",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-late-renewal-tenant.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -4606,6 +4648,22 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-late-renewal-tenant.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck_pending": {
+        "svg_blob": "5c34f26db212c7b241287a45f121d5aac89d1e6a",
+        "png_blob": "a7600ccaf68892cd2151e49c6c16d318587c2103",
+        "result": "Finding open (Замечание открыто)",
+        "notes": "Уточнить подпись Terminated: прежний tenant_id при существующей рабочей БД."
       }
     },
     {
@@ -4668,10 +4726,12 @@
       },
       "visual_check": {
         "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
+        "png_blob": "e99933376d85c9f54be83e7589857c72b531ac40",
+        "png_path": "../diagrams/png/joining-late-renewal-deletion-guard.png",
+        "source_commit": "e2712fb3ef4d3e7b57ff71c2c9d3f726a4d18dd2",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-late-renewal-deletion-guard.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -4683,6 +4743,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-late-renewal-deletion-guard.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
+        "png_blob": "e99933376d85c9f54be83e7589857c72b531ac40",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Обратимость, изоляция при неизвестном результате, запрет нового tenant_id до подтверждения удаления."
       }
     },
     {
@@ -4746,10 +4824,12 @@
       },
       "visual_check": {
         "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
+        "png_blob": "7ebe3248446959def5c6133b464da655b647fc9e",
+        "png_path": "../diagrams/png/joining-late-renewal-access.png",
+        "source_commit": "e2712fb3ef4d3e7b57ff71c2c9d3f726a4d18dd2",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-late-renewal-access.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -4761,6 +4841,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-late-renewal-access.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
+        "png_blob": "7ebe3248446959def5c6133b464da655b647fc9e",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Самостоятельный отзыв, истечение Grant и прекращение связей сохраняются."
       }
     },
     {
@@ -10193,7 +10291,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Повторная визуальная проверка 36 PNG без исторической привязки; нормативная сверка остальных схем.",
+    "remaining": "Повторная визуальная проверка 31 PNG без исторической привязки; нормативная сверка остальных схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
@@ -10206,8 +10304,8 @@
     "additional_corrections_total": 8,
     "additional_corrections_implemented": 8,
     "additional_retest_passed": 8,
-    "visual_png_binding_confirmed": 73,
-    "visual_png_binding_pending": 36
+    "visual_png_binding_confirmed": 78,
+    "visual_png_binding_pending": 31
   },
   "automated_validation": {
     "commit": "1ecd329cc2d614a2179acafc6b4bdf88ce544542",
