@@ -12,13 +12,13 @@
     {
       "id": "AR-T02",
       "title": "Независимый доступ к центральным документам",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "AR-T03",
       "title": "Выгрузка данных сохранённой рабочей БД",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -133,6 +133,148 @@
     ],
     "scope": "Логические области, не предписание физических хранилищ. Уничтожение подтверждается по каждой копии с истёкшим применимым сроком."
   },
-  "next_package": "AR-T02/03: независимый доступ к центральным документам и выгрузка рабочей БД",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "AR-T04/05: изоляция архивного хранения и временная среда извлечения документов",
+  "verification_status": "Not Run (Не выполнено)",
+  "document_access": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-D01",
+        "criterion": "Независимость доступа от состояния тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D02",
+        "criterion": "Проверка личности заявителя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D03",
+        "criterion": "Проверка organization_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D04",
+        "criterion": "Проверка актуальных полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D05",
+        "criterion": "Проверка основания получения документа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D06",
+        "criterion": "Раздельный контроль просмотра и скачивания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D07",
+        "criterion": "Исключение раскрытия защищённых материалов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D08",
+        "criterion": "Альтернативный канал получения через СТП",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D09",
+        "criterion": "Аудит выдачи и отказов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D10",
+        "criterion": "Запрет автоматического восстановления статуса Пользователя",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-document-access-gate.svg",
+    "source_refs": [
+      "JC-381–JC-390",
+      "JC-397",
+      "JC-399",
+      "DA-P01–DA-P04",
+      "TD-02",
+      "H.1–H.3"
+    ],
+    "scope": "Самостоятельное основание; штатный канал либо СТП с внешней проверкой. Только разрешённые документы соответствующей организации; без восстановления тенанта или статуса.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "working_database_export": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-E01",
+        "criterion": "Самостоятельная регистрация запроса",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E02",
+        "criterion": "Проверка полномочий и основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E03",
+        "criterion": "Согласование состава выгрузки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E04",
+        "criterion": "Изолированная подготовка пакета",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E05",
+        "criterion": "Проверка полноты и читаемости",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E06",
+        "criterion": "Контрольные суммы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E07",
+        "criterion": "Защищённый канал передачи",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E08",
+        "criterion": "Контроль получения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E09",
+        "criterion": "Блокировка удаления при незавершённой выгрузке",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E10",
+        "criterion": "Аудит всех этапов",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-termination-export.svg",
+    "norm_refs": [
+      "NR-09",
+      "NR-10"
+    ],
+    "source_refs": [
+      "JC-83",
+      "JC-391",
+      "JC-396",
+      "JC-398",
+      "JC-399",
+      "JC-410–JC-420",
+      "DC-V06–DC-V13",
+      "DA-P05",
+      "DA-P06",
+      "TD-06",
+      "H.2",
+      "UC-19"
+    ],
+    "scope": "Цели NR-09/10 измеряются от согласования состава до готовности проверенного пакета; доставка и получение исключены. Не подтверждённые SLA.",
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
