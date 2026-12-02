@@ -1544,7 +1544,9 @@
           "rationale": "Смежный клиентский интерфейс; применимость по каскаду и доступу"
         }
       ],
-      "additional_poc_candidates": []
+      "additional_poc_candidates": [],
+      "detail_reference": "td-04-access-revocation.md",
+      "detail_status": "In Progress (В работе)"
     },
     {
       "id": "TD-05",
