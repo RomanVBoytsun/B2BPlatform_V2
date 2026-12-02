@@ -363,3 +363,5 @@
 - [ct-014-service-position-versioning.svg](ct-014-service-position-versioning.svg) — договорная позиция как источник обязательств, вспомогательная библиотека шаблонов и версии условий.
 - [ct-014-sla-event-model.svg](ct-014-sla-event-model.svg) — журнал событий SLA, паузы и воспроизводимость расчёта.
 - [ct-014-financial-document-flow.svg](ct-014-financial-document-flow.svg) — принятый объём, расчёт, акт/счёт, оплата и корректировки.
+
+- [ct-014-ddd-responsibilities.svg](ct-014-ddd-responsibilities.svg) — согласованные логические области CT-014, не C4.

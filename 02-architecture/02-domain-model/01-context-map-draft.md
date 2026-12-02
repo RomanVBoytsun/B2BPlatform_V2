@@ -56,3 +56,9 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 ## CT-014 — согласованная модель исполнения
 
 Согласованы два инициирующих потока: плановые обязательства и заявочное/событийное исполнение. Договорная позиция непосредственно задаёт состав услуги и условия; глобальный каталог необязателен. Финансовый контур логически отделён от исполнения и получает подтверждённые данные через явный контракт. Кандидаты ответственности: Owner Business / Contract Management, Service Fulfilment, SLA Management, Service Acceptance, Financial Settlement. Это логическое разделение, не утверждение микросервисов. Подробности: [CT-014](07-it-outsourcing-contract.md), [модель исполнения](../diagrams/ct-014-execution-model.svg).
+
+## CT-014 — согласованные логические области (02.12.2026)
+
+Пять областей ответственности согласованы в [CT-014](07-it-outsourcing-contract.md): Contract Management, Service Fulfilment, SLA Management, Service Acceptance, Financial Settlement. Прямое изменение чужих данных запрещено. Формальные Bounded Context и сервисная декомпозиция открыты. Предложения по агрегатам и контрактам: [DDD-паспорт](contexts/it-outsourcing/README.md).
+
+![Логические области CT-014](../diagrams/ct-014-ddd-responsibilities.svg)
