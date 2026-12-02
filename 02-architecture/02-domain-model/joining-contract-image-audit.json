@@ -3344,7 +3344,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Partial (Частично: требуется уточнение)",
       "findings": [
         "Добавлены условия отсутствия записи и частичной БД."
       ],
@@ -3379,7 +3379,7 @@
         "status": "Accepted (Согласовано)",
         "scope": "Устранить неоднозначные пересечения переходов.",
         "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "retest": "Partial (Частично: требуется уточнение)",
         "previous_visual_check": {
           "blob": "06b127bfb4c89c7ed7ace8809c61c6c23c3f26b6",
           "result": "Partial (Частично: требуется исправление)",
@@ -3401,6 +3401,18 @@
         "height": 690,
         "reported_png_sha256": "eed88d38cd8bb1e5e12ebf60ec68f73076ddba47f87a8d68f3e49926a6105228",
         "independent_hash_check": "Not Run (Не выполнено)"
+      },
+      "visual_check": {
+        "blob": "9472af87a773204e92be280a0d60f0cd36ce01e7",
+        "png_blob": "150a419cba186afeea65a2581e2080cb31027fed",
+        "png_path": "../diagrams/png/joining-tenant-cancellation-lifecycle.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Partial (Частично: требуется уточнение)",
+        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": [
+          "Восемь переходов сохранены, пересечения маршрутов устранены. Подпись JC-198 пересекается с вертикальным отрезком стрелки Provisioning → Terminated; перенести подпись вправо от линии."
+        ]
       }
     },
     {
@@ -3534,7 +3546,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены обязательные условия завершения отмены и последующего подключения по каноническому тексту."
       ],
@@ -3563,7 +3575,7 @@
         "status": "Accepted (Согласовано)",
         "scope": "Разграничить состояния тенанта и процесса подключения.",
         "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "b7472a54db4ea61a74343b59d1f5caacc51b9085",
           "result": "Partial (Частично: требуется исправление)",
@@ -3585,6 +3597,16 @@
         "height": 496,
         "reported_png_sha256": "cb950f6635dd0873cb24e7efe38dbbc7d2c24bc476f4f761d997574c889e4dc1",
         "independent_hash_check": "Not Run (Не выполнено)"
+      },
+      "visual_check": {
+        "blob": "402038774aa709f8ef476d347ac50c39bfa12744",
+        "png_blob": "3eaed1fe86838b71f3132b6c05af9e8c72173f07",
+        "png_path": "../diagrams/png/joining-provisioning-cancellation-guard.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
       }
     },
     {
@@ -3786,7 +3808,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнён запрет выдачи зависимых прав."
       ],
@@ -3818,7 +3840,7 @@
         "status": "Accepted (Согласовано)",
         "scope": "Подписать три независимые группы состояний.",
         "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "b620e6e6b2e3d27b554b3ac85ed5e6c70e97ccdb",
           "result": "Partial (Частично: требуется исправление)",
@@ -3840,6 +3862,16 @@
         "height": 526,
         "reported_png_sha256": "a33b20c42d149f4fa25eb3fdb026ff4c620eb34430f19dde74a09bb7484fa0da",
         "independent_hash_check": "Not Run (Не выполнено)"
+      },
+      "visual_check": {
+        "blob": "0762fa3d991dbad2e7c95eb879ebf0e8dd31f0a5",
+        "png_blob": "4bff3948dab42be5c319822aa17f94aaa3beffc4",
+        "png_path": "../diagrams/png/joining-reactivation-cancellation-timeline.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
       }
     },
     {
@@ -3849,7 +3881,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнены условия остановки, изоляции и инцидента.",
         "Добавлены связи вариантов безопасной остановки с результатами проверки целостности; длинная подпись разделена."
@@ -3883,7 +3915,7 @@
         "status": "Accepted (Согласовано)",
         "scope": "Добавить наконечник и общую проверку целостности.",
         "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "33e58b488a91029ba91d2dc815083721bf27d033",
           "result": "Partial (Частично: требуется исправление)",
@@ -3905,6 +3937,16 @@
         "height": 610,
         "reported_png_sha256": "73edaab44eec45bd05d4c321d12c52ee93699c496c5100b9235063f02d0d9201",
         "independent_hash_check": "Not Run (Не выполнено)"
+      },
+      "visual_check": {
+        "blob": "a95cbe6aa58b55228877f648bafac4de7a8e469c",
+        "png_blob": "8ae633dbadea7b1f97355dc4de517a4d791ed513",
+        "png_path": "../diagrams/png/joining-reactivation-migration-stop.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
       }
     },
     {
@@ -4293,7 +4335,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Partial (Частично: требуется уточнение)",
       "findings": [
         "Все 14 областей явно обозначены."
       ],
@@ -4325,7 +4367,7 @@
         "status": "Accepted (Согласовано)",
         "scope": "Унифицировать шрифт и перенос подписи IA-V01–03.",
         "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "retest": "Partial (Частично: требуется уточнение)",
         "previous_visual_check": {
           "blob": "99a4bc829ce2d9b3a0c36d99cf470e32a44c2039",
           "result": "Partial (Частично: требуется исправление)",
@@ -4347,6 +4389,18 @@
         "height": 496,
         "reported_png_sha256": "0b6139d9657046a6bc6e1f512abafddc25b71fad3ae7ad4556b6650fe6a7439a",
         "independent_hash_check": "Not Run (Не выполнено)"
+      },
+      "visual_check": {
+        "blob": "aead2e67a4892c0c6f8d58c97d64868fa69d8b96",
+        "png_blob": "277f70563620a2d0de719b54798ba3ee9ad0ecfe",
+        "png_path": "../diagrams/png/joining-contract-correction-impact.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Partial (Частично: требуется уточнение)",
+        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": [
+          "Исходное замечание к блоку «Договор и стороны» устранено. В блоке «Тенант и статус» уточнить контекстное наименование «Тенант и признак Пользователя», если подтверждается нормативной таблицей IA-V04/05/12; длинная подпись полномочий близка к правому краю, рекомендован перенос."
+        ]
       }
     },
     {
@@ -4603,7 +4657,7 @@
       "structural": "Not Run (Не выполнено)",
       "semantic": "Partial (Частично: требуется повторная сверка)",
       "formatting": "Retest Required (Требуется повторная проверка)",
-      "visual": "Retest Required (Требуется повторная проверка)",
+      "visual": "Passed (Пройдено)",
       "findings": [
         "Уточнена немедленная блокировка затронутого доступа."
       ],
@@ -4636,7 +4690,7 @@
         "status": "Accepted (Согласовано)",
         "scope": "Уточнить независимость характеристик и условия доступа.",
         "implementation": "Corrected (Исправлено: SVG и PNG опубликованы)",
-        "retest": "Retest Required (Требуется повторная проверка)",
+        "retest": "Passed (Пройдено)",
         "previous_visual_check": {
           "blob": "f7d80347a4173133817e409ce3df3b9941a06501",
           "result": "Partial (Частично: требуется исправление)",
@@ -4658,6 +4712,16 @@
         "height": 496,
         "reported_png_sha256": "b9d43eacdfdcee8a084f2f194e1a15613ce8451d67b029388bc2e49ba9a9ac0c",
         "independent_hash_check": "Not Run (Не выполнено)"
+      },
+      "visual_check": {
+        "blob": "c679c8be1594586c0837b905e6bb6dd19b4ba7e9",
+        "png_blob": "e03a59f2ba09c3d628efd2432c2345fcbd567db1",
+        "png_path": "../diagrams/png/joining-reverification-model.png",
+        "source_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
+        "source": "Повторный просмотр фактического PNG из GitHub",
+        "result": "Passed (Пройдено)",
+        "scope": "Читаемость, геометрия, устранение исходного замечания; не окончательная нормативная сверка.",
+        "findings": []
       }
     },
     {
@@ -7183,15 +7247,15 @@
     "corrections_implemented": 41,
     "png_commit": "a794911860b449127fce1f324ff5ac6eee77f46c",
     "status": "Partial (Частично)",
-    "remaining": "Независимая проверка SHA-256 PNG, повторный визуальный аудит остальных 28 изображений, нормативная сверка и устранение дополнительных замечаний.",
+    "remaining": "Независимая проверка SHA-256 PNG, повторный визуальный аудит остальных 22 изображений, нормативная сверка и устранение дополнительных замечаний.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
       "path": "../00-architecture-description-standard.md#оформление-и-публикация-концептуальных-схем",
       "scope": "Концептуальные схемы; CT-001 SVG/PNG и контроль публикации"
     },
-    "retested": 13,
-    "retest_passed": 11,
-    "retest_findings": 2
+    "retested": 19,
+    "retest_passed": 15,
+    "retest_findings": 4
   }
 }
