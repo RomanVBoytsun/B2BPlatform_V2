@@ -13,7 +13,7 @@
       "scenario_hint": "UC-01/02, UC-13",
       "poc_hint": "PoC-2, PoC-6",
       "adr_hint": "ADR-003, ADR-014",
-      "status": "Draft (Черновик)"
+      "status": "Mapped (Сопоставлено)"
     },
     {
       "id": "TG-02",
@@ -209,8 +209,7 @@
       "rule_id": "JC-01",
       "group_id": "TG-01",
       "requirement_references": [
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
       ],
       "decision_references": [],
       "artifact_references": [
@@ -219,8 +218,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Несколько договоров одной организации сохраняются в истории; завершение одного не удаляет предыдущие записи."
+      ],
+      "verification_methods": [
+        "Проверка модели данных и сценарный тест истории."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -230,7 +233,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Количество исторических договоров — архитектурное уточнение; §3 не устанавливает неограниченную историю. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-02",
@@ -247,8 +250,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Для одного organization_id невозможно иметь более одного договора Effective."
+      ],
+      "verification_methods": [
+        "Негативный сценарный тест; проверка инварианта organization_id."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -258,7 +265,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Ограничение одного действующего договора — выбранное уточнение варианта Б. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-03",
@@ -274,8 +281,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Дополнительное соглашение связано с исходным договором, а не регистрируется как самостоятельный договор присоединения."
+      ],
+      "verification_methods": [
+        "Проверка связности модели; сценарный тест регистрации соглашения."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -285,7 +296,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Связь соглашения с основным договором детализирует договорную модель. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-04",
@@ -302,8 +313,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Регистрация дополнительного соглашения не создаёт новый tenant_id или отдельную Tenant DB."
+      ],
+      "verification_methods": [
+        "Интеграционный тест; проверка отсутствия побочного Provisioning."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -313,7 +328,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Архитектурное следствие единой идентичности организации. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-05",
@@ -328,10 +343,15 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Прекращённый договор и история юридически значимых операций остаются доступны уполномоченным лицам; история не удаляется физически."
+      ],
+      "verification_methods": [
+        "Сценарный тест прекращения; проверка аудита и истории."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -341,39 +361,11 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Сохранение истории — уточнение; сроки хранения регулируются отдельно. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-06",
       "rule_id": "JC-06",
-      "group_id": "TG-01",
-      "requirement_references": [
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§5"
-      ],
-      "decision_references": [],
-      "artifact_references": [
-        "../05-joining-contract.md"
-      ],
-      "scenario_references": [
-        "UC-01/02"
-      ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
-      "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "verification_status": "Not Run (Не выполнено)",
-      "evidence_references": [],
-      "verified_version": null,
-      "verified_at": null,
-      "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
-    },
-    {
-      "trace_id": "TR-JC-07",
-      "rule_id": "JC-07",
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
@@ -385,10 +377,48 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-13"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "При замене договора organization_id сохраняется; история и локальные карточки не теряют принадлежность."
+      ],
+      "verification_methods": [
+        "Сценарный тест замены; проверка неизменности organization_id и tenant_id."
+      ],
+      "poc_references": [],
+      "adr_references": [],
+      "architecture_status": "Accepted (Согласовано)",
+      "coverage_status": "Mapped (Сопоставлено)",
+      "verification_status": "Not Run (Не выполнено)",
+      "evidence_references": [],
+      "verified_version": null,
+      "verified_at": null,
+      "responsible": null,
+      "coverage_note": "Основание — единый organization_id и разграничение идентичности и договора. Проверка реализации не выполнена; статус Not Run сохранён."
+    },
+    {
+      "trace_id": "TR-JC-07",
+      "rule_id": "JC-07",
+      "group_id": "TG-01",
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§5"
+      ],
+      "decision_references": [],
+      "artifact_references": [
+        "../05-joining-contract.md"
+      ],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-13"
+      ],
+      "acceptance_criteria": [
+        "Две конкурентные операции для одного organization_id не могут создать два Effective-договора."
+      ],
+      "verification_methods": [
+        "Конкурентный интеграционный тест транзакционной гарантии."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -398,7 +428,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Транзакционный механизм — техническое требование; реализация и доказательство открыты. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-08",
@@ -418,18 +448,22 @@
         "UC-17",
         "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Изменение договора не подменяет автоматически состояние Пользователя, тенанта или Provisioning."
+      ],
+      "verification_methods": [
+        "Матрица состояний; тесты приостановки, прекращения и реактивации."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Разделение следует из независимости ролей, договора и жизненного цикла тенанта. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-09",
@@ -447,8 +481,12 @@
         "UC-17",
         "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Используются только семь состояний договора из канонической модели; новые состояния требуют отдельного согласования."
+      ],
+      "verification_methods": [
+        "Проверка модели состояний и таблицы переходов."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -458,7 +496,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Перечень состояний — архитектурная детализация, не дословное требование v1.0. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-10",
@@ -473,22 +511,24 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02",
-        "UC-17",
-        "UC-18"
+        "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Договор не переходит в Effective до подтверждения проверки и наступления Legal Effective At и обязательных условий."
+      ],
+      "verification_methods": [
+        "Позитивные и негативные тесты дат и условий."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Подключение обусловлено подтверждённым и вступившим в силу договором. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-11",
@@ -502,22 +542,24 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02",
-        "UC-17",
-        "UC-18"
+        "UC-17"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "При переводе тенанта в Suspended договор остаётся в прежнем состоянии, если отдельное юридическое событие его не изменило."
+      ],
+      "verification_methods": [
+        "Сценарный тест приостановки; проверка независимости состояний."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Приостановка доступа и прекращение договорного основания — разные операции. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-12",
@@ -532,28 +574,32 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02",
         "UC-17",
         "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Истечение срочного договора приводит к Expired; досрочное прекращение — к Terminated."
+      ],
+      "verification_methods": [
+        "Табличные тесты переходов по сроку и юридическому основанию."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Разделение состояний — уточнение договорного и tenant lifecycle. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-13",
       "rule_id": "JC-13",
       "group_id": "TG-01",
       "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
       ],
       "decision_references": [],
@@ -561,12 +607,14 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02",
-        "UC-17",
-        "UC-18"
+        "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Отмена незавершённой регистрации не фиксируется как юридическое прекращение действующего договора."
+      ],
+      "verification_methods": [
+        "Негативный тест отмены; проверка аудита причины."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -576,13 +624,14 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Разграничение системной отмены и юридического прекращения — уточнение модели. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-14",
       "rule_id": "JC-14",
       "group_id": "TG-01",
       "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§1",
         "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
         "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
@@ -595,18 +644,22 @@
         "UC-17",
         "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Доступ есть только при действующем договоре, статусе Пользователя, Active-тенанте и индивидуальных полномочиях."
+      ],
+      "verification_methods": [
+        "Матрица позитивных и негативных тестов по комбинациям состояний."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "UC-01/02 связывает вход с готовностью БД, активацией и назначением. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-15",
@@ -622,18 +675,22 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Создание тенанта и изменение его статуса не меняют юридическое состояние договора."
+      ],
+      "verification_methods": [
+        "Сценарный тест Provisioning с контролем состояния договора."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Проверяется независимость юридического основания и технического подключения. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-16",
@@ -641,34 +698,40 @@
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
-        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-18"
       ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Provisioning имеет отдельные состояния и историю; сбой или повтор не переписывает состояние договора без предусмотренного перехода."
+      ],
+      "verification_methods": [
+        "Проверка автомата состояний; интеграционные тесты успеха и сбоя."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "B.1 и UC задают последовательность подключения; независимые состояния детализированы в CT-001. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-17",
       "rule_id": "JC-17",
       "group_id": "TG-01",
       "requirement_references": [
-        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
         "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
       "decision_references": [],
@@ -678,8 +741,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Карточка раздельно показывает состояние договора, признак Пользователя, состояние тенанта и состояние Provisioning."
+      ],
+      "verification_methods": [
+        "Проверка карточки; UI/API контрактный тест."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -689,13 +756,14 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Четырёхчастное представление — уточнение информационной модели карточки. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-18",
       "rule_id": "JC-18",
       "group_id": "TG-01",
       "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
       ],
       "decision_references": [],
@@ -703,20 +771,25 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Ошибка Provisioning переводит процесс в Failed и закрывает доступ, но не меняет договор на Terminated или Cancelled."
+      ],
+      "verification_methods": [
+        "Fault-injection тест Provisioning; проверка состояний и доступа."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Ошибка подключения и жизненный цикл договора независимы. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-19",
@@ -731,22 +804,29 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-18"
       ],
-      "acceptance_criteria": [],
+      "acceptance_criteria": [
+        "Повтор после сбоя использует действующее основание и не создаёт второй tenant_id, процесс или ресурсы."
+      ],
       "verification_methods": [
-        "PoC-2 (критерий B.4; выполнение не подтверждено)"
+        "PoC-2: повтор после сбоя, идемпотентность и отсутствие дубликатов; выполнение не подтверждено."
       ],
-      "poc_references": [],
-      "adr_references": [],
+      "poc_references": [
+        "PoC-2"
+      ],
+      "adr_references": [
+        "ADR-003"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Критерии повторов и компенсаций проверяются PoC-2; доказательство не представлено. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-20",
@@ -754,30 +834,37 @@
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
-        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02",
-        "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-03"
       ],
-      "acceptance_criteria": [],
+      "acceptance_criteria": [
+        "Вход разрешён после Active, готовности БД, локальной записи сотрудника, действующего назначения и проверки полномочий."
+      ],
       "verification_methods": [
-        "PoC-2 (критерий B.4; выполнение не подтверждено)"
+        "Gate-тесты до каждого условия; интеграционный тест полной активации."
       ],
-      "poc_references": [],
-      "adr_references": [],
+      "poc_references": [
+        "PoC-2"
+      ],
+      "adr_references": [
+        "ADR-003"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "UC-01/02 связывает вход с готовностью БД, активацией и назначением. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-21",
@@ -785,7 +872,7 @@
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
-        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
       "decision_references": [],
       "artifact_references": [
@@ -794,18 +881,22 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Хранятся реквизиты и доказательства подписания бумажного договора или договора в ЭДО; подписание внутри платформы не предполагается."
+      ],
+      "verification_methods": [
+        "Проверка PaperSigning/DiadocSigning и состава доказательств."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "В MVP подписание вне платформы прямо задано §3; способы отражены в SM-01–SM-03. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-22",
@@ -813,7 +904,7 @@
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
-        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
       "decision_references": [],
       "artifact_references": [
@@ -822,8 +913,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Регистрация договора не считается независимым подтверждением; подтверждение фиксируется отдельным действием и результатом."
+      ],
+      "verification_methods": [
+        "Проверка последовательности операций и API/Permission контрактов."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -833,14 +928,14 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Отдельность регистрации и проверки следует из модели фиксации реквизитов и основания проверки. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-23",
       "rule_id": "JC-23",
       "group_id": "TG-01",
       "requirement_references": [
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
       ],
       "decision_references": [],
@@ -850,8 +945,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Регистратор и проверяющий имеют разные person_id; попытка подтвердить собственную регистрацию отклоняется."
+      ],
+      "verification_methods": [
+        "Негативный тест разделения обязанностей; проверка C2/SOD и аудита."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -861,14 +960,14 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Применяется принцип независимого подтверждения; совместимость ролей уточняется отдельно. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-24",
       "rule_id": "JC-24",
       "group_id": "TG-01",
       "requirement_references": [
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§6",
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
       ],
       "decision_references": [],
@@ -876,10 +975,15 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-03"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Регистрация и подтверждение доступны только субъектам с соответствующими Permission и полномочиями; роль администратора сама по себе не даёт права подтверждения."
+      ],
+      "verification_methods": [
+        "Позитивные и негативные тесты авторизации; проверка матрицы Permission."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -889,7 +993,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Модель Permission детализирует исходные требования к полномочиям. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-25",
@@ -897,7 +1001,8 @@
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
-        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+        "../../../01-requirements/appendices/h-audit-export-and-archive.md#H.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
       ],
       "decision_references": [],
       "artifact_references": [
@@ -906,18 +1011,22 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Сохраняются проверенная версия договора, результат, доказательства, проверяющий и временные отметки; запись доступна аудиту."
+      ],
+      "verification_methods": [
+        "Проверка полноты audit event; тест целостности доказательств по H.1."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "§3 задаёт основание проверки; H.1 — аудит. Неизменяемость требует технического подтверждения. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-26",
@@ -934,26 +1043,29 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Отрицательная проверка блокирует Effective и Provisioning; результат и причина отказа сохраняются."
+      ],
+      "verification_methods": [
+        "Негативный тест проверки; отсутствие события запуска Provisioning."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Действующее основание возможно только после проверки и вступления в силу. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-27",
       "rule_id": "JC-27",
       "group_id": "TG-01",
       "requirement_references": [
-        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
-        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
       ],
       "decision_references": [],
       "artifact_references": [
@@ -962,8 +1074,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "Договор с будущей датой или ненаступившими условиями остаётся PendingEffective; доступ и Provisioning закрыты."
+      ],
+      "verification_methods": [
+        "Граничные тесты дат и условий; запрет преждевременной активации."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -973,7 +1089,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Разделение юридической даты и системного признания детализирует исходное требование. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-28",
@@ -990,8 +1106,12 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
+      "acceptance_criteria": [
+        "После наступления даты система повторно проверяет актуальность основания и отсутствие прекращения, истечения и конфликта, затем переводит договор в Effective."
+      ],
+      "verification_methods": [
+        "Тест наступления даты; негативные тесты изменения условий и появления конфликта."
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
@@ -1001,7 +1121,7 @@
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Автоматический переход — согласованная детализация; надёжность реализации требует проверки. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-29",
@@ -1018,18 +1138,26 @@
       "scenario_references": [
         "UC-01/02"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "acceptance_criteria": [
+        "Provisioning не запускается без подтверждения, до Legal Effective At, при прекращении/истечении или если подключение не требуется."
+      ],
+      "verification_methods": [
+        "Gate-тесты Provisioning; проверка существующего tenant_id и действующего основания."
+      ],
+      "poc_references": [
+        "PoC-2"
+      ],
+      "adr_references": [
+        "ADR-003"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "B.1 и UC-01/02 связывают подключение с действующим основанием; PoC-2 проверяет Provisioning. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-30",
@@ -1037,7 +1165,7 @@
       "group_id": "TG-01",
       "requirement_references": [
         "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
-        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§19",
         "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
       ],
       "decision_references": [],
@@ -1045,20 +1173,29 @@
         "../05-joining-contract.md"
       ],
       "scenario_references": [
-        "UC-01/02"
+        "UC-01/02",
+        "UC-18"
       ],
-      "acceptance_criteria": [],
-      "verification_methods": [],
-      "poc_references": [],
-      "adr_references": [],
+      "acceptance_criteria": [
+        "Повторная команда и повторная доставка события не создают второй тенант или процесс; параллельные вызовы фиксируют один результат."
+      ],
+      "verification_methods": [
+        "PoC-2: повторная доставка, параллельные вызовы и частичный сбой; выполнение не подтверждено."
+      ],
+      "poc_references": [
+        "PoC-2"
+      ],
+      "adr_references": [
+        "ADR-003"
+      ],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Partially Mapped (Частично сопоставлено)",
+      "coverage_status": "Mapped (Сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
       "responsible": null,
-      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
+      "coverage_note": "Идемпотентность и защита от дубликатов — критерии PoC-2; результаты не представлены. Проверка реализации не выполнена; статус Not Run сохранён."
     },
     {
       "trace_id": "TR-JC-31",
@@ -11641,6 +11778,6 @@
       "responsible": null
     }
   ],
-  "notes": "Групповые связи — кандидаты, не индивидуальная трассировка. Not Run означает отсутствие зарегистрированного выполнения, не доказательство отсутствия испытаний.",
+  "notes": "TG-01 (JC-01–JC-30): индивидуальные ссылки на требования и UC, критерии приёмки и методы проверки внесены. Partially Mapped отмечает архитектурные уточнения или неполное прямое покрытие исходным требованием. TG-02–TG-18 остаются предварительными. Not Run означает отсутствие зарегистрированного выполнения; Passed не присваивается без доказательств.",
   "baseline_rule_version_note": "Обновлён после служебного изменения заголовка канонического CT-001; набор и тексты JC-01–JC-510 не изменялись."
 }
