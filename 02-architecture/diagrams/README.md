@@ -386,3 +386,5 @@
 - [ct-014-ddd-acceptance-boundary.svg](ct-014-ddd-acceptance-boundary.svg) — A04-06, авторитетный контроль совокупной приёмки по связанным версиям.
 
 - [ct-014-traceability.svg](ct-014-traceability.svg) — цепочка требований, UC, критериев и доказательств.
+
+- [owner-business-ct014-ct015.svg](owner-business-ct014-ct015.svg) — кандидаты общих логических областей Owner Business; не C4 L2.

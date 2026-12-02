@@ -97,7 +97,7 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [CT-014 — DDD-паспорт](contexts/it-outsourcing/README.md) — Draft (Черновик) в целом: десять кандидатов агрегатов и IT-DDD-01–60 и логические контракты IC-01–10 согласованы; физические контракты открыты; пять логических областей согласованы в [CT-014](07-it-outsourcing-contract.md).
 
-[CT-014 — команды и события](contexts/it-outsourcing/commands-events.md) — Accepted (Согласовано), 38 концептуальных пар.
+[CT-014 — команды и события](contexts/it-outsourcing/commands-events.md) — Accepted (Согласовано), 54 концептуальные операции.
 
 [CT-014 — межконтекстные контракты](contexts/it-outsourcing/context-contracts.md) — Accepted (Согласовано), IC-01–10 и IT-DDD-21–30.
 
@@ -112,3 +112,7 @@ AUD-16 — [контекстный справочник статусов](joinin
 [CT-014 — индивидуальная трассируемость](contexts/it-outsourcing/traceability.md) — In Progress (В процессе), 164 строки, первичное сопоставление.
 
 [CT-014 — открытые технические решения](contexts/it-outsourcing/technical-decisions.md) — Draft (Черновик), девять кандидатов.
+
+[Комплексный стандарт проработки договоров](contract-development-standard.md) — Accepted (Согласовано).
+
+[CT-015 — сопровождение продуктов 1С](08-onec-support-contract.md) — основа 1C-01–16 Accepted (Согласовано), 45 предложений детализации Draft (Черновик).
