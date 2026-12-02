@@ -12,13 +12,13 @@
     {
       "id": "EV-T02",
       "title": "Реестр событий и авторитетные источники",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "EV-T03",
       "title": "Контракты сообщений и версионность",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -132,6 +132,132 @@
     ],
     "scope": "Логическая модель; не предписание брокера, микросервисов или физической топологии. Не всякая команда создаёт факт или событие; событие публикуется только при устойчивой фиксации соответствующего факта."
   },
-  "next_package": "EV-T02/03: реестр событий, авторитетные источники и контракты сообщений",
-  "verification_status": "Not Run (Не выполнено)"
+  "next_package": "EV-T04/05: Transactional Outbox / Inbox, брокер и гарантии доставки",
+  "verification_status": "Not Run (Не выполнено)",
+  "event_registry": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "EV-R01",
+        "criterion": "Сохранение всех 88 канонических наименований событий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R02",
+        "criterion": "Определение авторитетного источника каждого события",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R03",
+        "criterion": "Разграничение внутренних и публикуемых событий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R04",
+        "criterion": "Трассировка событий к требованиям JC",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R05",
+        "criterion": "Разграничение события регистрации запроса и команды исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R06",
+        "criterion": "Исключение повторного эффекта при описании одного факта разными событиями",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_reference": "../05-joining-contract.md",
+    "canonical_section": "Предварительный единый реестр событий",
+    "declared_count": 88,
+    "observed_unique_count": 88,
+    "observed_list_count": 88,
+    "registry_count_verification": "Passed (Пройдено)",
+    "diagram": "../../diagrams/joining-event-ownership.svg",
+    "source_refs": [
+      "JC-431–JC-434",
+      "JC-443",
+      "JC-458",
+      "JC-459"
+    ],
+    "verification_status": "Not Run (Не выполнено)",
+    "open": [
+      "Индивидуальная трассировка типов к JC",
+      "Окончательный авторитетный владелец каждого типа",
+      "Граница внутренней и внешней публикации",
+      "Формальные контракты"
+    ]
+  },
+  "message_contract": {
+    "status": "Approved (Согласовано)",
+    "fields": [
+      {
+        "id": "event_id",
+        "meaning": "Уникальный идентификатор события"
+      },
+      {
+        "id": "event_type",
+        "meaning": "Тип события"
+      },
+      {
+        "id": "schema_version",
+        "meaning": "Версия структуры"
+      },
+      {
+        "id": "source",
+        "meaning": "Авторитетный источник"
+      },
+      {
+        "id": "occurred_at",
+        "meaning": "Время факта"
+      },
+      {
+        "id": "recorded_at",
+        "meaning": "Время регистрации"
+      },
+      {
+        "id": "aggregate_id",
+        "meaning": "Доменный объект"
+      },
+      {
+        "id": "aggregate_version",
+        "meaning": "Версия доменного объекта"
+      },
+      {
+        "id": "organization_id",
+        "meaning": "Организационная принадлежность"
+      },
+      {
+        "id": "tenant_id",
+        "meaning": "Тенант, если применимо"
+      },
+      {
+        "id": "correlation_id",
+        "meaning": "Связь событий процесса"
+      },
+      {
+        "id": "causation_id",
+        "meaning": "Причина события"
+      },
+      {
+        "id": "operation_id",
+        "meaning": "Связанная операция, если применимо"
+      },
+      {
+        "id": "payload",
+        "meaning": "Минимально необходимые данные"
+      }
+    ],
+    "version_rule": "schema_version и aggregate_version независимы; обязательность определяется контрактом; центральное событие может возникнуть до регистрации tenant_id.",
+    "diagram": "td-08-message-versioning.svg",
+    "source_refs": [
+      "JC-437–JC-442",
+      "JC-444–JC-446",
+      "JC-454",
+      "JC-455",
+      "ET-03"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  }
 }
