@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "audit": "CT001-AUD-24",
+  "status": "In Progress (В работе)",
+  "scope": "Итоговая документационная и техническая оценка без изменения JC и исходных критериев PoC",
+  "records": [
+    {
+      "id": "FN-01",
+      "title": "Целостность 510 правил JC и их трассировки",
+      "status": "Ready for Review (Готово к рассмотрению)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "FN-02",
+      "title": "Сводное покрытие 74 групп CT-V",
+      "status": "Ready for Review (Готово к рассмотрению)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "FN-03",
+      "title": "Готовность восьми PoC и 95 сценариев",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "FN-04",
+      "title": "Статусы ADR и 12 технических решений TD",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "FN-05",
+      "title": "Доказательства, ответственные и проверенные версии",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "FN-06",
+      "title": "Соответствие документации, изображений и CI",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "FN-07",
+      "title": "Итоговая матрица готовности и допуска",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "handoff_ctv_ids": [
+    "CT-V13",
+    "CT-V27",
+    "CT-V69",
+    "CT-V70",
+    "CT-V71"
+  ],
+  "sources": [
+    {
+      "path": "traceability.json",
+      "blob": "8adc886468f22dbfbd3f66bda0444f7a1bba06ff"
+    },
+    {
+      "path": "residual-guarantees.json",
+      "blob": "2b47cb701b946641c2f811644e4dd4dc3b1ffc65"
+    },
+    {
+      "path": "transaction-audit.json",
+      "blob": "685842a70dac497c5ad47961b4fe12759e4bccfb"
+    },
+    {
+      "path": "security-audit.json",
+      "blob": "cb2602360a5d84aba53c51427d6566a797928797"
+    },
+    {
+      "path": "ddd-audit.json",
+      "blob": "c90995940daf52450c26993018080bc7bd90cbfa"
+    },
+    {
+      "path": "../05-joining-contract.md",
+      "blob": "3dca575ffa4659eb00261059017f9d3d3acfdb47"
+    }
+  ],
+  "structural_review": {
+    "fn1": {
+      "canonical_count": 510,
+      "canonical_baseline_blob": "3dca575ffa4659eb00261059017f9d3d3acfdb47",
+      "canonical_current_blob": "3dca575ffa4659eb00261059017f9d3d3acfdb47",
+      "blob_matches": true,
+      "canonical_ids_exact": true,
+      "traceability_ids_exact": true,
+      "residual_ids_exact": true,
+      "coverage": {
+        "Partially Mapped (Частично сопоставлено)": 405,
+        "Mapped (Сопоставлено)": 105
+      },
+      "verification": {
+        "Not Run (Не выполнено)": 510
+      },
+      "missing_criteria": [],
+      "missing_methods": [],
+      "missing_sources": [],
+      "evidence_records": 0,
+      "responsible_records": 0
+    },
+    "fn2": {
+      "ctv_count": 74,
+      "assigned_count": 74,
+      "covered_prior_count": 69,
+      "missing_assignment": [],
+      "extra_assignment": [],
+      "missing_prior": [
+        "CT-V13",
+        "CT-V27",
+        "CT-V69",
+        "CT-V70",
+        "CT-V71"
+      ],
+      "overlap": [
+        "CT-V67"
+      ],
+      "audits": [
+        {
+          "audit": "AUD-21",
+          "assigned": 18,
+          "linked_unique": 19,
+          "missing": [],
+          "cross_scope": [
+            "CT-V26"
+          ]
+        },
+        {
+          "audit": "AUD-22",
+          "assigned": 33,
+          "linked_unique": 33,
+          "missing": [],
+          "cross_scope": []
+        },
+        {
+          "audit": "AUD-23",
+          "assigned": 19,
+          "linked_unique": 19,
+          "missing": [],
+          "cross_scope": []
+        },
+        {
+          "audit": "AUD-24",
+          "assigned": 5,
+          "linked_unique": 0,
+          "missing": [
+            "CT-V13",
+            "CT-V27",
+            "CT-V69",
+            "CT-V70",
+            "CT-V71"
+          ],
+          "cross_scope": []
+        }
+      ],
+      "final_jc": [
+        {
+          "id": "CT-V13",
+          "jc_ids": [
+            "JC-145"
+          ]
+        },
+        {
+          "id": "CT-V27",
+          "jc_ids": [
+            "JC-279",
+            "JC-298",
+            "JC-299",
+            "JC-300"
+          ]
+        },
+        {
+          "id": "CT-V69",
+          "jc_ids": [
+            "JC-461",
+            "JC-462",
+            "JC-463",
+            "JC-464",
+            "JC-465",
+            "JC-466",
+            "JC-467",
+            "JC-468",
+            "JC-469"
+          ]
+        },
+        {
+          "id": "CT-V70",
+          "jc_ids": [
+            "JC-470",
+            "JC-471",
+            "JC-472",
+            "JC-473",
+            "JC-474",
+            "JC-475",
+            "JC-476",
+            "JC-477",
+            "JC-478",
+            "JC-479",
+            "JC-485",
+            "JC-486",
+            "JC-487",
+            "JC-488",
+            "JC-489"
+          ]
+        },
+        {
+          "id": "CT-V71",
+          "jc_ids": [
+            "JC-480",
+            "JC-481",
+            "JC-482",
+            "JC-483",
+            "JC-484",
+            "JC-490"
+          ]
+        }
+      ]
+    }
+  },
+  "next_package": "FN-01/02: согласование результатов структурной сверки и детализация пяти CT-V AUD-24; FN-03: PoC",
+  "technical_admission": "Not Confirmed (Не подтверждено)",
+  "diagram": "final-audit-readiness.svg"
+}
