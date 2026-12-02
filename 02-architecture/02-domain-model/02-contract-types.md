@@ -86,6 +86,8 @@ Owner Business размещается в отдельной логической
 
 [CT-014 — договор ИТ-аутсорсинга](07-it-outsourcing-contract.md) — IT-01–84 и IT-DDD-01–60 Accepted (Согласовано) на концептуальном уровне; [комплексный аудит](contexts/it-outsourcing/audit.md) начат.
 
-[CT-015 — договор сопровождения продуктов на платформе 1С](08-onec-support-contract.md) — 1C-01–16 Accepted (Согласовано); детализация открыта.
+[CT-015 — договор сопровождения продуктов на платформе 1С](08-onec-support-contract.md) — 1C-01–16 и 45 правил детализации Accepted (Согласовано); аудит открыт.
 
 [Последовательность проработки типов](contract-development-standard.md) — Accepted (Согласовано).
+
+[CT-002, CT-003, CT-012 — комплексная проработка](10-transport-contract-group.md) — Draft (Черновик).

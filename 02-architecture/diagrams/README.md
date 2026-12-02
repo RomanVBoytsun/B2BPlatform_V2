@@ -388,3 +388,5 @@
 - [ct-014-traceability.svg](ct-014-traceability.svg) — цепочка требований, UC, критериев и доказательств.
 
 - [owner-business-ct014-ct015.svg](owner-business-ct014-ct015.svg) — кандидаты общих логических областей Owner Business; не C4 L2.
+
+- [transport-contract-group.svg](transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012; Draft (Черновик).

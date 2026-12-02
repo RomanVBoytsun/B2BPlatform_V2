@@ -115,4 +115,8 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Комплексный стандарт проработки договоров](contract-development-standard.md) — Accepted (Согласовано).
 
-[CT-015 — сопровождение продуктов 1С](08-onec-support-contract.md) — основа 1C-01–16 Accepted (Согласовано), 45 предложений детализации Draft (Черновик).
+[CT-015 — сопровождение продуктов 1С](08-onec-support-contract.md) — основа 1C-01–16 Accepted (Согласовано), 45 правил детализации Accepted (Согласовано); аудит открыт.
+
+[Совместная модель Owner Business](09-owner-business-common-model.md) — Draft (Черновик), OB-C01–09.
+
+[Перевозочные договоры CT-002/003/012](10-transport-contract-group.md) — Draft (Черновик), 45 предложений.

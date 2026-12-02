@@ -66,3 +66,7 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 ## CT-014 — направление сервисной эволюции
 
 [Согласованная оценка вариантов](contexts/it-outsourcing/service-boundary-assessment.md): А — исходная гипотеза Prototype, Б — кандидат дальнейшего развития; В не утверждён без обоснования. Общая Context Map остаётся Draft (Черновик), физические границы открыты.
+
+## CT-014 / CT-015 — совместная оценка
+
+Оба типа концептуально согласованы; [OB-C01–09](09-owner-business-common-model.md) — Draft (Черновик). [CT-002/003/012](10-transport-contract-group.md) — кандидаты Tenant Business, не утверждённые BC.

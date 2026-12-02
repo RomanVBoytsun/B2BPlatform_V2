@@ -273,3 +273,7 @@ A04-01–09 согласованы, применены к DDD-паспорту, 
 ## 02.12.2026 — комплексная проработка договоров и CT-015
 
 Согласованы 1C-01–16, 15-раздельный стандарт, последовательность типов и завершение AUD-05–10 CT-014 без промежуточных документарных согласований. [Стандарт](../../02-architecture/02-domain-model/contract-development-standard.md), [CT-015](../../02-architecture/02-domain-model/08-onec-support-contract.md). 45 предложений детализации CT-015 — Draft (Черновик). CI, рендер, испытания и физические границы открыты.
+
+## 02.12.2026 — CT-015 и перевозочная группа
+
+45 правил CT-015 согласованы; [модель](../../02-architecture/02-domain-model/08-onec-support-contract.md) актуализирована. [OB-C01–09](../../02-architecture/02-domain-model/09-owner-business-common-model.md) и [45 предложений CT-002/003/012](../../02-architecture/02-domain-model/10-transport-contract-group.md) — Draft (Черновик). Аудиты CT-014/015, рендер, CI и PoC открыты.
