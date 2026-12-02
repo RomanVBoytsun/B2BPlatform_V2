@@ -85,7 +85,7 @@
       "ctv_ids": [
         "CT-V53"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -94,7 +94,7 @@
       "ctv_ids": [
         "CT-V64"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "DD-05/06: вывод из эксплуатации, архивирование, доменные события и контракты",
+  "next_package": "DD-07/08/09: агрегаты, инварианты, Context Map, сервисные границы и корректировка юридических фактов",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -543,6 +543,90 @@
       "jc_refs": "JC-114, JC-328",
       "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-05.01",
+      "criterion": "Отделение архивного хранения от жизненного цикла рабочей БД",
+      "jc_refs": "JC-353",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-05.02",
+      "criterion": "Запрет штатной реактивации после необратимого удаления",
+      "jc_refs": "JC-350, JC-354",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-05.03",
+      "criterion": "Создание нового tenant_id только после подтверждения завершения вывода",
+      "jc_refs": "JC-351–352",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-05.04",
+      "criterion": "Ошибочное удаление — самостоятельный инцидент",
+      "jc_refs": "JC-355",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-05.05",
+      "criterion": "Аудит вывода из эксплуатации",
+      "jc_refs": "JC-359",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-06.01",
+      "criterion": "Разграничение команд, событий, запросов и результатов",
+      "jc_refs": "JC-432–433",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-06.02",
+      "criterion": "Единственный авторитетный источник каждого типа события",
+      "jc_refs": "JC-434",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-06.03",
+      "criterion": "Независимая версионность событий и доменных объектов",
+      "jc_refs": "JC-438–439",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-06.04",
+      "criterion": "Идентификаторы корреляции и причинной связи",
+      "jc_refs": "JC-440",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-06.05",
+      "criterion": "Минимизация передаваемых данных",
+      "jc_refs": "JC-441",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-06.06",
+      "criterion": "Сохранение единого реестра 88 событий",
+      "jc_refs": "JC-431, JC-458",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-06.07",
+      "criterion": "Владение событием не определяет границу микросервиса",
+      "jc_refs": "JC-459",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
     }
   ],
   "identity_matrix": [
@@ -615,6 +699,7 @@
     }
   ],
   "additional_diagrams": [
-    "ddd-audit-consistency.svg"
+    "ddd-audit-consistency.svg",
+    "ddd-audit-context-interaction.svg"
   ]
 }
