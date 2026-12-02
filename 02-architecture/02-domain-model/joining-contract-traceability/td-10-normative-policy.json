@@ -36,13 +36,13 @@
     {
       "id": "NP-T06",
       "title": "Сроки повторных попыток и урегулирования",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "NP-T07",
       "title": "Нормативы хранения и уничтожения",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -176,7 +176,7 @@
     ],
     "scope": "Логическая модель, не новый независимый источник истины и не решение о физическом сервисе. Девять категорий различаются по семантике, могут пересекаться по назначению. Существующие нормативы не меняются; новые значения и технические гарантии открыты."
   },
-  "next_package": "NP-T06/07: сроки повторных попыток, урегулирования, хранения и уничтожения",
+  "next_package": "NP-T08/09: SLA, SLO, показатели качества и техническая приёмка",
   "verification_status": "Not Run (Не выполнено)",
   "policy_registry": {
     "status": "Approved (Согласовано)",
@@ -559,6 +559,201 @@
       "TX-17"
     ],
     "scope": "Исходные проектные TTL и цель PoC не превращаются в утверждённые эксплуатационные гарантии. SLO чтения не равен SLO полного отзыва. Эскалация не подтверждает завершение. TTL токенов, тайм-ауты авторитетных проверок, окончательные TTL и физические механизмы открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "retry_reconciliation_policy": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-P01",
+        "criterion": "Самостоятельная политика повторов для каждого типа операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P02",
+        "criterion": "Ограничение автоматических повторов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P03",
+        "criterion": "Проверка актуальности основания перед повтором",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P04",
+        "criterion": "Сохранение идентичности исходной операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P05",
+        "criterion": "Разграничение Retry и Reconciliation",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P06",
+        "criterion": "Запрет неконтролируемого повтора необратимых действий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P07",
+        "criterion": "Контроль продолжительности переходных состояний",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P08",
+        "criterion": "Эскалация незавершённых операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P09",
+        "criterion": "Сохранение защитных ограничений до урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P10",
+        "criterion": "Аудит повторов, сверки и эскалации",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "Retry Interval",
+        "purpose": "Начальный интервал повтора",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Backoff",
+        "purpose": "Изменение интервала повторов",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Max Attempts",
+        "purpose": "Предельное количество попыток",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Max Retry Duration",
+        "purpose": "Предельная продолжительность повторов",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Reconciliation Interval",
+        "purpose": "Периодичность сверки",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Escalation Threshold",
+        "purpose": "Порог эскалации",
+        "status": "По типу процесса"
+      },
+      {
+        "name": "DLQ Retention",
+        "purpose": "Срок хранения необработанных сообщений",
+        "status": "Open (Открыто)"
+      }
+    ],
+    "diagram": "td-10-retry-escalation.svg",
+    "related_diagram": "td-08-retry-dlq-replay.svg",
+    "source_refs": [
+      "JC-312",
+      "JC-341",
+      "JC-407–JC-415",
+      "JC-452",
+      "TD-03",
+      "TD-05",
+      "TD-06",
+      "TD-08",
+      "TX-14–TX-16",
+      "NR-01–NR-07"
+    ],
+    "scope": "Retry, reconciliation и escalation различаются по назначению и могут сочетаться. Неизвестный внешний результат требует сверки; повтор необратимого действия требует самостоятельных применимых разрешений. Установленные сроки эскалации сохраняются, новые числовые параметры не установлены.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "retention_destruction_policy": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-H01",
+        "criterion": "Сохранение исходных нормативов NR-01–16",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H02",
+        "criterion": "Однозначное определение начала отсчёта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H03",
+        "criterion": "Разграничение календарных и рабочих дней",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H04",
+        "criterion": "Запрет необоснованного сброса сроков",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H05",
+        "criterion": "Пересчёт при позднем подтверждении доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H06",
+        "criterion": "Независимость сроков хранения разных объектов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H07",
+        "criterion": "Приоритет обязательных сроков уничтожения ПДн",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H08",
+        "criterion": "Документированное основание продления хранения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H09",
+        "criterion": "Запрет автоматического удаления по наступлению срока",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H10",
+        "criterion": "Подтверждение соблюдения нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_norm_refs": [
+      "NR-01",
+      "NR-02",
+      "NR-03",
+      "NR-04",
+      "NR-05",
+      "NR-06",
+      "NR-07",
+      "NR-08",
+      "NR-09",
+      "NR-10",
+      "NR-11",
+      "NR-12",
+      "NR-13",
+      "NR-14",
+      "NR-15",
+      "NR-16"
+    ],
+    "diagram": "../../diagrams/joining-normative-timeline.svg",
+    "source_refs": [
+      "JC-231",
+      "JC-232",
+      "JC-234",
+      "JC-333",
+      "JC-356",
+      "JC-401–JC-430",
+      "TD-06",
+      "TD-09",
+      "H.1–H.3"
+    ],
+    "scope": "Исходные нормативы NR-01–16 сохранены. Наступление срока задачи не разрешает удаление, доставка определяет начало окна запроса, Decommissioned определяет срок полного архива, но не перезапускает срок обработки ПДн. Конфликты обязательных сроков урегулируются без обхода Decommissioning Gate.",
     "verification_status": "Not Run (Не выполнено)"
   }
 }
