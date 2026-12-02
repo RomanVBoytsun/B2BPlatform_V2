@@ -419,4 +419,6 @@
 
 - [ddd-directed-contracts.svg](ddd-directed-contracts.svg) — направления бизнес-фактов; Accepted (Согласовано), формальные границы открыты.
 
-- [ddd-boundary-assessment.svg](ddd-boundary-assessment.svg) — 25 групп оценки границ; Draft (Черновик).
+- [ddd-boundary-assessment.svg](ddd-boundary-assessment.svg) — 25 групп оценки границ; Accepted (Согласовано), блокеры открыты.
+
+- [ddd-blocker-resolution.svg](ddd-blocker-resolution.svg) — девять блокеров и критерий перехода; Draft (Черновик).

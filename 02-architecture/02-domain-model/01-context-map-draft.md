@@ -101,6 +101,8 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 ## Оценка границ BC
 
-[BG-01–15, BC-01–25, BT-01–09](21-ddd-boundary-assessment.md) — Draft (Черновик). Два согласованных BC сохраняются; остальные группы не утверждены как BC.
+[BG-01–15, BC-01–25, BT-01–09](21-ddd-boundary-assessment.md) — Accepted (Согласовано), классификация и план; блокеры открыты. Два согласованных BC сохраняются; остальные группы не утверждены как BC.
 
 ![Группы оценки](../diagrams/ddd-boundary-assessment.svg)
+
+[BR-01-01–BR-09-03](22-ddd-blocker-resolution.md) — Draft (Черновик), решения по девяти блокерам.

@@ -141,4 +141,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Направленные контракты DR/RC](20-ddd-directed-contracts.md) — Accepted (Согласовано), концептуальные кандидаты.
 
-[Оценка границ BG/BC/BT](21-ddd-boundary-assessment.md) — Draft (Черновик).
+[Оценка границ BG/BC/BT](21-ddd-boundary-assessment.md) — Accepted (Согласовано), блокеры открыты.
+
+[Разрешение блокеров BR](22-ddd-blocker-resolution.md) — Draft (Черновик), 27 предложений.
