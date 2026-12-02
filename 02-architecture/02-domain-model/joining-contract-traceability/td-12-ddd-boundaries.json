@@ -1,7 +1,7 @@
 {
   "id": "TD-12",
   "status": "Open (Открыто)",
-  "detail_status": "In Progress (В работе)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
   "topics": [
     {
       "id": "DD-T01",
@@ -48,13 +48,13 @@
     {
       "id": "DD-T08",
       "title": "Критерии выделения сервисных границ",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T09",
       "title": "Полнота DDD-паспорта и техническая приёмка",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -172,7 +172,7 @@
     ],
     "scope": "Концептуальные области и процессы, не утверждённые агрегаты, Bounded Context или микросервисы. Статус Пользователя учитывается независимо. Канонический CT-001 сохраняется единственным источником правил, DDD-паспорт Draft (Черновик)."
   },
-  "next_package": "DD-T08/09: критерии выделения сервисных границ, полнота DDD-паспорта и техническая приёмка",
+  "next_package": "Заключительный комплексный аудит CT-001: синхронизация TD, трассируемость, MD/JSON/SVG, ADR/PoC, CI и итоговое заключение",
   "verification_status": "Not Run (Не выполнено)",
   "context_boundaries": {
     "status": "Approved (Согласовано)",
@@ -841,5 +841,405 @@
     ],
     "scope": "Предварительная оценка применимости Published Language и ACL. ACL при необходимости преобразования несовместимых моделей; Published Language и ACL допускают совместное применение. Не утверждаются обязательность механизма для всех контрактов, конкретные схемы, владельцы, формальные отношения, адаптеры или физические сервисы.",
     "verification_status": "Not Run (Не выполнено)"
+  },
+  "service_boundary": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DD-S01",
+        "criterion": "Обоснование независимого масштабирования",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S02",
+        "criterion": "Оценка требований доступности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S03",
+        "criterion": "Оценка изоляции отказов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S04",
+        "criterion": "Оценка независимости развёртывания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S05",
+        "criterion": "Подтверждение границ владения данными",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S06",
+        "criterion": "Подтверждение границ безопасности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S07",
+        "criterion": "Оценка стоимости распределённых транзакций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S08",
+        "criterion": "Оценка эксплуатационной зрелости",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S09",
+        "criterion": "Обоснование экономической целесообразности выделения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-S10",
+        "criterion": "Фиксация окончательного решения в ADR",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "comparison": [
+      {
+        "criterion": "Масштабирование",
+        "s1": "Ограниченное",
+        "s2": "Независимое"
+      },
+      {
+        "criterion": "Развёртывание",
+        "s1": "Совместное",
+        "s2": "Независимое"
+      },
+      {
+        "criterion": "Изоляция отказов",
+        "s1": "Частичная",
+        "s2": "Потенциально выше"
+      },
+      {
+        "criterion": "Транзакции",
+        "s1": "Потенциально проще",
+        "s2": "Потенциально сложнее"
+      },
+      {
+        "criterion": "Владение данными",
+        "s1": "Логически обособленное",
+        "s2": "Логически обособленное"
+      },
+      {
+        "criterion": "Безопасность",
+        "s1": "Требует проверки",
+        "s2": "Требует проверки"
+      },
+      {
+        "criterion": "Эксплуатационные затраты",
+        "s1": "Потенциально ниже",
+        "s2": "Потенциально выше"
+      },
+      {
+        "criterion": "Текущий статус",
+        "s1": "Рабочая гипотеза",
+        "s2": "Кандидат"
+      }
+    ],
+    "diagram": "ddd-audit-service-evolution.svg",
+    "options": [
+      {
+        "id": "S1",
+        "status": "Working Hypothesis (Рабочая гипотеза)",
+        "scope": "Предпочтительная для Prototype/MVP; модуль Control Plane"
+      },
+      {
+        "id": "S2",
+        "status": "Candidate (Кандидат)",
+        "scope": "Самостоятельный сервис при подтверждённой необходимости"
+      }
+    ],
+    "source_refs": [
+      "ARCH-02",
+      "JC-499–JC-510",
+      "DD-R03",
+      "DD-R04",
+      "AUD-23",
+      "TD-03",
+      "TD-10",
+      "TD-11"
+    ],
+    "scope": "Согласованная стратегия эволюции, не окончательная декомпозиция. Для Production повторная оценка ARCH-02; количественные показатели и преимущества требуют доказательств. C4 L2 допускается к предварительной проработке Draft (Черновик), окончательный допуск не подтверждён.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "ddd_areas": [
+      {
+        "number": 1,
+        "name": "Назначение",
+        "detail": "DD-T01/02",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 2,
+        "name": "Границы",
+        "detail": "DD-T02",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 3,
+        "name": "Сущности",
+        "detail": "DD-T01/03",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 4,
+        "name": "Агрегаты",
+        "detail": "DD-T03",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 5,
+        "name": "Данные",
+        "detail": "DD-T04",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 6,
+        "name": "Команды",
+        "detail": "DD-T05",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 7,
+        "name": "События",
+        "detail": "DD-T05",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 8,
+        "name": "Контракты",
+        "detail": "DD-T06/07",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 9,
+        "name": "Зависимости",
+        "detail": "DD-T06",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 10,
+        "name": "Транзакции",
+        "detail": "DD-T03, TD-03",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 11,
+        "name": "Безопасность",
+        "detail": "TD-02/04/06/09",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "number": 12,
+        "name": "Сервисная граница",
+        "detail": "DD-T08",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "groups": [
+      {
+        "scope": "Инварианты",
+        "criterion_refs": [
+          "DD-I01",
+          "DD-I02",
+          "DD-I03",
+          "DD-I04",
+          "DD-I05",
+          "DD-I06",
+          "DD-I07",
+          "DD-I08",
+          "DD-I09",
+          "DD-I10"
+        ]
+      },
+      {
+        "scope": "Границы контекстов",
+        "criterion_refs": [
+          "DD-B01",
+          "DD-B02",
+          "DD-B03",
+          "DD-B04",
+          "DD-B05",
+          "DD-B06",
+          "DD-B07",
+          "DD-B08",
+          "DD-B09",
+          "DD-B10"
+        ]
+      },
+      {
+        "scope": "Агрегаты",
+        "criterion_refs": [
+          "DD-A01",
+          "DD-A02",
+          "DD-A03",
+          "DD-A04",
+          "DD-A05",
+          "DD-A06",
+          "DD-A07",
+          "DD-A08",
+          "DD-A09",
+          "DD-A10"
+        ]
+      },
+      {
+        "scope": "Владение данными",
+        "criterion_refs": [
+          "DD-O01",
+          "DD-O02",
+          "DD-O03",
+          "DD-O04",
+          "DD-O05",
+          "DD-O06",
+          "DD-O07",
+          "DD-O08",
+          "DD-O09",
+          "DD-O10"
+        ]
+      },
+      {
+        "scope": "Доменные взаимодействия",
+        "criterion_refs": [
+          "DD-E01",
+          "DD-E02",
+          "DD-E03",
+          "DD-E04",
+          "DD-E05",
+          "DD-E06",
+          "DD-E07",
+          "DD-E08",
+          "DD-E09",
+          "DD-E10"
+        ]
+      },
+      {
+        "scope": "Context Map",
+        "criterion_refs": [
+          "DD-M01",
+          "DD-M02",
+          "DD-M03",
+          "DD-M04",
+          "DD-M05",
+          "DD-M06",
+          "DD-M07",
+          "DD-M08",
+          "DD-M09",
+          "DD-M10"
+        ]
+      },
+      {
+        "scope": "ACL/Published Language",
+        "criterion_refs": [
+          "DD-L01",
+          "DD-L02",
+          "DD-L03",
+          "DD-L04",
+          "DD-L05",
+          "DD-L06",
+          "DD-L07",
+          "DD-L08",
+          "DD-L09",
+          "DD-L10"
+        ]
+      },
+      {
+        "scope": "Сервисные границы",
+        "criterion_refs": [
+          "DD-S01",
+          "DD-S02",
+          "DD-S03",
+          "DD-S04",
+          "DD-S05",
+          "DD-S06",
+          "DD-S07",
+          "DD-S08",
+          "DD-S09",
+          "DD-S10"
+        ]
+      },
+      {
+        "scope": "Канонические правила DDD",
+        "criterion_refs": [
+          "JC-491",
+          "JC-492",
+          "JC-493",
+          "JC-494",
+          "JC-495",
+          "JC-496",
+          "JC-497",
+          "JC-498",
+          "JC-499",
+          "JC-500",
+          "JC-501",
+          "JC-502",
+          "JC-503",
+          "JC-504",
+          "JC-505",
+          "JC-506",
+          "JC-507",
+          "JC-508",
+          "JC-509",
+          "JC-510"
+        ]
+      },
+      {
+        "scope": "Контрольные сценарии",
+        "criterion_refs": [
+          "DDD-P01",
+          "DDD-P02",
+          "DDD-P03",
+          "DDD-P04",
+          "DDD-P05",
+          "DDD-P06",
+          "DDD-P07",
+          "DDD-P08",
+          "DDD-P09",
+          "DDD-P10"
+        ]
+      }
+    ],
+    "reference_count": 110,
+    "additional_checks": [
+      "12 обязательных областей DDD",
+      "4 агрегата-кандидата AG-01–04",
+      "15 позиций предварительной матрицы владения",
+      "8 межконтекстных контрактов CC-01–08"
+    ],
+    "scope": "110 ссылок, не 110 независимых испытаний; наличие описания не означает окончательного согласования или выполнения проверки",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Окончательно согласованы агрегаты, ответственность, владение данными и доказательствами",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Согласованы Context Map, контракты и отношения, применимость ACL/Published Language",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены транзакционные гарантии, изоляция, нагрузка и эксплуатационные характеристики",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Приняты применимые ADR и обоснована физическая сервисная граница по ARCH-02",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены обязательные проверки и доказательства допуска C4 L2",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 110,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
   }
 }
