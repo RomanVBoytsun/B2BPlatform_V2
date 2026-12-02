@@ -5288,6 +5288,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "761d941888031e24e502d65fc7cd6380d01da881",
+        "png_blob": "66afe72874e19ae5256d43bb7f0485bd4403284a",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Переход Provisioning → Terminated по JC-198; сохранение зарегистрированного ID, отсутствие искусственного создания тенанта и автоматического удаления БД."
       }
     },
     {
@@ -5574,6 +5582,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "402038774aa709f8ef476d347ac50c39bfa12744",
+        "png_blob": "3eaed1fe86838b71f3132b6c05af9e8c72173f07",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Проверка основания, состояния и версии непосредственно перед активацией; отмена после PC-V01–12; устаревшая активация запрещена."
       }
     },
     {
@@ -5971,6 +5987,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "0762fa3d991dbad2e7c95eb879ebf0e8dd31f0a5",
+        "png_blob": "4bff3948dab42be5c319822aa17f94aaa3beffc4",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Независимые состояния договора, процесса и тенанта; Terminated сохраняется, доступ закрыт, отмена не означает готовность БД."
       }
     },
     {
@@ -6062,6 +6086,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "a95cbe6aa58b55228877f648bafac4de7a8e469c",
+        "png_blob": "8ae633dbadea7b1f97355dc4de517a4d791ed513",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Безопасная остановка, завершение этапа либо контролируемый откат; проверка целостности, изоляция и инцидент при невозможности восстановления."
       }
     },
     {
@@ -6746,6 +6778,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "58fac83724c338bf348ea33446af2db9255dd64a",
+        "png_blob": "66bbd8204d5daecc8294a40840e4fa7d0ab94bd9",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все 14 областей IA-V01–14 отражены, для каждой фиксируются влияние и необходимые действия."
       }
     },
     {
@@ -7235,6 +7275,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "c679c8be1594586c0837b905e6bb6dd19b4ba7e9",
+        "png_blob": "e03a59f2ba09c3d628efd2432c2345fcbd567db1",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Независимость состояния договора, проверки, применимости результата и ограничений; утрата основания блокирует доступ без ожидания завершения проверки."
       }
     },
     {
@@ -7778,6 +7826,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "1fb4a6954b3a061fb563c6b5ec77480a719d6569",
+        "png_blob": "be0c1710d186f45588ee56cda6bae42fcda8dec8",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все пять состояний тенанта и применимые реакции соответствуют тексту; Effective/Active являются условиями примера, а не запуска проверки."
       }
     },
     {
@@ -11033,7 +11089,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 29 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 22 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
