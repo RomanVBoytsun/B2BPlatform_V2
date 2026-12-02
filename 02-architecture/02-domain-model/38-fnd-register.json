@@ -13,12 +13,13 @@
       ],
       "source": "34-uc-appendix-audit.json#reverse_uc.UC-18",
       "expected": "Подтверждённая связь с применимым исходным требованием",
-      "actual": "В обратном индексе A–H UC-18 имеет пустой список; части I–IV ещё не проверены",
+      "actual": "UC-18 имеет прямое основание в §10–11 и §18 UC-18, а также применимые связи D.8/H.2; паспорт не указывает D.8 и PoC-4/7 явно.",
       "severity": "P2 (предварительно)",
-      "resolution": "Проверить исходный UC-18 и части I–IV; если A–H неприменимы, зафиксировать обоснование, иначе дополнить связь",
-      "status": "Open (Открыто) — кандидат, не подтверждённый дефект",
+      "resolution": "Уточнить паспорт и прямой/обратный индекс D.8/H.2; проверить PoC-4/7 и ADR-021 без заявления о прохождении испытаний.",
+      "status": "Confirmed (Подтверждено) — неполная трассировка",
       "evidence": [
-        "34-uc-appendix-audit.json: reverse_uc.UC-18"
+        "01-requirements/02-authority-and-tenant-lifecycle.md:74–90",
+        "01-requirements/04-design-validation-and-acceptance.md:22,38,41,70,129"
       ],
       "commit_sha": null
     }
