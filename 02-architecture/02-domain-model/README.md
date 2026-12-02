@@ -188,3 +188,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Users, Roles & Permissions — пользователи, роли и права доступа](46-users-roles-permissions.md) — функциональный состав прототипа согласован.
 
 [Notifications & Chat — уведомления и чаты](47-notifications-and-chat.md) — согласовано для прототипа.
+
+[My Tasks, Mail Client & Business Calendar — задачи, почта и производственный календарь](48-tasks-mail-calendar.md) — согласовано для прототипа.
