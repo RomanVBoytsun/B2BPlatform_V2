@@ -1,7 +1,7 @@
 {
   "id": "TD-05",
   "status": "Open (Открыто)",
-  "detail_status": "In Progress (В работе)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
   "topics": [
     {
       "id": "TL-T01",
@@ -48,13 +48,13 @@
     {
       "id": "TL-T08",
       "title": "Повторное исполнение и восстановление после сбоев",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "TL-T09",
       "title": "Критерии технической приёмки",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -122,7 +122,7 @@
     ],
     "scope": "Концептуальная схема; None — отсутствие тенанта, не состояние зарегистрированного экземпляра; Decommissioned не возвращается штатным переходом."
   },
-  "next_package": "TL-T08/09: повторное исполнение, восстановление после сбоев и техническая приёмка",
+  "next_package": "TD-06: хранение данных и контролируемое удаление тенанта",
   "verification_status": "Not Run (Не выполнено)",
   "provisioning": {
     "status": "Approved (Согласовано)",
@@ -493,5 +493,216 @@
       "LT-04"
     ],
     "verification_status": "Not Run (Не выполнено)"
+  },
+  "retry_recovery": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-R01",
+        "criterion": "Идемпотентность повторного запуска",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R02",
+        "criterion": "Сохранение зарегистрированного tenant_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R03",
+        "criterion": "Проверка фактического состояния ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R04",
+        "criterion": "Контроль версии процесса",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R05",
+        "criterion": "Повторное использование подтверждённых актуальных результатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R06",
+        "criterion": "Новый экземпляр реактивации после Cancelled (Отменён)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R07",
+        "criterion": "Сохранение истории предыдущих попыток",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R08",
+        "criterion": "Запрет автоматического повтора необратимых операций при неизвестном результате",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-05-retry-reconciliation.svg",
+    "source_refs": [
+      "JC-19",
+      "JC-30",
+      "JC-101",
+      "JC-211–JC-215",
+      "JC-229",
+      "JC-230",
+      "JC-236–JC-240",
+      "TX-06–TX-09",
+      "TX-12",
+      "LT-01",
+      "LT-04"
+    ]
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Ресурсы и миграция",
+        "criterion_refs": [
+          "TL-M01",
+          "TL-M02",
+          "TL-M03",
+          "TL-M04",
+          "TL-M05",
+          "TL-M06",
+          "TL-M07",
+          "TL-M08",
+          "TL-M09"
+        ]
+      },
+      {
+        "scope": "Административное назначение",
+        "criterion_refs": [
+          "TL-A01",
+          "TL-A02",
+          "TL-A03",
+          "TL-A04",
+          "TL-A05",
+          "TL-A06",
+          "TL-A07",
+          "TL-A08"
+        ]
+      },
+      {
+        "scope": "Activation Gate",
+        "criterion_refs": [
+          "TL-G01",
+          "TL-G02",
+          "TL-G03",
+          "TL-G04",
+          "TL-G05",
+          "TL-G06",
+          "TL-G07",
+          "TL-G08",
+          "TL-G09",
+          "TL-G10"
+        ]
+      },
+      {
+        "scope": "Reactivation Gate",
+        "criterion_refs": [
+          "RA-V01",
+          "RA-V02",
+          "RA-V03",
+          "RA-V04",
+          "RA-V05",
+          "RA-V06",
+          "RA-V07",
+          "RA-V08",
+          "RA-V09",
+          "RA-V10",
+          "RA-V11",
+          "RA-V12"
+        ]
+      },
+      {
+        "scope": "Отмена подключения",
+        "criterion_refs": [
+          "PC-V01",
+          "PC-V02",
+          "PC-V03",
+          "PC-V04",
+          "PC-V05",
+          "PC-V06",
+          "PC-V07",
+          "PC-V08",
+          "PC-V09",
+          "PC-V10",
+          "PC-V11",
+          "PC-V12"
+        ]
+      },
+      {
+        "scope": "Отмена реактивации",
+        "criterion_refs": [
+          "RC-V01",
+          "RC-V02",
+          "RC-V03",
+          "RC-V04",
+          "RC-V05",
+          "RC-V06",
+          "RC-V07",
+          "RC-V08",
+          "RC-V09",
+          "RC-V10",
+          "RC-V11",
+          "RC-V12",
+          "RC-V13",
+          "RC-V14"
+        ]
+      },
+      {
+        "scope": "Повторное исполнение",
+        "criterion_refs": [
+          "TL-R01",
+          "TL-R02",
+          "TL-R03",
+          "TL-R04",
+          "TL-R05",
+          "TL-R06",
+          "TL-R07",
+          "TL-R08"
+        ]
+      },
+      {
+        "scope": "Конкурентные транзакции",
+        "criterion_refs": [
+          "TX-06",
+          "TX-07",
+          "TX-08",
+          "TX-09",
+          "TX-13"
+        ]
+      }
+    ],
+    "reference_count": 78,
+    "scope": "78 ссылок, не 78 независимых испытаний; исходные TX и PoC сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Утверждены физические механизмы подключения, миграции, IAM, активации и реактивации",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены отказ, отмена, повтор, фактическая готовность ресурсов и активация",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены конкурентная защита и сохранение данных",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Зарегистрированы доказательства и результаты испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 78,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
   }
 }
