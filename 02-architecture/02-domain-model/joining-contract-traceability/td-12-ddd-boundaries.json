@@ -1,0 +1,177 @@
+{
+  "id": "TD-12",
+  "status": "Open (Открыто)",
+  "detail_status": "In Progress (В работе)",
+  "topics": [
+    {
+      "id": "DD-T01",
+      "title": "Концептуальная доменная модель",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T02",
+      "title": "Bounded Context и границы ответственности",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T03",
+      "title": "Агрегаты и транзакционные инварианты",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T04",
+      "title": "Владение данными и доказательствами",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T05",
+      "title": "Доменные команды, события и проекции",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T06",
+      "title": "Context Map и межконтекстные зависимости",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T07",
+      "title": "ACL и Published Language",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T08",
+      "title": "Критерии выделения сервисных границ",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-T09",
+      "title": "Полнота DDD-паспорта и техническая приёмка",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "domain_model": {
+    "status": "Approved (Согласовано)",
+    "areas": [
+      {
+        "name": "Joining Contract",
+        "purpose": "Договорное основание"
+      },
+      {
+        "name": "Tenant",
+        "purpose": "Эксплуатация тенанта"
+      },
+      {
+        "name": "IAM",
+        "purpose": "Полномочия и назначения"
+      }
+    ],
+    "processes": [
+      {
+        "name": "Provisioning",
+        "purpose": "Подключение"
+      },
+      {
+        "name": "Reactivation",
+        "purpose": "Реактивация"
+      },
+      {
+        "name": "Contract Correction",
+        "purpose": "Корректировка договора"
+      },
+      {
+        "name": "Contract Reverification",
+        "purpose": "Повторная проверка"
+      },
+      {
+        "name": "Contract Termination",
+        "purpose": "Прекращение договора"
+      },
+      {
+        "name": "Decommissioning",
+        "purpose": "Вывод из эксплуатации"
+      }
+    ],
+    "checks": [
+      {
+        "id": "DD-I01",
+        "criterion": "Независимость жизненных циклов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I02",
+        "criterion": "Сохранение идентичности организации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I03",
+        "criterion": "Не более одного действующего договорного основания на организацию",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I04",
+        "criterion": "Разделение договорного основания и эксплуатации тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I05",
+        "criterion": "Разделение договорных и административных полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I06",
+        "criterion": "Самостоятельность управляемых процессов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I07",
+        "criterion": "Однозначное логическое владение авторитетными данными",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I08",
+        "criterion": "Определение агрегатов на основании бизнес-инвариантов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I09",
+        "criterion": "Независимость Bounded Context от физической сервисной границы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-I10",
+        "criterion": "Единственный канонический источник правил CT-001",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-12-domain-model.svg",
+    "source_refs": [
+      "JC-06",
+      "JC-08–JC-09",
+      "JC-15–JC-17",
+      "JC-44",
+      "JC-65",
+      "JC-96",
+      "JC-139",
+      "JC-246",
+      "JC-280",
+      "JC-301–JC-305",
+      "JC-331",
+      "JC-361",
+      "JC-368",
+      "JC-491–JC-510",
+      "TD-01–TD-11"
+    ],
+    "scope": "Концептуальные области и процессы, не утверждённые агрегаты, Bounded Context или микросервисы. Статус Пользователя учитывается независимо. Канонический CT-001 сохраняется единственным источником правил, DDD-паспорт Draft (Черновик)."
+  },
+  "next_package": "DD-T02/03: Bounded Context, агрегаты и транзакционные инварианты",
+  "verification_status": "Not Run (Не выполнено)"
+}
