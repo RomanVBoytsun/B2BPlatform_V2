@@ -95,7 +95,7 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [CT-014 — договорные услуги, SLA и расчётные правила IT-55–72](07-it-outsourcing-contract.md#8-договорные-услуги-и-операционные-модели--accepted-согласовано-02122026) — согласованы договорная позиция и её версии, типы обращений и приоритет, воспроизводимый SLA, приёмка, финансовые документы и последствия прекращения договора. Схемы: [позиция и версии](../diagrams/ct-014-service-position-versioning.svg), [SLA](../diagrams/ct-014-sla-event-model.svg), [финансовые документы](../diagrams/ct-014-financial-document-flow.svg).
 
-[CT-014 — DDD-паспорт](contexts/it-outsourcing/README.md) — Draft (Черновик) в целом: десять кандидатов агрегатов и IT-DDD-01–50 и логические контракты IC-01–10 согласованы; физические контракты открыты; пять логических областей согласованы в [CT-014](07-it-outsourcing-contract.md).
+[CT-014 — DDD-паспорт](contexts/it-outsourcing/README.md) — Draft (Черновик) в целом: десять кандидатов агрегатов и IT-DDD-01–60 и логические контракты IC-01–10 согласованы; физические контракты открыты; пять логических областей согласованы в [CT-014](07-it-outsourcing-contract.md).
 
 [CT-014 — команды и события](contexts/it-outsourcing/commands-events.md) — Accepted (Согласовано), 38 концептуальных пар.
 
@@ -104,3 +104,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [CT-014 — транзакции и конкурентные операции](contexts/it-outsourcing/transactions.md) — Accepted (Согласовано), TX-01–10 и IT-DDD-31–40; технические испытания открыты.
 
 [CT-014 — полномочия и безопасность](contexts/it-outsourcing/security.md) — Accepted (Согласовано), IT-DDD-41–50; технические проверки открыты.
+
+[CT-014 — оценка сервисных границ](contexts/it-outsourcing/service-boundary-assessment.md) — Accepted (Согласовано), IT-DDD-51–60; физическая декомпозиция открыта.

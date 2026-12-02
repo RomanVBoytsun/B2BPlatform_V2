@@ -62,3 +62,7 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 Пять областей ответственности согласованы в [CT-014](07-it-outsourcing-contract.md): Contract Management, Service Fulfilment, SLA Management, Service Acceptance, Financial Settlement. Прямое изменение чужих данных запрещено. Формальные Bounded Context и сервисная декомпозиция открыты. Предложения по агрегатам и контрактам: [DDD-паспорт](contexts/it-outsourcing/README.md).
 
 ![Логические области CT-014](../diagrams/ct-014-ddd-responsibilities.svg)
+
+## CT-014 — направление сервисной эволюции
+
+[Согласованная оценка вариантов](contexts/it-outsourcing/service-boundary-assessment.md): А — исходная гипотеза Prototype, Б — кандидат дальнейшего развития; В не утверждён без обоснования. Общая Context Map остаётся Draft (Черновик), физические границы открыты.
