@@ -1,0 +1,94 @@
+{
+  "id": "TD-03",
+  "status": "Open (Открыто)",
+  "detail_status": "In Progress (В работе)",
+  "topics": [
+    {
+      "id": "TX-T01",
+      "title": "Транзакционные границы",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T02",
+      "title": "Атомарная замена договора",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T03",
+      "title": "Контроль версий",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T04",
+      "title": "Идемпотентность",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T05",
+      "title": "Конкурентная защита",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T06",
+      "title": "Межконтекстная согласованность",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T07",
+      "title": "Частичные сбои и компенсации",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T08",
+      "title": "Защищённая запись и отзыв доступа",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Pending (Ожидает выполнения)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "transaction_boundaries": {
+    "status": "Approved (Согласовано)",
+    "scope": "Логические границы, без утверждения физической топологии и механизмов",
+    "authoritative_context": "Control Plane / Joining Contracts",
+    "dependent_areas": [
+      "Tenant Lifecycle",
+      "IAM / Authority",
+      "Audit / Events"
+    ],
+    "rules": [
+      "Атомарное соблюдение договорных инвариантов.",
+      "Отсутствие общей распределённой транзакции как обязательного архитектурного механизма.",
+      "Самостоятельные транзакции зависимых контекстов.",
+      "Идемпотентная межконтекстная координация.",
+      "Защитная блокировка не ожидает завершения асинхронной обработки.",
+      "Сохранение истории при частичных сбоях."
+    ],
+    "diagram": "td-03-transaction-boundaries.svg",
+    "source_refs": [
+      "JC-42",
+      "JC-44",
+      "JC-142",
+      "JC-320",
+      "TX-01",
+      "TX-02",
+      "TX-14",
+      "TX-16",
+      "TX-18"
+    ]
+  },
+  "source_audit": "transaction-audit.json",
+  "next_package": "TX-T02/03: атомарная замена договора и контроль версий",
+  "verification_status": "Not Run (Не выполнено)"
+}
