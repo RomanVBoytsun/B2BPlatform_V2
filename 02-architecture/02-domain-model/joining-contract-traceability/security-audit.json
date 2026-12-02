@@ -135,7 +135,7 @@
         "TD-04"
       ],
       "scope": "B.1–B.4, C, MFA, единственность назначения, независимость представительства, окончательный CRIT.",
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
       "responsible": null,
       "evidence": null
@@ -154,7 +154,7 @@
         "TD-09"
       ],
       "scope": "Центральная выдача, СТП, H.2/H.3, полномочия, отдельные действия просмотра/скачивания, запрет доступа к чужому архиву.",
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)",
       "responsible": null,
       "evidence": null
@@ -206,7 +206,7 @@
     "Root Authority, Technical Root of Trust, МЧД/IAD, подписи, независимый аудит и компрометация — сверить с каноническими документами; не утверждать новые правовые нормы.",
     "Отдельно проверить правовую применимость, техническое исполнение и доказательство; класс C2 первого назначения Пользователя остаётся кандидатным."
   ],
-  "next_package": "ST-05/06: административные назначения, восстановление административного доступа, защищённая выдача и изоляция документов.",
+  "next_package": "ST-07/08: хранение, уничтожение, нормативы, WORM, защищённый аудит и критические события.",
   "checks": [
     {
       "id": "ST-01.01",
@@ -375,10 +375,208 @@
       "operation": "Конкурентный отзыв",
       "condition": "Проверка актуальности полномочий при исполнении",
       "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.01",
+      "operation": "Единственность назначения",
+      "condition": "Один действующий администратор организации",
+      "jc_refs": "JC-361–363",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.02",
+      "operation": "Первичное назначение Пользователя",
+      "condition": "Действующий CT-001, процедура B.1",
+      "jc_refs": "JC-364",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.03",
+      "operation": "Первичное назначение Клиента",
+      "condition": "Процедуры B.2–B.3",
+      "jc_refs": "JC-365",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.04",
+      "operation": "Существующее назначение",
+      "condition": "Проверка актуальности",
+      "jc_refs": "JC-366",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.05",
+      "operation": "Утрата назначения",
+      "condition": "Восстановление по C",
+      "jc_refs": "JC-367",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.06",
+      "operation": "Юридическое представительство",
+      "condition": "Независимость административных полномочий",
+      "jc_refs": "JC-368–369",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.07",
+      "operation": "Независимое подтверждение",
+      "condition": "Соблюдение SOD/CRIT",
+      "jc_refs": "JC-370",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.08",
+      "operation": "Активация назначения",
+      "condition": "Принятие приглашения и MFA",
+      "jc_refs": "JC-371",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.09",
+      "operation": "Исполнение назначения",
+      "condition": "Актуальность основания и идентичности",
+      "jc_refs": "JC-372",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.10",
+      "operation": "Рабочий доступ",
+      "condition": "Готовность БД и выполнение условий активации",
+      "jc_refs": "JC-373–374",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.11",
+      "operation": "Конкурентное назначение",
+      "condition": "Запрет второго действующего назначения",
+      "jc_refs": "JC-375",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.12",
+      "operation": "Реактивация",
+      "condition": "Не является первичным назначением",
+      "jc_refs": "JC-376",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.13",
+      "operation": "Независимые права",
+      "condition": "Сохранение действующих оснований; отсутствие автоматических Grant",
+      "jc_refs": "JC-377–378",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.14",
+      "operation": "Аудит назначения",
+      "condition": "Фиксация основания, версии, проверки и результата; PoC",
+      "jc_refs": "JC-379–380",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.01",
+      "operation": "Центральные документы",
+      "condition": "Самостоятельное основание доступа",
+      "jc_refs": "JC-381–384",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.02",
+      "operation": "Изоляция организаций",
+      "condition": "Запрет получения чужих документов",
+      "jc_refs": "JC-385",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.03",
+      "operation": "Полномочия заявителя",
+      "condition": "Актуальность на момент выдачи",
+      "jc_refs": "JC-386–387",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.04",
+      "operation": "Обращение через СТП",
+      "condition": "Выдача без восстановления тенанта",
+      "jc_refs": "JC-388",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.05",
+      "operation": "Внутренние материалы",
+      "condition": "Запрет автоматического раскрытия",
+      "jc_refs": "JC-389",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.06",
+      "operation": "Просмотр и скачивание",
+      "condition": "Самостоятельные контролируемые действия",
+      "jc_refs": "JC-390",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.07",
+      "operation": "Выгрузка рабочей БД",
+      "condition": "Соблюдение H.2",
+      "jc_refs": "JC-391",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.08",
+      "operation": "Архивные документы",
+      "condition": "Соблюдение H.3",
+      "jc_refs": "JC-392",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.09",
+      "operation": "Архивный бэкап",
+      "condition": "Запрет прямого доступа",
+      "jc_refs": "JC-393",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.10",
+      "operation": "Среда извлечения",
+      "condition": "Изоляция от рабочих тенантов",
+      "jc_refs": "JC-394",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.11",
+      "operation": "Новый тенант",
+      "condition": "Отсутствие автоматического доступа к прежним данным",
+      "jc_refs": "JC-395",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.12",
+      "operation": "Незавершённая выгрузка",
+      "condition": "Блокирование удаления БД",
+      "jc_refs": "JC-396",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.13",
+      "operation": "Хранение и уничтожение копий",
+      "condition": "Самостоятельные контролируемые политики",
+      "jc_refs": "JC-397–398",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.14",
+      "operation": "Защищённый аудит",
+      "condition": "Фиксация запросов, выдачи, отказов и уничтожения",
+      "jc_refs": "JC-399",
+      "verification_status": "Not Run (Не выполнено)"
     }
   ],
   "diagram": "security-operation-control.svg",
   "additional_diagrams": [
-    "security-access-restoration.svg"
+    "security-access-restoration.svg",
+    "security-admin-assignment.svg",
+    "security-document-delivery.svg"
   ]
 }
