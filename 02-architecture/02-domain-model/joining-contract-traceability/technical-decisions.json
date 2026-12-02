@@ -3272,7 +3272,9 @@
         "JC-452"
       ],
       "additional_adr_candidates": [],
-      "additional_poc_candidates": []
+      "additional_poc_candidates": [],
+      "detail_reference": "td-10-normative-policy.md",
+      "detail_status": "In Progress (В работе)"
     },
     {
       "id": "TD-11",
