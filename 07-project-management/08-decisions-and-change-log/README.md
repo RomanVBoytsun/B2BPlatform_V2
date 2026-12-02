@@ -341,3 +341,7 @@ BR-01-01–BR-09-03 согласованы. [BV-01–09](../../02-architecture/0
 ## 02.12.2026 — BV и C4 delta
 
 BV-01–09 согласованы. [CD-01–15](../../02-architecture/01-c4/owner-business-delta.md), [VT-01–38](../../02-architecture/02-domain-model/24-ddd-verification-register.md) — Draft (Черновик). Канонический DSL и исходные требования неизменны; все BT открыты.
+
+## 02.12.2026 — CD/VT и трассировка
+
+CD-01–15 и VT-01–38 согласованы; канонический DSL актуализирован в статусе Draft (Черновик). [TRM](../../02-architecture/02-domain-model/25-cross-contract-traceability.md) — 225 предварительных строк; полная проверка открыта. Исходные требования неизменны, BT 0/9 закрыто.

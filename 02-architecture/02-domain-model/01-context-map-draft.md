@@ -109,4 +109,6 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 [Сверка BV-01–09](23-ddd-blocker-verification.md) — Accepted (Согласовано).
 
-[VT-01–38](24-ddd-verification-register.md) и [C4 delta](../01-c4/owner-business-delta.md) — Draft (Черновик); BT открыты.
+[VT-01–38](24-ddd-verification-register.md) и [C4 delta](../01-c4/owner-business-delta.md) — Accepted (Согласовано) как план и направление; BT открыты.
+
+[Трассировка TRM](25-cross-contract-traceability.md) — Draft (Черновик).

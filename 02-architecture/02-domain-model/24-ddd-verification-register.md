@@ -1,6 +1,6 @@
 # Реестр технических проверок BT-01–09
 
-**Статус:** Draft (Черновик), VT-01–38 на согласование как план испытаний. Все испытания Not Run (Не выполнено), девять BT Open (Открыто). [BV](23-ddd-blocker-verification.md) · [BR](22-ddd-blocker-resolution.md) · [C4 delta](../01-c4/owner-business-delta.md)
+**Статус:** Accepted (Согласовано), VT-01–38 как план испытаний, 02.12.2026. Все испытания Not Run (Не выполнено), девять BT Open (Открыто). [BV](23-ddd-blocker-verification.md) · [BR](22-ddd-blocker-resolution.md) · [C4 delta](../01-c4/owner-business-delta.md)
 
 | Блокер | ID проверок | Сценарии (в порядке ID) | Ожидаемый результат | Предлагаемая роль | Основание |
 |---|---|---|---|---|---|

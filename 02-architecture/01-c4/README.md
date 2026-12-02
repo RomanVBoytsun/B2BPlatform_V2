@@ -40,4 +40,4 @@
 
 ## Проект Owner Business delta
 
-[CD-01–15](owner-business-delta.md) · [проект DSL](workspace-owner-business-draft.dsl) — Draft (Черновик); канонический workspace.dsl неизменен.
+[CD-01–15](owner-business-delta.md) · [канонический DSL](workspace.dsl) — CD согласованы и применены; модель Draft (Черновик).

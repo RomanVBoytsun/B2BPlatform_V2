@@ -147,4 +147,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Сверка блокеров BV-01–09](23-ddd-blocker-verification.md) — Accepted (Согласовано).
 
-[Реестр технических проверок VT](24-ddd-verification-register.md) — Draft (Черновик).
+[Реестр технических проверок VT](24-ddd-verification-register.md) — Accepted (Согласовано), испытания Not Run (Не выполнено).
+
+[Сквозная трассировка TRM](25-cross-contract-traceability.md) — Draft (Черновик).

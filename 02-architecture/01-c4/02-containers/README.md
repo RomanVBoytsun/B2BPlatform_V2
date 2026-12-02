@@ -16,11 +16,12 @@
 | BFF | Агрегация разрешённых строк |
 | IAM | Идентичность, УЗ |
 | Platform Management | Реестр, подключения, полномочия |
+| Owner Business API | CT-014/015: договоры, исполнение, SLA, приёмка, расчёты; кандидат |
 | Tenant Business API | Хозяйственные операции |
 | Workers | Saga, миграции, повтор, отзыв |
 | Broker | События |
-| Owner DB / IAM DB / Tenant DB | Раздельное логическое хранение |
-| Document Storage | Документы в tenant scope |
+| Central Owner DB / Owner Business DB / IAM DB / Tenant DB | Раздельное логическое хранение |
+| Document Storage | Документы в раздельных tenant / owner-business scope; кандидат |
 | Audit Storage | WORM и поисковая копия |
 | Observability | Метрики, логи, трассы |
 | Notification Adapter | Отправка и подтверждения |
@@ -31,4 +32,4 @@
 
 [Единая модель DSL](../workspace.dsl) · [К C4](../README.md)
 
-[Проект актуализации Owner Business](../owner-business-delta.md) — Draft (Черновик), не каноническая модель.
+[Проект актуализации Owner Business](../owner-business-delta.md) — CD-01–15 Accepted (Согласовано); изменения включены в канонический DSL Draft (Черновик).

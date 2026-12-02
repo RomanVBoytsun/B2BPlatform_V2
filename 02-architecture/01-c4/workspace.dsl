@@ -1,8 +1,8 @@
-workspace "B2BPlatform_V2" "Draft v0.1; only ARCH-01–09 accepted" {
+workspace "B2BPlatform_V2" "Draft v0.2; CD-01–15 accepted as design direction; architecture gate open" {
     model {
-        owner = person "Сотрудник Владельца" "Управление платформой, СТП, аудит"
+        owner = person "Сотрудник Владельца" "Управление платформой, СТП, аудит; собственные ИТ-услуги по отдельным полномочиям"
         user = person "Сотрудник Пользователя" "Работа в собственном тенанте"
-        client = person "Сотрудник Клиента" "Доступ к разрешенным договорам"
+        client = person "Сотрудник Клиента" "Доступ к разрешенным договорам, включая ИТ-услуги Владельца при наличии основания"
         registry = softwareSystem "Юридические реестры" "Ручная проверка в MVP; автоматизация не утверждена" {
             tags "External"
         }
@@ -20,9 +20,13 @@ workspace "B2BPlatform_V2" "Draft v0.1; only ARCH-01–09 accepted" {
             iam = container "IAM" "Идентичность и учетные записи" "Keycloak (кандидат)"
             management = container "Platform Management API" "Registry, Joining Contracts, Lifecycle, Contract Access, Guest Access" "Модульное приложение"
             business = container "Tenant Business API" "Directory, Contracts, Documents, Field Access" "Модульное приложение"
+            ownerBusiness = container "Owner Business API" "CT-014/015: договоры, исполнение, SLA, приемка, расчеты; кандидат" "Модульное приложение"
             workers = container "Workflow Workers" "Saga, provisioning, migrations, revocation" "Background workers"
             broker = container "Event Broker" "Асинхронные события" "RabbitMQ (кандидат)"
-            ownerDb = container "Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
+            ownerDb = container "Central Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
+                tags "Database"
+            }
+            ownerBusinessDb = container "Owner Business DB" "CT-014/015, локальные контрагенты и Entitlement; отдельная логическая БД" "PostgreSQL logical DB" {
                 tags "Database"
             }
             iamDb = container "IAM DB" "Служебное хранилище IAM" "Logical DB" {
@@ -34,7 +38,7 @@ workspace "B2BPlatform_V2" "Draft v0.1; only ARCH-01–09 accepted" {
             tenantN = container "Tenant N DB" "Данные тенанта N; шаблон масштабирования" "PostgreSQL logical DB" {
                 tags "Database"
             }
-            documents = container "Document Storage" "Документы в tenant scope" "TBD" {
+            documents = container "Document Storage" "Документы в раздельных tenant / owner-business scope; кандидат" "TBD" {
                 tags "Database"
             }
             audit = container "Audit Storage" "WORM и поисковая проекция" "TBD" {
@@ -81,6 +85,15 @@ workspace "B2BPlatform_V2" "Draft v0.1; only ARCH-01–09 accepted" {
         gateway -> observability "Телеметрия"
         business -> observability "Телеметрия"
         management -> observability "Телеметрия"
+        gateway -> ownerBusiness "Хозяйственный API Владельца; маршрутизация"
+        bff -> ownerBusiness "Разрешенные страницы по ИТ-договорам"
+        ownerBusiness -> iam "Проверяет идентичность"
+        ownerBusiness -> management "Проверяет центральные полномочия и Grant"
+        ownerBusiness -> ownerBusinessDb "Авторитетные хозяйственные данные Владельца"
+        ownerBusiness -> documents "Авторизованное чтение и запись в owner-business scope"
+        ownerBusiness -> broker "Публикует события через Outbox"
+        workers -> ownerBusiness "Разрешенные команды и подтверждения"
+        ownerBusiness -> observability "Телеметрия без секретов"
     }
     views {
         systemContext platform "L1" {
