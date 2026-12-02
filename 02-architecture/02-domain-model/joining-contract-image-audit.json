@@ -4921,10 +4921,12 @@
       },
       "visual_check": {
         "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
+        "png_blob": "f27845f319253f313fd325b003222eeefbd7ee43",
+        "png_path": "../diagrams/png/joining-provisioning-cancellation-gate.png",
+        "source_commit": "d1620b1c1f234f102ff90a130fcb863fe5931605",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-gate.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -4936,6 +4938,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-gate.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
+        "png_blob": "f27845f319253f313fd325b003222eeefbd7ee43",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Непрерывная замена, запрет активации и безопасное урегулирование отмены соответствуют JC-191–194."
       }
     },
     {
@@ -4952,7 +4972,9 @@
         "Разнесены входящие стрелки Pending и Failed → Cancelling; требуется повторный рендер.",
         "Последний повторный рендер подтверждает устранение наложения стрелок; визуальная проверка пройдена."
       ],
-      "rule_references": [],
+      "rule_references": [
+        "JC-195–197; PC-T01–PC-T05"
+      ],
       "status_labels": [
         "Provisioning Workflow — отмена подключения",
         "Запуск",
@@ -5010,10 +5032,12 @@
       },
       "visual_check": {
         "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
+        "png_blob": "feac9e48ed58e274c175d3a437fd23c47869ad97",
+        "png_path": "../diagrams/png/joining-provisioning-cancellation-states.png",
+        "source_commit": "d1620b1c1f234f102ff90a130fcb863fe5931605",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-states.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -5025,6 +5049,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-states.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
+        "png_blob": "feac9e48ed58e274c175d3a437fd23c47869ad97",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все переходы PC-T01–PC-T05 совпадают с нормативной таблицей, переход Cancelling → Completed отсутствует."
       }
     },
     {
@@ -5207,10 +5249,12 @@
       },
       "visual_check": {
         "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
+        "png_blob": "6dd90f263a1695088bdab65ee1c059d8fe09301f",
+        "png_path": "../diagrams/png/joining-provisioning-resource-compensation.png",
+        "source_commit": "d1620b1c1f234f102ff90a130fcb863fe5931605",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-provisioning-resource-compensation.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -5222,6 +5266,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-provisioning-resource-compensation.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
+        "png_blob": "6dd90f263a1695088bdab65ee1c059d8fe09301f",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Адресная компенсация, изоляция частичной БД, запрет уничтожения рабочей БД и ключей."
       }
     },
     {
@@ -5285,10 +5347,12 @@
       },
       "visual_check": {
         "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
+        "png_blob": "a745bcd97443a33b723202042aa6b0ccb96a80dd",
+        "png_path": "../diagrams/png/joining-provisioning-cancellation-access.png",
+        "source_commit": "d1620b1c1f234f102ff90a130fcb863fe5931605",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-access.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -5300,6 +5364,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-provisioning-cancellation-access.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "23c6ff401aab7d65d583d137b9c312770873324f",
+        "png_blob": "a745bcd97443a33b723202042aa6b0ccb96a80dd",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Самостоятельные основания назначений и клиентских доступов сохраняются; хозяйственные доступы закрыты."
       }
     },
     {
@@ -5452,10 +5534,12 @@
       },
       "visual_check": {
         "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
+        "png_blob": "de62df0345cb5a427823b76ec70023533e6b8358",
+        "png_path": "../diagrams/png/joining-provisioning-restart.png",
+        "source_commit": "d1620b1c1f234f102ff90a130fcb863fe5931605",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-provisioning-restart.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -5467,6 +5551,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-provisioning-restart.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
+        "png_blob": "de62df0345cb5a427823b76ec70023533e6b8358",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Повторная подготовка с прежним tenant_id, Reactivation Gate для готовой БД, новый ID после Decommissioned."
       }
     },
     {
@@ -10291,7 +10393,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Повторная визуальная проверка 31 PNG без исторической привязки; нормативная сверка остальных схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Повторная визуальная проверка 26 PNG без исторической привязки; нормативная сверка 68 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
@@ -10304,8 +10406,8 @@
     "additional_corrections_total": 8,
     "additional_corrections_implemented": 8,
     "additional_retest_passed": 8,
-    "visual_png_binding_confirmed": 78,
-    "visual_png_binding_pending": 31
+    "visual_png_binding_confirmed": 83,
+    "visual_png_binding_pending": 26
   },
   "automated_validation": {
     "commit": "1ecd329cc2d614a2179acafc6b4bdf88ce544542",
