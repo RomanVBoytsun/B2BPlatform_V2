@@ -54,9 +54,11 @@
         "Сценарии, не обязательная последовательность состояний. JC-08–JC-20."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -123,12 +125,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "18aad5cbab7fdd12eb96dfa266d22265cdd81b59",
         "png_blob": "22d771780b759b5f45e497e98f283c7fa3d2a435",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Разделение жизненных циклов и фиксация признака при активации; JC-08–20, JC-307."
+        "notes": "Разделение жизненных циклов и фиксация признака при активации; JC-08–20, JC-307.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -151,9 +155,11 @@
         "PendingVerification"
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -220,12 +226,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "e9f550c2e0dfb1b40e4f405632802d000f084243",
         "png_blob": "95b4ada701f6cfd05ae1d07a6b4f76bc3137957d",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Независимый проверяющий, версия, отрицательный исход; JC-21–26, JV-01–12."
+        "notes": "Независимый проверяющий, версия, отрицательный исход; JC-21–26, JV-01–12.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -244,9 +252,11 @@
       ],
       "status_labels": [],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -313,12 +323,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "37deec6b867b21e91f023acace4b3de2ac0c4bb5",
         "png_blob": "4c01d381bb47ebe3c6690bd54e530c09106a4abd",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Два внешних способа подписания, единая карточка и независимая проверка; JC-21–25, JV-04–07/12."
+        "notes": "Два внешних способа подписания, единая карточка и независимая проверка; JC-21–25, JV-04–07/12.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -337,9 +349,11 @@
       ],
       "status_labels": [],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -406,12 +420,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "8eac00e91a4fcc3ce35a987135217703304e9afd",
         "png_blob": "fe2d1314fae09e5a328b8086a9826bd5dd130bb1",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Самостоятельные даты, пример поздней регистрации и запрет ретроактивного доступа; JC-10/150/154."
+        "notes": "Самостоятельные даты, пример поздней регистрации и запрет ретроактивного доступа; JC-10/150/154.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -434,9 +450,11 @@
         "Effective"
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -503,12 +521,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "21ac1291e760cbde511fe35f1d84eb98f9ebbf82",
         "png_blob": "7d1609bfaa2baf15ea5dfdb39d4d68264d629957",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Наступление условий, актуальность и блокировка; JC-10/28/167."
+        "notes": "Наступление условий, актуальность и блокировка; JC-10/28/167.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -546,9 +566,11 @@
         "Прекращение основания блокирует активацию; повторы не создают второй процесс, назначение или тенант."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -615,12 +637,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "ceaec9c8efc93b1061a5cf28968bbdeacc929641",
         "png_blob": "1405b99d86d0d42752cbe24b7369393d9e664b80",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Необходимость подключения, параллельная готовность БД и администратора, идемпотентность, активация; JC-14–20/29–30/307."
+        "notes": "Необходимость подключения, параллельная готовность БД и администратора, идемпотентность, активация; JC-14–20/29–30/307.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -656,9 +680,11 @@
         "Все виды подчиняются JC-02; бессрочность не является состоянием."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -725,12 +751,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "f6936f1642f0445f15de468793a3dc6ed5c6dbe7",
         "png_blob": "832b12cbe9edbccd7e467e6f90d9b801b6725b3f",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Три вида срока, отсутствие восьмого состояния, правила истечения и пролонгации; JC-51–56."
+        "notes": "Три вида срока, отсутствие восьмого состояния, правила истечения и пролонгации; JC-51–56.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -749,9 +777,11 @@
       ],
       "status_labels": [],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "technical_precheck": {
         "blob_match": true,
@@ -818,12 +848,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "7dfe295558a77349a8852d721d911af7d74902eb",
         "png_blob": "eba6751486e5fd7231dbf7d18f7a6e565078306d",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Изменение вида по дополнительному соглашению без смены идентификаторов; JC-57–58."
+        "notes": "Изменение вида по дополнительному соглашению без смены идентификаторов; JC-57–58.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -842,9 +874,11 @@
       ],
       "status_labels": [],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "2f4d8f0e76bc54a4a4e78e4ea6a5478de36a2f7a",
@@ -901,12 +935,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "2f4d8f0e76bc54a4a4e78e4ea6a5478de36a2f7a",
         "png_blob": "877f3c35aaef885637dfe8158d3faea6c75a8b75",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Различие JR-01–03 (тот же contract_id) и JR-04 (новый contract_id); сохранение тенанта при непрерывности."
+        "notes": "Различие JR-01–03 (тот же contract_id) и JR-04 (новый contract_id); сохранение тенанта при непрерывности.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -941,9 +977,11 @@
         "Порядок загрузки не определяет юридический приоритет."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "c539677d2ea38df255a74e2674029bf5372ae151",
@@ -1000,12 +1038,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "c539677d2ea38df255a74e2674029bf5372ae151",
         "png_blob": "cdaede3a34f8837d7d1124f38a5d604e14889fbc",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Неизменяемые оригиналы, самостоятельные ID соглашений, C2, отдельные даты и версии условий."
+        "notes": "Неизменяемые оригиналы, самостоятельные ID соглашений, C2, отдельные даты и версии условий.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1036,9 +1076,11 @@
         "JT-03 не требует пролонгации. Платформа отражает юридическое основание, а не создаёт его."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "8405f497806cfaa4416ec9926530a5c3a7057f7d",
@@ -1095,12 +1137,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "8405f497806cfaa4416ec9926530a5c3a7057f7d",
         "png_blob": "2932d9957c28ed77584036f0647cc818956adf83",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Пролонгация только JT-02, проверка ограничений и отказа, неподтверждённые условия блокируют фиксацию."
+        "notes": "Пролонгация только JT-02, проверка ограничений и отказа, неподтверждённые условия блокируют фиксацию.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1196,12 +1240,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "097286c6ab6d4bb6968f0c34dda25ce9fd087f7c",
         "png_blob": "d82b38eac67277d4d0887718c541a097506de906",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Единая защищённая операция признания договорного основания, JR-V01–10, отсутствие разрыва и конфликта, сохранение идентичности и независимых ограничений. Атомарность относится к авторитетному договорному основанию."
+        "notes": "Единая защищённая операция признания договорного основания, JR-V01–10, отсутствие разрыва и конфликта, сохранение идентичности и независимых ограничений. Атомарность относится к авторитетному договорному основанию.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1220,9 +1266,11 @@
       ],
       "status_labels": [],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "6af7b67351dac51430e57c72045bd93b0bb97e49",
@@ -1279,12 +1327,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "6af7b67351dac51430e57c72045bd93b0bb97e49",
         "png_blob": "a67d6286096c85785b8d4e294fb4576a3873f635",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Различены непрерывность, разрыв, конфликт и неподтверждённое основание; доступ не сохраняется после прекращения прежнего."
+        "notes": "Различены непрерывность, разрыв, конфликт и неподтверждённое основание; доступ не сохраняется после прекращения прежнего.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1316,9 +1366,11 @@
         "Новые возможности не выдают Permission автоматически; отозванные права не восстанавливаются, ограничения не снимаются."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "97395f7e1a951b4ee64b62f891ccf6789cea4d8d",
@@ -1375,12 +1427,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "97395f7e1a951b4ee64b62f891ccf6789cea4d8d",
         "png_blob": "f88a45434503d9680b0945c15eaee403b711e95c",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Адресная актуализация X/Y/Z; отсутствие автоматической выдачи Permission, восстановления отозванных прав и снятия ограничений."
+        "notes": "Адресная актуализация X/Y/Z; отсутствие автоматической выдачи Permission, восстановления отозванных прав и снятия ограничений.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1468,12 +1522,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "b3a86e02ddd61f1cadb724a9b685b8bc106be4e1",
         "png_blob": "e1d7ab25dbb6942cf62a276a60af6fe4ca4009ec",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Различие Suspended, Terminated и Decommissioned соответствует сценарию прекращения эксплуатации существующего рабочего тенанта без непрерывной замены; отсутствие БД и отмена подключения рассматриваются отдельно."
+        "notes": "Различие Suspended, Terminated и Decommissioned соответствует сценарию прекращения эксплуатации существующего рабочего тенанта без непрерывной замены; отсутствие БД и отмена подключения рассматриваются отдельно.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1506,9 +1562,11 @@
         "PendingTermination не добавляется; юридически допустимая отмена фиксируется с историей."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "42f1ee769a082db6b6376221c4211a7eae492867",
@@ -1565,12 +1623,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "42f1ee769a082db6b6376221c4211a7eae492867",
         "png_blob": "ef9f3a722f946fb8f805953db1de66faa1584ecf",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Будущее прекращение не меняет Effective до наступления условий; самостоятельный объект Contract Termination; нет нового состояния PendingTermination."
+        "notes": "Будущее прекращение не меняет Effective до наступления условий; самостоятельный объект Contract Termination; нет нового состояния PendingTermination.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1604,9 +1664,11 @@
         "Достоверное прекращение блокирует использование без ожидания внутренней процедуры."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "53dae6ccf9dbfd01f2b67d17b3a7af93dce43ec9",
@@ -1663,12 +1725,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "53dae6ccf9dbfd01f2b67d17b3a7af93dce43ec9",
         "png_blob": "29369e391bdd9478780f927973f8a93ce7667008",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Регистрация и C2, проверка непрерывности, адресные последствия и аудит; защитная блокировка не ожидает внутреннего оформления."
+        "notes": "Регистрация и C2, проверка непрерывности, адресные последствия и аудит; защитная блокировка не ожидает внутреннего оформления.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1756,12 +1820,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "94b02469d95e0d3dff8a900a1ea256c076c8032e",
         "png_blob": "99f4766df980cc0d4a7c5a5f8c0bec7c3d7420b0",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "JR-V01–10, сохранение статуса при непрерывной замене, прекращение при утрате основания; незавершённое подключение обрабатывается по JC-191–215; событие не является безусловной командой отключения."
+        "notes": "JR-V01–10, сохранение статуса при непрерывной замене, прекращение при утрате основания; незавершённое подключение обрабатывается по JC-191–215; событие не является безусловной командой отключения.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1871,12 +1937,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "58b65886f03fa66fdd599600e4f72cb4cfb60a71",
         "png_blob": "e7c8e384667fa54a6cdbf59709660a12b24636fd",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Идентичность сохраняется, признак Пользователя снимается в сценарии без непрерывной замены, собственный тенант закрыт, независимые клиентские основания, Account и Employment не прекращаются автоматически."
+        "notes": "Идентичность сохраняется, признак Пользователя снимается в сценарии без непрерывной замены, собственный тенант закрыт, независимые клиентские основания, Account и Employment не прекращаются автоматически.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -1974,12 +2042,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "d6c4d01a87aa1115816bdb3c8311d5597cb42f4b",
         "png_blob": "12549d450f9954eade6a5a3e4eeaa6f47d63fd23",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все четыре категории клиентов соответствуют таблице; доступ к A закрывается, независимые доступы к B и собственному тенанту сохраняются при применимых основаниях и полномочиях."
+        "notes": "Все четыре категории клиентов соответствуют таблице; доступ к A закрывается, независимые доступы к B и собственному тенанту сохраняются при применимых основаниях и полномочиях.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2014,9 +2084,11 @@
         "Независимые основания не уничтожаются; технические гарантии проверяются в PoC."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "02503c2ef2d9d42b1cf974fbd8bd17e137c5d4b3",
@@ -2073,12 +2145,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "02503c2ef2d9d42b1cf974fbd8bd17e137c5d4b3",
         "png_blob": "d9234dbebdc1302ec0dd5176a265f58096fa848d",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Адресный отзыв, сессии/JWT, конкурентные записи, самостоятельные основания защитных операций, PoC."
+        "notes": "Адресный отзыв, сессии/JWT, конкурентные записи, самостоятельные основания защитных операций, PoC.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2118,9 +2192,11 @@
         "365 дней — не дата автоматического удаления; сроки по §11/H.2 не изменены."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "3438b984c2323b79d733c7e74d3cf5d4319421c3",
@@ -2177,12 +2253,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "3438b984c2323b79d733c7e74d3cf5d4319421c3",
         "png_blob": "d45a7c6536ecfeafe5b2050668a984e3d9481550",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "365/30 календарных дней — задачи рассмотрения, не автоматическое удаление; отдельное уведомление и проверки H.2; архив до 90 дней с приоритетом обязательного уничтожения ПДн."
+        "notes": "365/30 календарных дней — задачи рассмотрения, не автоматическое удаление; отдельное уведомление и проверки H.2; архив до 90 дней с приоритетом обязательного уничтожения ПДн.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2214,9 +2292,11 @@
         "Архивные документы — по H.3; выдача и проверки аудируются."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "a62cb75d3e5640333d063d38855988dd8c3ab6ce",
@@ -2273,12 +2353,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "a62cb75d3e5640333d063d38855988dd8c3ab6ce",
         "png_blob": "75d6bd08a5d773189399fde2cd55ccfe175aa1c4",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Запрос через СТП Владельца, проверка полномочий и состава данных, контролируемая выдача без восстановления рабочего доступа; H.3 и аудит."
+        "notes": "Запрос через СТП Владельца, проверка полномочий и состава данных, контролируемая выдача без восстановления рабочего доступа; H.3 и аудит.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2370,12 +2452,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "de8951f1bbd59af981daea90c5e842b647bb8f89",
         "png_blob": "1d4d6f1c90327643011f620894f99a22dd251c92",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Первое подключение, реактивация прежней рабочей БД, новый ID после Decommissioned; исключение для отменённого первичного подключения без готовой БД отражено согласно RA-V01."
+        "notes": "Первое подключение, реактивация прежней рабочей БД, новый ID после Decommissioned; исключение для отменённого первичного подключения без готовой БД отражено согласно RA-V01.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2469,12 +2553,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "c2ba8bfd54263b4b74edb0f2471e247cbcd689aa",
         "png_blob": "121da8f7c294e90ee5e763bb78cc771f6d3bbcfd",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Оценка БД, миграция при необходимости, проверка целостности, полномочий, RA-V01–12, независимое подтверждение и повторная проверка основания; статус Пользователя при успешной активации."
+        "notes": "Оценка БД, миграция при необходимости, проверка целостности, полномочий, RA-V01–12, независимое подтверждение и повторная проверка основания; статус Пользователя при успешной активации.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2515,9 +2601,11 @@
         "Состояние Reactivating не добавляется; права возникают после перехода в активное состояние и обязательных проверок."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "e2b49325180eae06e358da03905806901bf33639",
@@ -2575,12 +2663,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "e2b49325180eae06e358da03905806901bf33639",
         "png_blob": "d60078a39a0e832c67950be84596e50d82da4373",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Действующий CT-001, отдельный Workflow, сохранение Terminated до успешной реактивации, прежний tenant_id; отдельное состояние Reactivating не вводится."
+        "notes": "Действующий CT-001, отдельный Workflow, сохранение Terminated до успешной реактивации, прежний tenant_id; отдельное состояние Reactivating не вводится.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2613,9 +2703,11 @@
         "Новый договор сам по себе не предоставляет прежние полномочия."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "0fd7cd2cd99b9e328ccbf63516be98e37021cf7a",
@@ -2673,12 +2765,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "0fd7cd2cd99b9e328ccbf63516be98e37021cf7a",
         "png_blob": "68ab962d36f439b55f6d431281fda27e53a2c1f6",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Проверка актуальности назначений и администратора; отозванные и истёкшие полномочия не восстанавливаются автоматически; неподтверждённые блокируются."
+        "notes": "Проверка актуальности назначений и администратора; отозванные и истёкшие полномочия не восстанавливаются автоматически; неподтверждённые блокируются.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2721,9 +2815,11 @@
         "Независимые отношения и собственные тенанты Клиентов не изменяются."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "ba0e4277f6359c74f3ce38dffe0ae0fc2adb5a1a",
@@ -2781,12 +2877,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "ba0e4277f6359c74f3ce38dffe0ae0fc2adb5a1a",
         "png_blob": "ebecacd4bbae2a3be402a0a777fff7b1ef60a256",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Клиентские основания и индивидуальные полномочия проверяются; независимые отношения и собственные тенанты Клиентов не меняются."
+        "notes": "Клиентские основания и индивидуальные полномочия проверяются; независимые отношения и собственные тенанты Клиентов не меняются.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2821,9 +2919,11 @@
         "Отказ не запускает автоматически удаление или создание нового тенанта."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "0ab24e366599a9ef9a4b69fb2b68c523687e5662",
@@ -2881,12 +2981,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "0ab24e366599a9ef9a4b69fb2b68c523687e5662",
         "png_blob": "4d7491977f6be630453db6bac2d6329c04462a09",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Успех, устранимый сбой с восстановлением согласованного состояния, отказ при отсутствии безопасного пути или подтверждения целостности; отказ не запускает удаление или создание нового тенанта."
+        "notes": "Успех, устранимый сбой с восстановлением согласованного состояния, отказ при отсутствии безопасного пути или подтверждения целостности; отказ не запускает удаление или создание нового тенанта.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -2920,9 +3022,11 @@
         "Точка необратимости и технический механизм блокировок открыты."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "a2a10954fe3b850b075568d43e7461a17b5866d7",
@@ -2980,12 +3084,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "a2a10954fe3b850b075568d43e7461a17b5866d7",
         "png_blob": "99b6e6a4c713a4057d162e443346075f8306b137",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Взаимоисключение реактивации и удаления; безопасная остановка только при доказанной обратимости; при неопределённости изоляция и урегулирование; точка необратимости открыта."
+        "notes": "Взаимоисключение реактивации и удаления; безопасная остановка только при доказанной обратимости; при неопределённости изоляция и урегулирование; точка необратимости открыта.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3019,9 +3125,11 @@
         "Возможность отдельного контролируемого импорта данных остаётся открытой."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "03b114faf473f050c58c999f41be72438a470b20",
@@ -3079,12 +3187,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "03b114faf473f050c58c999f41be72438a470b20",
         "png_blob": "909105f4ff5de3ef4f710dc0e7de4ad347623a0e",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "После Decommissioned создаётся новый tenant_id на актуальной схеме; organization_id сохраняется; прежняя БД, локальные связи и Grant автоматически не восстанавливаются."
+        "notes": "После Decommissioned создаётся новый tenant_id на актуальной схеме; organization_id сохраняется; прежняя БД, локальные связи и Grant автоматически не восстанавливаются.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3172,12 +3282,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "ebea5b57f904a9f8848391f9a98eb7968574d6c2",
         "png_blob": "f0796f2e34c1db97170340a4f4f3d6c29a053070",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Пять независимых характеристик и совокупная проверка, отсутствие универсального Status соответствуют JC-08, JC-139–141, JC-302."
+        "notes": "Пять независимых характеристик и совокупная проверка, отсутствие универсального Status соответствуют JC-08, JC-139–141, JC-302.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3210,9 +3322,11 @@
         "Представление не является авторитетным источником."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
@@ -3270,12 +3384,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
         "png_blob": "03d3994188062fe4465d6668aafa565b0b00286e",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Авторитетная карточка Владельца, разрешённое представление Пользователя, отсутствие прямого изменения и автоматического раскрытия доказательств."
+        "notes": "Авторитетная карточка Владельца, разрешённое представление Пользователя, отсутствие прямого изменения и автоматического раскрытия доказательств.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3306,9 +3422,11 @@
         "Подписанные оригиналы неизменяемы."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
@@ -3366,12 +3484,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
         "png_blob": "530663fa248b15021e2caa90c1ba9e9c80689862",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Разграничение исправления регистрации и юридического изменения условий, специальная корректировка C2, неизменяемость оригиналов и запрет штатного возврата закрытого договора."
+        "notes": "Разграничение исправления регистрации и юридического изменения условий, специальная корректировка C2, неизменяемость оригиналов и запрет штатного возврата закрытого договора.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3500,12 +3620,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "ca6c4041ad00fa2df40a5b78b6fd10d5e0af3a1f",
         "png_blob": "1df2cddb4b967cb643343e8b5f52ffc4da0f3e23",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все 12 направлений JC-T01–JC-T12 совпадают с таблицей; T10 не применяется к бессрочному договору; штатный возврат из закрытых состояний отсутствует."
+        "notes": "Все 12 направлений JC-T01–JC-T12 совпадают с таблицей; T10 не применяется к бессрочному договору; штатный возврат из закрытых состояний отсутствует.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3542,9 +3664,11 @@
         "Техническая активность не заменяет действующее договорное основание."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
@@ -3602,12 +3726,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
         "png_blob": "488b030e3b921b82761b54d1089838a0a2f4fe37",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Совокупная серверная проверка действующего основания, Active, признака и индивидуальных полномочий; независимые клиентские отношения сохраняются."
+        "notes": "Совокупная серверная проверка действующего основания, Active, признака и индивидуальных полномочий; независимые клиентские отношения сохраняются.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3696,12 +3822,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "164010af87bd687f2251c3d1fa28b0c69da41eec",
         "png_blob": "6f18d29f2d69ef3ef705b8fabcb92ede7bb46a7d",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Логические проверки идентичности, полномочий, исходного состояния и инвариантов, защищённое исполнение и аудит включая ошибки и отказы; не сетевой протокол."
+        "notes": "Логические проверки идентичности, полномочий, исходного состояния и инвариантов, защищённое исполнение и аудит включая ошибки и отказы; не сетевой протокол.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3788,12 +3916,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "e6d1ae8d3c13524ce21c441998a66692121ea11b",
         "png_blob": "58ccc4b590ffd24307db76e22a811bdbd03875e4",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Разграничение юридических фактов и системного признания, семь состояний, совокупная проверка допуска. C2 применяется по критичности конкретной операции, ранее исполненное подтверждение не требует автоматического повторения."
+        "notes": "Разграничение юридических фактов и системного признания, семь состояний, совокупная проверка допуска. C2 применяется по критичности конкретной операции, ранее исполненное подтверждение не требует автоматического повторения.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3816,9 +3946,11 @@
         "10 декабря — Active"
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка текстовых подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "ca012be3f94d1f83fa5013c59c22bc68fc38eb86",
@@ -3876,12 +4008,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "ca012be3f94d1f83fa5013c59c22bc68fc38eb86",
         "png_blob": "d87e38b37cddd3111effd2ef48427de7e0959626",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Раздельные юридические и системные даты; доступ не предоставляется задним числом."
+        "notes": "Раздельные юридические и системные даты; доступ не предоставляется задним числом.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -3973,12 +4107,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "a959953e97da3010345d6f22d0091d224503b81e",
         "png_blob": "9841c780b0bed68928dbd1fb513f461ddaa96f30",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Применимое основание, готовность тенанта, защитные условия и серверный контроль; блокировка не подменяет юридическое подтверждение. При клиентском доступе признак Пользователя относится к владельцу тенанта согласно G2."
+        "notes": "Применимое основание, готовность тенанта, защитные условия и серверный контроль; блокировка не подменяет юридическое подтверждение. При клиентском доступе признак Пользователя относится к владельцу тенанта согласно G2.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4010,9 +4146,11 @@
         "Истечение исполненного разрешения не отменяет автоматически результат."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка текстовых подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "1627cf5047b83b61110bc976a9fcd48d71f8f8db",
@@ -4070,12 +4208,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "1627cf5047b83b61110bc976a9fcd48d71f8f8db",
         "png_blob": "9296ffd844458dc4f82be09db640b253e52b874f",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Разрешение конкретной версии операции, защищённое исполнение, самостоятельный неизменяемый результат и отдельная оценка актуальности; истечение исполненного C2 не аннулирует результат."
+        "notes": "Разрешение конкретной версии операции, защищённое исполнение, самостоятельный неизменяемый результат и отдельная оценка актуальности; истечение исполненного C2 не аннулирует результат.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4164,12 +4304,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "3be0309c86a69389daffb8f544f7da0391386d25",
         "png_blob": "ff7c96187e9083dff11160431b09ddf7917d2a12",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Четыре характеристики VA-01–04, новый связанный результат и сохранение исторического факта; Superseded при замещении результата."
+        "notes": "Четыре характеристики VA-01–04, новый связанный результат и сохранение исторического факта; Superseded при замещении результата.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4204,9 +4346,11 @@
         "Первоначальное C2 не используется повторно; признание требует актуальных условий."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка текстовых подписей и условий с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "aed906c6a6f93e6579029b58f65478be783428aa",
@@ -4264,12 +4408,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "aed906c6a6f93e6579029b58f65478be783428aa",
         "png_blob": "a0aff52f9cc56c208621e57ed7d18793dcb9bf23",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Разрешение C2 ограничено до исполнения; результат сохраняется; будущая дата не требует повторного исполнения первоначального C2, но требует проверки актуальности."
+        "notes": "Разрешение C2 ограничено до исполнения; результат сохраняется; будущая дата не требует повторного исполнения первоначального C2, но требует проверки актуальности.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4302,9 +4448,11 @@
         "Новая критическая операция требует собственного действующего подтверждения."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка текстовых подписей и условий с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "1d4502a6d8e71e0676aae856ddf4a07d717d5068",
@@ -4362,12 +4510,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "1d4502a6d8e71e0676aae856ddf4a07d717d5068",
         "png_blob": "0efa5d9faaf9329dc318d1c93db45f948c2b27b4",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Признание Effective при актуальности версии, доказательств и условий, включая атомарную замену; служебная идентичность, запрет повторного использования исполненного/просроченного C2."
+        "notes": "Признание Effective при актуальности версии, доказательств и условий, включая атомарную замену; служебная идентичность, запрет повторного использования исполненного/просроченного C2.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4404,9 +4554,11 @@
         "Доступ задним числом не предоставляется."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
@@ -4464,12 +4616,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
         "png_blob": "70a38c8e22562dc3ac3daff02c6ef034b59d1dd4",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Юридическая непрерывность при позднем обнаружении пролонгации; специальная корректировка C2; фактический перерыв доступа остаётся в истории, ретроактивного доступа нет."
+        "notes": "Юридическая непрерывность при позднем обнаружении пролонгации; специальная корректировка C2; фактический перерыв доступа остаётся в истории, ретроактивного доступа нет.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4503,9 +4657,11 @@
         "Универсальный процесс корректировки — AUD-06."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
@@ -4563,12 +4719,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
         "png_blob": "e844c3ed1e3ddf1ceedea065b276fc11e5fa73ef",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "C2, LC-V01–12, оценка последствий и последовательность корректировки согласуются с текстом."
+        "notes": "C2, LC-V01–12, оценка последствий и последовательность корректировки согласуются с текстом.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4600,9 +4758,11 @@
         "contract_id сохраняется; исходная запись не удаляется."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
@@ -4660,12 +4820,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
         "png_blob": "4738cce2675bdcac987729e32b33b9d34a5baf94",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Специальная операция, сохранение contract_id, историческая корректировка без автоматического доступа."
+        "notes": "Специальная операция, сохранение contract_id, историческая корректировка без автоматического доступа.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4674,7 +4836,7 @@
       "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
       "structural": "Passed (Пройдено)",
       "semantic": "Passed (Пройдено)",
-      "formatting": "Review (На рассмотрении)",
+      "formatting": "Passed (Пройдено)",
       "visual": "Passed (Пройдено)",
       "findings": [
         "Шесть вариантов состояния и отсутствия тенанта соответствуют таблице; автоматической активации нет.",
@@ -4708,14 +4870,19 @@
         "Исправление договора не активирует тенант автоматически."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
-        "result": "Review (На рассмотрении)",
-        "source": "Проверка исходника; автоматическая проверка ожидается"
+        "result": "Passed (Пройдено)",
+        "errors": [],
+        "warnings": [],
+        "source": "CI 46782351880",
+        "commit": "2fcbb2225378f5b07f3ce12c3c952c2c65b502ef"
       },
       "render_check": {
         "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
@@ -4774,12 +4941,22 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
         "png_blob": "a101af114820284692f3de5a73cf694aebb5377b",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Условие существующей рабочей БД явно добавлено к сохранению прежнего tenant_id; соответствует JC-181–185."
+        "notes": "Условие существующей рабочей БД явно добавлено к сохранению прежнего tenant_id; соответствует JC-181–185.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
+      },
+      "automated_validation": {
+        "commit": "2fcbb2225378f5b07f3ce12c3c952c2c65b502ef",
+        "svg_blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
+        "png_blob": "a101af114820284692f3de5a73cf694aebb5377b",
+        "errors": [],
+        "warnings": [],
+        "result": "Passed (Пройдено)"
       }
     },
     {
@@ -4811,9 +4988,11 @@
         "Точка необратимости открыта."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
@@ -4871,12 +5050,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
         "png_blob": "e99933376d85c9f54be83e7589857c72b531ac40",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Обратимость, изоляция при неизвестном результате, запрет нового tenant_id до подтверждения удаления."
+        "notes": "Обратимость, изоляция при неизвестном результате, запрет нового tenant_id до подтверждения удаления.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -4909,9 +5090,11 @@
         "Отмена ошибочной блокировки не отменяет самостоятельный отзыв."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
@@ -4969,12 +5152,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
         "png_blob": "7ebe3248446959def5c6133b464da655b647fc9e",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Самостоятельный отзыв, истечение Grant и прекращение связей сохраняются."
+        "notes": "Самостоятельный отзыв, истечение Grant и прекращение связей сохраняются.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5006,9 +5191,11 @@
         "При уже завершённой правомерной активации применяется обычное прекращение."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
@@ -5066,12 +5253,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
         "png_blob": "f27845f319253f313fd325b003222eeefbd7ee43",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Непрерывная замена, запрет активации и безопасное урегулирование отмены соответствуют JC-191–194."
+        "notes": "Непрерывная замена, запрет активации и безопасное урегулирование отмены соответствуют JC-191–194.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5177,12 +5366,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
         "png_blob": "feac9e48ed58e274c175d3a437fd23c47869ad97",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все переходы PC-T01–PC-T05 совпадают с нормативной таблицей, переход Cancelling → Completed отсутствует."
+        "notes": "Все переходы PC-T01–PC-T05 совпадают с нормативной таблицей, переход Cancelling → Completed отсутствует.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5300,12 +5491,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "761d941888031e24e502d65fc7cd6380d01da881",
         "png_blob": "66afe72874e19ae5256d43bb7f0485bd4403284a",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Переход Provisioning → Terminated по JC-198; сохранение зарегистрированного ID, отсутствие искусственного создания тенанта и автоматического удаления БД."
+        "notes": "Переход Provisioning → Terminated по JC-198; сохранение зарегистрированного ID, отсутствие искусственного создания тенанта и автоматического удаления БД.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5342,9 +5535,11 @@
         "Рабочая БД и ключи не уничтожаются как обычная компенсация."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
@@ -5402,12 +5597,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
         "png_blob": "6dd90f263a1695088bdab65ee1c059d8fe09301f",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Адресная компенсация, изоляция частичной БД, запрет уничтожения рабочей БД и ключей."
+        "notes": "Адресная компенсация, изоляция частичной БД, запрет уничтожения рабочей БД и ключей.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5440,9 +5637,11 @@
         "Глобальная идентичность, УЗ и Employment не удаляются автоматически."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
@@ -5500,12 +5699,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "23c6ff401aab7d65d583d137b9c312770873324f",
         "png_blob": "a745bcd97443a33b723202042aa6b0ccb96a80dd",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Самостоятельные основания назначений и клиентских доступов сохраняются; хозяйственные доступы закрыты."
+        "notes": "Самостоятельные основания назначений и клиентских доступов сохраняются; хозяйственные доступы закрыты.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5594,12 +5795,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "402038774aa709f8ef476d347ac50c39bfa12744",
         "png_blob": "3eaed1fe86838b71f3132b6c05af9e8c72173f07",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Проверка основания, состояния и версии непосредственно перед активацией; отмена после PC-V01–12; устаревшая активация запрещена."
+        "notes": "Проверка основания, состояния и версии непосредственно перед активацией; отмена после PC-V01–12; устаревшая активация запрещена.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5635,9 +5838,11 @@
         "RA-V01 учитывает фактическое наличие БД; готовность обязательна."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
@@ -5695,12 +5900,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
         "png_blob": "de62df0345cb5a427823b76ec70023533e6b8358",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Повторная подготовка с прежним tenant_id, Reactivation Gate для готовой БД, новый ID после Decommissioned."
+        "notes": "Повторная подготовка с прежним tenant_id, Reactivation Gate для готовой БД, новый ID после Decommissioned.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5731,9 +5938,11 @@
         "При завершённой правомерной активации применяется обычное прекращение."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "6aa40f9938961e8b751e255d2db3bceca357f73b",
@@ -5791,12 +6000,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "6aa40f9938961e8b751e255d2db3bceca357f73b",
         "png_blob": "4e2bb0a44d633e88e3e969fd89a0720853e1da52",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Непрерывная замена, запрет активации, сохранение Terminated и прежнего tenant_id соответствуют JC-216–222."
+        "notes": "Непрерывная замена, запрет активации, сохранение Terminated и прежнего tenant_id соответствуют JC-216–222.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5902,12 +6113,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
         "png_blob": "ca911b3ea0c17c05c9da4f1b841d6cb6dd3fd120",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Девять переходов RC-T01–RC-T09 совпадают с таблицей; отменённый экземпляр не возобновляется."
+        "notes": "Девять переходов RC-T01–RC-T09 совпадают с таблицей; отменённый экземпляр не возобновляется.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -5999,12 +6212,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "0762fa3d991dbad2e7c95eb879ebf0e8dd31f0a5",
         "png_blob": "4bff3948dab42be5c319822aa17f94aaa3beffc4",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Независимые состояния договора, процесса и тенанта; Terminated сохраняется, доступ закрыт, отмена не означает готовность БД."
+        "notes": "Независимые состояния договора, процесса и тенанта; Terminated сохраняется, доступ закрыт, отмена не означает готовность БД.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6098,12 +6313,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "a95cbe6aa58b55228877f648bafac4de7a8e469c",
         "png_blob": "8ae633dbadea7b1f97355dc4de517a4d791ed513",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Безопасная остановка, завершение этапа либо контролируемый откат; проверка целостности, изоляция и инцидент при невозможности восстановления."
+        "notes": "Безопасная остановка, завершение этапа либо контролируемый откат; проверка целостности, изоляция и инцидент при невозможности восстановления.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6137,9 +6354,11 @@
         "Удаление блокируется до безопасного урегулирования конфликтующих операций."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "e657d666c27797c929c88eba4bec963be6d6ab89",
@@ -6197,12 +6416,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "e657d666c27797c929c88eba4bec963be6d6ab89",
         "png_blob": "491cfb7fbfae90f06b408b9fc9ba3933e93e3f1b",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Взаимное исключение конфликтующих операций, проверка версии и основания, идемпотентность и блокировка удаления до урегулирования."
+        "notes": "Взаимное исключение конфликтующих операций, проверка версии и основания, идемпотентность и блокировка удаления до урегулирования.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6241,9 +6462,11 @@
         "Условный пример: 365 дней не означают автоматическое удаление; срок не сбрасывается."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "a0e2f7f06145dfbaa5a4ca4b06c4d9139ad70dfb",
@@ -6301,12 +6524,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "a0e2f7f06145dfbaa5a4ca4b06c4d9139ad70dfb",
         "png_blob": "32cb8e934505553d45bb2874a40d4ad5577c7872",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Исходная дата прекращения сохраняется; 365 дней до задачи рассмотрения, 30 дней повторных задач, архив до 90 дней; автоматическое удаление исключено."
+        "notes": "Исходная дата прекращения сохраняется; 365 дней до задачи рассмотрения, 30 дней повторных задач, архив до 90 дней; автоматическое удаление исключено.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6340,9 +6565,11 @@
         "После вывода из эксплуатации создаётся новый tenant_id."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "No discrepancy found (Расхождений не обнаружено)"
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "49006aae306ae39d88e41f170f4d97a1607a3dad",
@@ -6400,12 +6627,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "49006aae306ae39d88e41f170f4d97a1607a3dad",
         "png_blob": "2145741f6a143bad16ea394677301913c88b1e5e",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Новый экземпляр после отмены, прежний tenant_id, проверка актуальности технических результатов и Reactivation Gate; новый ID после вывода из эксплуатации."
+        "notes": "Новый экземпляр после отмены, прежний tenant_id, проверка актуальности технических результатов и Reactivation Gate; новый ID после вывода из эксплуатации.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6443,9 +6672,11 @@
         "Исправляется представление факта, а не юридическое содержание договора."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "addd6a69b4f45bc9d02959a5ce74817b8d98d304",
@@ -6503,12 +6734,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "addd6a69b4f45bc9d02959a5ce74817b8d98d304",
         "png_blob": "e85ec4c6eb68b5a8e12da0a1f4fcdd8fb0dcf34f",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Исправление представления юридического факта, независимое подтверждение существенной корректировки, оценка последствий и CC-V01–CC-V18, инвариант JC-02."
+        "notes": "Исправление представления юридического факта, независимое подтверждение существенной корректировки, оценка последствий и CC-V01–CC-V18, инвариант JC-02.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6669,12 +6902,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "bed339a7748768cd98c50aacec7c6dfe2471b2c7",
         "png_blob": "825cf970f51def9e1fd64d5492870c844118341b",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все 13 переходов CC-T01–CC-T13, условия и направления совпадают с нормативной таблицей; простая отмена после начала применения исключена."
+        "notes": "Все 13 переходов CC-T01–CC-T13, условия и направления совпадают с нормативной таблицей; простая отмена после начала применения исключена.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6790,12 +7025,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "58fac83724c338bf348ea33446af2db9255dd64a",
         "png_blob": "66bbd8204d5daecc8294a40840e4fa7d0ab94bd9",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все 14 областей IA-V01–14 отражены, для каждой фиксируются влияние и необходимые действия."
+        "notes": "Все 14 областей IA-V01–14 отражены, для каждой фиксируются влияние и необходимые действия.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6832,9 +7069,11 @@
         "organization_id не меняется произвольно; независимые основания сохраняются."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "7dc9757259b3fd7eeec6217e71ff9a63cf554bc4",
@@ -6892,12 +7131,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "7dc9757259b3fd7eeec6217e71ff9a63cf554bc4",
         "png_blob": "3dfd119fd9ca395e8ecc4a9ce7f692380c6b1eb9",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Адресная защита, независимое подтверждение исправления связи, сохранение contract_id, отсутствие автоматического переноса тенанта; инцидент и CE не ожидают подтверждения."
+        "notes": "Адресная защита, независимое подтверждение исправления связи, сохранение contract_id, отсутствие автоматического переноса тенанта; инцидент и CE не ожидают подтверждения.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -6928,9 +7169,11 @@
         "Первоначальная запись и история системных действий не уничтожаются."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "d590efa63447f5223b0cdd926f4e83e0e4c541f1",
@@ -6988,12 +7231,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "d590efa63447f5223b0cdd926f4e83e0e4c541f1",
         "png_blob": "8c9c63ff583248d36c8b85107fe3b6de1fd5ee08",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "F1, корректировка и F2 связаны; Legal Time и System Time различаются; первоначальная история сохраняется, ретроактивный доступ исключён."
+        "notes": "F1, корректировка и F2 связаны; Legal Time и System Time различаются; первоначальная история сохраняется, ретроактивный доступ исключён.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7030,9 +7275,11 @@
         "Сбой устранения последствий не возвращает ошибочное представление."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
@@ -7090,12 +7337,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
         "png_blob": "fd17f9e4b71d5a7c9bd82db924c691045c9c59ac",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Корректное основание сохраняется при сбое последующих действий; рабочий доступ после применимых проверок, Completed после CC-V17–CC-V18."
+        "notes": "Корректное основание сохраняется при сбое последующих действий; рабочий доступ после применимых проверок, Completed после CC-V17–CC-V18.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7129,9 +7378,11 @@
         "Параллельная подготовка допустима; last-write-wins запрещён."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
@@ -7189,12 +7440,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
         "png_blob": "31ba95d181004622226d2cdc3ee6526594e23e3a",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Параллельная подготовка допустима, проверяются версия и конфликты, CRIT-16–19, JC-02; last-write-wins исключён."
+        "notes": "Параллельная подготовка допустима, проверяются версия и конфликты, CRIT-16–19, JC-02; last-write-wins исключён.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7287,12 +7540,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "c679c8be1594586c0837b905e6bb6dd19b4ba7e9",
         "png_blob": "e03a59f2ba09c3d628efd2432c2345fcbd567db1",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Независимость состояния договора, проверки, применимости результата и ограничений; утрата основания блокирует доступ без ожидания завершения проверки."
+        "notes": "Независимость состояния договора, проверки, применимости результата и ограничений; утрата основания блокирует доступ без ожидания завершения проверки.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7329,9 +7584,11 @@
         "Незатронутые операции требуют собственных подтверждённых оснований."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
@@ -7389,12 +7646,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
         "png_blob": "65ef10fc6485eb32529b5d95201248753abf7dc3",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Continue, Restricted и Blocked соответствуют RV-M01–RV-M03; независимые основания и безопасное разграничение обязательны."
+        "notes": "Continue, Restricted и Blocked соответствуют RV-M01–RV-M03; независимые основания и безопасное разграничение обязательны.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7531,12 +7790,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "dd93c3cda924962f985c87710cdbcc84e26fde9e",
         "png_blob": "f0c5707b68d688aee2bd6372e4cee179097d8538",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Девять переходов RV-T01–RV-T09 соответствуют нормативной таблице; Completed не означает положительный результат или снятие ограничений."
+        "notes": "Девять переходов RV-T01–RV-T09 соответствуют нормативной таблице; Completed не означает положительный результат или снятие ограничений.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7581,9 +7842,11 @@
         "Возможны связанные заключения; завершение не открывает доступ автоматически."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
@@ -7641,12 +7904,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
         "png_blob": "12e590316a1ecfc9273b7dba11c86abcd43bdfc2",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все шесть результатов RV-O01–RV-O06 и последующие действия соответствуют таблице; неприменимость основания не равна юридическому прекращению."
+        "notes": "Все шесть результатов RV-O01–RV-O06 и последующие действия соответствуют таблице; неприменимость основания не равна юридическому прекращению.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7680,9 +7945,11 @@
         "Пример положительного результата; история сохраняется, смена версии защищена."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
@@ -7740,12 +8007,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
         "png_blob": "f23f03d6e4137db798d65d92b5840dc772de70fa",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Прежний результат сохраняется в истории, замена Current на Superseded защищена; опровержение обязательного условия исключает автоматическую применимость прежнего основания."
+        "notes": "Прежний результат сохраняется в истории, замена Current на Superseded защищена; опровержение обязательного условия исключает автоматическую применимость прежнего основания.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7838,12 +8107,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "1fb4a6954b3a061fb563c6b5ec77480a719d6569",
         "png_blob": "be0c1710d186f45588ee56cda6bae42fcda8dec8",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все пять состояний тенанта и применимые реакции соответствуют тексту; Effective/Active являются условиями примера, а не запуска проверки."
+        "notes": "Все пять состояний тенанта и применимые реакции соответствуют тексту; Effective/Active являются условиями примера, а не запуска проверки.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7874,9 +8145,11 @@
         "При утрате обязательного основания все рабочие доступы к тенанту А закрыты."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "a42c16b5cc7ee681918cfbd468f26f21217659a6",
@@ -7934,12 +8207,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "a42c16b5cc7ee681918cfbd468f26f21217659a6",
         "png_blob": "5d25014ffac2abbe6aac70a1610277284b429c75",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Адресные ограничения, scope, независимые отношения в других тенантах и блокировка всех рабочих доступов затронутого тенанта при утрате основания."
+        "notes": "Адресные ограничения, scope, независимые отношения в других тенантах и блокировка всех рабочих доступов затронутого тенанта при утрате основания.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -7972,9 +8247,11 @@
         "Устаревший результат не восстанавливает прекращённое основание или доступ."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "1e3148d3026eeb259bc33bca1900f424c244f3e2",
@@ -8032,12 +8309,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "1e3148d3026eeb259bc33bca1900f424c244f3e2",
         "png_blob": "38840bd5e64f0ea6b705edcdca74e74f23380617",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Проверка версии, доказательств и инвариантов; V5 не применяется автоматически к V6; отмена не снимает ограничения и не прекращает инцидент."
+        "notes": "Проверка версии, доказательств и инвариантов; V5 не применяется автоматически к V6; отмена не снимает ограничения и не прекращает инцидент.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -8129,12 +8408,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "48dedf098050b49339e13ef8d9304327920cb97c",
         "png_blob": "f20615ce16df273b30ec3c9d0b228cb84a165e4d",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "D1–D4, семь состояний договора, пять состояний тенанта, отсутствие как не-состояние, признак Пользователя при активации, три класса совместимости; матрица не источник истины и не разрешение доступа."
+        "notes": "D1–D4, семь состояний договора, пять состояний тенанта, отсутствие как не-состояние, признак Пользователя при активации, три класса совместимости; матрица не источник истины и не разрешение доступа.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -8291,12 +8572,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
         "png_blob": "e3a9929229718a50c9734eb9ed1020bf659dcd17",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все 48 ячеек D1 × D3 совпадают с таблицей. Переходное сочетание требует допустимого процесса; D2/D4 и доступ проверяются отдельно. Применяется с оговорками нормативного текста об актуальном основании."
+        "notes": "Все 48 ячеек D1 × D3 совпадают с таблицей. Переходное сочетание требует допустимого процесса; D2/D4 и доступ проверяются отдельно. Применяется с оговорками нормативного текста об актуальном основании.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -8441,12 +8724,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
         "png_blob": "a3047e3a18aab00e38de5439facb16495d9a5e5a",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все 49 ячеек совпадают с нормативной матрицей. Запрет касается конфликтующего исполнения, не независимой подготовки; защитные действия не откладываются."
+        "notes": "Все 49 ячеек совпадают с нормативной матрицей. Запрет касается конфликтующего исполнения, не независимой подготовки; защитные действия не откладываются.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -8538,12 +8823,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "5b8c3a51db39896af1df06be488f4a392721c187",
         "png_blob": "ef26e28f01f5fcd6e57ee182ec1c988a52fe1ab6",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "G1–G6 соответствуют тексту; статус владельца тенанта и самостоятельное основание клиента/гостя разделены. Логические проверки, не отдельные сервисы."
+        "notes": "G1–G6 соответствуют тексту; статус владельца тенанта и самостоятельное основание клиента/гостя разделены. Логические проверки, не отдельные сервисы.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -8632,12 +8919,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "275c85b700355fec93bbed01a9df87260db90797",
         "png_blob": "78d74a02beeb65ba436a01e85cb2719d39954093",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Авторитетные сведения, инварианты, необходимые защитные действия, специализированная операция, проверка и аудит. Концептуальная последовательность; защитные действия и независимое подтверждение применяются по необходимости и обязательным правилам, а не при каждом расхождении."
+        "notes": "Авторитетные сведения, инварианты, необходимые защитные действия, специализированная операция, проверка и аудит. Концептуальная последовательность; защитные действия и независимое подтверждение применяются по необходимости и обязательным правилам, а не при каждом расхождении.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -8675,9 +8964,11 @@
         "C3 не является точкой необратимости; отмена требует доказанной безопасности."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
@@ -8735,12 +9026,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
         "png_blob": "92efe5139e141793409b0a6537ebdd5769493fb0",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Разделены C3, защищённая граница допуска, фактическая необратимость и подтверждение результата; автоматическое удаление по сроку исключено."
+        "notes": "Разделены C3, защищённая граница допуска, фактическая необратимость и подтверждение результата; автоматическое удаление по сроку исключено.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -8937,12 +9230,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
         "png_blob": "8a9a4e4f033b424564c043fd664c2307492671aa",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все 19 переходов DC-T01–DC-T19, их условия и направления совпадают с нормативной таблицей."
+        "notes": "Все 19 переходов DC-T01–DC-T19, их условия и направления совпадают с нормативной таблицей.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9071,12 +9366,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "1501e484bfd57d7160937893e68635e0e5db0f48",
         "png_blob": "07dccdac558b43929b4ad45b61753380e116a6b5",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "DC-V01–20 отражены по группам; DC-V20 при завершении, неопределённый результат требует урегулирования; отсутствие БД подтверждается без искусственного создания БД и архива."
+        "notes": "DC-V01–20 отражены по группам; DC-V20 при завершении, неопределённый результат требует урегулирования; отсутствие БД подтверждается без искусственного создания БД и архива.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9113,9 +9410,11 @@
         "Действующее основание блокирует начало удаления."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
@@ -9173,12 +9472,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
         "png_blob": "8cd44ec05c84b2ecba06a6597b69c2e73eb1bc5d",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Временная защита обоснованной заявки, запрет удаления при действующем основании, обратимость и неопределённость результата; новый ID только после подтверждённого вывода."
+        "notes": "Временная защита обоснованной заявки, запрет удаления при действующем основании, обратимость и неопределённость результата; новый ID только после подтверждённого вывода.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9210,9 +9511,11 @@
         "Проверка только при получении команды недостаточна."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
@@ -9270,12 +9573,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
         "png_blob": "fa4addd5c02986deb4708747d9194ec1eb05673a",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Авторитетное состояние и версия проверяются непосредственно у необратимого действия; устаревшая команда отклоняется; физический механизм открыт для PoC."
+        "notes": "Авторитетное состояние и версия проверяются непосредственно у необратимого действия; устаревшая команда отклоняется; физический механизм открыт для PoC.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9311,9 +9616,11 @@
         "До подтверждения результата нет активации и нового tenant_id."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
@@ -9371,12 +9678,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
         "png_blob": "3da5efdaba27c1fd745281a9d1983a833144fc23",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Неизвестный результат не доказывает удаление или сохранность; три ветви урегулирования соответствуют тексту; до подтверждения нет активации и нового ID."
+        "notes": "Неизвестный результат не доказывает удаление или сохранность; три ветви урегулирования соответствуют тексту; до подтверждения нет активации и нового ID.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9414,9 +9723,11 @@
         "Архив не является штатным источником восстановления рабочей БД в MVP."
       ],
       "semantic_check": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "method": "Сверка подписей с CT-001",
-        "result": "Corrected (Исправлено)"
+        "result": "Corrected (Исправлено)",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       },
       "structural_check": {
         "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
@@ -9474,12 +9785,14 @@
         }
       ],
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
         "png_blob": "1567ee49108168b7a9008477c2a72c38f71fedb9",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Разделены рабочая БД и архив, подтверждение удаления рабочих ресурсов, новый ID, самостоятельный инцидент и запрет штатного восстановления из архива. Срок до 90 календарных дней соответствует тексту; начало отсчёта от Decommissioned уточняется нормативным текстом, не показано отдельно на схеме."
+        "notes": "Разделены рабочая БД и архив, подтверждение удаления рабочих ресурсов, новый ID, самостоятельный инцидент и запрет штатного восстановления из архива. Срок до 90 календарных дней соответствует тексту; начало отсчёта от Decommissioned уточняется нормативным текстом, не показано отдельно на схеме.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9568,12 +9881,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "dda6ece82c681fe07699ad002d44b8a3f4cfe73c",
         "png_blob": "83ab8d8eb0180ba2f26f3d8026e5c2893686119d",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Различаются повторное использование действующего назначения, восстановление по C, первичное назначение B.1/B.2–3, независимая проверка, приглашение и MFA. Один администратор организации, исключение для Владельца. Проверка готовности тенанта относится к открытию собственного рабочего пространства, не к назначению администратора Клиента."
+        "notes": "Различаются повторное использование действующего назначения, восстановление по C, первичное назначение B.1/B.2–3, независимая проверка, приглашение и MFA. Один администратор организации, исключение для Владельца. Проверка готовности тенанта относится к открытию собственного рабочего пространства, не к назначению администратора Клиента.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9654,12 +9969,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "d08989525d5ab5121c61174a136ae9d8b4dd6531",
         "png_blob": "37218d9e1095676a6036b117f5db7c2af6843bc3",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Раздельные каналы центральных документов, выгрузки H.2 и выдачи H.3; рабочий доступ и прямой доступ к архиву закрыты; независимые основания сохраняются."
+        "notes": "Раздельные каналы центральных документов, выгрузки H.2 и выдачи H.3; рабочий доступ и прямой доступ к архиву закрыты; независимые основания сохраняются.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9741,12 +10058,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "b462b28c66dd826de5337b503104244b7a447090",
         "png_blob": "eb3ad38064a72dd07132168695cca70b6c92199f",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Личность, организация, актуальные полномочия, правовое основание, конкретный документ и действие; защищённая выдача и аудит; СТП с внешней проверкой при отсутствии штатного доступа."
+        "notes": "Личность, организация, актуальные полномочия, правовое основание, конкретный документ и действие; защищённая выдача и аудит; СТП с внешней проверкой при отсутствии штатного доступа.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9858,12 +10177,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "bfdf966100630f21bb53ac05e817bd331acd1cb9",
         "png_blob": "8b8773f57a2c0f19cfc5ac2f72438745eed86017",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Сценарий существующей рабочей БД: H.2, C3 и Gate, архив до 90 дней от Decommissioned, приоритет обязательного срока ПДн, отдельные сроки центральных документов и копий, аудит 12/36 месяцев."
+        "notes": "Сценарий существующей рабочей БД: H.2, C3 и Gate, архив до 90 дней от Decommissioned, приоритет обязательного срока ПДн, отдельные сроки центральных документов и копий, аудит 12/36 месяцев.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -9945,12 +10266,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "6c219cfdea2f8cf6fa86675afb049ecf3cc46ce1",
         "png_blob": "f06533f1e0f0ac243a1e791d081f34cfbf1b9843",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Обязательные требования отделены от NR-01/02 и целей приёмки NR-09–12; 50/150 ГБ до 1/2 рабочих дней от согласования состава до готовности проверенного пакета, без доставки."
+        "notes": "Обязательные требования отделены от NR-01/02 и целей приёмки NR-09–12; 50/150 ГБ до 1/2 рабочих дней от согласования состава до готовности проверенного пакета, без доставки.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10040,12 +10363,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "0b963c466e1c5ecbbd189e4046ff317f1532b47f",
         "png_blob": "9c4b461ab9b8224546b6174c37c9184bc779c08e",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "365 дней от Terminated, повтор 30 дней, окно 30 дней от подтверждённой доставки, исполнение запросов, Gate и подтверждение удаления; архив до 90 дней от Decommissioned с приоритетом ПДн. Срок задачи не разрешает автоматическое удаление."
+        "notes": "365 дней от Terminated, повтор 30 дней, окно 30 дней от подтверждённой доставки, исполнение запросов, Gate и подтверждение удаления; архив до 90 дней от Decommissioned с приоритетом ПДн. Срок задачи не разрешает автоматическое удаление.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10128,12 +10453,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "84e0430314c3b0b5e4036d2276f9eef567f68818",
         "png_blob": "1dc8741912e5c8adde00e8a7ff5cf331b6209b76",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Немедленная проверка при явном отказе, 5 рабочих дней без подтверждения, эскалация через 10 рабочих дней от первой отправки, пересмотр 30 календарных дней, пересчёт при поздней доставке; удаление до подтверждения запрещено."
+        "notes": "Немедленная проверка при явном отказе, 5 рабочих дней без подтверждения, эскалация через 10 рабочих дней от первой отправки, пересмотр 30 календарных дней, пересчёт при поздней доставке; удаление до подтверждения запрещено.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10252,12 +10579,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "41b2963c9a9e0ee0a4e5acef11da2d9f6aa7e5dd",
         "png_blob": "137ed760799f1617db9184d27f8cc887ba6ebc68",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Команда, факт, интеграционная публикация, запрос и результат разграничены; критическое исполнение требует повторной проверки; защитные ограничения не ожидают исключительно асинхронной обработки."
+        "notes": "Команда, факт, интеграционная публикация, запрос и результат разграничены; критическое исполнение требует повторной проверки; защитные ограничения не ожидают исключительно асинхронной обработки.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10340,12 +10669,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "fe86eddb382203658319c7908e9c8dab46b38787",
         "png_blob": "2c771ce7791371fdf819a5b674f775dc17b9813b",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Шесть логических областей соответствуют предварительному распределению; авторитетный владелец публикует факт; C3 отделено от TenantDecommissioningApproved; границы сервисов не предрешены."
+        "notes": "Шесть логических областей соответствуют предварительному распределению; авторитетный владелец публикует факт; C3 отделено от TenantDecommissioningApproved; границы сервисов не предрешены.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10428,12 +10759,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "2214cf404972ce8e3430b0c1ecfc224c6d12236d",
         "png_blob": "18f3fe9a8d2e7ed16158ffc172d10a790415100c",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Атомарность факта и обязательства публикации, Outbox/Inbox или эквивалент, повторяемая доставка без повторного эффекта, подтверждение после устойчивой фиксации; необратимые внешние действия требуют отдельных гарантий."
+        "notes": "Атомарность факта и обязательства публикации, Outbox/Inbox или эквивалент, повторяемая доставка без повторного эффекта, подтверждение после устойчивой фиксации; необратимые внешние действия требуют отдельных гарантий.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10519,12 +10852,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "0deacf0a0378064455f0e1a0d3f8bd09784c5c5e",
         "png_blob": "410f1cfff07c1f27fd1b381dd61dbc97a54360f4",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Проверка идентификатора, источника, области и версий, обработка повторов, пропусков и ошибок; авторитетная сверка, отсутствие автоматического применения исторических событий, восстановление проекций не меняет юридические факты и не заменяет аудит."
+        "notes": "Проверка идентификатора, источника, области и версий, обработка повторов, пропусков и ошибок; авторитетная сверка, отсутствие автоматического применения исторических событий, восстановление проекций не меняет юридические факты и не заменяет аудит.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10605,12 +10940,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "b7615f88e230222d7e87cd7e43a17feaf3b2dc82",
         "png_blob": "c9eedc2bcc44587578f76a6b35c99acc896d8c64",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Двунаправленная цепочка от требования до решения о готовности; many-to-many; групповая связь не доказывает индивидуальное покрытие."
+        "notes": "Двунаправленная цепочка от требования до решения о готовности; many-to-many; групповая связь не доказывает индивидуальное покрытие.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10714,12 +11051,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "2734a9ab72e40869a507bbd3feb38a08451bb3f2",
         "png_blob": "f1077aaa1e545a37bb5c83d1b99cafb4b750cb43",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Все 13 статусов трёх независимых измерений (4 архитектура, 3 покрытие, 6 проверка) и русские наименования совпадают с текстом."
+        "notes": "Все 13 статусов трёх независимых измерений (4 архитектура, 3 покрытие, 6 проверка) и русские наименования совпадают с текстом.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -10831,12 +11170,14 @@
         "result": "Passed (Пройдено)"
       },
       "semantic_recheck": {
-        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_blob": "931950dfbd359ac58bc829721c7c7108121ad333",
         "svg_blob": "d337f9ededdaf7e014c50526560a34bf0617455b",
         "png_blob": "bc8127c6e72dbeb4b8da82c016edad0ee17c6536",
         "result": "No discrepancy found (Расхождений не обнаружено)",
         "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
-        "notes": "Определение критериев, устранение блокирующих неопределённостей, обязательные проверки и доказательства; успех не заменяет решение о допуске, провал обязательной проверки блокирует зависимую область; неподтверждённость не блокирует концептуальный этап."
+        "notes": "Определение критериев, устранение блокирующих неопределённостей, обязательные проверки и доказательства; успех не заменяет решение о допуске, провал обязательной проверки блокирует зависимую область; неподтверждённость не блокирует концептуальный этап.",
+        "previous_canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "canonical_update_reason": "Изменены только служебные статусы закрытия AUD-16/17; нормативные правила и схемы неизменны."
       }
     },
     {
@@ -11268,8 +11609,8 @@
     "corrections_accepted": 41,
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
-    "status": "Partial (Частично)",
-    "remaining": "Нормативная сверка 109/109; замечание Terminated устранено; ожидается итоговая проверка CI.",
+    "status": "Completed (Завершено)",
+    "remaining": "Нет открытых замечаний в области AUD-17. PoC и индивидуальное покрытие требований не входят в закрытие.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
@@ -11283,19 +11624,32 @@
     "additional_corrections_implemented": 8,
     "additional_retest_passed": 8,
     "visual_png_binding_confirmed": 109,
-    "visual_png_binding_pending": 0
+    "visual_png_binding_pending": 0,
+    "semantic_recheck_confirmed": 109,
+    "semantic_recheck_pending": 0,
+    "open_findings": 0,
+    "closure_evidence": {
+      "commit": "2fcbb2225378f5b07f3ce12c3c952c2c65b502ef",
+      "workflow_run": 46782351880,
+      "images": 109,
+      "image_errors": 0,
+      "image_warnings": 0,
+      "local_links": 1249,
+      "link_errors": 0,
+      "link_warnings": 0
+    }
   },
   "automated_validation": {
-    "commit": "1ecd329cc2d614a2179acafc6b4bdf88ce544542",
+    "commit": "2fcbb2225378f5b07f3ce12c3c952c2c65b502ef",
     "result": "Passed (Пройдено)",
     "images": 109,
     "image_errors": 0,
-    "image_warnings": 68,
+    "image_warnings": 0,
     "markdown_files": 131,
     "local_links": 1249,
     "link_errors": 0,
     "link_warnings": 0,
-    "source": "architecture-audit(2).json",
+    "source": "GitHub Actions 46782351880",
     "scope": "CT-001 image registry and repository Markdown local links; no visual or semantic approval"
   }
 }
