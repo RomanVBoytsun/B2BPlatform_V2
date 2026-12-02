@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "DD-R01: агрегаты и авторитетное владение данными",
+  "next_package": "DD-R02: Context Map, ACL и Published Language",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -1376,12 +1376,12 @@
     {
       "id": "DD-R01",
       "task": "Уточнить агрегаты и авторитетное владение данными",
-      "status": "Pending (Ожидает выполнения)"
+      "status": "Approved (Согласовано)"
     },
     {
       "id": "DD-R02",
       "task": "Детализировать межконтекстные контракты и Context Map",
-      "status": "Pending (Ожидает выполнения)"
+      "status": "In Progress (В работе)"
     },
     {
       "id": "DD-R03",
@@ -1393,5 +1393,74 @@
       "task": "Проверить готовность к C4 L2 без преждевременного утверждения сервисных границ",
       "status": "Pending (Ожидает выполнения)"
     }
+  ],
+  "aggregate_candidates": [
+    {
+      "id": "AG-01",
+      "name": "Joining Contract",
+      "responsibility": "Состояние и версия отдельного договора",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "AG-02",
+      "name": "Organization Contract Basis",
+      "responsibility": "Единственное действующее основание организации",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "AG-03",
+      "name": "Contract Correction",
+      "responsibility": "Процесс корректировки",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "AG-04",
+      "name": "Contract Reverification",
+      "responsibility": "Процесс повторной проверки",
+      "status": "Candidate (Кандидат)"
+    }
+  ],
+  "ownership_refinement": [
+    {
+      "data": "Юридические факты и условия договора",
+      "logical_owner": "Joining Contracts",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Применимое договорное основание",
+      "logical_owner": "Joining Contracts",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Корректировки и повторные проверки",
+      "logical_owner": "Joining Contracts",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Оригиналы документов",
+      "logical_owner": "Защищённое документное хранилище",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Ссылки на юридические доказательства",
+      "logical_owner": "Joining Contracts",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Запросы выдачи документов",
+      "logical_owner": "Contract Document Access",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Защищённые записи аудита",
+      "logical_owner": "Independent Audit",
+      "status": "Candidate (Кандидат)"
+    }
+  ],
+  "aggregate_constraints": [
+    "Агрегаты не обращаются напрямую к внутренним данным других агрегатов.",
+    "Замена действующего договорного основания сохраняет транзакционный инвариант организации согласно JC-02/07.",
+    "Владение юридическим фактом не означает владения тенантом, полномочиями или защищённым аудитом.",
+    "Логическое владение не определяет автоматически физическое размещение данных."
   ]
 }
