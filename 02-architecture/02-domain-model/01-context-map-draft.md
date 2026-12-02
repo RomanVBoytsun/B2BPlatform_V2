@@ -48,3 +48,7 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 ![Логические взаимодействия Joining Contracts](joining-contract-traceability/ddd-audit-context-map.svg)
 
 [Матрица контрактов](contexts/joining-contracts/context-contracts.md) · [AUD-23](joining-contract-traceability/ddd-audit.md). Согласована концептуальная детализация. Направления передачи сведений не определяют протокол, синхронность, формальные отношения Upstream/Downstream или физические границы. Contract Document Access, Critical Operations Management и Independent Audit не утверждаются здесь как отдельные Bounded Context или сервисы. Конкретные ACL, Published Language, схемы и версии контрактов остаются открытыми.
+
+## CT-014 — предварительное логическое разделение ответственности
+
+Согласованы принципы: плановое и заявочное возникновение работ; договор как авторитетный источник состава услуг; отдельный финансовый контур; логическое DDD-разделение без утверждения микросервисов. Кандидаты областей: Owner Business / Contract Management, Service Fulfilment, SLA Management, Service Acceptance, Financial Settlement. Это рабочая декомпозиция ответственности; окончательные Bounded Context, агрегаты, владение данными, Published Language и сервисные границы подлежат DDD-проработке. См. [CT-014](07-it-outsourcing-contract.md) и [схему исполнения](../diagrams/ct-014-service-fulfilment.svg).
