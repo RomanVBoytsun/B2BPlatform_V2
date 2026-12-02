@@ -52,7 +52,7 @@ def audit_md_json(root):
                 issues.append("JC absent from Markdown")
         if name == "residual-guarantees":
             review = data["sufficiency_review"]
-            for entries, count in [(review["proposed_checks"], 74), (review["control_crosswalk"]["records"], 99)]:
+            for entries, count in [(review["proposed_checks"], 74), (review["control_crosswalk"]["records"], 100)]:
                 ids = [r["id"] for r in entries]
                 if len(ids) != count or not unique(ids) or any(not token_present(i, text) for i in ids):
                     issues.append("Invalid residual index")

@@ -885,8 +885,18 @@
       "status": "In Progress (В работе)",
       "pairs": 20,
       "td_topics": 108,
-      "td_criterion_fields": 561,
-      "scope": "Предварительная сверка; обратная семантическая сверка и CI открыты"
+      "td_criterion_fields": 598,
+      "scope": "Предварительная сверка; обратная семантическая сверка и CI открыты",
+      "initial_ci": {
+        "commit": "5c63f2fcf85b568ee79f6ffd17357479abb79bae",
+        "status": "Failed (Не пройдено)",
+        "pairs_without_errors": 19,
+        "expected_control_crosswalk_count": 99,
+        "actual_control_crosswalk_count": 100,
+        "local_links": 3270,
+        "link_errors": 0,
+        "link_warnings": 0
+      }
     }
   }
 }
