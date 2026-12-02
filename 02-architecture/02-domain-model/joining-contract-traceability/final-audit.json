@@ -221,7 +221,7 @@
       "current_linked_count": 74
     }
   },
-  "next_package": "TD-01: юридические факты и доказательства; параллельно завершение FN-06",
+  "next_package": "FIN-02: повторная проверка трассируемости JC и CT-V",
   "technical_admission": "Not Confirmed (Не подтверждено)",
   "diagram": "final-audit-readiness.svg",
   "final_ctv_checks": [
@@ -596,7 +596,21 @@
         "responsible": null
       }
     ],
-    "diagram": "final-audit-td-waves.svg"
+    "diagram": "final-audit-td-waves.svg",
+    "current_detail_snapshot": {
+      "count": 12,
+      "topics_approved": 108,
+      "detail_ready_count": 12,
+      "technical_open_count": 12,
+      "technical_closed_count": 0,
+      "source_blob": "8c085816e3dbe85b800b7096c9469b7f825bc907",
+      "canonical_blob": "3dca575ffa4659eb00261059017f9d3d3acfdb47",
+      "corrected": [
+        "TD-01: статус, статус детализации и статус проверки",
+        "README: 12 устаревших подписей о начале детализации",
+        "final-audit: текущий этап"
+      ]
+    }
   },
   "evidence_review": {
     "status": "Approved (Согласовано)",
@@ -807,5 +821,65 @@
     "visual_review": "Not Confirmed (Не подтверждено)",
     "link_review": "Incomplete (Не завершено)",
     "technical_admission": "Not Confirmed (Не подтверждено)"
+  },
+  "final_review": {
+    "status": "In Progress (В работе)",
+    "stages": [
+      {
+        "id": "FIN-01",
+        "title": "Синхронизация TD и итогового реестра",
+        "status": "Completed (Завершено)"
+      },
+      {
+        "id": "FIN-02",
+        "title": "Повторная проверка трассируемости JC и CT-V",
+        "status": "In Progress (В работе)"
+      },
+      {
+        "id": "FIN-03",
+        "title": "Согласованность Markdown и JSON",
+        "status": "Pending (Ожидает выполнения)"
+      },
+      {
+        "id": "FIN-04",
+        "title": "Целостность ссылок и навигации",
+        "status": "Pending (Ожидает выполнения)"
+      },
+      {
+        "id": "FIN-05",
+        "title": "Проверка SVG и визуального оформления",
+        "status": "Pending (Ожидает выполнения)"
+      },
+      {
+        "id": "FIN-06",
+        "title": "Актуализация ADR, PoC и открытых вопросов",
+        "status": "Pending (Ожидает выполнения)"
+      },
+      {
+        "id": "FIN-07",
+        "title": "Контроль CI итогового коммита",
+        "status": "Pending (Ожидает выполнения)"
+      },
+      {
+        "id": "FIN-08",
+        "title": "Итоговое заключение CT-001",
+        "status": "Pending (Ожидает выполнения)"
+      }
+    ],
+    "td_snapshot": {
+      "count": 12,
+      "topics_approved": 108,
+      "detail_ready_count": 12,
+      "technical_open_count": 12,
+      "technical_closed_count": 0,
+      "source_blob": "8c085816e3dbe85b800b7096c9469b7f825bc907",
+      "canonical_blob": "3dca575ffa4659eb00261059017f9d3d3acfdb47",
+      "corrected": [
+        "TD-01: статус, статус детализации и статус проверки",
+        "README: 12 устаревших подписей о начале детализации",
+        "final-audit: текущий этап"
+      ]
+    },
+    "scope": "Документационная сверка; техническое закрытие, CI и визуальная проверка не подтверждены"
   }
 }
