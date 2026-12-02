@@ -155,4 +155,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [SV-01–15](27-semantic-traceability-review.md) — Accepted (Согласовано).
 
-[RA-01–15](28-requirement-uc-audit.md) — Draft (Черновик).
+[RA-01–15](28-requirement-uc-audit.md) — Accepted (Согласовано).
+
+[Реестр UA и профильных UC](29-uc-registry-review.md) — Draft (Черновик).
