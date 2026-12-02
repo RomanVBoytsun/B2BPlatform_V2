@@ -104,7 +104,7 @@
         "CT-V72",
         "CT-V73"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -113,7 +113,7 @@
       "ctv_ids": [
         "CT-V74"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -122,7 +122,7 @@
       "ctv_ids": [
         "CT-V18"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "DD-07/08/09: агрегаты, инварианты, Context Map, сервисные границы и корректировка юридических фактов",
+  "next_package": "Индивидуальная трассировка 19 CT-V и итоговая оценка DDD-паспорта",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -627,6 +627,97 @@
       "jc_refs": "JC-459",
       "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-07.01",
+      "criterion": "Полнота всех 12 обязательных областей DDD-паспорта",
+      "jc_refs": "JC-491–492",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-07.02",
+      "criterion": "CT-001 — единственный канонический источник договорных правил",
+      "jc_refs": "JC-493–494",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-07.03",
+      "criterion": "Разграничение согласованных агрегатов и кандидатов",
+      "jc_refs": "JC-499, JC-509",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-07.04",
+      "criterion": "Инвариант единственного действующего основания по organization_id",
+      "jc_refs": "JC-500–501",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-07.05",
+      "criterion": "Определение авторитетного владельца данных",
+      "jc_refs": "JC-502",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-07.06",
+      "criterion": "Актуализация паспорта при изменении архитектурных границ",
+      "jc_refs": "JC-510",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-08.01",
+      "criterion": "Определение межконтекстных зависимостей",
+      "jc_refs": "JC-505",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-08.02",
+      "criterion": "Оценка необходимости ACL и Published Language",
+      "jc_refs": "JC-506",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-08.03",
+      "criterion": "Обоснование сервисной границы по ARCH-02",
+      "jc_refs": "JC-507–508",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-08.04",
+      "criterion": "Запрет преждевременного утверждения C4 L2",
+      "jc_refs": "JC-508–509",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-09.01",
+      "criterion": "Разделение корректировки регистрации и изменения юридических условий",
+      "jc_refs": "JC-241–244, JC-255–257",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-09.02",
+      "criterion": "Самостоятельный жизненный цикл корректировки",
+      "jc_refs": "JC-245–246",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-09.03",
+      "criterion": "Сохранение первоначальных фактов и истории",
+      "jc_refs": "JC-247–248",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
     }
   ],
   "identity_matrix": [
@@ -701,5 +792,17 @@
   "additional_diagrams": [
     "ddd-audit-consistency.svg",
     "ddd-audit-context-interaction.svg"
+  ],
+  "service_options": [
+    {
+      "id": "S1",
+      "description": "Модуль Control Plane",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "id": "S2",
+      "description": "Отдельный сервис",
+      "status": "Candidate (Кандидат)"
+    }
   ]
 }
