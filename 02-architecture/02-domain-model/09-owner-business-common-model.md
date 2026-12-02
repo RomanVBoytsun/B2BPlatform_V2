@@ -1,6 +1,6 @@
 # Owner Business — совместная оценка CT-014 и CT-015
 
-**Статус:** Accepted (Согласовано), OB-C01–09, 02.12.2026.
+**Статус:** Accepted (Согласовано), OB-C01–09, MW-01–04, TR/FF/WP-01–15, WR/WC-01–15, 02.12.2026.
 
 [CT-014](07-it-outsourcing-contract.md) · [CT-015](08-onec-support-contract.md) · [OB-01–10](../08-adr/02-owner-business-storage.md)
 
