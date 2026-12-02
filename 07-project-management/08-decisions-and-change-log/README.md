@@ -293,3 +293,7 @@ LS/RI/RO/SA-01–15 согласованы и применены. [Пакет](.
 ## 02.12.2026 — договоры отстоя/выбытия и общая модель
 
 ST/SC/DS-01–15 согласованы и применены. [CT-005/010/011](../../02-architecture/02-domain-model/13-wagon-storage-disposal-contract-group.md). [Общая модель CT-001–015](../../02-architecture/02-domain-model/14-unified-contract-model.md) — 45 предложений UM-01–15 Draft (Черновик). Аудиты, правовая проверка, рендер, CI и PoC открыты.
+
+## 02.12.2026 — унификация договорной модели
+
+UM-01–15 согласованы и применены в [общей модели](../../02-architecture/02-domain-model/14-unified-contract-model.md). [Матрица применимости общих возможностей](../../02-architecture/02-domain-model/15-unified-model-applicability.md) — Draft (Черновик), 45 предложений AM-01–15. Юридическая применимость, владельцы данных, Context Map, C4 L2, CI и PoC открыты.

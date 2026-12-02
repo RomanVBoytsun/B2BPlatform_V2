@@ -86,3 +86,7 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 ## Общая модель договоров CT-001–015
 
 [45 предложений UM-01–15](14-unified-contract-model.md) — Draft (Черновик). Общие логические возможности не означают единую юридическую форму, агрегат, Bounded Context или микросервис.
+
+## Общая модель договоров CT-001–015
+
+[UM-01–15](14-unified-contract-model.md) — Accepted (Согласовано), общая логика без унификации юридической семантики. [Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), A/C/— по пяти логическим возможностям.

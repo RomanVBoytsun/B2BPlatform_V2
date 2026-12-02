@@ -100,7 +100,10 @@ Owner Business размещается в отдельной логической
 [CT-006 / CT-007 / CT-013 / CT-009 — управление вагонным парком](12-wagon-fleet-contract-group.md) — Draft (Черновик), 60 предложений.
 
 [CT-006/007/013/009 — управление вагонным парком](12-wagon-fleet-contract-group.md) — Accepted (Согласовано), LS/RI/RO/SA-01–15.
-[CT-005/010/011 — отстой и выбытие подвижного состава](13-wagon-storage-disposal-contract-group.md) — Draft (Черновик), 45 предложений.
+[CT-005/010/011 — отстой и выбытие подвижного состава](13-wagon-storage-disposal-contract-group.md) — Accepted (Согласовано), ST/SC/DS-01–15.
 
 [CT-005/010/011 — отстой и выбытие подвижного состава](13-wagon-storage-disposal-contract-group.md) — Accepted (Согласовано), ST/SC/DS-01–15.
 [Общая модель договоров CT-001–015](14-unified-contract-model.md) — Draft (Черновик), UM-01–15.
+
+[Общая модель CT-001–015](14-unified-contract-model.md) — Accepted (Согласовано), UM-01–15.
+[Матрица применимости](15-unified-model-applicability.md) — Draft (Черновик), AM-01–15.
