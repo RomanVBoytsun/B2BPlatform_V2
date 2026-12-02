@@ -24,13 +24,13 @@
     {
       "id": "HF-T04",
       "title": "Классификация ошибок и корректировок",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "HF-T05",
       "title": "Процесс корректировки юридических фактов",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -150,7 +150,7 @@
     ],
     "scope": "Логические области, не отдельные физические хранилища; сохранение истории в пределах применимых правовых оснований и сроков."
   },
-  "next_package": "HF-T04/05: классификация ошибок и процесс корректировки",
+  "next_package": "HF-T06/07: ошибки идентификации стороны и восстановление согласованности проекций",
   "verification_status": "Not Run (Не выполнено)",
   "bitemporal_history": {
     "status": "Approved (Согласовано)",
@@ -248,6 +248,65 @@
       "JC-404",
       "JC-405",
       "JC-456",
+      "TD-01",
+      "TD-02",
+      "TD-03"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "correction_classification": {
+    "status": "Approved (Согласовано)",
+    "canonical_refs": [
+      "CC-L01",
+      "CC-L02",
+      "CC-L03",
+      "CC-L04",
+      "CC-L05"
+    ],
+    "source": "../05-joining-contract.md",
+    "rule": "Класс определяется характером и фактическими последствиями корректировки; канонические классы не изменены.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "correction_workflow": {
+    "status": "Approved (Согласовано)",
+    "canonical_transition_refs": [
+      "CC-T01",
+      "CC-T02",
+      "CC-T03",
+      "CC-T04",
+      "CC-T05",
+      "CC-T06",
+      "CC-T07",
+      "CC-T08",
+      "CC-T09",
+      "CC-T10",
+      "CC-T11",
+      "CC-T12",
+      "CC-T13"
+    ],
+    "canonical_criteria_refs": [
+      "CC-V01",
+      "CC-V02",
+      "CC-V03",
+      "CC-V04",
+      "CC-V05",
+      "CC-V06",
+      "CC-V07",
+      "CC-V08",
+      "CC-V09",
+      "CC-V10",
+      "CC-V11",
+      "CC-V12",
+      "CC-V13",
+      "CC-V14",
+      "CC-V15",
+      "CC-V16",
+      "CC-V17",
+      "CC-V18"
+    ],
+    "diagram": "td-07-correction-workflow.svg",
+    "source_refs": [
+      "JC-241–JC-270",
       "TD-01",
       "TD-02",
       "TD-03"
