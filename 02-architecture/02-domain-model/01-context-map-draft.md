@@ -117,4 +117,6 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 [RA-01–15](28-requirement-uc-audit.md) — Accepted (Согласовано).
 
-[UA и профильные UC](29-uc-registry-review.md) — Draft (Черновик).
+[UA и профильные UC](29-uc-registry-review.md) — Accepted (Согласовано), концептуально.
+
+[UP-01–15](33-uc-passport-review.md) — Draft (Черновик), 76 паспортов.

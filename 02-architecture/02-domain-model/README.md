@@ -157,4 +157,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [RA-01–15](28-requirement-uc-audit.md) — Accepted (Согласовано).
 
-[Реестр UA и профильных UC](29-uc-registry-review.md) — Draft (Черновик).
+[Реестр UA и профильных UC](29-uc-registry-review.md) — Accepted (Согласовано), концептуально.
+
+[Паспорта UC UP-01–15](33-uc-passport-review.md) — Draft (Черновик).

@@ -1,6 +1,6 @@
 {
   "base_sha": "594b36deff280747bf57f60368a3283bcd20c325",
-  "status": "Draft",
+  "status": "Accepted (Согласовано) — концептуальный реестр",
   "original": [
     {
       "id": "UC-01",
@@ -22,7 +22,8 @@
         "TRM-001-13",
         "TRM-001-15"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-02",
@@ -44,7 +45,8 @@
         "TRM-001-13",
         "TRM-001-15"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-03",
@@ -56,7 +58,8 @@
       "existing_trm": [
         "TRM-001-02"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-04",
@@ -66,7 +69,8 @@
       "exception": "Спорная идентичность — сверка",
       "existing_jc_count": 20,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-05",
@@ -76,7 +80,8 @@
       "exception": "Признак не заменяет Grant",
       "existing_jc_count": 20,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-06",
@@ -86,7 +91,8 @@
       "exception": "Превышение scope — отказ",
       "existing_jc_count": 8,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-07",
@@ -98,7 +104,8 @@
       "existing_trm": [
         "TRM-001-05"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-08",
@@ -110,7 +117,8 @@
       "existing_trm": [
         "TRM-001-05"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-09",
@@ -120,7 +128,8 @@
       "exception": "Частичный сбой списка и снятая публикация — по E.1/D.7",
       "existing_jc_count": 0,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-10",
@@ -132,7 +141,8 @@
       "existing_trm": [
         "TRM-001-05"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-11",
@@ -142,7 +152,8 @@
       "exception": "Подмена tenant_id/IDOR — отказ без утечки",
       "existing_jc_count": 5,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-12",
@@ -152,7 +163,8 @@
       "exception": "Нет необходимого основания — не продолжать соответствующую обработку",
       "existing_jc_count": 0,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-13",
@@ -165,7 +177,8 @@
         "TRM-001-11",
         "TRM-001-13"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-14",
@@ -175,7 +188,8 @@
       "exception": "Старые зависимые полномочия отозвать по применимости",
       "existing_jc_count": 8,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-15",
@@ -185,7 +199,8 @@
       "exception": "Конфликт версии и отзыв перед записью — отказ",
       "existing_jc_count": 1,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-16",
@@ -195,7 +210,8 @@
       "exception": "Не создавать двух действующих администраторов",
       "existing_jc_count": 25,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-17",
@@ -208,7 +224,8 @@
         "TRM-001-04",
         "TRM-001-05"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-18",
@@ -226,7 +243,8 @@
         "TRM-001-13",
         "TRM-001-15"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-19",
@@ -238,7 +256,8 @@
       "existing_trm": [
         "TRM-001-12"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-20",
@@ -250,7 +269,8 @@
       "existing_trm": [
         "TRM-001-12"
       ],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-21",
@@ -260,7 +280,8 @@
       "exception": "Черновик скрыт; contract_id сохраняется",
       "existing_jc_count": 0,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-22",
@@ -270,7 +291,8 @@
       "exception": "Новый запрос старой версии запрещён независимо от TTL",
       "existing_jc_count": 0,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     },
     {
       "id": "UC-23",
@@ -280,7 +302,8 @@
       "exception": "Старые Grant не переносятся",
       "existing_jc_count": 0,
       "existing_trm": [],
-      "status": "Partially Mapped (Частично сопоставлено)"
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
     }
   ],
   "existing_ct014": [
@@ -408,7 +431,7 @@
         "TRM-002-07"
       ],
       "criterion": "Заказ по действующей позиции; повтор не создаёт второй заказ",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -427,7 +450,7 @@
         "TRM-002-13"
       ],
       "criterion": "Внешний факт с источником; поздний факт сохраняется",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -444,7 +467,7 @@
         "TRM-002-10"
       ],
       "criterion": "Прибытие не равно приёмке; расчёт по основанию",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -461,7 +484,7 @@
         "TRM-003-07"
       ],
       "criterion": "Территория, направление и условия подтверждены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -482,7 +505,7 @@
         "TRM-003-13"
       ],
       "criterion": "Повтор документа не создаёт второй факт",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -499,7 +522,7 @@
         "TRM-003-10"
       ],
       "criterion": "Валюта и принятый объём по договору",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -516,7 +539,7 @@
         "TRM-004-07"
       ],
       "criterion": "Право и совместимость посещения проверены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -535,7 +558,7 @@
         "TRM-004-12"
       ],
       "criterion": "Дополнительный объём только по основанию",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -554,7 +577,7 @@
         "TRM-004-09"
       ],
       "criterion": "Выпуск не равен юридической приёмке",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -573,7 +596,7 @@
         "TRM-004-13"
       ],
       "criterion": "Повтор результата не создаёт начисление",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -592,7 +615,7 @@
         "TRM-005-13"
       ],
       "criterion": "Конкурирующие резервы не превышают подтверждённую ёмкость",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -609,7 +632,7 @@
         "TRM-005-12"
       ],
       "criterion": "Резерв переходит в факт без двойного потребления",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -628,7 +651,7 @@
         "TRM-005-10"
       ],
       "criterion": "Факт выезда не равен приёмке; период и ставка подтверждены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -645,7 +668,7 @@
         "TRM-006-07"
       ],
       "criterion": "Право и объект подтверждены, передача не титул автоматически",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -664,7 +687,7 @@
         "TRM-006-10"
       ],
       "criterion": "Версия графика и отдельное основание выкупа",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -683,7 +706,7 @@
         "TRM-006-13"
       ],
       "criterion": "Правовой факт отдельно от оплаты и передачи",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -700,7 +723,7 @@
         "TRM-007-07"
       ],
       "criterion": "Право пользования, состояние и период подтверждены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -719,7 +742,7 @@
         "TRM-007-13"
       ],
       "criterion": "Конфликт интервалов проверяется в авторитетном scope",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -736,7 +759,7 @@
         "TRM-007-10"
       ],
       "criterion": "Возврат, повреждение и расчёт раздельны",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -753,7 +776,7 @@
         "TRM-008-07"
       ],
       "criterion": "Тип обработки и ограничения предыдущего груза подтверждены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -772,7 +795,7 @@
         "TRM-008-12"
       ],
       "criterion": "Повтор обработки не равен новому начислению",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -791,7 +814,7 @@
         "TRM-008-13"
       ],
       "criterion": "Качество не заменяет юридическое решение",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -810,7 +833,7 @@
         "TRM-009-13"
       ],
       "criterion": "Конфликт титула блокирует операцию",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -829,7 +852,7 @@
         "TRM-009-10"
       ],
       "criterion": "Оплата не доказывает переход собственности",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -848,7 +871,7 @@
         "TRM-009-12"
       ],
       "criterion": "Юридическое основание и даты проверены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -867,7 +890,7 @@
         "TRM-010-07"
       ],
       "criterion": "Происхождение и право на партию подтверждены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -886,7 +909,7 @@
         "TRM-010-13"
       ],
       "criterion": "Повтор взвешивания не увеличивает массу автоматически",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -905,7 +928,7 @@
         "TRM-010-12"
       ],
       "criterion": "Титул и принятая масса подтверждены отдельно",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -922,7 +945,7 @@
         "TRM-011-06"
       ],
       "criterion": "Без применимого основания работы не начинаются",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -941,7 +964,7 @@
         "TRM-011-13"
       ],
       "criterion": "Повтор этапа не создаёт новый факт",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -960,7 +983,7 @@
         "TRM-011-12"
       ],
       "criterion": "Происхождение и титул материалов отдельно от подряда",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -979,7 +1002,7 @@
         "TRM-012-13"
       ],
       "criterion": "Право и совместимость назначения проверены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -998,7 +1021,7 @@
         "TRM-012-12"
       ],
       "criterion": "История назначений сохранена",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1015,7 +1038,7 @@
         "TRM-012-10"
       ],
       "criterion": "Освобождение не равно приёмке",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1034,7 +1057,7 @@
         "TRM-013-07"
       ],
       "criterion": "Право сдачи и отсутствие несовместимого резерва",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1053,7 +1076,7 @@
         "TRM-013-13"
       ],
       "criterion": "Изменение периода и состояние подтверждены",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1070,7 +1093,7 @@
         "TRM-013-10"
       ],
       "criterion": "Повтор передачи не создаёт второй расчёт",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1095,7 +1118,7 @@
         "TRM-015-11"
       ],
       "criterion": "Конфигурация, база и договорная связь различаются",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1120,7 +1143,7 @@
         "TRM-015-13"
       ],
       "criterion": "При неизвестном эффекте сверка до повтора; откат отдельно",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1145,7 +1168,7 @@
         "TRM-015-07"
       ],
       "criterion": "Вне позиции отдельное основание",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     },
     {
@@ -1170,7 +1193,7 @@
         "TRM-015-10"
       ],
       "criterion": "Установка не равна приёмке; начисление идемпотентно",
-      "status": "Draft (Черновик)",
+      "status": "Accepted (Согласовано) — кандидат UC",
       "verification": "Not Run (Не выполнено)"
     }
   ],

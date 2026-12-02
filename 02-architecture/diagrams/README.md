@@ -427,4 +427,4 @@
 
 - [c4-owner-business-delta.svg](c4-owner-business-delta.svg) — авторский обзор согласованного C4 delta, модель Draft (Черновик), не экспорт DSL.
 
-- [uc-registry-scope.svg](uc-registry-scope.svg) — структура исходных и профильных UC, Draft (Черновик).
+- [uc-registry-scope.svg](uc-registry-scope.svg) — структура исходных и профильных UC, Accepted (Согласовано), концептуально.
