@@ -30,23 +30,28 @@ def main():
     parser.add_argument("--edge")
     parser.add_argument("--output", type=Path, default=Path("svg-visual-audit"))
     parser.add_argument("--start", type=int, default=1)
-    parser.add_argument("--limit", type=int, default=109)
+    parser.add_argument("--limit", type=int)
+    parser.add_argument("--scope", choices=("original", "traceability", "all"), default="original")
     args = parser.parse_args()
-    if args.start < 1 or args.limit < 1:
+    if args.start < 1 or (args.limit is not None and args.limit < 1):
         parser.error("--start and --limit must be positive")
     edge = edge_path(args.edge)
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     records = json.loads(REGISTRY.read_text(encoding="utf-8"))["records"]
+    extra = BASE / "joining-contract-traceability/image-review.json"
+    if args.scope != "original":
+        extended = json.loads(extra.read_text(encoding="utf-8"))["records"]
+        records = extended if args.scope == "traceability" else records + extended
     results = []
     with tempfile.TemporaryDirectory(prefix="ct001-edge-") as temp:
         temp = Path(temp)
-        for index, rec in enumerate(records[args.start-1:args.start-1+args.limit], args.start):
+        for index, rec in enumerate(records[args.start-1:None if args.limit is None else args.start-1+args.limit], args.start):
             path = (BASE / rec["image"]).resolve()
             item = {"index": index, "image": rec["image"], "blob": rec["blob"], "errors": [], "visual": "Not Run (Не выполнено)"}
             png = output / (path.stem + ".png")
             try:
-                if not path.is_relative_to((BASE.parent / "diagrams").resolve()):
+                if not (path.is_relative_to((BASE.parent / "diagrams").resolve()) or path.parent == (BASE / "joining-contract-traceability").resolve()):
                     raise ValueError("Path outside diagrams directory")
                 check = inspect(path, rec["blob"])
                 if check["errors"]:

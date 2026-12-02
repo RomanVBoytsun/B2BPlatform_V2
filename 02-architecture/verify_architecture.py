@@ -19,6 +19,7 @@ sys.path.insert(0, str(DOMAIN))
 from verify_joining_images import inspect
 from verify_md_json import audit_md_json
 from verify_navigation import audit_navigation
+from verify_traceability_images import audit_traceability_images
 
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
@@ -169,20 +170,29 @@ def main():
             "scope":"CT-001 image registry and repository Markdown local links; no visual or semantic approval"}
     try:
         report["images"]=audit_images()
+        report["traceability_images"]=audit_traceability_images(DOMAIN)
         report["links"]=audit_links()
         report["md_json"]=audit_md_json(ROOT)
         files=[ROOT/p for p in git("ls-files","-z").decode("utf-8").split("\0") if p.lower().endswith(".md") and (ROOT/p).is_file()]
         report["navigation"]=audit_navigation(ROOT,files,markdown)
-        report["passed"]=not(report["dirty"] or report["images"]["failed"] or report["images"]["errors"] or report["links"]["errors"] or report["md_json"]["errors"])
+        report["passed"]=not(report["dirty"] or report["images"]["failed"] or report["images"]["errors"] or report["links"]["errors"] or report["md_json"]["errors"] or report["traceability_images"]["failed"] or report["traceability_images"]["errors"])
     except (OSError,ValueError,KeyError,TypeError,ET.ParseError,subprocess.CalledProcessError) as exc:
         report.update(passed=False,fatal=str(exc))
     args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(json.dumps({k:v for k,v in report.items() if k not in ("images","links","navigation")},ensure_ascii=False))
+    print(json.dumps({k:v for k,v in report.items() if k not in ("images","links","navigation","traceability_images")},ensure_ascii=False))
     if "images" in report:
         print("Images:",report["images"]["passed"],"/",report["images"]["total"])
         for error in report["images"]["errors"]:
             print("Image registry error:",error)
         print("Image warnings:",sum(len(x["warnings"]) for x in report["images"]["results"]))
+    if "traceability_images" in report:
+        ext=report["traceability_images"]
+        print("Traceability SVG:",ext["passed"],"/",ext["total"],"warnings:",ext["warnings"])
+        for item in ext["results"]:
+            if item["errors"] or item["warnings"]:
+                print("Traceability SVG finding:",json.dumps(item,ensure_ascii=False))
+        for error in ext["errors"]:
+            print("Traceability SVG registry error:",error)
     if "links" in report:
         print("Local links:",report["links"]["local_links"],"errors:",len(report["links"]["errors"]),"warnings:",len(report["links"]["warnings"]))
     if "navigation" in report:
