@@ -7966,7 +7966,9 @@
       "formatting": "Review (На рассмотрении)",
       "visual": "Passed (Пройдено)",
       "findings": [],
-      "rule_references": [],
+      "rule_references": [
+        "JC-301–317; SC-01–SC-03"
+      ],
       "status_labels": [
         "CT-001 × Tenant Lifecycle — 48 базовых сочетаний",
         "None",
@@ -8080,10 +8082,12 @@
       },
       "visual_check": {
         "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
+        "png_blob": "e3a9929229718a50c9734eb9ed1020bf659dcd17",
+        "png_path": "../diagrams/png/joining-state-compatibility-matrix.png",
+        "source_commit": "7d22a88eae0f1dcdc5c4f1568aabcfc124f559f8",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-state-compatibility-matrix.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -8095,6 +8099,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-state-compatibility-matrix.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
+        "png_blob": "e3a9929229718a50c9734eb9ed1020bf659dcd17",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все 48 ячеек D1 × D3 совпадают с таблицей. Переходное сочетание требует допустимого процесса; D2/D4 и доступ проверяются отдельно. Применяется с оговорками нормативного текста об актуальном основании."
       }
     },
     {
@@ -8106,7 +8128,9 @@
       "formatting": "Review (На рассмотрении)",
       "visual": "Passed (Пройдено)",
       "findings": [],
-      "rule_references": [],
+      "rule_references": [
+        "JC-318–321"
+      ],
       "status_labels": [
         "Совместимость процессов — конфликтующие действия",
         "Подключение",
@@ -8208,10 +8232,12 @@
       },
       "visual_check": {
         "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
+        "png_blob": "a3047e3a18aab00e38de5439facb16495d9a5e5a",
+        "png_path": "../diagrams/png/joining-state-process-matrix.png",
+        "source_commit": "7d22a88eae0f1dcdc5c4f1568aabcfc124f559f8",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-state-process-matrix.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -8223,6 +8249,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-state-process-matrix.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
+        "png_blob": "a3047e3a18aab00e38de5439facb16495d9a5e5a",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все 49 ячеек совпадают с нормативной матрицей. Запрет касается конфликтующего исполнения, не независимой подготовки; защитные действия не откладываются."
       }
     },
     {
@@ -8323,7 +8367,9 @@
       "findings": [
         "Шесть логических этапов соответствуют тексту; выявление расхождения подразумевается проверкой инвариантов, защитные действия предшествуют плану; запрет произвольного изменения состояний указан."
       ],
-      "rule_references": [],
+      "rule_references": [
+        "JC-322–330"
+      ],
       "status_labels": [
         "State Reconciliation — сверка и урегулирование",
         "State Observation",
@@ -8367,10 +8413,12 @@
       },
       "visual_check": {
         "blob": "275c85b700355fec93bbed01a9df87260db90797",
+        "png_blob": "78d74a02beeb65ba436a01e85cb2719d39954093",
+        "png_path": "../diagrams/png/joining-state-reconciliation.png",
+        "source_commit": "7d22a88eae0f1dcdc5c4f1568aabcfc124f559f8",
+        "source": "Повторный просмотр фактического PNG из GitHub",
         "result": "Passed (Пройдено)",
-        "source": "PNG из GitHub, коммит 417f75b",
-        "png_path": "02-architecture/diagrams/png/joining-state-reconciliation.png",
-        "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+        "scope": "Читаемость, геометрия, двуязычные статусы, направления и ветвления при наличии.",
         "findings": []
       },
       "automated_validation": {
@@ -8382,6 +8430,24 @@
           "Visual evidence missing PNG blob binding"
         ],
         "result": "Passed (Пройдено)"
+      },
+      "visual_check_history": [
+        {
+          "blob": "275c85b700355fec93bbed01a9df87260db90797",
+          "result": "Passed (Пройдено)",
+          "source": "PNG из GitHub, коммит 417f75b",
+          "png_path": "02-architecture/diagrams/png/joining-state-reconciliation.png",
+          "scope": "Детальный визуальный просмотр; актуальная привязка SVG/PNG по контрольным суммам ещё не подтверждена.",
+          "findings": []
+        }
+      ],
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "275c85b700355fec93bbed01a9df87260db90797",
+        "png_blob": "78d74a02beeb65ba436a01e85cb2719d39954093",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Авторитетные сведения, инварианты, необходимые защитные действия, специализированная операция, проверка и аудит. Концептуальная последовательность; защитные действия и независимое подтверждение применяются по необходимости и обязательным правилам, а не при каждом расхождении."
       }
     },
     {
@@ -10739,7 +10805,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Повторная визуальная проверка 9 PNG без исторической привязки; нормативная сверка 51 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Повторная визуальная проверка 6 PNG без исторической привязки; нормативная сверка 48 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
@@ -10752,8 +10818,8 @@
     "additional_corrections_total": 8,
     "additional_corrections_implemented": 8,
     "additional_retest_passed": 8,
-    "visual_png_binding_confirmed": 100,
-    "visual_png_binding_pending": 9
+    "visual_png_binding_confirmed": 103,
+    "visual_png_binding_pending": 6
   },
   "automated_validation": {
     "commit": "1ecd329cc2d614a2179acafc6b4bdf88ce544542",
