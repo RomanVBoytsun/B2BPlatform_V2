@@ -36,13 +36,13 @@
     {
       "id": "TX-T06",
       "title": "Межконтекстная согласованность",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "TX-T07",
       "title": "Частичные сбои и компенсации",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -89,7 +89,7 @@
     ]
   },
   "source_audit": "transaction-audit.json",
-  "next_package": "TX-T06/07: межконтекстная согласованность, частичные сбои и компенсации",
+  "next_package": "TX-T08/09: защищённая запись, отзыв доступа и техническая приёмка",
   "verification_status": "Not Run (Не выполнено)",
   "atomic_replacement": {
     "status": "Approved (Согласовано)",
@@ -288,5 +288,118 @@
       "ET-05"
     ],
     "verification_status": "Not Run (Не выполнено)"
+  },
+  "cross_context_consistency": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TX-E01",
+        "criterion": "Публикация только зафиксированных фактов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E02",
+        "criterion": "Устойчивое хранение обязательства публикации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E03",
+        "criterion": "Сохранение event_id при повторной доставке",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E04",
+        "criterion": "Дедупликация на стороне получателя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E05",
+        "criterion": "Подтверждение обработки после устойчивой фиксации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E06",
+        "criterion": "Проверка версии и принадлежности события",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E07",
+        "criterion": "Запрет обхода CRIT/SOD при Replay",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-03-outbox-inbox.svg",
+    "source_refs": [
+      "TX-14",
+      "TX-15",
+      "TX-16",
+      "TX-18",
+      "ET-01",
+      "ET-02",
+      "ET-03",
+      "ET-04",
+      "ET-05"
+    ],
+    "scope": "Логические механизмы Outbox/Inbox, не утверждение брокера или физической схемы"
+  },
+  "partial_failures": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "TX-F01",
+        "situation": "Сбой до commit",
+        "reaction": "Откат локальной транзакции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F02",
+        "situation": "Сбой публикации после commit",
+        "reaction": "Повтор публикации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F03",
+        "situation": "Сбой получателя",
+        "reaction": "Повтор обработки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F04",
+        "situation": "Неизвестный результат внешней операции",
+        "reaction": "ReconciliationRequired (Требуется сверка)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F05",
+        "situation": "Частично выполненный процесс",
+        "reaction": "Контролируемое продолжение или компенсация",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F06",
+        "situation": "Необратимое действие",
+        "reaction": "Сверка последствий и отдельное решение",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F07",
+        "situation": "Сбой компенсации",
+        "reaction": "Сохранение истории и урегулирование",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "TX-02",
+      "TX-06",
+      "TX-08",
+      "TX-09",
+      "TX-10",
+      "TX-12",
+      "TX-14",
+      "LT-01",
+      "LT-04",
+      "ET-01",
+      "ET-02"
+    ]
   }
 }
