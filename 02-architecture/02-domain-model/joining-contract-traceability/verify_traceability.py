@@ -26,6 +26,8 @@ def refs(items): return "; ".join(f"[{v.split('#')[-1]}]({v.split('#')[0]})" for
 def vals(items): return "; ".join(items) if items else "—"
 md = """# Трассируемость CT-001
 
+Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
+
 Сформировано из [traceability.json](traceability.json). Индивидуальные записи JC-01–JC-510 заполнены; полнота прямого покрытия и выполнение проверок оцениваются отдельно.
 
 ## Сводка групп
@@ -52,6 +54,7 @@ for r in records:
             reverse.setdefault(ref, set()).add(r["rule_id"])
 rev = "# Обратная трассируемость CT-001\n\nСформировано из traceability.json. Связи не подтверждают выполнение проверок.\n\n| Источник / сценарий / PoC / ADR | Количество JC | Правила |\n|---|---:|---|\n"
 rev += "\n".join(f"| {k} | {len(v)} | {', '.join(sorted(v, key=lambda x: int(x.split('-')[1])))} |" for k, v in sorted(reverse.items())) + "\n"
+rev += "\n[К оглавлению](README.md)\n"
 rev_target = root / "reverse-traceability.md"
 if "--generate" in sys.argv:
     rev_target.write_text(rev, encoding="utf-8")
