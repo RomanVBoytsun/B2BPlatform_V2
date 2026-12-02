@@ -43,7 +43,7 @@
     {
       "id": "FN-07",
       "title": "Итоговая матрица готовности и допуска",
-      "status": "In Progress (В работе)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -221,7 +221,7 @@
       "current_linked_count": 74
     }
   },
-  "next_package": "FN-07: итоговая матрица готовности и допуска",
+  "next_package": "TD-01: юридические факты и доказательства; параллельно завершение FN-06",
   "technical_admission": "Not Confirmed (Не подтверждено)",
   "diagram": "final-audit-readiness.svg",
   "final_ctv_checks": [
@@ -742,5 +742,70 @@
     },
     "visual_review": "Pending (Ожидает выполнения)",
     "link_review": "Incomplete (Не завершено)"
+  },
+  "final_readiness": {
+    "status": "Approved (Согласовано)",
+    "scope": "Концептуальная проработка, не технический допуск",
+    "matrix": [
+      {
+        "area": "510 архитектурных правил",
+        "status": "Accepted (Согласовано)"
+      },
+      {
+        "area": "74 группы CT-V",
+        "status": "Structurally Mapped (Структурно сопоставлено)"
+      },
+      {
+        "area": "DDD-паспорт",
+        "status": "Draft (Черновик)"
+      },
+      {
+        "area": "12 технических решений",
+        "status": "Open (Открыто)"
+      },
+      {
+        "area": "95 сценариев PoC",
+        "status": "Not Run (Не выполнено)"
+      },
+      {
+        "area": "CI и визуальный контроль",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "area": "Технический допуск",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ],
+    "checks": [
+      {
+        "id": "FN-07.01",
+        "criterion": "Завершить концептуальную проработку AUD-24",
+        "status": "Approved (Согласовано)"
+      },
+      {
+        "id": "FN-07.02",
+        "criterion": "Сохранить открытыми технические решения и OQ-CT-02",
+        "status": "Approved (Согласовано)"
+      },
+      {
+        "id": "FN-07.03",
+        "criterion": "Перейти к технической детализации TD-01",
+        "status": "Approved (Согласовано)"
+      },
+      {
+        "id": "FN-07.04",
+        "criterion": "Завершить контроль целостности документации до документального закрытия аудита",
+        "status": "Approved (Согласовано)"
+      }
+    ],
+    "diagram": "final-audit-admission.svg"
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "directions_approved": 7,
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)",
+    "link_review": "Incomplete (Не завершено)",
+    "technical_admission": "Not Confirmed (Не подтверждено)"
   }
 }
