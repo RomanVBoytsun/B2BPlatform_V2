@@ -121,4 +121,4 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 [UP-01–15](33-uc-passport-review.md) — Accepted (Согласовано), концептуально.
 
-[AH](34-uc-appendix-audit.md) — Draft (Черновик).
+[AH](34-uc-appendix-audit.md) — Accepted (Согласовано), первичная сверка.
