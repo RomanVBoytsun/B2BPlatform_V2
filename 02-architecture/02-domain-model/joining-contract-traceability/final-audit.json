@@ -996,14 +996,14 @@
         },
         {
           "id": "FIN-05.03",
-          "title": "Проверка 71 SVG в разделе трассируемости",
-          "status": "Passed (Пройдено)",
+          "title": "Проверка расширенного реестра 74 SVG",
+          "status": "In Progress (В работе)",
           "scope": "Структурный контроль; рендеринг и визуальная проверка отдельно"
         },
         {
           "id": "FIN-05.04",
-          "title": "Определение применимости остальных 121 SVG",
-          "status": "Pending (Ожидает выполнения)"
+          "title": "Определение применимости остальных 118 SVG",
+          "status": "In Progress (В работе)"
         },
         {
           "id": "FIN-05.05",
@@ -1023,8 +1023,10 @@
         "registry_svg": 109,
         "registry_visual_blob_matches": 109,
         "traceability_svg": 71,
-        "other_unregistered_svg": 121,
-        "ci_run": 46865729965
+        "other_unregistered_svg": 118,
+        "ci_run": 46865729965,
+        "additional_shared_svg": 3,
+        "extended_svg": 74
       },
       "scope": "Ранее зарегистрированные визуальные доказательства подтверждены совпадением SVG/PNG blob SHA; новый визуальный просмотр не выполнен.",
       "structural_evidence": {
@@ -1034,6 +1036,16 @@
         "total": 71,
         "passed": 71,
         "warnings": 0
+      },
+      "render_evidence": {
+        "commit": "46d1e063551c0f108a461dd463fac36306e3bf19",
+        "run_id": 46866565103,
+        "artifact_id": 15596615851,
+        "total": 71,
+        "rendered": 71,
+        "failed": 0,
+        "status": "Rendered (Визуализировано)",
+        "scope": "Предыдущие 71 SVG; не визуальное подтверждение"
       }
     }
   }

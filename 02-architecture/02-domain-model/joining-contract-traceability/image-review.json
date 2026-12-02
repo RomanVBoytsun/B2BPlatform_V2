@@ -499,6 +499,30 @@
       "visual_status": "Not Run (Не выполнено)",
       "semantic_status": "Not Run (Не выполнено)",
       "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "../diagrams/joining-deletion-execution-boundary.svg",
+      "blob": "ff192529c6d75f710315b79ee9349d0dee5b193c",
+      "source": "joining-contract-traceability/td-06-deletion.md",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "../diagrams/joining-event-transaction-boundaries.svg",
+      "blob": "d55140c78c83b6f90700fa92dd9962a60f382f3e",
+      "source": "joining-contract-traceability/td-08-domain-events.md",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "../diagrams/joining-write-revocation-transaction.svg",
+      "blob": "bf2c2711d7d33b71f02de40f5233188e70f24498",
+      "source": "joining-contract-traceability/td-04-access-revocation.md",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
     }
   ],
   "structural_evidence": {
@@ -508,5 +532,15 @@
     "total": 71,
     "passed": 71,
     "warnings": 0
+  },
+  "render_evidence": {
+    "commit": "46d1e063551c0f108a461dd463fac36306e3bf19",
+    "run_id": 46866565103,
+    "artifact_id": 15596615851,
+    "total": 71,
+    "rendered": 71,
+    "failed": 0,
+    "status": "Rendered (Визуализировано)",
+    "scope": "Предыдущие 71 SVG; не визуальное подтверждение"
   }
 }

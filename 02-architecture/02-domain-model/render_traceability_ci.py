@@ -26,7 +26,7 @@ def main():
         item = {"image": record["image"], "svg_blob": record["blob"], "errors": [],
                 "visual_status": "Not Run (Не выполнено)"}
         try:
-            if path.parent != directory or path.suffix != ".svg":
+            if path.parent not in (directory, (BASE.parent / "diagrams").resolve()) or path.suffix != ".svg":
                 raise ValueError("Invalid source path")
             checked = inspect(path, record["blob"])
             if checked["errors"]:
