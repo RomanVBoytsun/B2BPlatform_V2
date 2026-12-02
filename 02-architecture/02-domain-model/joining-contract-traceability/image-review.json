@@ -68,10 +68,11 @@
     },
     {
       "image": "joining-contract-traceability/final-audit-td-completion.svg",
-      "blob": "154e8bb6847dba68c083ecde22157e1f2a7cebbb",
+      "blob": "7b3b94f3252acf7029e42fd8676d1d46ea09f75b",
       "visual_status": "Not Run (Не выполнено)",
       "semantic_status": "Not Run (Не выполнено)",
-      "render_status": "Not Run (Не выполнено)"
+      "render_status": "Not Run (Не выполнено)",
+      "previous_blob": "154e8bb6847dba68c083ecde22157e1f2a7cebbb"
     },
     {
       "image": "joining-contract-traceability/final-audit-td-waves.svg",
@@ -243,10 +244,11 @@
     },
     {
       "image": "joining-contract-traceability/td-05-retry-reconciliation.svg",
-      "blob": "bab39931079102567f27b1109f9a53c929f5f26a",
+      "blob": "86c46b2731a83b818bb0c7e4dff8ef5278277b36",
       "visual_status": "Not Run (Не выполнено)",
       "semantic_status": "Not Run (Не выполнено)",
-      "render_status": "Not Run (Не выполнено)"
+      "render_status": "Not Run (Не выполнено)",
+      "previous_blob": "bab39931079102567f27b1109f9a53c929f5f26a"
     },
     {
       "image": "joining-contract-traceability/td-05-tenant-lifecycle.svg",
@@ -306,10 +308,11 @@
     },
     {
       "image": "joining-contract-traceability/td-07-correction-workflow.svg",
-      "blob": "d50f9c799478a1b618a9691e4519ba9582a9c9fb",
+      "blob": "90f89443494330ca6d390f18c690358bab8c9807",
       "visual_status": "Not Run (Не выполнено)",
       "semantic_status": "Not Run (Не выполнено)",
-      "render_status": "Not Run (Не выполнено)"
+      "render_status": "Not Run (Не выполнено)",
+      "previous_blob": "d50f9c799478a1b618a9691e4519ba9582a9c9fb"
     },
     {
       "image": "joining-contract-traceability/td-07-history-model.svg",
@@ -534,6 +537,15 @@
     "warnings": 0
   },
   "render_evidence": {
+    "commit": "9717a3f40a24c629796f58b9051ba7012d2bc084",
+    "run_id": 46866936498,
+    "artifact_id": 15595913464,
+    "total": 74,
+    "rendered": 74,
+    "failed": 0,
+    "scope": "Историческое доказательство до исправлений IMG-08–10"
+  },
+  "previous_render_evidence": {
     "commit": "46d1e063551c0f108a461dd463fac36306e3bf19",
     "run_id": 46866565103,
     "artifact_id": 15596615851,
@@ -542,5 +554,16 @@
     "failed": 0,
     "status": "Rendered (Визуализировано)",
     "scope": "Предыдущие 71 SVG; не визуальное подтверждение"
+  },
+  "review_progress": {
+    "overview_reviewed": 53,
+    "without_visible_findings": 50,
+    "corrections_applied": [
+      "IMG-08",
+      "IMG-09",
+      "IMG-10"
+    ],
+    "remaining_overview": 21,
+    "scope": "Обзорный просмотр; полный визуальный контроль не завершён"
   }
 }
