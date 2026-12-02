@@ -365,3 +365,5 @@
 - [ct-014-financial-document-flow.svg](ct-014-financial-document-flow.svg) — принятый объём, расчёт, акт/счёт, оплата и корректировки.
 
 - [ct-014-ddd-responsibilities.svg](ct-014-ddd-responsibilities.svg) — согласованные логические области CT-014, не C4.
+
+- [ct-014-ddd-aggregates.svg](ct-014-ddd-aggregates.svg) — десять согласованных кандидатов агрегатов и их владельцы, не схема микросервисов.
