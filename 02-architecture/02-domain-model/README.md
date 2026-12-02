@@ -168,3 +168,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [RV — 60 критериев](36-rv-acceptance-criteria.md) — Accepted (Согласовано), проверки Not Run (Не выполнено).
 
 [EV-01–15 — доказательная база](37-ev-evidence-plan.md) — Accepted (Согласовано), исполнение открыто.
+
+[FND — реестр несоответствий](38-fnd-register.md) — Accepted (Согласовано); [первичные результаты EV](39-ev-initial-results.md).
