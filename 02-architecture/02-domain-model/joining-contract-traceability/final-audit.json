@@ -853,7 +853,7 @@
       {
         "id": "FIN-06",
         "title": "Актуализация ADR, PoC и открытых вопросов",
-        "status": "Pending (Ожидает выполнения)"
+        "status": "In Progress (В работе)"
       },
       {
         "id": "FIN-07",
@@ -1084,6 +1084,41 @@
         "full_semantic_status": "In Progress (В работе)",
         "ci_run": 46870412987
       }
+    },
+    "technical_readiness_review": {
+      "baseline_commit": "7313291b22995d37ddbcad6df8a5bd21eaa16ba0",
+      "scope": "Проверка зарегистрированных статусов, ответственных, доказательств и кандидатных идентификаторов; не поиск доказательств вне реестров и не техническая приёмка.",
+      "td": {
+        "total": 12,
+        "open": 12,
+        "responsible_assigned": 0,
+        "evidence_records": 0
+      },
+      "poc": {
+        "total": 8,
+        "scenarios": 95,
+        "not_run": 95,
+        "responsible_assigned": 0,
+        "scenario_evidence": 0
+      },
+      "adr": {
+        "roadmap_count": 21,
+        "status": "Draft (Черновик)",
+        "partial_decision": "Owner Business вариант Б уточняет ADR-001/008 без утверждения остальных деталей"
+      },
+      "invalid_candidate_references": [],
+      "component_gates": {
+        "total": 9,
+        "confirmed": 0
+      },
+      "open_question": "OQ-CT-02 — In Progress (В работе)",
+      "ci": [
+        {
+          "id": 46872096791,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     }
   }
 }
