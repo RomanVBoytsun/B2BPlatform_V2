@@ -369,3 +369,7 @@ AH-A–AH-H и [RV-01–15](../../02-architecture/02-domain-model/35-comprehensi
 ## 03.12.2026 — критерии RV
 
 [60 критериев RV и модель приёмки](../../02-architecture/02-domain-model/36-rv-acceptance-criteria.md) согласованы; доказательства и испытания открыты.
+
+## 03.12.2026 — EV
+
+[EV-01–15 и пять правил исполнения](../../02-architecture/02-domain-model/37-ev-evidence-plan.md) согласованы. CI базового SHA 9c7d48d завершён success; технические испытания не подтверждены.
