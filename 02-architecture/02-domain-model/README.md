@@ -150,3 +150,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [Реестр технических проверок VT](24-ddd-verification-register.md) — Accepted (Согласовано), испытания Not Run (Не выполнено).
 
 [Сквозная трассировка TRM](25-cross-contract-traceability.md) — Draft (Черновик).
+
+[TM-01–15 — проверка трассировки](26-traceability-verification.md) — Draft (Черновик).
