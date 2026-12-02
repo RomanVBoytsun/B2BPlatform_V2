@@ -208,661 +208,857 @@
       "trace_id": "TR-JC-01",
       "rule_id": "JC-01",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-02",
       "rule_id": "JC-02",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-03",
       "rule_id": "JC-03",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-04",
       "rule_id": "JC-04",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-05",
       "rule_id": "JC-05",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-06",
       "rule_id": "JC-06",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§5"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-07",
       "rule_id": "JC-07",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§4",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§5"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-08",
       "rule_id": "JC-08",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§1",
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-17",
+        "UC-18"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-09",
       "rule_id": "JC-09",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-17",
+        "UC-18"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-10",
       "rule_id": "JC-10",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-17",
+        "UC-18"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-11",
       "rule_id": "JC-11",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-17",
+        "UC-18"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-12",
       "rule_id": "JC-12",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-17",
+        "UC-18"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-13",
       "rule_id": "JC-13",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-17",
+        "UC-18"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-14",
       "rule_id": "JC-14",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/02-authority-and-tenant-lifecycle.md#§10",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02",
+        "UC-17",
+        "UC-18"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-15",
       "rule_id": "JC-15",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-16",
       "rule_id": "JC-16",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-17",
       "rule_id": "JC-17",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-18",
       "rule_id": "JC-18",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-19",
       "rule_id": "JC-19",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
-      "verification_methods": [],
+      "verification_methods": [
+        "PoC-2 (критерий B.4; выполнение не подтверждено)"
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-20",
       "rule_id": "JC-20",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
-      "verification_methods": [],
+      "verification_methods": [
+        "PoC-2 (критерий B.4; выполнение не подтверждено)"
+      ],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-21",
       "rule_id": "JC-21",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-22",
       "rule_id": "JC-22",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-23",
       "rule_id": "JC-23",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-24",
       "rule_id": "JC-24",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-25",
       "rule_id": "JC-25",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-26",
       "rule_id": "JC-26",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-27",
       "rule_id": "JC-27",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-28",
       "rule_id": "JC-28",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/01-business-model-and-organization-identity.md#§3",
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-29",
       "rule_id": "JC-29",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-30",
       "rule_id": "JC-30",
       "group_id": "TG-01",
-      "requirement_references": [],
+      "requirement_references": [
+        "../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md#B.1",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#UC-01/02",
+        "../../../01-requirements/04-design-validation-and-acceptance.md#PoC-2"
+      ],
       "decision_references": [],
       "artifact_references": [
         "../05-joining-contract.md"
       ],
-      "scenario_references": [],
+      "scenario_references": [
+        "UC-01/02"
+      ],
       "acceptance_criteria": [],
       "verification_methods": [],
       "poc_references": [],
       "adr_references": [],
       "architecture_status": "Accepted (Согласовано)",
-      "coverage_status": "Unmapped (Не сопоставлено)",
+      "coverage_status": "Partially Mapped (Частично сопоставлено)",
       "verification_status": "Not Run (Не выполнено)",
       "evidence_references": [],
       "verified_version": null,
       "verified_at": null,
-      "responsible": null
+      "responsible": null,
+      "coverage_note": "Предварительная адресная привязка источника и сценария; индивидуальные критерии и доказательства требуют детализации. Не означает Passed."
     },
     {
       "trace_id": "TR-JC-31",

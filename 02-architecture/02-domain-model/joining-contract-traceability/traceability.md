@@ -1,6 +1,6 @@
 # Трассируемость CT-001
 
-Сформировано из [traceability.json](traceability.json). Групповые связи предварительные; индивидуальные записи не сопоставлены.
+Сформировано из [traceability.json](traceability.json). Групповые связи предварительные; индивидуальные записи сопоставляются поэтапно. Частичное сопоставление источника и сценария не означает подтверждённое покрытие или успешную проверку.
 
 | Группа | Правила | Область | Источник-кандидат | UC / сценарии | PoC-кандидат | ADR-кандидат |
 |---|---|---|---|---|---|---|
@@ -27,36 +27,36 @@
 
 | Правило | Группа | Архитектура | Покрытие | Проверка |
 |---|---|---|---|---|
-| JC-01 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-02 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-03 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-04 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-05 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-06 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-07 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-08 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-09 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-10 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-11 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-12 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-13 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-14 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-15 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-16 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-17 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-18 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-19 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-20 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-21 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-22 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-23 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-24 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-25 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-26 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-27 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-28 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-29 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
-| JC-30 | TG-01 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
+| JC-01 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-02 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-03 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-04 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-05 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-06 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-07 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-08 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-09 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-10 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-11 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-12 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-13 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-14 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-15 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-16 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-17 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-18 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-19 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-20 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-21 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-22 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-23 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-24 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-25 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-26 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-27 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-28 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-29 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
+| JC-30 | TG-01 | Accepted (Согласовано) | Partially Mapped (Частично сопоставлено) | Not Run (Не выполнено) |
 | JC-31 | TG-02 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
 | JC-32 | TG-02 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
 | JC-33 | TG-02 | Accepted (Согласовано) | Unmapped (Не сопоставлено) | Not Run (Не выполнено) |
