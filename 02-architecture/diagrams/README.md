@@ -392,3 +392,5 @@
 - [transport-contract-group.svg](transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012; Accepted (Согласовано).
 
 - [wagon-maintenance-contract-group.svg](wagon-maintenance-contract-group.svg) — CT-004/008, самостоятельные услуги и общие инварианты; Draft (Черновик).
+
+- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, самостоятельные договорные основания и общие кандидаты Tenant Business; Draft (Черновик).
