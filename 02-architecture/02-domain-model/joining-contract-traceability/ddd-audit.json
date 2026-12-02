@@ -66,7 +66,7 @@
         "CT-V41",
         "CT-V45"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -76,7 +76,7 @@
         "CT-V46",
         "CT-V49"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "DD-03/04: процессы подключения, реактивации, согласованность состояний и владение данными",
+  "next_package": "DD-05/06: вывод из эксплуатации, архивирование, доменные события и контракты",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -447,6 +447,102 @@
       "jc_refs": "JC-231–232",
       "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.01",
+      "operation": "Первичное подключение",
+      "criterion": "Действующее договорное основание при активации",
+      "jc_refs": "JC-191–194",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.02",
+      "operation": "Реактивация",
+      "criterion": "Сохранение существующего tenant_id",
+      "jc_refs": "JC-91–96",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.03",
+      "operation": "Миграция БД",
+      "criterion": "Проверка версии схемы и целостности",
+      "jc_refs": "JC-98–100",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.04",
+      "operation": "Неуспешная миграция",
+      "criterion": "Восстановление согласованного состояния",
+      "jc_refs": "JC-101–104",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.05",
+      "operation": "Отмена подключения",
+      "criterion": "Самостоятельный жизненный цикл процесса",
+      "jc_refs": "JC-195–202",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.06",
+      "operation": "Отмена реактивации",
+      "criterion": "Сохранение Terminated (Эксплуатация прекращена)",
+      "jc_refs": "JC-216–222",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.07",
+      "operation": "Повторная реактивация",
+      "criterion": "Новый экземпляр процесса",
+      "jc_refs": "JC-236–237",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-03.08",
+      "operation": "Результаты предыдущих операций",
+      "criterion": "Повторное использование после проверки актуальности",
+      "jc_refs": "JC-238–240",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-04.01",
+      "operation": "Владение данными",
+      "criterion": "Один авторитетный владелец каждого факта",
+      "jc_refs": "JC-322–323, JC-502",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-04.02",
+      "operation": "Локальные проекции",
+      "criterion": "Не являются источником истины",
+      "jc_refs": "JC-327, JC-503",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-04.03",
+      "operation": "Расхождения состояний",
+      "criterion": "Контролируемое выявление и урегулирование",
+      "jc_refs": "JC-301–304, JC-309, JC-324–326, JC-329–330",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "DD-04.04",
+      "operation": "Восстановление доступа",
+      "criterion": "Выполнение всех обязательных проверок",
+      "jc_refs": "JC-114, JC-328",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
     }
   ],
   "identity_matrix": [
@@ -480,5 +576,45 @@
       "organization_id": "Сохраняется",
       "tenant_id": "Новый"
     }
+  ],
+  "ownership_matrix": [
+    {
+      "data": "Идентичность организации",
+      "logical_owner": "Organization Registry",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Статус Пользователя",
+      "logical_owner": "Organization Registry",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Договорное основание",
+      "logical_owner": "Joining Contracts",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Состояние тенанта",
+      "logical_owner": "Tenant Lifecycle",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Индивидуальные полномочия",
+      "logical_owner": "Authority & Access",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Критические подтверждения",
+      "logical_owner": "Critical Operations Management",
+      "status": "Candidate (Кандидат)"
+    },
+    {
+      "data": "Защищённый аудит",
+      "logical_owner": "Independent Audit",
+      "status": "Candidate (Кандидат)"
+    }
+  ],
+  "additional_diagrams": [
+    "ddd-audit-consistency.svg"
   ]
 }
