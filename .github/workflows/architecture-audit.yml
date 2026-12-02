@@ -22,6 +22,17 @@ jobs:
           python-version: '3.12'
       - name: Validate architecture artifacts
         run: python 02-architecture/verify_architecture.py --report architecture-audit.json
+      - name: Validate EV structure
+        if: always()
+        run: python 02-architecture/02-domain-model/verify_ev_structure.py --report ev-structure.json
+      - name: Preserve EV structural evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ev-structure
+          path: ev-structure.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Preserve audit evidence
         if: always()
         uses: actions/upload-artifact@v4
