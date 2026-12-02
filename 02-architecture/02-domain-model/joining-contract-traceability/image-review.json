@@ -308,11 +308,11 @@
     },
     {
       "image": "joining-contract-traceability/td-07-correction-workflow.svg",
-      "blob": "ec5830a9bd89cd091d10e327316d0ee822268155",
+      "blob": "15dc81719854f9b7cdb6bbb12ebf3d2e3c19b526",
       "visual_status": "Not Run (Не выполнено)",
       "semantic_status": "Not Run (Не выполнено)",
       "render_status": "Not Run (Не выполнено)",
-      "previous_blob": "90f89443494330ca6d390f18c690358bab8c9807"
+      "previous_blob": "ec5830a9bd89cd091d10e327316d0ee822268155"
     },
     {
       "image": "joining-contract-traceability/td-07-history-model.svg",
@@ -456,10 +456,11 @@
     },
     {
       "image": "joining-contract-traceability/td-11-integration-contracts.svg",
-      "blob": "db1eb507e75028b32cf2d4b9ad59765cb14e2975",
+      "blob": "16d10053835da8119f1866b5e22f814e9fd6d9ce",
       "visual_status": "Not Run (Не выполнено)",
       "semantic_status": "Not Run (Не выполнено)",
-      "render_status": "Not Run (Не выполнено)"
+      "render_status": "Not Run (Не выполнено)",
+      "previous_blob": "db1eb507e75028b32cf2d4b9ad59765cb14e2975"
     },
     {
       "image": "joining-contract-traceability/td-11-integration-failure.svg",
@@ -537,13 +538,14 @@
     "warnings": 0
   },
   "render_evidence": {
-    "commit": "d90be486f82c2ff1418987c88301e10efb585b50",
-    "run_id": 46868163528,
-    "artifact_id": 15597655966,
+    "commit": "f7b435a23e6e9d3b19c06d2f18f911bcb94285c7",
+    "run_id": 46868742412,
+    "artifact_id": 15595743601,
     "total": 74,
     "rendered": 74,
     "failed": 0,
-    "scope": "До повторного исправления IMG-10"
+    "verified_png_sha256": 74,
+    "scope": "До исправлений IMG-11–12"
   },
   "previous_render_evidence": {
     "commit": "46d1e063551c0f108a461dd463fac36306e3bf19",
@@ -556,16 +558,18 @@
     "scope": "Предыдущие 71 SVG; не визуальное подтверждение"
   },
   "review_progress": {
-    "overview_reviewed": 62,
-    "without_open_overview_findings": 61,
-    "remaining_overview": 12,
+    "overview_reviewed": 74,
+    "without_open_overview_findings": 72,
+    "remaining_overview": 0,
     "corrections_retested_passed": [
       "IMG-08",
-      "IMG-09"
-    ],
-    "corrections_retest_pending": [
+      "IMG-09",
       "IMG-10"
     ],
-    "scope": "Обзорный просмотр; полная визуальная и семантическая проверка не завершена"
+    "corrections_retest_pending": [
+      "IMG-11",
+      "IMG-12"
+    ],
+    "scope": "Обзорный просмотр; полная семантическая сверка и индивидуальная проверка оригиналов не завершены"
   }
 }
