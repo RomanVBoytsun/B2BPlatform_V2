@@ -118,3 +118,5 @@ Owner Business размещается в отдельной логической
 
 [Матрица применимости](15-unified-model-applicability.md) — Accepted (Согласовано), AM-01–15.
 [Сквозная матрица](16-cross-contract-domain-matrix.md) — Accepted (Согласовано), CM-01–15.
+
+[Владельцы данных и источники истины CT-001–015](17-data-ownership-source-of-truth.md) — Draft (Черновик), DS-01–15.
