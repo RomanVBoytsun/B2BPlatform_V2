@@ -297,3 +297,7 @@ ST/SC/DS-01–15 согласованы и применены. [CT-005/010/011](
 ## 02.12.2026 — унификация договорной модели
 
 UM-01–15 согласованы и применены в [общей модели](../../02-architecture/02-domain-model/14-unified-contract-model.md). [Матрица применимости общих возможностей](../../02-architecture/02-domain-model/15-unified-model-applicability.md) — Draft (Черновик), 45 предложений AM-01–15. Юридическая применимость, владельцы данных, Context Map, C4 L2, CI и PoC открыты.
+
+## 02.12.2026 — унификация договорной модели
+
+UM-01–15 согласованы и применены. [Матрица применимости](../../02-architecture/02-domain-model/15-unified-model-applicability.md) — Draft (Черновик), AM-01–15. [Сквозная матрица](../../02-architecture/02-domain-model/16-cross-contract-domain-matrix.md) — Draft (Черновик), CM-01–15. Юридическая применимость, владельцы данных, Context Map, C4 L2, CI и PoC открыты.
