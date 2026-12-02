@@ -24,13 +24,13 @@
     {
       "id": "DD-T04",
       "title": "Владение данными и доказательствами",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T05",
       "title": "Доменные команды, события и проекции",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -172,7 +172,7 @@
     ],
     "scope": "Концептуальные области и процессы, не утверждённые агрегаты, Bounded Context или микросервисы. Статус Пользователя учитывается независимо. Канонический CT-001 сохраняется единственным источником правил, DDD-паспорт Draft (Черновик)."
   },
-  "next_package": "DD-T04/05: владение данными и доказательствами, доменные команды, события и проекции",
+  "next_package": "DD-T06/07: Context Map, межконтекстные зависимости, ACL и Published Language",
   "verification_status": "Not Run (Не выполнено)",
   "context_boundaries": {
     "status": "Approved (Согласовано)",
@@ -345,6 +345,265 @@
       "TX-19"
     ],
     "scope": "Согласован перечень кандидатов, не окончательные агрегаты. Инвариант организации защищён поверх отдельных contract_id. Непрерывная замена атомарна; сохраняются организация и тенант, версии и история. Физические транзакционные границы и PoC открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "data_ownership": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DD-O01",
+        "criterion": "Единственный логический владелец авторитетного факта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O02",
+        "criterion": "Разграничение владения и физического хранения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O03",
+        "criterion": "Независимость оригиналов и ссылок на доказательства",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O04",
+        "criterion": "Неизменяемость подписанных оригиналов в течение применимого срока хранения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O05",
+        "criterion": "Самостоятельность защищённого аудита",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O06",
+        "criterion": "Запрет прямого изменения чужих данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O07",
+        "criterion": "Контроль актуальности проекций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O08",
+        "criterion": "Соблюдение изоляции организаций и тенантов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O09",
+        "criterion": "Независимость политик хранения объектов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-O10",
+        "criterion": "Прослеживаемость происхождения данных",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "owners": [
+      {
+        "data": "Идентичность организации",
+        "owner": "Organization Registry",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Статус Пользователя",
+        "owner": "Organization Registry",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Person, Account, Employment",
+        "owner": "Identity & Employment",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Договорное основание CT-001",
+        "owner": "Joining Contracts",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Юридические факты и условия",
+        "owner": "Joining Contracts",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Корректировки и повторные проверки",
+        "owner": "Joining Contracts",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Ссылки на доказательства",
+        "owner": "Joining Contracts",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Состояние тенанта",
+        "owner": "Tenant Lifecycle",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": false
+      },
+      {
+        "data": "Административные назначения",
+        "owner": "Authority & Access",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": true
+      },
+      {
+        "data": "Grant",
+        "owner": "Contract Access",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": true
+      },
+      {
+        "data": "Независимые подтверждения",
+        "owner": "Critical Operations Management",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": true
+      },
+      {
+        "data": "Оригиналы документов",
+        "owner": "Защищённое документное хранилище",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": true
+      },
+      {
+        "data": "Запросы выдачи документов",
+        "owner": "Contract Document Access",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": true
+      },
+      {
+        "data": "Нормативные политики",
+        "owner": "Retention & Export Policy",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": true
+      },
+      {
+        "data": "Защищённый аудит",
+        "owner": "Independent Audit",
+        "status": "Candidate (Кандидат)",
+        "boundary_requires_clarification": true
+      }
+    ],
+    "diagram": "td-12-evidence-ownership.svg",
+    "source_refs": [
+      "JC-133",
+      "JC-149",
+      "JC-160–JC-162",
+      "JC-323",
+      "JC-327",
+      "JC-382",
+      "JC-397–JC-399",
+      "JC-429",
+      "JC-457",
+      "JC-502–JC-503",
+      "AUD-23",
+      "TD-01",
+      "TD-02",
+      "TD-07",
+      "TD-09"
+    ],
+    "scope": "Предварительное распределение логического владения по DDD-паспорту. Оригиналы, ссылки и защищённый аудит разделены. Не утверждаются окончательные владельцы, физическое размещение, отдельные контексты или сервисы. Неизменяемость в пределах применимых нормативов хранения.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "commands_events_projections": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DD-E01",
+        "criterion": "Привязка команд к доменной ответственности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E02",
+        "criterion": "Определение авторитетного исполнителя команды",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E03",
+        "criterion": "Проверка инвариантов перед изменением состояния",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E04",
+        "criterion": "Публикация только состоявшихся доменных фактов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E05",
+        "criterion": "Атомарность фиксации факта и обязательства публикации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E06",
+        "criterion": "Раздельная версионность объектов и событий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E07",
+        "criterion": "Независимая авторизация межконтекстных операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E08",
+        "criterion": "Защита от повторного бизнес-эффекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E09",
+        "criterion": "Контролируемое восстановление проекций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-E10",
+        "criterion": "Запрет изменения юридических фактов через проекции",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_command_refs": [
+      "JC-C01",
+      "JC-C02",
+      "JC-C03",
+      "JC-C04",
+      "JC-C05",
+      "JC-C06",
+      "JC-C07",
+      "JC-C08",
+      "JC-C09",
+      "JC-C10",
+      "JC-C11",
+      "JC-C12",
+      "JC-C13",
+      "JC-C14",
+      "JC-C15",
+      "JC-C16",
+      "JC-C17",
+      "JC-C18",
+      "JC-C19",
+      "JC-C20"
+    ],
+    "preliminary_event_count": 88,
+    "diagram": "td-12-command-event-projection.svg",
+    "source_refs": [
+      "JC-121",
+      "JC-143",
+      "JC-323",
+      "JC-327",
+      "JC-431–JC-460",
+      "JC-502–JC-505",
+      "TD-03",
+      "TD-08",
+      "TD-11"
+    ],
+    "scope": "20 канонических команд и 88 предварительных типов событий сохраняются, без новых команд или событий. Межконтекстные запросы подготовки и реактивации не означают прямое исполнение. Событие не является полномочием; проекция не меняет авторитетный юридический факт. Окончательные владельцы и контракты открыты.",
     "verification_status": "Not Run (Не выполнено)"
   }
 }
