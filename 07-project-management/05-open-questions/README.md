@@ -60,3 +60,5 @@ CT001-AUD-19 — In Progress (В работе): [реестр TD-01–TD-12](../
 CT001-AUD-20 — In Progress (В работе): [итоговая документационная оценка](../../06-development/02-proof-of-concept/poc-documentation-assessment.md), Ready for Review (Готово к рассмотрению). PoC, подтверждение CI и технические решения открыты; OQ-CT-02 не закрыт.
 
 CT001-AUD-21 — In Progress (В работе): [матрица конфликтующих операций](../../02-architecture/02-domain-model/joining-contract-traceability/transaction-audit.md). Транзакционные механизмы, fencing и доказательства открыты; OQ-CT-02 не закрыт.
+
+CT001-AUD-22 — In Progress (В работе): [безопасность и юридические доказательства](../../02-architecture/02-domain-model/joining-contract-traceability/security-audit.md). AUD-21 документационно согласован, технические гарантии и CI открыты; OQ-CT-02 не закрыт.
