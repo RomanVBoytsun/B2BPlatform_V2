@@ -110,3 +110,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [CT-014 — комплексный аудит](contexts/it-outsourcing/audit.md) — In Progress (В процессе).
 
 [CT-014 — индивидуальная трассируемость](contexts/it-outsourcing/traceability.md) — In Progress (В процессе), 164 строки, первичное сопоставление.
+
+[CT-014 — открытые технические решения](contexts/it-outsourcing/technical-decisions.md) — Draft (Черновик), девять кандидатов.

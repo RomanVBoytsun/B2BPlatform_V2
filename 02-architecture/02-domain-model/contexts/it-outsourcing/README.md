@@ -71,3 +71,5 @@ Task первоначально является кандидатом дочер
 [Протокол AUD-04](audit-04-aggregates-invariants.md). Окончательный состав агрегатов, физические границы, регистр контроля и результаты испытаний открыты.
 
 [Согласованный пакет AUD-05–10](audit-05-10-proposals.md) · [Трассируемость](traceability.md) · [UC](use-cases.md) · [TX-проверки](transaction-test-cases.md).
+
+[Открытые технические решения CT-014](technical-decisions.md).
