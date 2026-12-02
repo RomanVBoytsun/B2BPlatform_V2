@@ -64,6 +64,34 @@ for missing in sorted(control_ids - linked):
 for r in records:
     if r["coverage_status"].startswith("Partially") and not r["decision_references"]:
         errors.append(f"Missing decision reference: {r['rule_id']}")
+# Validate source locators and reference types against the actual catalogs.
+catalog = (root / "../../../01-requirements/04-design-validation-and-acceptance.md").read_text(encoding="utf-8")
+external = set(re.findall(r"^\|\s*((?:UC|PoC|ADR)-[\d/]+)(?: \(новый\))?\s*\|", catalog, re.M))
+source_text = {}
+for r in records:
+    for field, prefix in (("scenario_references", "UC-"), ("poc_references", "PoC-"), ("adr_references", "ADR-")):
+        for ref in r[field]:
+            if not ((ref.startswith(prefix) and ref in external) or (field == "scenario_references" and ref in control_ids)):
+                errors.append(f"Unknown or mistyped catalog reference: {r['rule_id']} {ref}")
+    for ref in r["requirement_references"]:
+        file, sep, locator = ref.partition("#")
+        path = root / file
+        if not sep or not path.is_file():
+            errors.append(f"Missing source locator: {ref}")
+            continue
+        if file not in source_text:
+            source_text[file] = path.read_text(encoding="utf-8")
+        src = source_text[file]
+        if locator.startswith("§"):
+            ok = bool(re.search(r"^#+\s+" + re.escape(locator[1:]) + r"\.\s", src, re.M))
+        elif re.fullmatch(r"[A-Z]\.\d+", locator):
+            ok = bool(re.search(r"^#+\s+" + re.escape(locator) + r"\.\s", src, re.M))
+        elif re.fullmatch(r"[A-Z]", locator):
+            ok = bool(re.search(r"^#\s+Приложение\s+" + re.escape(locator) + r"\.", src, re.M))
+        else:
+            ok = bool(re.search(r"^\|\s*" + re.escape(locator) + r"(?: \(новый\))?\s*\|", src, re.M))
+        if not ok:
+            errors.append(f"Unknown source locator: {ref}")
 target = root / "traceability.md"
 if "--generate" in sys.argv: target.write_text(md, encoding="utf-8")
 elif target.read_text(encoding="utf-8") != md: errors.append("Markdown and JSON disagree")
