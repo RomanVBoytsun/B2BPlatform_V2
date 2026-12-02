@@ -93,4 +93,8 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 ![Кандидаты областей](../diagrams/ddd-contract-domain-candidates.svg)
 
-[DP-01–27](19-ddd-domain-passports.md) — Draft (Черновик), 12 разделов.
+[DP-01–27](19-ddd-domain-passports.md) — Accepted (Согласовано), 12 разделов; границы BC открыты.
+
+## Направленные контракты
+
+[DR-01–15 / RC-01–35](20-ddd-directed-contracts.md) — Draft (Черновик), существующие CC/IC сохранены. Формальные отношения и физические сервисы открыты.

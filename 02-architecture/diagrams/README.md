@@ -415,4 +415,6 @@
 
 - [ddd-contract-domain-candidates.svg](ddd-contract-domain-candidates.svg) — логические области; Accepted (Согласовано), границы открыты.
 
-- [ddd-passport-scope.svg](ddd-passport-scope.svg) — 27 паспортов-кандидатов; Draft (Черновик).
+- [ddd-passport-scope.svg](ddd-passport-scope.svg) — 27 паспортов; Accepted (Согласовано), границы открыты.
+
+- [ddd-directed-contracts.svg](ddd-directed-contracts.svg) — направления бизнес-фактов; Draft (Черновик).
