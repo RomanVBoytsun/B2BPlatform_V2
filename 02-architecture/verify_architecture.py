@@ -17,6 +17,7 @@ DIAGRAMS = DOMAIN.parent / "diagrams"
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(DOMAIN))
 from verify_joining_images import inspect
+from verify_md_json import audit_md_json
 
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
@@ -168,7 +169,8 @@ def main():
     try:
         report["images"]=audit_images()
         report["links"]=audit_links()
-        report["passed"]=not(report["dirty"] or report["images"]["failed"] or report["images"]["errors"] or report["links"]["errors"])
+        report["md_json"]=audit_md_json(ROOT)
+        report["passed"]=not(report["dirty"] or report["images"]["failed"] or report["images"]["errors"] or report["links"]["errors"] or report["md_json"]["errors"])
     except (OSError,ValueError,KeyError,TypeError,ET.ParseError,subprocess.CalledProcessError) as exc:
         report.update(passed=False,fatal=str(exc))
     args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
