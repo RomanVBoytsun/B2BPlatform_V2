@@ -118,10 +118,11 @@
     },
     {
       "image": "joining-contract-traceability/td-01-legal-conflict.svg",
-      "blob": "db8579d0d907e259174751c077d4918113868af3",
+      "blob": "879a90c14e9ab30e21f0c44d4354571be67e7d64",
       "visual_status": "Not Run (Не выполнено)",
-      "semantic_status": "Not Run (Не выполнено)",
-      "render_status": "Not Run (Не выполнено)"
+      "semantic_status": "In Progress (В работе)",
+      "render_status": "Not Run (Не выполнено)",
+      "previous_blob": "db8579d0d907e259174751c077d4918113868af3"
     },
     {
       "image": "joining-contract-traceability/td-01-legal-correction.svg",
@@ -569,5 +570,23 @@
     ],
     "corrections_retest_pending": [],
     "scope": "Обзор всех 74 PNG и повторная визуальная проверка исправлений; индивидуальная проверка всех оригиналов и полная семантическая сверка не подтверждены"
+  },
+  "semantic_progress": {
+    "reviewed_against_td": 4,
+    "without_detected_discrepancy": 3,
+    "corrections": [
+      {
+        "id": "IMG-13",
+        "image": "joining-contract-traceability/td-01-legal-conflict.svg",
+        "status": "Fixed (Исправлено)",
+        "references": [
+          "JC-277",
+          "JC-289",
+          "JC-153"
+        ],
+        "retest": "Pending (Ожидает выполнения)"
+      }
+    ],
+    "scope": "Сверка с TD-01 и отдельными каноническими JC, не полная проверка всех применимых JC"
   }
 }
