@@ -613,7 +613,14 @@
         "width": 1120,
         "height": 448,
         "reported_png_sha256": "9e9582fe60f330d762480016eec9e040b919d887fd2286d7475ceafb5d5cfe55",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "9e9582fe60f330d762480016eec9e040b919d887fd2286d7475ceafb5d5cfe55",
+        "actual_png_blob": "877f3c35aaef885637dfe8158d3faea6c75a8b75",
+        "actual_dimensions": [
+          1120,
+          448
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       },
       "visual_check": {
         "blob": "2f4d8f0e76bc54a4a4e78e4ea6a5478de36a2f7a",
@@ -674,7 +681,14 @@
         "width": 1120,
         "height": 448,
         "reported_png_sha256": "0447aaa3139964e503bc086a27a8a90d02e03243b53125be4009ee8c1b625806",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "0447aaa3139964e503bc086a27a8a90d02e03243b53125be4009ee8c1b625806",
+        "actual_png_blob": "cdaede3a34f8837d7d1124f38a5d604e14889fbc",
+        "actual_dimensions": [
+          1120,
+          448
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       },
       "visual_check": {
         "blob": "c539677d2ea38df255a74e2674029bf5372ae151",
@@ -731,7 +745,14 @@
         "width": 1120,
         "height": 448,
         "reported_png_sha256": "1534fde95c6bfd7efb25c94d2d7f015f6e18edfecb8a5e9b2348940f4225ef72",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "1534fde95c6bfd7efb25c94d2d7f015f6e18edfecb8a5e9b2348940f4225ef72",
+        "actual_png_blob": "2932d9957c28ed77584036f0647cc818956adf83",
+        "actual_dimensions": [
+          1120,
+          448
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       },
       "visual_check": {
         "blob": "8405f497806cfaa4416ec9926530a5c3a7057f7d",
@@ -815,7 +836,14 @@
         "width": 1120,
         "height": 564,
         "reported_png_sha256": "5f0b270bb8fb61a09309bfafee120c8bf8fb6ef270b8d12d109e03ee512c78ad",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "5f0b270bb8fb61a09309bfafee120c8bf8fb6ef270b8d12d109e03ee512c78ad",
+        "actual_png_blob": "d82b38eac67277d4d0887718c541a097506de906",
+        "actual_dimensions": [
+          1120,
+          564
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       }
     },
     {
@@ -853,7 +881,14 @@
         "width": 1120,
         "height": 332,
         "reported_png_sha256": "152ed2767458f5c316efbc43a5f0d73466db8615ec33496c4ea6c697e6aaf091",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "152ed2767458f5c316efbc43a5f0d73466db8615ec33496c4ea6c697e6aaf091",
+        "actual_png_blob": "a67d6286096c85785b8d4e294fb4576a3873f635",
+        "actual_dimensions": [
+          1120,
+          332
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       },
       "visual_check": {
         "blob": "6af7b67351dac51430e57c72045bd93b0bb97e49",
@@ -911,7 +946,14 @@
         "width": 1120,
         "height": 332,
         "reported_png_sha256": "fe0cb0da7e9268c850fefb74c3072a7ac40d3bdfae57f6130c69a9c53fe59623",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "fe0cb0da7e9268c850fefb74c3072a7ac40d3bdfae57f6130c69a9c53fe59623",
+        "actual_png_blob": "f88a45434503d9680b0945c15eaee403b711e95c",
+        "actual_dimensions": [
+          1120,
+          332
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       },
       "visual_check": {
         "blob": "97395f7e1a951b4ee64b62f891ccf6789cea4d8d",
@@ -987,7 +1029,14 @@
         "width": 1120,
         "height": 216,
         "reported_png_sha256": "4d20159cb83cde74e3ac4fa798f9a3d040a29e15ec8e641e52d396cae33ced6d",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "4d20159cb83cde74e3ac4fa798f9a3d040a29e15ec8e641e52d396cae33ced6d",
+        "actual_png_blob": "e1d7ab25dbb6942cf62a276a60af6fe4ca4009ec",
+        "actual_dimensions": [
+          1120,
+          216
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       }
     },
     {
@@ -1039,7 +1088,14 @@
         "width": 1120,
         "height": 564,
         "reported_png_sha256": "b78defb2a672d022e20b72cc73b60505c6e868bfeed7f80d528ca92fd976e530",
-        "independent_hash_check": "Not Run (Не выполнено)"
+        "independent_hash_check": "Passed (Пройдено)",
+        "actual_png_sha256": "b78defb2a672d022e20b72cc73b60505c6e868bfeed7f80d528ca92fd976e530",
+        "actual_png_blob": "ef9f3a722f946fb8f805953db1de66faa1584ecf",
+        "actual_dimensions": [
+          1120,
+          564
+        ],
+        "hash_check_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4"
       },
       "visual_check": {
         "blob": "42f1ee769a082db6b6376221c4211a7eae492867",
@@ -7692,8 +7748,8 @@
     "registry_blob_mismatches": 0,
     "source_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "independent_png_hash_check": "Partial (Частично)",
-    "independent_checked": 8,
-    "independent_passed": 8
+    "independent_checked": 16,
+    "independent_passed": 16
   },
   "render_retest": {
     "source": "svg-retest.zip",
