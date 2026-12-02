@@ -1852,7 +1852,9 @@
           "id": "PoC-5",
           "rationale": "Восстановление действующего тенанта; не разрешает реактивацию Decommissioned. RTO ≤ 4 ч, RPO ≤ 1 ч."
         }
-      ]
+      ],
+      "detail_reference": "td-05-tenant-lifecycle.md",
+      "detail_status": "In Progress (В работе)"
     },
     {
       "id": "TD-06",
