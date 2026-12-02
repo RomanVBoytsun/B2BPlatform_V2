@@ -417,4 +417,6 @@
 
 - [ddd-passport-scope.svg](ddd-passport-scope.svg) — 27 паспортов; Accepted (Согласовано), границы открыты.
 
-- [ddd-directed-contracts.svg](ddd-directed-contracts.svg) — направления бизнес-фактов; Draft (Черновик).
+- [ddd-directed-contracts.svg](ddd-directed-contracts.svg) — направления бизнес-фактов; Accepted (Согласовано), формальные границы открыты.
+
+- [ddd-boundary-assessment.svg](ddd-boundary-assessment.svg) — 25 групп оценки границ; Draft (Черновик).

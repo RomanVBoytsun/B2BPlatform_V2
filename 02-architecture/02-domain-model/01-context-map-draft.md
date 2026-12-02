@@ -97,4 +97,10 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 
 ## Направленные контракты
 
-[DR-01–15 / RC-01–35](20-ddd-directed-contracts.md) — Draft (Черновик), существующие CC/IC сохранены. Формальные отношения и физические сервисы открыты.
+[DR-01–15 / RC-01–35](20-ddd-directed-contracts.md) — Accepted (Согласовано), концептуальные кандидаты, существующие CC/IC сохранены. Формальные отношения и физические сервисы открыты.
+
+## Оценка границ BC
+
+[BG-01–15, BC-01–25, BT-01–09](21-ddd-boundary-assessment.md) — Draft (Черновик). Два согласованных BC сохраняются; остальные группы не утверждены как BC.
+
+![Группы оценки](../diagrams/ddd-boundary-assessment.svg)

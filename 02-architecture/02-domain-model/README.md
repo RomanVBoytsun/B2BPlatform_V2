@@ -139,4 +139,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Паспорта DP-01–27](19-ddd-domain-passports.md) — Accepted (Согласовано), концептуальная детализация.
 
-[Направленные контракты DR/RC](20-ddd-directed-contracts.md) — Draft (Черновик).
+[Направленные контракты DR/RC](20-ddd-directed-contracts.md) — Accepted (Согласовано), концептуальные кандидаты.
+
+[Оценка границ BG/BC/BT](21-ddd-boundary-assessment.md) — Draft (Черновик).
