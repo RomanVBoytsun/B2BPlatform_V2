@@ -285,3 +285,7 @@ OB-C01–09 и TR/FF/WP-01–15 согласованы и применены. [O
 ## 02.12.2026 — CT-004 / CT-008 и управление вагонным парком
 
 WR/WC-01–15 и MW-01–04 согласованы и применены. [CT-004/008](../../02-architecture/02-domain-model/11-wagon-maintenance-contract-group.md). [CT-006/007/013/009](../../02-architecture/02-domain-model/12-wagon-fleet-contract-group.md) — 60 предложений Draft (Черновик). Правовые основания, титул, рендер, CI и PoC открыты.
+
+## 02.12.2026 — управление парком, отстой и выбытие
+
+LS/RI/RO/SA-01–15 согласованы и применены. [Пакет](../../02-architecture/02-domain-model/12-wagon-fleet-contract-group.md). [CT-005/010/011](../../02-architecture/02-domain-model/13-wagon-storage-disposal-contract-group.md) — 45 предложений Draft (Черновик). Правовые основания, источники титула, метрология, разрешения, рендер, CI и PoC открыты.
