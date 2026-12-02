@@ -375,7 +375,7 @@
       ]
     }
   ],
-  "next_package": "DD-R04: оценка готовности C4 L2",
+  "next_package": "CT001-AUD-24: итоговая готовность, доказательства и допуск",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -726,7 +726,7 @@
       "ctv_refs": [
         "CT-V01"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -736,7 +736,7 @@
       "ctv_refs": [
         "CT-V07"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -746,7 +746,7 @@
       "ctv_refs": [
         "CT-V10"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -756,7 +756,7 @@
       "ctv_refs": [
         "CT-V36"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -766,7 +766,7 @@
       "ctv_refs": [
         "CT-V44"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -776,7 +776,7 @@
       "ctv_refs": [
         "CT-V33"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -786,7 +786,7 @@
       "ctv_refs": [
         "CT-V53"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -796,7 +796,7 @@
       "ctv_refs": [
         "CT-V72"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -806,7 +806,7 @@
       "ctv_refs": [
         "CT-V73"
       ],
-      "status": "Draft (Черновик)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -1393,7 +1393,7 @@
     {
       "id": "DD-R04",
       "task": "Проверить готовность к C4 L2 без преждевременного утверждения сервисных границ",
-      "status": "In Progress (В работе)"
+      "status": "Approved (Согласовано)"
     }
   ],
   "aggregate_candidates": [
@@ -1606,5 +1606,55 @@
     ],
     "final_boundary": "Open (Открыто)",
     "verification_status": "Not Run (Не выполнено)"
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "groups": 9,
+    "checks": 56,
+    "ctv_structurally_mapped": 19,
+    "jc_structurally_mapped": 152,
+    "residual_tasks_approved": 4,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)",
+    "semantic_sufficiency": "Not Confirmed (Не подтверждено)"
+  },
+  "c4_l2_readiness": {
+    "status": "Draft Allowed (Разрешена предварительная проработка)",
+    "criteria": [
+      {
+        "criterion": "Ответственность и логические границы",
+        "result": "Концептуально определены"
+      },
+      {
+        "criterion": "Авторитетное владение данными",
+        "result": "Предварительно определено"
+      },
+      {
+        "criterion": "Агрегаты и инварианты",
+        "result": "Кандидаты согласованы"
+      },
+      {
+        "criterion": "Межконтекстные контракты",
+        "result": "Концептуально определены"
+      },
+      {
+        "criterion": "Context Map",
+        "result": "Актуализирована в концептуальном объёме"
+      },
+      {
+        "criterion": "Транзакционные границы",
+        "result": "Требуют подтверждения"
+      },
+      {
+        "criterion": "Границы безопасности",
+        "result": "Требуют подтверждения"
+      },
+      {
+        "criterion": "Сервисная декомпозиция",
+        "result": "S1 — рабочая гипотеза"
+      }
+    ],
+    "final_approval": "Not Approved (Не согласовано)"
   }
 }
