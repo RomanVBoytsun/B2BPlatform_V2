@@ -24,13 +24,13 @@
     {
       "id": "NP-T04",
       "title": "Сроки разрешений и подтверждений CRIT/SOD",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "NP-T05",
       "title": "TTL кешей, токенов и полномочий",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -176,7 +176,7 @@
     ],
     "scope": "Логическая модель, не новый независимый источник истины и не решение о физическом сервисе. Девять категорий различаются по семантике, могут пересекаться по назначению. Существующие нормативы не меняются; новые значения и технические гарантии открыты."
   },
-  "next_package": "NP-T04/05: сроки разрешений CRIT/SOD, TTL кешей, токенов и полномочий",
+  "next_package": "NP-T06/07: сроки повторных попыток, урегулирования, хранения и уничтожения",
   "verification_status": "Not Run (Не выполнено)",
   "policy_registry": {
     "status": "Approved (Согласовано)",
@@ -371,6 +371,194 @@
       "TD-01",
       "TD-07"
     ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "approval_deadlines": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-C01",
+        "criterion": "Самостоятельный срок разрешения на исполнение",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C02",
+        "criterion": "Привязка разрешения к версии операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C03",
+        "criterion": "Проверка срока перед исполнением",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C04",
+        "criterion": "Запрет исполнения по просроченному разрешению",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C05",
+        "criterion": "Повторное подтверждение при существенных изменениях",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C06",
+        "criterion": "Сохранение результата правомерно завершённой проверки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C07",
+        "criterion": "Независимая оценка актуальности результата",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C08",
+        "criterion": "Соблюдение требований C2/C3 и SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C09",
+        "criterion": "Запрет повторного исполнения при повторной доставке",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C10",
+        "criterion": "Аудит сроков, подтверждений и исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-verification-result-model.svg",
+    "source_refs": [
+      "JC-156–JC-170",
+      "JC-250",
+      "JC-266–JC-267",
+      "CRIT-01–CRIT-19",
+      "SOD-01–SOD-12",
+      "TD-01",
+      "TD-02"
+    ],
+    "scope": "Срок разрешения на конкретную версию операции отделён от актуальности результата завершённой проверки. Истечение неисполненного разрешения требует нового действующего подтверждения; истечение исполненного само по себе не аннулирует результат. Числовые сроки C2/C3 остаются открытыми.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "cache_token_ttl": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-TTL01",
+        "criterion": "Самостоятельный TTL каждого вида кешированных сведений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL02",
+        "criterion": "Проверка актуальности полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL03",
+        "criterion": "Адресная инвалидация кеша при отзыве",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL04",
+        "criterion": "Запрет использования просроченных сведений как разрешения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL05",
+        "criterion": "Независимость TTL токена и актуальности полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL06",
+        "criterion": "Защита критических операций от устаревших данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL07",
+        "criterion": "Запрет автоматического восстановления истёкших полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL08",
+        "criterion": "Разграничение эскалации и завершения отзыва",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL09",
+        "criterion": "Измерение фактических сроков распространения ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL10",
+        "criterion": "Подтверждение технических гарантий посредством PoC",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "Grant TTL",
+        "value": "≤ 60 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Entitlement TTL",
+        "value": "≤ 60 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Employment TTL",
+        "value": "≤ 60 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "TenantState TTL",
+        "value": "≤ 30 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Разовое подтверждение защищённой записи",
+        "value": "5 сек.",
+        "status": "PoC Target (Цель испытаний)",
+        "source": "G; TX-05",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "SLO отзыва доступа на чтение",
+        "value": "≤ 5 мин.",
+        "status": "Исходное требование",
+        "source": "D.7",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Эскалация неподтверждённого отзыва",
+        "value": "5 мин.",
+        "status": "Исходное требование",
+        "source": "G.4–G.5",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-10-cache-ttl.svg",
+    "source_refs": [
+      "JC-110",
+      "JC-158",
+      "JC-168",
+      "JC-187",
+      "TD-02",
+      "TD-04",
+      "D.7",
+      "G.4–G.5",
+      "TX-05",
+      "TX-17"
+    ],
+    "scope": "Исходные проектные TTL и цель PoC не превращаются в утверждённые эксплуатационные гарантии. SLO чтения не равен SLO полного отзыва. Эскалация не подтверждает завершение. TTL токенов, тайм-ауты авторитетных проверок, окончательные TTL и физические механизмы открыты.",
     "verification_status": "Not Run (Не выполнено)"
   }
 }
