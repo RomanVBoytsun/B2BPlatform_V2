@@ -106,3 +106,5 @@ AUD-16 — [контекстный справочник статусов](joinin
 [CT-014 — полномочия и безопасность](contexts/it-outsourcing/security.md) — Accepted (Согласовано), IT-DDD-41–50; технические проверки открыты.
 
 [CT-014 — оценка сервисных границ](contexts/it-outsourcing/service-boundary-assessment.md) — Accepted (Согласовано), IT-DDD-51–60; физическая декомпозиция открыта.
+
+[CT-014 — комплексный аудит](contexts/it-outsourcing/audit.md) — In Progress (В процессе).
