@@ -36,13 +36,13 @@
     {
       "id": "DD-T06",
       "title": "Context Map и межконтекстные зависимости",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T07",
       "title": "ACL и Published Language",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -172,7 +172,7 @@
     ],
     "scope": "Концептуальные области и процессы, не утверждённые агрегаты, Bounded Context или микросервисы. Статус Пользователя учитывается независимо. Канонический CT-001 сохраняется единственным источником правил, DDD-паспорт Draft (Черновик)."
   },
-  "next_package": "DD-T06/07: Context Map, межконтекстные зависимости, ACL и Published Language",
+  "next_package": "DD-T08/09: критерии выделения сервисных границ, полнота DDD-паспорта и техническая приёмка",
   "verification_status": "Not Run (Не выполнено)",
   "context_boundaries": {
     "status": "Approved (Согласовано)",
@@ -604,6 +604,242 @@
       "TD-11"
     ],
     "scope": "20 канонических команд и 88 предварительных типов событий сохраняются, без новых команд или событий. Межконтекстные запросы подготовки и реактивации не означают прямое исполнение. Событие не является полномочием; проекция не меняет авторитетный юридический факт. Окончательные владельцы и контракты открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "context_map": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DD-M01",
+        "criterion": "Определение участников взаимодействия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M02",
+        "criterion": "Определение направления передачи сведений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M03",
+        "criterion": "Определение предмета каждого контракта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M04",
+        "criterion": "Разграничение авторитетных и производных данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M05",
+        "criterion": "Определение отношений Upstream/Downstream",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M06",
+        "criterion": "Оценка критичности зависимостей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M07",
+        "criterion": "Контроль циклических зависимостей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M08",
+        "criterion": "Независимость логических и физических взаимодействий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M09",
+        "criterion": "Согласованность Context Map и DDD-паспортов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-M10",
+        "criterion": "Актуализация карты при изменении архитектурных границ",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "contracts": [
+      {
+        "id": "CC-01",
+        "direction": "Organization Registry → Joining Contracts",
+        "subject": "Идентичность организации",
+        "status": "Conceptually Defined (Концептуально определено)"
+      },
+      {
+        "id": "CC-02",
+        "direction": "Identity & Employment → Joining Contracts",
+        "subject": "Идентичность участников",
+        "status": "Conceptually Defined (Концептуально определено)"
+      },
+      {
+        "id": "CC-03",
+        "direction": "Authority & Access → Joining Contracts",
+        "subject": "Актуальность полномочий",
+        "status": "Conceptually Defined (Концептуально определено)"
+      },
+      {
+        "id": "CC-04",
+        "direction": "Joining Contracts → Tenant Lifecycle",
+        "subject": "Применимое договорное основание",
+        "status": "Conceptually Defined (Концептуально определено)"
+      },
+      {
+        "id": "CC-05",
+        "direction": "Tenant Lifecycle → Joining Contracts",
+        "subject": "Результаты эксплуатации",
+        "status": "Conceptually Defined (Концептуально определено)"
+      },
+      {
+        "id": "CC-06",
+        "direction": "Joining Contracts → Contract Document Access",
+        "subject": "Договорные документы и основания выдачи",
+        "status": "Conceptually Defined (Концептуально определено)"
+      },
+      {
+        "id": "CC-07",
+        "direction": "Joining Contracts → Independent Audit",
+        "subject": "Юридические и административные факты",
+        "status": "Conceptually Defined (Концептуально определено)"
+      },
+      {
+        "id": "CC-08",
+        "direction": "Critical Operations Management → Joining Contracts",
+        "subject": "Независимые подтверждения",
+        "status": "Conceptually Defined (Концептуально определено)"
+      }
+    ],
+    "diagram": "ddd-audit-context-map.svg",
+    "source_refs": [
+      "CC-01–CC-08",
+      "JC-434",
+      "JC-442",
+      "JC-459",
+      "JC-495–JC-497",
+      "JC-502–JC-510",
+      "AUD-23",
+      "TD-08",
+      "TD-11"
+    ],
+    "scope": "Существующие восемь логических взаимодействий, направления передачи сведений не являются последовательностью вызовов API или формальными отношениями Upstream/Downstream. Общая Context Map Draft (Черновик). Критичность, циклические зависимости, окончательные отношения, версии контрактов и физическая топология требуют отдельного анализа.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acl_published_language": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "DD-L01",
+        "criterion": "Оценка семантической совместимости моделей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L02",
+        "criterion": "Определение общего языка взаимодействия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L03",
+        "criterion": "Оценка необходимости ACL",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L04",
+        "criterion": "Защита доменной модели от внешней семантики",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L05",
+        "criterion": "Определение владельца контракта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L06",
+        "criterion": "Независимая версионность контрактов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L07",
+        "criterion": "Контролируемая совместимость версий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L08",
+        "criterion": "Сохранение доменных инвариантов при преобразовании",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L09",
+        "criterion": "Проверка безопасности межконтекстного взаимодействия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "DD-L10",
+        "criterion": "Подтверждение корректности интеграционными испытаниями",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "assessment": [
+      {
+        "id": "CC-01",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей организации",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "CC-02",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей идентичности",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "CC-03",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей полномочий",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "CC-04",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей договорного основания",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "CC-05",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей жизненного цикла",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "CC-06",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей документов",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "CC-07",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей аудита",
+        "status": "Candidate (Кандидат)"
+      },
+      {
+        "id": "CC-08",
+        "published_language": "Candidate (Кандидат)",
+        "acl_condition": "При различии моделей подтверждений",
+        "status": "Candidate (Кандидат)"
+      }
+    ],
+    "diagram": "td-11-integration-contracts.svg",
+    "source_refs": [
+      "CC-01–CC-08",
+      "JC-438–JC-442",
+      "JC-447–JC-450",
+      "JC-454–JC-455",
+      "JC-505–JC-509",
+      "TD-11",
+      "AUD-23"
+    ],
+    "scope": "Предварительная оценка применимости Published Language и ACL. ACL при необходимости преобразования несовместимых моделей; Published Language и ACL допускают совместное применение. Не утверждаются обязательность механизма для всех контрактов, конкретные схемы, владельцы, формальные отношения, адаптеры или физические сервисы.",
     "verification_status": "Not Run (Не выполнено)"
   }
 }
