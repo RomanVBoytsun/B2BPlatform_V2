@@ -2097,7 +2097,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Прекращение фиксируется только при применимом юридическом основании."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Прекращение фиксируется только при применимом юридическом основании."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-62",
@@ -2109,7 +2128,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Истечение срока и иное прекращение отражаются разными состояниями Expired и Terminated."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Истечение срока и иное прекращение отражаются разными состояниями Expired и Terminated."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-63",
@@ -2121,7 +2159,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Основания прекращения проверяются с учётом вида договора."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Основания прекращения проверяются с учётом вида договора."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-64",
@@ -2133,7 +2190,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Условная дата сама по себе не прекращает бессрочный договор."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Условная дата сама по себе не прекращает бессрочный договор."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-65",
@@ -2145,7 +2221,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Contract Termination отделён от состояния договора и технического прекращения тенанта."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Contract Termination отделён от состояния договора и технического прекращения тенанта."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-66",
@@ -2157,7 +2252,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Будущее прекращение не меняет текущий Effective до наступления основания."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Будущее прекращение не меняет текущий Effective до наступления основания."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-67",
@@ -2169,7 +2283,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Ручное подтверждение выполняет другой уполномоченный person_id; самоподтверждение отклонено."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Ручное подтверждение выполняет другой уполномоченный person_id; самоподтверждение отклонено."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-68",
@@ -2181,7 +2314,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Наступление подтверждённого срока не требует повторного ручного подтверждения."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Наступление подтверждённого срока не требует повторного ручного подтверждения."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-69",
@@ -2193,7 +2345,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Юридическая дата прекращения и дата применения последствий хранятся отдельно."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Юридическая дата прекращения и дата применения последствий хранятся отдельно."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-70",
@@ -2206,7 +2377,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Перед прекращением проверено наличие непрерывного нового основания."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Перед прекращением проверено наличие непрерывного нового основания."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-71",
@@ -2219,7 +2410,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Непрерывная замена не прекращает статус Пользователя."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V28",
+        "expected": [
+          "Непрерывная замена не прекращает статус Пользователя."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-72",
@@ -2233,7 +2444,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При отсутствии действующего договорного основания статус Пользователя прекращён."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "При отсутствии действующего договорного основания статус Пользователя прекращён."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-73",
@@ -2247,7 +2477,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "После прекращения статуса доступ к собственному тенанту заблокирован согласно правилам отзыва."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "После прекращения статуса доступ к собственному тенанту заблокирован согласно правилам отзыва."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-74",
@@ -2263,7 +2512,28 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Все клиентские и гостевые доступы к прекращённому тенанту блокируются независимо от состояния хозяйственных договоров."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-07/08",
+          "UC-10",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Все клиентские и гостевые доступы к прекращённому тенанту блокируются независимо от состояния хозяйственных договоров."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-75",
@@ -2277,7 +2547,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Независимые доступы к другим тенантам и собственному тенанту сохраняются при действующих основаниях."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Независимые доступы к другим тенантам и собственному тенанту сохраняются при действующих основаниях."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-76",
@@ -2289,7 +2578,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Прекращение CT-001 не изменяет автоматически юридическое состояние хозяйственных договоров."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V30",
+        "expected": [
+          "Прекращение CT-001 не изменяет автоматически юридическое состояние хозяйственных договоров."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-77",
@@ -2301,7 +2609,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Организация, учётные записи и Employment не удаляются автоматически."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V30",
+        "expected": [
+          "Организация, учётные записи и Employment не удаляются автоматически."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-78",
@@ -2318,7 +2645,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Право внешней записи профиля по прекратившемуся статусу Пользователя закрывается."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-15",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Право внешней записи профиля по прекратившемуся статусу Пользователя закрывается."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-79",
@@ -2333,7 +2680,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Новые запросы с действующими сессиями и ранее выданными токенами блокируются по применимому SLO; служебные и уже начатые операции проверяются по действующим правилам D.7/G и CT-001."
+        ],
+        "existing_method": [
+          "PoC-3: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-10",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Новые запросы с действующими сессиями и ранее выданными токенами блокируются по применимому SLO; служебные и уже начатые операции проверяются по действующим правилам D.7/G и CT-001."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-80",
@@ -2347,7 +2714,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Защищённая запись при конкурентном прекращении проверяется по актуальному основанию и не фиксируется при недопустимом доступе."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест с инъекцией сбоя и проверкой инварианта."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V31",
+        "expected": [
+          "Защищённая запись при конкурентном прекращении проверяется по актуальному основанию и не фиксируется при недопустимом доступе."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-81",
@@ -2360,7 +2746,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При Terminated рабочая БД сохраняется до отдельной процедуры удаления."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V30",
+        "expected": [
+          "При Terminated рабочая БД сохраняется до отдельной процедуры удаления."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-82",
@@ -2372,7 +2778,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Удаление допускается после обязательных проверок готовности, уведомлений, выгрузок и бэкапа."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V30",
+        "expected": [
+          "Удаление допускается после обязательных проверок готовности, уведомлений, выгрузок и бэкапа."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-83",
@@ -2384,7 +2809,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Выгрузка предоставляется бывшему Пользователю через СТП без рабочего доступа."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V30",
+        "expected": [
+          "Выгрузка предоставляется бывшему Пользователю через СТП без рабочего доступа."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-84",
@@ -2397,7 +2841,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Аудит содержит прекращение договора, отзыв доступа и процедуры хранения с основаниями, результатами и исполнителями."
+        ],
+        "existing_method": [
+          "Проверка полноты и корреляции записей аудита."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V31",
+        "expected": [
+          "Аудит содержит прекращение договора, отзыв доступа и процедуры хранения с основаниями, результатами и исполнителями."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-85",
@@ -2409,7 +2873,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "PoC проверяет блокировку, сохранение независимых оснований и идемпотентность обработки."
+        ],
+        "existing_method": [
+          "PoC-7: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V31",
+        "expected": [
+          "PoC проверяет блокировку, сохранение независимых оснований и идемпотентность обработки."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-86",
@@ -2423,7 +2906,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Все Клиенты прекращённого тенанта и их сотрудники теряют доступ к нему."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Все Клиенты прекращённого тенанта и их сотрудники теряют доступ к нему."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-87",
@@ -2437,7 +2939,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отзыв ограничен затронутым тенантом и связанными основаниями."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Отзыв ограничен затронутым тенантом и связанными основаниями."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-88",
@@ -2451,7 +2972,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Статус Клиента другого Исполнителя сохраняется при действующем независимом основании."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Статус Клиента другого Исполнителя сохраняется при действующем независимом основании."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-89",
@@ -2463,7 +3003,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Клиент прекращённого тенанта сохраняет собственный статус Пользователя при действующем собственном основании и выполнении применимых условий; прекращение чужого тенанта его не отменяет."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "Клиент прекращённого тенанта сохраняет собственный статус Пользователя при действующем собственном основании и выполнении применимых условий; прекращение чужого тенанта его не отменяет."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-90",
@@ -2475,7 +3034,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При отсутствии всех оснований доступ закрыт; идентичность и исторические записи сохраняются по правилам хранения."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V29",
+        "expected": [
+          "При отсутствии всех оснований доступ закрыт; идентичность и исторические записи сохраняются по правилам хранения."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-91",
@@ -2487,7 +3065,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Повторное присоединение без подтверждённого действующего договора запрещено."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V32",
+        "expected": [
+          "Повторное присоединение без подтверждённого действующего договора запрещено."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-92",
@@ -2500,7 +3097,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При повторном присоединении используется существующий organization_id."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-13",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V32",
+        "expected": [
+          "При повторном присоединении используется существующий organization_id."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-93",
@@ -2513,7 +3130,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Проверяются отсутствие зарегистрированного тенанта, существующий Terminated с рабочей БД, Terminated после незавершённой подготовки и Decommissioned; выбирается предусмотренный сценарий без искусственного создания нового tenant_id."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V32",
+        "expected": [
+          "Проверяются отсутствие зарегистрированного тенанта, существующий Terminated с рабочей БД, Terminated после незавершённой подготовки и Decommissioned; выбирается предусмотренный сценарий без искусственного создания нового tenant_id."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-94",
@@ -2525,7 +3162,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При существующей Terminated БД применяется реактивация прежнего тенанта."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V32",
+        "expected": [
+          "При существующей Terminated БД применяется реактивация прежнего тенанта."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-95",
@@ -2539,7 +3195,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "После реактивации tenant_id неизменен."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V32",
+        "expected": [
+          "После реактивации tenant_id неизменен."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-96",
@@ -2551,7 +3226,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Реактивация имеет самостоятельные состояния и историю попыток."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V32",
+        "expected": [
+          "Реактивация имеет самостоятельные состояния и историю попыток."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-97",
@@ -2571,7 +3265,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "До успешного перехода Active тенант остаётся Terminated; старые сессии не открывают доступ."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "До успешного перехода Active тенант остаётся Terminated; старые сессии не открывают доступ."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-98",
@@ -2587,7 +3300,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Неподдерживаемая схема блокирует активацию до безопасной миграции."
+        ],
+        "existing_method": [
+          "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "Неподдерживаемая схема блокирует активацию до безопасной миграции."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-99",
@@ -2603,7 +3335,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Неподтверждённая целостность данных блокирует Active."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "Неподтверждённая целостность данных блокирует Active."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-100",
@@ -2618,7 +3369,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При необходимости выполняется контролируемая миграция на поддерживаемую схему."
+        ],
+        "existing_method": [
+          "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "При необходимости выполняется контролируемая миграция на поддерживаемую схему."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-101",
@@ -2634,7 +3404,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "После частичной неуспешной миграции повтор допускается после восстановления согласованного состояния."
+        ],
+        "existing_method": [
+          "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "После частичной неуспешной миграции повтор допускается после восстановления согласованного состояния."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-102",
@@ -2650,7 +3439,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Без безопасного пути миграции оформляется отказ; тенант остаётся Terminated."
+        ],
+        "existing_method": [
+          "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "Без безопасного пути миграции оформляется отказ; тенант остаётся Terminated."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-103",
@@ -2666,7 +3474,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отказ не запускает удаление рабочей БД."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "Отказ не запускает удаление рабочей БД."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-104",
@@ -2681,7 +3509,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отказ не создаёт новый тенант; новый tenant_id допускается после Decommissioned."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "Отказ не создаёт новый тенант; новый tenant_id допускается после Decommissioned."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-105",
@@ -2697,7 +3545,28 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При реактивации до активации проверяется действующее назначение администратора."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-03",
+          "UC-16",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "При реактивации до активации проверяется действующее назначение администратора."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-106",
@@ -2711,7 +3580,28 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При действующем администраторе второе назначение не создаётся."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-03",
+          "UC-16",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "При действующем администраторе второе назначение не создаётся."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-107",
@@ -2724,7 +3614,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При утрате назначения выполняется установленная процедура восстановления."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-16",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "При утрате назначения выполняется установленная процедура восстановления."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-108",
@@ -2738,7 +3648,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Сохранённые назначения, Employment, УЗ и основания полномочий проверены."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "Сохранённые назначения, Employment, УЗ и основания полномочий проверены."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-109",
@@ -2752,7 +3681,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Индивидуально отозванные полномочия не восстанавливаются автоматически."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "Индивидуально отозванные полномочия не восстанавливаются автоматически."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-110",
@@ -2766,7 +3714,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Истёкшие полномочия не восстанавливаются автоматически."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "Истёкшие полномочия не восстанавливаются автоматически."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-111",
@@ -2780,7 +3747,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Клиентский доступ возобновляется при Active и действующих клиентских и индивидуальных основаниях."
+        ],
+        "existing_method": [
+          "PoC-7: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "Клиентский доступ возобновляется при Active и действующих клиентских и индивидуальных основаниях."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-112",
@@ -2795,7 +3781,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Независимые доступы Клиентов к другим Исполнителям не меняются."
+        ],
+        "existing_method": [
+          "PoC-7: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V34",
+        "expected": [
+          "Независимые доступы Клиентов к другим Исполнителям не меняются."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-113",
@@ -2811,7 +3816,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Конкурентные реактивация и удаление одной рабочей БД не могут обе успешно завершиться."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест с инъекцией сбоя и проверкой инварианта."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V35",
+        "expected": [
+          "Конкурентные реактивация и удаление одной рабочей БД не могут обе успешно завершиться."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-114",
@@ -2826,7 +3851,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При невыполнении любого обязательного условия Reactivation Gate переход Active запрещён."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V33",
+        "expected": [
+          "При невыполнении любого обязательного условия Reactivation Gate переход Active запрещён."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-115",
@@ -2840,7 +3884,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "После Decommissioned создаётся новый tenant_id при прежнем organization_id."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V36",
+        "expected": [
+          "После Decommissioned создаётся новый tenant_id при прежнем organization_id."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-116",
@@ -2854,7 +3917,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Новый тенант создаётся на актуальной поддерживаемой схеме."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V36",
+        "expected": [
+          "Новый тенант создаётся на актуальной поддерживаемой схеме."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-117",
@@ -2868,7 +3950,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Архив не восстанавливается автоматически как рабочая БД."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V36",
+        "expected": [
+          "Архив не восстанавливается автоматически как рабочая БД."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-118",
@@ -2882,7 +3983,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Локальные клиентские связи и Grant прежнего удалённого тенанта автоматически не переносятся."
+        ],
+        "existing_method": [
+          "Сценарный тест указанного результата, включая отрицательную ветвь по применимости."
+        ],
+        "existing_uc": [
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V36",
+        "expected": [
+          "Локальные клиентские связи и Grant прежнего удалённого тенанта автоматически не переносятся."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-119",
@@ -2898,7 +4018,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Аудит содержит повторное присоединение, реактивацию, миграции и результаты проверок."
+        ],
+        "existing_method": [
+          "Проверка полноты и корреляции записей аудита."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V36",
+        "expected": [
+          "Аудит содержит повторное присоединение, реактивацию, миграции и результаты проверок."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-120",
@@ -2912,7 +4052,28 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "PoC-4/7 проверяют реактивацию, изоляцию и повтор; отдельный конкурентный сценарий проверяет конфликт с удалением. Доказательства регистрируются отдельно."
+        ],
+        "existing_method": [
+          "PoC-4: кандидат на проверку; требуется подтверждение применимости и результат."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19",
+          "UC-20"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V35",
+        "expected": [
+          "PoC-4/7 проверяют реактивацию, изоляцию и повтор; отдельный конкурентный сценарий проверяет конфликт с удалением. Доказательства регистрируются отдельно."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-121",
@@ -5163,7 +6324,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Прекращение договора допускается до завершения первичного подключения."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Прекращение договора допускается до завершения первичного подключения."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-192",
@@ -5178,7 +6359,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Потеря договорного основания блокирует активацию незавершённого тенанта."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Потеря договорного основания блокирует активацию незавершённого тенанта."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-193",
@@ -5193,7 +6394,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "До отмены проверяется наличие непрерывного нового основания."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "До отмены проверяется наличие непрерывного нового основания."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-194",
@@ -5208,7 +6429,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При непрерывной замене процесс подключения не отменяется только из-за замены."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "При непрерывной замене процесс подключения не отменяется только из-за замены."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-195",
@@ -5221,7 +6462,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Provisioning Workflow поддерживает состояние Cancelling."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Provisioning Workflow поддерживает состояние Cancelling."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-196",
@@ -5234,7 +6495,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Cancelled (Отменён) фиксируется только после выполнения и подтверждения всех применимых обязательных действий отмены по PC-V."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Cancelled (Отменён) фиксируется только после выполнения и подтверждения всех применимых обязательных действий отмены по PC-V."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-197",
@@ -5249,7 +6530,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Устаревшие команды и события не активируют отменённое подключение."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V40",
+        "expected": [
+          "Устаревшие команды и события не активируют отменённое подключение."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-198",
@@ -5262,7 +6563,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Допустим переход тенанта Provisioning → Terminated."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Допустим переход тенанта Provisioning → Terminated."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-199",
@@ -5275,7 +6596,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отмена сохраняет organization_id."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Отмена сохраняет organization_id."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-200",
@@ -5290,7 +6631,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отмена сохраняет уже зарегистрированный tenant_id."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Отмена сохраняет уже зарегистрированный tenant_id."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-201",
@@ -5303,7 +6664,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Если тенант не зарегистрирован, отмена не создаёт его."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Если тенант не зарегистрирован, отмена не создаёт его."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-202",
@@ -5316,7 +6697,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Terminated допустим при незавершённой подготовке ресурсов."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V37",
+        "expected": [
+          "Terminated допустим при незавершённой подготовке ресурсов."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-203",
@@ -5331,7 +6732,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При отмене зафиксировано фактическое состояние каждого созданного ресурса."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V38",
+        "expected": [
+          "При отмене зафиксировано фактическое состояние каждого созданного ресурса."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-204",
@@ -5346,7 +6767,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Незавершённые операции остановлены или доведены до безопасной границы."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V38",
+        "expected": [
+          "Незавершённые операции остановлены или доведены до безопасной границы."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-205",
@@ -5361,7 +6802,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отмена сама по себе не удаляет рабочую БД."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V38",
+        "expected": [
+          "Отмена сама по себе не удаляет рабочую БД."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-206",
@@ -5374,7 +6835,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Компенсация соблюдает правила хранения, безопасности и критичности."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V38",
+        "expected": [
+          "Компенсация соблюдает правила хранения, безопасности и критичности."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-207",
@@ -5388,7 +6869,28 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Приглашения и назначения проверяются отдельно по их основаниям; утратившие основание отменяются или блокируются, независимые действующие сохраняются."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-03",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V39",
+        "expected": [
+          "Приглашения и назначения проверяются отдельно по их основаниям; утратившие основание отменяются или блокируются, независимые действующие сохраняются."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-208",
@@ -5402,7 +6904,28 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Действующее независимое административное назначение не прекращается автоматически."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-03",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V39",
+        "expected": [
+          "Действующее независимое административное назначение не прекращается автоматически."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-209",
@@ -5416,7 +6939,28 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Независимые клиентские доступы сохраняются."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-03",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V39",
+        "expected": [
+          "Независимые клиентские доступы сохраняются."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-210",
@@ -5429,7 +6973,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Конкурентные активация и отмена не фиксируют несовместимые результаты."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V40",
+        "expected": [
+          "Конкурентные активация и отмена не фиксируют несовместимые результаты."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-211",
@@ -5444,7 +7008,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Повторное подключение учитывает фактическую готовность ранее зарегистрированного тенанта."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V40",
+        "expected": [
+          "Повторное подключение учитывает фактическую готовность ранее зарегистрированного тенанта."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-212",
@@ -5459,7 +7043,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "До Decommissioned повторная подготовка сохраняет tenant_id."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V40",
+        "expected": [
+          "До Decommissioned повторная подготовка сохраняет tenant_id."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-213",
@@ -5472,7 +7076,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Повтор команд отмены и компенсации не создаёт дубликатов или повторных побочных эффектов."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V40",
+        "expected": [
+          "Повтор команд отмены и компенсации не создаёт дубликатов или повторных побочных эффектов."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-214",
@@ -5485,7 +7109,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Аудит содержит отмену, состояние ресурсов, компенсации, результаты проверок и корреляцию с экземпляром Provisioning."
+        ],
+        "existing_method": [
+          "Проверка полноты, корреляции и сохранения истории аудита."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V40",
+        "expected": [
+          "Аудит содержит отмену, состояние ресурсов, компенсации, результаты проверок и корреляцию с экземпляром Provisioning."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-215",
@@ -5498,7 +7142,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "PoC проверяет гонки, компенсации и повторное подключение после отмены."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-01/02",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V40",
+        "expected": [
+          "PoC проверяет гонки, компенсации и повторное подключение после отмены."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-216",
@@ -5510,7 +7174,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Прекращение договора допускается во время реактивации."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V41",
+        "expected": [
+          "Прекращение договора допускается во время реактивации."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-217",
@@ -5525,7 +7208,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Mapped (Сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Без действующего основания переход реактивируемого тенанта в Active запрещён."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V41",
+        "expected": [
+          "Без действующего основания переход реактивируемого тенанта в Active запрещён."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-218",
@@ -5537,7 +7239,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Непрерывная замена сама по себе не отменяет реактивацию."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V41",
+        "expected": [
+          "Непрерывная замена сама по себе не отменяет реактивацию."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-219",
@@ -5549,7 +7270,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Оба процесса используют Pending, InProgress, Failed, Completed, Cancelling, Cancelled с раздельными экземплярами и применимыми переходами."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V41",
+        "expected": [
+          "Оба процесса используют Pending, InProgress, Failed, Completed, Cancelling, Cancelled с раздельными экземплярами и применимыми переходами."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-220",
@@ -5561,7 +7301,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отмена реактивации проходит через Cancelling."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V41",
+        "expected": [
+          "Отмена реактивации проходит через Cancelling."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-221",
@@ -5576,7 +7335,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При отмене реактивации тенант остаётся Terminated."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V41",
+        "expected": [
+          "При отмене реактивации тенант остаётся Terminated."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-222",
@@ -5590,7 +7368,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отмена реактивации сохраняет tenant_id."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V41",
+        "expected": [
+          "Отмена реактивации сохраняет tenant_id."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-223",
@@ -5604,7 +7401,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При отмене зафиксировано фактическое состояние миграций и технических операций."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V42",
+        "expected": [
+          "При отмене зафиксировано фактическое состояние миграций и технических операций."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-224",
@@ -5618,7 +7434,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Незавершённая миграция безопасно остановлена, завершена до согласованной границы либо контролируемо откатана; фактическая согласованность проверена."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V42",
+        "expected": [
+          "Незавершённая миграция безопасно остановлена, завершена до согласованной границы либо контролируемо откатана; фактическая согласованность проверена."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-225",
@@ -5632,7 +7467,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Успешная миграция не откатывается автоматически лишь из-за потери договора."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V42",
+        "expected": [
+          "Успешная миграция не откатывается автоматически лишь из-за потери договора."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-226",
@@ -5647,7 +7501,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При неподтверждённой целостности БД изолирована, проблема и защитные ограничения зафиксированы."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V42",
+        "expected": [
+          "При неподтверждённой целостности БД изолирована, проблема и защитные ограничения зафиксированы."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-227",
@@ -5660,7 +7533,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отмена реактивации сама по себе не удаляет рабочую БД."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V42",
+        "expected": [
+          "Отмена реактивации сама по себе не удаляет рабочую БД."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-228",
@@ -5676,7 +7569,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Конкурентные реактивация, отмена и удаление не фиксируют конфликтующие результаты."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V43",
+        "expected": [
+          "Конкурентные реактивация, отмена и удаление не фиксируют конфликтующие результаты."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-229",
@@ -5691,7 +7604,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Устаревшие команды и события не могут активировать отменённый экземпляр реактивации."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V43",
+        "expected": [
+          "Устаревшие команды и события не могут активировать отменённый экземпляр реактивации."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-230",
@@ -5703,7 +7635,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Повтор команд отмены и компенсации не создаёт повторных побочных эффектов."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V43",
+        "expected": [
+          "Повтор команд отмены и компенсации не создаёт повторных побочных эффектов."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-231",
@@ -5718,7 +7669,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Исходная дата перехода Terminated сохраняется после отмены реактивации."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V44",
+        "expected": [
+          "Исходная дата перехода Terminated сохраняется после отмены реактивации."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-232",
@@ -5731,7 +7702,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отмена не перезапускает срок хранения рабочей БД."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V44",
+        "expected": [
+          "Отмена не перезапускает срок хранения рабочей БД."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-233",
@@ -5746,7 +7737,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "При действующем основании или незавершённой конфликтующей операции начало удаления рабочей БД запрещено."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V43",
+        "expected": [
+          "При действующем основании или незавершённой конфликтующей операции начало удаления рабочей БД запрещено."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-234",
@@ -5759,7 +7770,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "После снятия блокеров применяются исходные нормативы хранения и контролируемого удаления."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18",
+          "UC-19"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V44",
+        "expected": [
+          "После снятия блокеров применяются исходные нормативы хранения и контролируемого удаления."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-235",
@@ -5774,7 +7805,27 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Независимые административные и клиентские основания сохраняются."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-16",
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V44",
+        "expected": [
+          "Независимые административные и клиентские основания сохраняются."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-236",
@@ -5786,7 +7837,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Отменённый экземпляр Reactivation не возобновляется штатным переходом."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V45",
+        "expected": [
+          "Отменённый экземпляр Reactivation не возобновляется штатным переходом."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-237",
@@ -5798,7 +7868,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Следующая реактивация имеет новый идентификатор процесса; прежние попытки сохранены."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V45",
+        "expected": [
+          "Следующая реактивация имеет новый идентификатор процесса; прежние попытки сохранены."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-238",
@@ -5812,7 +7901,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Ранее выполненный технический результат может использоваться в новом процессе только после проверки актуальности и применимости; недействительный результат не используется."
+        ],
+        "existing_method": [
+          "Сценарный тест ожидаемого результата и отрицательной ветви по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V45",
+        "expected": [
+          "Ранее выполненный технический результат может использоваться в новом процессе только после проверки актуальности и применимости; недействительный результат не используется."
+        ],
+        "scope_note": "Использовать применимые части существующего PoC; дополнять недостающие ветви.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-239",
@@ -5824,7 +7932,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "Аудит содержит отмену реактивации, ресурсы, миграции и проверки."
+        ],
+        "existing_method": [
+          "Проверка полноты, корреляции и сохранения истории аудита."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V45",
+        "expected": [
+          "Аудит содержит отмену реактивации, ресурсы, миграции и проверки."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-240",
@@ -5836,7 +7963,26 @@
       ],
       "verification_status": "Not Run (Не выполнено)",
       "coverage_status": "Partially Mapped (Частично сопоставлено)",
-      "assessment": "Pending (Ожидает оценки достаточности)"
+      "assessment": "Reviewed (Рассмотрено)",
+      "sufficiency_review": {
+        "status": "Draft (Черновик)",
+        "existing_criterion": [
+          "PoC проверяет безопасную отмену, сохранность данных, гонки и повторное выполнение."
+        ],
+        "existing_method": [
+          "Конкурентный интеграционный тест, повтор доставки и инъекция сбоя по применимости."
+        ],
+        "existing_uc": [
+          "UC-18"
+        ],
+        "conclusion": "Criterion Available (Критерий имеется); Executable Test Not Confirmed (Исполняемый тест не подтверждён)",
+        "proposed_check_id": "CT-V45",
+        "expected": [
+          "PoC проверяет безопасную отмену, сохранность данных, гонки и повторное выполнение."
+        ],
+        "scope_note": "Использовать индивидуальный критерий и метод; группировка для детализации, не новый обязательный PoC.",
+        "approval_status": "Pending (Ожидает согласования)"
+      }
     },
     {
       "rule_id": "JC-241",
@@ -10914,7 +13060,7 @@
     }
   ],
   "sufficiency_review": {
-    "reviewed_count": 190,
+    "reviewed_count": 300,
     "total": 510,
     "status": "In Progress (В работе)",
     "proposed_checks": [
@@ -11348,6 +13494,278 @@
           "JC-300"
         ],
         "action": "Проверить причины, версии, доказательства, ограничения и историю; для других договоров — документарная оценка доменных особенностей. JC-300 — контроль включения проверок актуальности, адресной блокировки, гонок и истории в план испытаний.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V28",
+        "title": "Юридическое прекращение и сроки",
+        "rule_ids": [
+          "JC-61",
+          "JC-62",
+          "JC-63",
+          "JC-64",
+          "JC-65",
+          "JC-66",
+          "JC-67",
+          "JC-68",
+          "JC-69",
+          "JC-70",
+          "JC-71"
+        ],
+        "action": "Таблично проверить виды договоров, основания и даты прекращения, C2, автоматическое истечение, будущее событие и непрерывную замену; переиспользовать CT-V02/04/06/07.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V29",
+        "title": "Каскадный отзыв и независимые основания",
+        "rule_ids": [
+          "JC-72",
+          "JC-73",
+          "JC-74",
+          "JC-75",
+          "JC-78",
+          "JC-79",
+          "JC-86",
+          "JC-87",
+          "JC-88",
+          "JC-89",
+          "JC-90"
+        ],
+        "action": "Проверить собственный доступ, всех Клиентов и гостей, токены, внешнюю запись и независимые тенанты; отдельные измерения по D.7 и проверки G. Использовать P7-S03/04, P8-S07, применимые ветви PoC-3.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V30",
+        "title": "Сохранение договоров, идентичности и данных",
+        "rule_ids": [
+          "JC-76",
+          "JC-77",
+          "JC-81",
+          "JC-82",
+          "JC-83"
+        ],
+        "action": "После Terminated проверить неизменность хозяйственных договоров, сохранение идентичности и БД, выдачу через СТП без рабочего доступа; отдельный Decommissioning Gate, не автоматическое удаление.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V31",
+        "title": "Конкурентное прекращение и доказательства",
+        "rule_ids": [
+          "JC-80",
+          "JC-84",
+          "JC-85"
+        ],
+        "action": "Воспроизвести оба порядка прекращения и защищённой записи, повтор доставки и сбой; сверить аудит. JC-85 проверять как наличие плана и доказательств, не как успешное испытание.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V32",
+        "title": "Выбор сценария повторного присоединения",
+        "rule_ids": [
+          "JC-91",
+          "JC-92",
+          "JC-93",
+          "JC-94",
+          "JC-95",
+          "JC-96"
+        ],
+        "action": "Проверить действующее основание, существующий organization_id, варианты отсутствующего, частично подготовленного, Terminated и Decommissioned тенанта; отдельный процесс и историю попыток. Использовать P7-S05/11, P2-S09 по применимости.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V33",
+        "title": "Reactivation Gate и миграции",
+        "rule_ids": [
+          "JC-97",
+          "JC-98",
+          "JC-99",
+          "JC-100",
+          "JC-101",
+          "JC-102",
+          "JC-103",
+          "JC-104",
+          "JC-114"
+        ],
+        "action": "Проверить каждое обязательное условие gate, старую схему, целостность, безопасный повтор и отказ; запрет доступа до Active, отсутствие автоматического удаления или нового тенанта. Использовать P4-S02/05/06/07/10 и P7-S04/07.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V34",
+        "title": "Назначения и восстановление прав",
+        "rule_ids": [
+          "JC-105",
+          "JC-106",
+          "JC-107",
+          "JC-108",
+          "JC-109",
+          "JC-110",
+          "JC-111",
+          "JC-112"
+        ],
+        "action": "Проверить действующее, утраченное и отозванное назначение, Employment, УЗ и независимые основания; не выдавать второй мандат, применять C и не восстанавливать истёкшие/отозванные права. Использовать P7-S05/06 и применимые P3-S15/16.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V35",
+        "title": "Реактивация и конкурентное удаление",
+        "rule_ids": [
+          "JC-113",
+          "JC-120"
+        ],
+        "action": "Проверить оба порядка допуска реактивации и удаления, повтор, сбой и неопределённый результат; использовать P4-S09/P7-S09. JC-120 — контроль состава плана и доказательств; границу необратимости детализировать в AUD-21.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V36",
+        "title": "Новый тенант после Decommissioned и аудит",
+        "rule_ids": [
+          "JC-115",
+          "JC-116",
+          "JC-117",
+          "JC-118",
+          "JC-119"
+        ],
+        "action": "Проверить новый tenant_id при прежнем organization_id, актуальную схему, отсутствие автоматического восстановления архива и переноса Grant; сверить историю миграций и повторного присоединения. Использовать P7-S11.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V37",
+        "title": "Отмена Provisioning: основание и состояние",
+        "rule_ids": [
+          "JC-191",
+          "JC-192",
+          "JC-193",
+          "JC-194",
+          "JC-195",
+          "JC-196",
+          "JC-198",
+          "JC-199",
+          "JC-200",
+          "JC-201",
+          "JC-202"
+        ],
+        "action": "Прекратить основание на различных этапах, отдельно проверить непрерывную замену, Cancelling и PC-V до Cancelled, сохранение ID и отсутствие искусственного создания тенанта. Использовать P2-S07/08/09.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V38",
+        "title": "Отмена Provisioning: ресурсы и компенсации",
+        "rule_ids": [
+          "JC-203",
+          "JC-204",
+          "JC-205",
+          "JC-206"
+        ],
+        "action": "Внести сбои до и после создания каждого ресурса, определить фактическое состояние, остановку или безопасное завершение; проверить правила хранения, безопасности и критичности, запрет автоматического удаления.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V39",
+        "title": "Отмена Provisioning: независимые назначения",
+        "rule_ids": [
+          "JC-207",
+          "JC-208",
+          "JC-209"
+        ],
+        "action": "Проверить приглашения и назначения с утраченным и самостоятельным основанием, сохранение действующего независимого администратора и клиентских доступов.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V40",
+        "title": "Отмена Provisioning: гонки, повтор и аудит",
+        "rule_ids": [
+          "JC-197",
+          "JC-210",
+          "JC-211",
+          "JC-212",
+          "JC-213",
+          "JC-214",
+          "JC-215"
+        ],
+        "action": "Воспроизвести оба порядка активации и отмены, устаревшие команды и повтор компенсации; повторное подключение с фактической готовностью и прежним ID до Decommissioned, аудит экземпляра. Использовать P2-S06/07/09/10; JC-215 — контроль плана.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V41",
+        "title": "Отмена реактивации: основание и автомат",
+        "rule_ids": [
+          "JC-216",
+          "JC-217",
+          "JC-218",
+          "JC-219",
+          "JC-220",
+          "JC-221",
+          "JC-222"
+        ],
+        "action": "Проверить утрату основания, непрерывную замену, общие состояния двух раздельных процессов и Cancelling; сохранять Terminated и tenant_id. Использовать P4-S08/P7-S08.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V42",
+        "title": "Отмена реактивации: состояние миграции",
+        "rule_ids": [
+          "JC-223",
+          "JC-224",
+          "JC-225",
+          "JC-226",
+          "JC-227"
+        ],
+        "action": "Внести сбой в миграцию, проверить остановку, завершение до безопасной границы или контролируемый откат, фактическую целостность; успешные миграции не откатывать автоматически, БД не удалять автоматически.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V43",
+        "title": "Отмена реактивации: конкурентное исполнение",
+        "rule_ids": [
+          "JC-228",
+          "JC-229",
+          "JC-230",
+          "JC-233"
+        ],
+        "action": "Проверить оба порядка реактивации, отмены и удаления, запрет устаревшей активации, повтор компенсации и блокеры удаления. Использовать P4-S09/P7-S09 и CT-V35.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V44",
+        "title": "Отмена реактивации: сроки и независимые права",
+        "rule_ids": [
+          "JC-231",
+          "JC-232",
+          "JC-234",
+          "JC-235"
+        ],
+        "action": "Сверить исходную дату Terminated, отсутствие перезапуска хранения, возобновление исходных нормативов после снятия блокеров и независимые административные/клиентские основания.",
+        "status": "Draft (Черновик)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "CT-V45",
+        "title": "Отмена реактивации: новая попытка и доказательства",
+        "rule_ids": [
+          "JC-236",
+          "JC-237",
+          "JC-238",
+          "JC-239",
+          "JC-240"
+        ],
+        "action": "Запретить штатное возобновление отменённого экземпляра, создать новую попытку с историей и проверкой актуальности прежних результатов; сверить аудит, повтор и сбой. JC-240 — контроль плана и доказательств.",
         "status": "Draft (Черновик)",
         "verification_status": "Not Run (Не выполнено)"
       }
