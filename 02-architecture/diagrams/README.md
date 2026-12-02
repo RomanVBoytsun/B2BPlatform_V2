@@ -394,3 +394,6 @@
 - [wagon-maintenance-contract-group.svg](wagon-maintenance-contract-group.svg) — CT-004/008, самостоятельные услуги и общие инварианты; Draft (Черновик).
 
 - [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, самостоятельные договорные основания и общие кандидаты Tenant Business; Draft (Черновик).
+
+- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, Accepted (Согласовано).
+- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg) — CT-005/010/011, Draft (Черновик).
