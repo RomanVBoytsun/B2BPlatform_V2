@@ -2388,7 +2388,23 @@
           "expected": "Охват A.4, сотрудник/account_id/договор/документ/время/действие/результат; пробелы отдельно; передача только в СТП без автоматического уведомления компаний",
           "source": "A.4–5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-07",
+              "TD-08",
+              "TD-09"
+            ],
+            "candidate_adr_ids": [
+              "ADR-007",
+              "ADR-020"
+            ],
+            "note": "Протокол фактического доступа по A.4, не аудит договора присоединения.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P6-S12",
@@ -2399,7 +2415,25 @@
           "expected": "Только второй Исполнитель подаёт заявку после подтверждения отзыва; новая проверка A/B; аннулированные УЗ и отозванные Grant не восстанавливаются",
           "source": "A.3; B.2",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-04",
+              "TD-05",
+              "TD-11"
+            ],
+            "candidate_adr_ids": [
+              "ADR-015",
+              "ADR-016",
+              "ADR-020"
+            ],
+            "note": "Повторное подключение Клиента после исправления A.3/B.2, не повторное присоединение CT-001.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         }
       ],
       "evidence_plan": [
@@ -2513,7 +2547,28 @@
           "expected": "Доступы затронутого тенанта заблокированы; БД, договоры и назначения сохранены; независимые доступы не изменены",
           "source": "§10; D.7–9",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-11",
+              "JC-308",
+              "JC-316",
+              "JC-317"
+            ],
+            "candidate_td_ids": [
+              "TD-04",
+              "TD-05"
+            ],
+            "candidate_adr_ids": [
+              "ADR-002",
+              "ADR-016",
+              "ADR-018"
+            ],
+            "note": "Приостановка и независимость доступа; не прекращение договора.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S02",
@@ -2524,7 +2579,27 @@
           "expected": "Возвращаются только неотозванные права при сохранении оснований",
           "source": "§10; D.8",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-316",
+              "JC-328"
+            ],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-04",
+              "TD-05"
+            ],
+            "candidate_adr_ids": [
+              "ADR-002",
+              "ADR-016",
+              "ADR-018"
+            ],
+            "note": "Восстановление допустимого доступа, не реактивация Terminated.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S03",
@@ -2535,7 +2610,33 @@
           "expected": "Terminated, рабочие доступы закрыты, все клиентские и гостевые доступы к нему прекращены; независимые связи сохранены",
           "source": "§10; JC-72–90",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-72",
+              "JC-73",
+              "JC-74",
+              "JC-75",
+              "JC-79",
+              "JC-86",
+              "JC-87",
+              "JC-88"
+            ],
+            "candidate_td_ids": [
+              "TD-01",
+              "TD-04",
+              "TD-05"
+            ],
+            "candidate_adr_ids": [
+              "ADR-002",
+              "ADR-016",
+              "ADR-018"
+            ],
+            "note": "Каскадное прекращение и независимые связи; не весь процесс прекращения.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S04",
@@ -2546,7 +2647,28 @@
           "expected": "До Active доступ к рабочему пространству и право внешней записи отсутствуют; чтение у других Исполнителей по независимым основаниям сохраняется",
           "source": "§10; F.4",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-78",
+              "JC-97",
+              "JC-112",
+              "JC-307"
+            ],
+            "candidate_td_ids": [
+              "TD-04",
+              "TD-05"
+            ],
+            "candidate_adr_ids": [
+              "ADR-002",
+              "ADR-017",
+              "ADR-021"
+            ],
+            "note": "Запрет до Active и независимое чтение.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S05",
@@ -2557,7 +2679,32 @@
           "expected": "Прежний tenant_id; старые сессии не дают преждевременного доступа; признак даёт права только с Active; внешняя запись требует локального подтверждения",
           "source": "§10; JC-94–120; F.4",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-95",
+              "JC-97",
+              "JC-98",
+              "JC-99",
+              "JC-105",
+              "JC-114",
+              "JC-307"
+            ],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-04",
+              "TD-05"
+            ],
+            "candidate_adr_ids": [
+              "ADR-002",
+              "ADR-004",
+              "ADR-021"
+            ],
+            "note": "Условия реактивации и прежний ID; локальная запись дополнительно по F.4.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S06",
@@ -2568,7 +2715,31 @@
           "expected": "Возобновляются только актуальные права; отозванные и истёкшие не восстанавливаются; независимые ограничения сохраняются",
           "source": "§10; D.8; JC-108–112",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-108",
+              "JC-109",
+              "JC-110",
+              "JC-111",
+              "JC-112"
+            ],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-04",
+              "TD-05"
+            ],
+            "candidate_adr_ids": [
+              "ADR-002",
+              "ADR-015",
+              "ADR-016",
+              "ADR-021"
+            ],
+            "note": "Актуальность сохранённых прав.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S07",
@@ -2579,7 +2750,30 @@
           "expected": "До повтора согласованное состояние; при отказе Terminated и доступ закрыт; автоматического удаления нет",
           "source": "§10; PoC-4",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-97",
+              "JC-101",
+              "JC-102",
+              "JC-103"
+            ],
+            "candidate_td_ids": [
+              "TD-03",
+              "TD-04",
+              "TD-05",
+              "TD-06"
+            ],
+            "candidate_adr_ids": [
+              "ADR-004",
+              "ADR-018",
+              "ADR-021"
+            ],
+            "note": "Повтор и отказ без автоматического удаления.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S08",
@@ -2590,7 +2784,33 @@
           "expected": "Активации нет, tenant_id и исходная дата Terminated сохранены; независимые основания действуют; фактическое состояние ресурсов подтверждено",
           "source": "JC-216–240",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-217",
+              "JC-221",
+              "JC-222",
+              "JC-223",
+              "JC-229",
+              "JC-231",
+              "JC-235"
+            ],
+            "candidate_td_ids": [
+              "TD-03",
+              "TD-04",
+              "TD-05",
+              "TD-08"
+            ],
+            "candidate_adr_ids": [
+              "ADR-010",
+              "ADR-018",
+              "ADR-021"
+            ],
+            "note": "Часть отмены реактивации и сохранение независимых оснований.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S09",
@@ -2601,7 +2821,31 @@
           "expected": "Устаревшие команды не исполняются; необратимое действие защищено; неопределённый результат не считается успешным",
           "source": "JC-331–360",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-113",
+              "JC-228",
+              "JC-337",
+              "JC-342",
+              "JC-343",
+              "JC-344",
+              "JC-348"
+            ],
+            "candidate_td_ids": [
+              "TD-03",
+              "TD-05",
+              "TD-06"
+            ],
+            "candidate_adr_ids": [
+              "ADR-018",
+              "ADR-021"
+            ],
+            "note": "Конкурентное удаление и неопределённость; не все условия Decommissioning Gate.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S10",
@@ -2612,7 +2856,31 @@
           "expected": "Нет ретроактивного доступа и автоматической активации; самостоятельные ограничения сохраняются; Reactivation Gate обязателен по применимости",
           "source": "JC-171–190; JC-271–300",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-179",
+              "JC-181",
+              "JC-182",
+              "JC-183",
+              "JC-290",
+              "JC-291"
+            ],
+            "candidate_td_ids": [
+              "TD-01",
+              "TD-04",
+              "TD-05",
+              "TD-07"
+            ],
+            "candidate_adr_ids": [
+              "ADR-018",
+              "ADR-021"
+            ],
+            "note": "Ограничения доступа при корректировке и повторной проверке; не полное покрытие юридических процедур.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P7-S11",
@@ -2623,7 +2891,30 @@
           "expected": "Новый tenant_id и актуальная схема; архив не восстанавливается как рабочая БД, старые локальные Grant не переносятся автоматически",
           "source": "§10–11; JC-115–118",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-115",
+              "JC-116",
+              "JC-117",
+              "JC-118",
+              "JC-350",
+              "JC-354"
+            ],
+            "candidate_td_ids": [
+              "TD-05",
+              "TD-06",
+              "TD-09"
+            ],
+            "candidate_adr_ids": [
+              "ADR-018",
+              "ADR-021"
+            ],
+            "note": "Новый тенант после удаления; архив не рабочая БД.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         }
       ],
       "evidence_plan": [
@@ -2687,7 +2978,24 @@
           "expected": "Изменён только выбранный профиль; метаданные и вторая копия сохранены; аудит соответствует версии",
           "source": "F.1–5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-03",
+              "TD-07",
+              "TD-11"
+            ],
+            "candidate_adr_ids": [
+              "ADR-016",
+              "ADR-017"
+            ],
+            "note": "Поля профиля и локальный аудит по F, не карточка CT-001.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S02",
@@ -2698,7 +3006,23 @@
           "expected": "Запрос отклонён целиком; ответ не раскрывает запрещённые поля",
           "source": "F.2/F.5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-04",
+              "TD-11"
+            ],
+            "candidate_adr_ids": [
+              "ADR-016",
+              "ADR-017"
+            ],
+            "note": "Чужая карточка и разрешённые поля F.2.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S03",
@@ -2709,7 +3033,24 @@
           "expected": "Идентификаторы проходят проверку; платежи только через отдельное независимое подтверждение",
           "source": "F.2/F.5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-01",
+              "TD-02",
+              "TD-11"
+            ],
+            "candidate_adr_ids": [
+              "ADR-014",
+              "ADR-017",
+              "ADR-020"
+            ],
+            "note": "Юридические и платёжные реквизиты по F.2; не подтверждение договора CT-001.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S04",
@@ -2720,7 +3061,21 @@
           "expected": "Один успех и конфликт версии; аудит совпадает с результатом",
           "source": "F.3/F.5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-03",
+              "TD-07"
+            ],
+            "candidate_adr_ids": [
+              "ADR-017"
+            ],
+            "note": "Конкурентная версия профиля F.3.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S05",
@@ -2731,7 +3086,22 @@
           "expected": "Обе правки сохраняются независимо; отзыв внешнего права не блокирует самостоятельную правку метаданных",
           "source": "F.3/F.5; G.2",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-03",
+              "TD-07"
+            ],
+            "candidate_adr_ids": [
+              "ADR-017"
+            ],
+            "note": "Независимые версии двух команд F/G.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S06",
@@ -2742,7 +3112,22 @@
           "expected": "После первого право записи сохраняется; после последнего закрывается локально по G; чтение завершённых договоров отдельно по действующим основаниям",
           "source": "F.4–5/G.3",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-04"
+            ],
+            "candidate_adr_ids": [
+              "ADR-016",
+              "ADR-017"
+            ],
+            "note": "Последний хозяйственный договор не равен CT-001.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S07",
@@ -2753,7 +3138,27 @@
           "expected": "Закрытие первым — отказ всей записи; запись первой — результат сохранён; версии и аудит проверены",
           "source": "G.1/G.5; F.5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-78",
+              "JC-80"
+            ],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-03",
+              "TD-04"
+            ],
+            "candidate_adr_ids": [
+              "ADR-016",
+              "ADR-017",
+              "ADR-020"
+            ],
+            "note": "Частичная связь при утрате статуса CT-001; остальные основания регулируются F/G.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S08",
@@ -2764,7 +3169,24 @@
           "expected": "Просроченное и повторно используемое подтверждение не разрешает новую операцию; требуется новая проверка",
           "source": "G.4; §19",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-03",
+              "TD-10"
+            ],
+            "candidate_adr_ids": [
+              "ADR-015",
+              "ADR-016",
+              "ADR-017"
+            ],
+            "note": "Разовое подтверждение G.4 не равно C2.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S09",
@@ -2775,7 +3197,24 @@
           "expected": "Новый запрос отклонён в пределах применимого тайм-аута; после подтверждения действует G.1; тайм-аут ещё уточняется",
           "source": "G.4–5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-03",
+              "TD-04",
+              "TD-11"
+            ],
+            "candidate_adr_ids": [
+              "ADR-016",
+              "ADR-017"
+            ],
+            "note": "Локальная фиксация и недоступность по G.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S10",
@@ -2786,7 +3225,26 @@
           "expected": "Новые права ждут всех подтверждений; повтор возвращает сохранённый результат; через 5 мин эскалация, после восстановления автоматический повтор",
           "source": "G.4–5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-03",
+              "TD-04",
+              "TD-08",
+              "TD-10"
+            ],
+            "candidate_adr_ids": [
+              "ADR-010",
+              "ADR-016",
+              "ADR-017"
+            ],
+            "note": "Многобазовый протокол G.4–5, не самостоятельное доказательство JC.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S11",
@@ -2797,7 +3255,26 @@
           "expected": "Старая БД остаётся до подтверждения; добавленная до завершения новая БД подтверждает закрытие/отсутствие прежней версии; старое право не открывается; после завершения новая версия и проверка F.1",
           "source": "G.4–5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-03",
+              "TD-04",
+              "TD-08",
+              "TD-11"
+            ],
+            "candidate_adr_ids": [
+              "ADR-016",
+              "ADR-017",
+              "ADR-020"
+            ],
+            "note": "Перепривязка и подтверждения G.4–5.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S12",
@@ -2808,7 +3285,25 @@
           "expected": "До подтверждения запрет; после — только выбранная карточка и уполномоченный сотрудник; спорная привязка закрыта; аудит сохранён",
           "source": "F.4–5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-78"
+            ],
+            "candidate_td_ids": [
+              "TD-01",
+              "TD-02",
+              "TD-04",
+              "TD-07"
+            ],
+            "candidate_adr_ids": [
+              "ADR-017"
+            ],
+            "note": "Утрата статуса закрывает внешнюю запись; возврат права регулируется F.4.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S13",
@@ -2819,7 +3314,26 @@
           "expected": "Запись запрещена до Active и локального подтверждения; затем только разрешённые поля указанной карточки",
           "source": "F.4–5",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [
+              "JC-97",
+              "JC-307"
+            ],
+            "candidate_td_ids": [
+              "TD-02",
+              "TD-04",
+              "TD-05"
+            ],
+            "candidate_adr_ids": [
+              "ADR-017",
+              "ADR-021"
+            ],
+            "note": "Статус после Active; локальное подтверждение F.4 отдельно.",
+            "jc_relation": "Partial (Частичная)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         },
         {
           "id": "P8-S14",
@@ -2830,7 +3344,24 @@
           "expected": "Замеры сохранены отдельно от 5-минутной эскалации и SLO D.7; числовые цели полного отзыва остаются открытыми",
           "source": "G.4",
           "verification_status": "Not Run (Не выполнено)",
-          "evidence": null
+          "evidence": null,
+          "semantic_review": {
+            "status": "Reviewed (Рассмотрено)",
+            "candidate_jc_ids": [],
+            "candidate_td_ids": [
+              "TD-03",
+              "TD-04",
+              "TD-08",
+              "TD-10"
+            ],
+            "candidate_adr_ids": [
+              "ADR-016",
+              "ADR-017"
+            ],
+            "note": "Замеры полного отзыва G.4, цели ещё открыты.",
+            "jc_relation": "External Scope (Вне прямой области CT-001)",
+            "approval_status": "Pending (Ожидает согласования)"
+          }
         }
       ],
       "evidence_plan": [
@@ -2943,11 +3474,14 @@
       "unique_scenario_count": 95,
       "original_criteria_match": true,
       "invalid_candidate_ids": [],
-      "scenario_level_semantic_review": "In Progress (В работе)",
-      "scenario_level_reviewed_count": 68
+      "scenario_level_semantic_review": "Completed (Завершено)",
+      "scenario_level_reviewed_count": 95,
+      "scenario_level_approval": "Pending (Ожидает согласования)",
+      "scenario_level_external_count": 48,
+      "scenario_level_distinct_jc_count": 100
     },
     "open_items": [
-      "Индивидуальная семантическая сверка сценарий → JC/TD/ADR; текущие групповые связи не подтверждают покрытие каждого сценария.",
+      "Утверждение индивидуальных кандидатных связей; частичные связи не доказывают полное покрытие JC.",
       "Утверждение черновых сценариев, ответственных, стенда, IaC и методик.",
       "Результаты испытаний и проверенные версии; CI не подтверждён.",
       "Сквозные гарантии CT-001 вне исходных PoC требуют отдельного плана испытаний; не расширять §19 без согласования."
