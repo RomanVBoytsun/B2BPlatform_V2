@@ -31,13 +31,13 @@
     {
       "id": "FN-05",
       "title": "Доказательства, ответственные и проверенные версии",
-      "status": "In Progress (В работе)",
+      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "FN-06",
       "title": "Соответствие документации, изображений и CI",
-      "status": "Pending (Ожидает выполнения)",
+      "status": "In Progress (В работе)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -221,7 +221,7 @@
       "current_linked_count": 74
     }
   },
-  "next_package": "FN-05: доказательства, ответственные и проверенные версии",
+  "next_package": "FN-06: документация, ссылки, изображения и CI",
   "technical_admission": "Not Confirmed (Не подтверждено)",
   "diagram": "final-audit-readiness.svg",
   "final_ctv_checks": [
@@ -597,5 +597,97 @@
       }
     ],
     "diagram": "final-audit-td-waves.svg"
+  },
+  "evidence_review": {
+    "status": "Approved (Согласовано)",
+    "snapshot": [
+      {
+        "registry": "Правила JC",
+        "count": 510,
+        "evidence_count": 0
+      },
+      {
+        "registry": "Технические решения TD",
+        "count": 12,
+        "evidence_count": 0
+      },
+      {
+        "registry": "Транзакционные сценарии TX",
+        "count": 19,
+        "evidence_count": 0
+      },
+      {
+        "registry": "Проверки безопасности",
+        "count": 89,
+        "evidence_count": 0
+      },
+      {
+        "registry": "Негативные сценарии безопасности",
+        "count": 16,
+        "evidence_count": 0
+      },
+      {
+        "registry": "Проверки DDD",
+        "count": 56,
+        "evidence_count": 0
+      },
+      {
+        "registry": "Сценарии PoC",
+        "count": 95,
+        "evidence_count": 0
+      }
+    ],
+    "checks": [
+      {
+        "id": "FN-05.01",
+        "criterion": "Идентификатор проверяемого правила и сценария",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-05.02",
+        "criterion": "Версия кода, конфигурации и окружения",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-05.03",
+        "criterion": "Методика и воспроизводимые условия испытания",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-05.04",
+        "criterion": "Ожидаемый и фактический результат",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-05.05",
+        "criterion": "Ссылки на журналы, отчёты и измерения",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-05.06",
+        "criterion": "Дата проверки и ответственный",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-05.07",
+        "criterion": "Ограничения применимости результата",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "FN-05.08",
+        "criterion": "Связи с JC, CT-V, TD, ADR и PoC по применимости",
+        "status": "Approved (Согласовано)",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "final-audit-evidence-gate.svg",
+    "scope": "Обследованные реестры; записи пересекаются и не суммируются как независимые испытания. Отсутствие доказательств в реестре не доказывает их отсутствие вне него."
   }
 }
