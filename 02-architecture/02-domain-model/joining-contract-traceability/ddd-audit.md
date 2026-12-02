@@ -228,3 +228,30 @@ S1 — модуль Control Plane; S2 — отдельный сервис. Об�
 - Логическое владение не определяет автоматически физическое размещение данных.
 
 Актуализированы [доменная модель](../contexts/joining-contracts/domain-model.md) и [владение данными](../contexts/joining-contracts/data-ownership.md). DD-R02 — следующий пакет. CI, визуальная проверка и PoC открыты.
+
+## DD-R02 — межконтекстные контракты
+
+| ID | Источник → получатель | Предмет |
+|---|---|---|
+| CC-01 | Organization Registry → Joining Contracts | Идентичность организации |
+| CC-02 | Identity & Employment → Joining Contracts | Идентичность участников |
+| CC-03 | Authority & Access → Joining Contracts | Актуальность полномочий |
+| CC-04 | Joining Contracts → Tenant Lifecycle | Применимое договорное основание |
+| CC-05 | Tenant Lifecycle → Joining Contracts | Результаты эксплуатации |
+| CC-06 | Joining Contracts → Contract Document Access | Договорные документы и основания выдачи |
+| CC-07 | Joining Contracts → Independent Audit | Юридические и административные факты |
+| CC-08 | Critical Operations Management → Joining Contracts | Независимые подтверждения |
+
+![Логические взаимодействия](ddd-audit-context-map.svg)
+
+| Механизм | Принцип |
+|---|---|
+| Published Language | Согласованная семантика межконтекстных контрактов |
+| ACL — Anti-Corruption Layer | При несовместимости доменных моделей, не обязательно для каждого взаимодействия |
+| Версионность | Независимые версии контрактов |
+| Авторизация | Проверка актуальных полномочий перед исполнением |
+| Изоляция | Запрет прямого изменения чужих авторитетных данных |
+
+Согласована концептуальная детализация. Направления передачи сведений не определяют протокол, синхронность, формальные отношения Upstream/Downstream или физические границы. Contract Document Access, Critical Operations Management и Independent Audit не утверждаются здесь как отдельные Bounded Context или сервисы. Конкретные ACL, Published Language, схемы и версии контрактов остаются открытыми.
+
+[Паспорт контрактов](../contexts/joining-contracts/context-contracts.md) · [Context Map](../01-context-map-draft.md). Далее DD-R03.
