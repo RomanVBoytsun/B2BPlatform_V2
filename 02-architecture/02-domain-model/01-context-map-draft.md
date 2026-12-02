@@ -40,3 +40,11 @@ Identity & Employment и Authority & Access — отдельные Bounded Conte
 [Independent Audit](../07-security-model/12-independent-audit.md): Audit и Observability функционально разделены, авторитетное хранение отдельно от поискового представления; точные bounded contexts и сервисные границы открыты.
 
 [DDD-паспорт Joining Contracts](contexts/joining-contracts/README.md) — Draft (Черновик); логические границы, кандидаты агрегатов и сервисной границы, без утверждения новых контекстов или сервисов.
+
+## Joining Contracts — детализация AUD-23 / DD-R02
+
+Согласована концептуальная схема CC-01–08. Общая Context Map сохраняет статус Draft (Черновик).
+
+![Логические взаимодействия Joining Contracts](joining-contract-traceability/ddd-audit-context-map.svg)
+
+[Матрица контрактов](contexts/joining-contracts/context-contracts.md) · [AUD-23](joining-contract-traceability/ddd-audit.md). Согласована концептуальная детализация. Направления передачи сведений не определяют протокол, синхронность, формальные отношения Upstream/Downstream или физические границы. Contract Document Access, Critical Operations Management и Independent Audit не утверждаются здесь как отдельные Bounded Context или сервисы. Конкретные ACL, Published Language, схемы и версии контрактов остаются открытыми.
