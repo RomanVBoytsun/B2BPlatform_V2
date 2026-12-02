@@ -10593,6 +10593,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "b7615f88e230222d7e87cd7e43a17feaf3b2dc82",
+        "png_blob": "c9eedc2bcc44587578f76a6b35c99acc896d8c64",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Двунаправленная цепочка от требования до решения о готовности; many-to-many; групповая связь не доказывает индивидуальное покрытие."
       }
     },
     {
@@ -10694,6 +10702,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "2734a9ab72e40869a507bbd3feb38a08451bb3f2",
+        "png_blob": "f1077aaa1e545a37bb5c83d1b99cafb4b750cb43",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Все 13 статусов трёх независимых измерений (4 архитектура, 3 покрытие, 6 проверка) и русские наименования совпадают с текстом."
       }
     },
     {
@@ -10803,6 +10819,14 @@
         "errors": [],
         "warnings": [],
         "result": "Passed (Пройдено)"
+      },
+      "semantic_recheck": {
+        "canonical_blob": "5c3d7eb41fe596fcc4f4fce57b592dbe1d94ab24",
+        "svg_blob": "d337f9ededdaf7e014c50526560a34bf0617455b",
+        "png_blob": "bc8127c6e72dbeb4b8da82c016edad0ee17c6536",
+        "result": "No discrepancy found (Расхождений не обнаружено)",
+        "scope": "Смысл изображённых утверждений, не полнота покрытия всех правил",
+        "notes": "Определение критериев, устранение блокирующих неопределённостей, обязательные проверки и доказательства; успех не заменяет решение о допуске, провал обязательной проверки блокирует зависимую область; неподтверждённость не блокирует концептуальный этап."
       }
     },
     {
@@ -11203,7 +11227,7 @@
     "corrections_implemented": 41,
     "png_commit": "56c9db9025a60c18c15e9661e7709d6ff0c017d4",
     "status": "Partial (Частично)",
-    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 8 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
+    "remaining": "Привязка визуальных доказательств завершена; нормативная сверка 5 схем; уточнение подписи Terminated в joining-late-renewal-tenant.svg.",
     "png_pending": 0,
     "formatting_standard": {
       "status": "Recorded (Зафиксировано)",
