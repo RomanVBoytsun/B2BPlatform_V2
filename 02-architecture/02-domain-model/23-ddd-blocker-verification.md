@@ -1,6 +1,6 @@
 # Сверка решений девяти блокеров DDD
 
-**Статус:** Draft (Черновик), BV-01–09 на согласование. BR-01-01–BR-09-03 согласованы. Проверка документальная по SHA 5a7fc637105a6d04b138b83182cdedd0c9d376d5; не юридическое заключение, не выполнение технических тестов. Просмотрены указанные источники и фрагменты, полная трассировка не выполнена.
+**Статус:** Accepted (Согласовано), BV-01–09, 02.12.2026. BR-01-01–BR-09-03 согласованы. Проверка документальная по SHA 5a7fc637105a6d04b138b83182cdedd0c9d376d5; не юридическое заключение, не выполнение технических тестов. Просмотрены указанные источники и фрагменты, полная трассировка не выполнена.
 
 [Часть I](../../01-requirements/01-business-model-and-organization-identity.md) · [Часть II](../../01-requirements/02-authority-and-tenant-lifecycle.md) · [D](../../01-requirements/appendices/d-client-authorization.md) · [E](../../01-requirements/appendices/e-contracts-and-documents.md) · [G](../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md) · [SM/ES](06-contract-signing.md) · [CC](contexts/joining-contracts/context-contracts.md) · [TX](contexts/it-outsourcing/transactions.md) · [ARCH-02](../service-granularity.md) · [C4 L2](../01-c4/02-containers/README.md) · [DSL](../01-c4/workspace.dsl)
 
@@ -21,3 +21,5 @@
 ## Статусы и следующие действия
 
 Все девять BT остаются Open (Открыто), испытания Not Run (Не выполнено). BV уточняют правила и план доказательств, не закрывают BT. Для BT-01/02/07/09 выявлены конкретные ограничения или разрывы, для BT-03–06 отсутствуют подтверждённые внешние источники/границы, для BT-08 открыта техническая реализация. Предлагаемые роли из BG сохраняются, фактические исполнители не назначены. Следующий пакет: проект C4 delta и реестр проверок по BV, с отдельной трассировкой 225 ячеек. Исходные 00/01 и канонический DSL не изменены.
+
+[Реестр VT](24-ddd-verification-register.md) · [Проект C4 delta](../01-c4/owner-business-delta.md) — Draft (Черновик).

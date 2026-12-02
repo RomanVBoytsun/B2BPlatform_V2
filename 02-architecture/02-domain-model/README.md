@@ -145,4 +145,6 @@ AUD-16 — [контекстный справочник статусов](joinin
 
 [Разрешение блокеров BR](22-ddd-blocker-resolution.md) — Accepted (Согласовано), 27 правил; BT открыты.
 
-[Сверка блокеров BV-01–09](23-ddd-blocker-verification.md) — Draft (Черновик).
+[Сверка блокеров BV-01–09](23-ddd-blocker-verification.md) — Accepted (Согласовано).
+
+[Реестр технических проверок VT](24-ddd-verification-register.md) — Draft (Черновик).

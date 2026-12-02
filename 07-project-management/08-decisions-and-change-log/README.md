@@ -337,3 +337,7 @@ BG-01–15, BC-01–25, BT-01–09 и направление A → B согла�
 ## 02.12.2026 — BR и документальная сверка
 
 BR-01-01–BR-09-03 согласованы. [BV-01–09](../../02-architecture/02-domain-model/23-ddd-blocker-verification.md) — Draft (Черновик); выявлены ограничения G/E/MVP и отсутствие Owner Business API/DB в текущем DSL. Все BT открыты; исходные требования и DSL не изменены.
+
+## 02.12.2026 — BV и C4 delta
+
+BV-01–09 согласованы. [CD-01–15](../../02-architecture/01-c4/owner-business-delta.md), [VT-01–38](../../02-architecture/02-domain-model/24-ddd-verification-register.md) — Draft (Черновик). Канонический DSL и исходные требования неизменны; все BT открыты.
