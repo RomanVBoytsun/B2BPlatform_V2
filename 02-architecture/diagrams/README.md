@@ -374,3 +374,5 @@
 
 - [ct-014-ddd-transactions.svg](ct-014-ddd-transactions.svg) — локальные транзакции, Outbox / Inbox.
 - [ct-014-ddd-partial-acceptance.svg](ct-014-ddd-partial-acceptance.svg) — пример конкурентной частичной приёмки TX-06.
+
+- [ct-014-ddd-security.svg](ct-014-ddd-security.svg) — логические границы доступа CT-014, IT-DDD-41–50.
