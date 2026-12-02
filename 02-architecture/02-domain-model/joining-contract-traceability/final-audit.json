@@ -904,6 +904,15 @@
         "pairs": 20,
         "errors": 0,
         "td_criterion_fields": 598
+      },
+      "row_recheck": {
+        "baseline_commit": "a3d9b4e2e9e4d30c1bd971a5c1a8dc3ddd45af62",
+        "td_pairs": 12,
+        "topic_rows": 108,
+        "criterion_rows_with_id": 542,
+        "topic_mismatches": 0,
+        "criterion_row_mismatches": 0,
+        "scope": "Точное совпадение идентификатора и текста критерия/заголовка в одной строке Markdown. Проверены TD-01–12; остальные поля, обратная полнота таблиц, смысловая эквивалентность не подтверждены."
       }
     },
     "link_review": {

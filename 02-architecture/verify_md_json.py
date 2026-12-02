@@ -37,8 +37,20 @@ def audit_md_json(root):
             header = text.split("\n\n")[2]
             if data["detail_status"] not in header or data["status"] not in header:
                 issues.append("Header status mismatch")
+            # Require a criterion or topic title in the row of its own ID.
+            table_rows = [list(map(str.strip, line.split("|")[1:-1]))
+                          for line in text.splitlines() if line.startswith("|")]
+            def row_matches(identifier, value):
+                return any(cells and cells[0] == identifier and value in cells[1:]
+                           for cells in table_rows)
+            for topic in topics:
+                if not row_matches(topic["id"], topic["title"]):
+                    issues.append("Topic row mismatch: " + topic["id"])
             for row in criteria:
-                if row["criterion"] not in text:
+                if isinstance(row.get("id"), str):
+                    if not row_matches(row["id"], row["criterion"]):
+                        issues.append("Criterion row mismatch: " + row["id"])
+                elif row["criterion"] not in text:
                     issues.append("Criterion text absent: " + str(row.get("id")))
             # IDs are unique within definition collections; references may repeat.
             for row in rows:
