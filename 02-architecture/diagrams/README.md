@@ -410,3 +410,5 @@
 
 - [unified-model-applicability.svg](unified-model-applicability.svg) — стартовая матрица общих возможностей CT-001–015.
 - [cross-contract-domain-matrix.svg](cross-contract-domain-matrix.svg) — матрица 15 типов × 15 разделов, предварительная применимость.
+
+- [data-ownership-source-of-truth.svg](data-ownership-source-of-truth.svg) — логические контуры владения бизнес-фактами; Draft (Черновик).
