@@ -378,3 +378,5 @@
 - [ct-014-ddd-security.svg](ct-014-ddd-security.svg) — логические границы доступа CT-014, IT-DDD-41–50.
 
 - [ct-014-ddd-service-options.svg](ct-014-ddd-service-options.svg) — варианты сервисных границ и эволюция CT-014.
+
+- [ct-014-planned-obligation-identity.svg](ct-014-planned-obligation-identity.svg) — A02-05 / TX-02, уникальность планового обязательства при смене версии.

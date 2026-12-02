@@ -249,3 +249,7 @@ IT-01–84 согласованы. Приняты пять областей от
 ## 02.12.2026 — CT014-AUD-01 / AUD-02
 
 A01-01–05 согласованы; AUD-01 закрыт в объёме первичного обзора. SLO отзыва ≤ 5 минут распространён на CT-014, применимые правила E сохранены, исходные требования неизменны. [AUD-01](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-01-source-alignment.md). [AUD-02](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-02-functional-coverage.md) начат; A02-01–07 — Draft (Черновик). Трассировка UC/PoC, CI и испытания открыты.
+
+## 02.12.2026 — CT014-AUD-02 / AUD-03
+
+A02-01–07 согласованы и применены к CT-014, TX-02; AUD-02 закрыт в документарном объёме. [Протокол](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-02-functional-coverage.md). AUD-03 начат, [A03-01–08](../../02-architecture/02-domain-model/contexts/it-outsourcing/audit-03-state-transitions.md) на согласовании. CI, рендер и испытания открыты.
