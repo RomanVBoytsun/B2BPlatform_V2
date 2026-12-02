@@ -281,3 +281,7 @@ A04-01–09 согласованы, применены к DDD-паспорту, 
 ## 02.12.2026 — Owner Business, перевозочная группа, ремонт и обслуживание
 
 OB-C01–09 и TR/FF/WP-01–15 согласованы и применены. [Owner Business](../../02-architecture/02-domain-model/09-owner-business-common-model.md), [перевозочная группа](../../02-architecture/02-domain-model/10-transport-contract-group.md). [CT-004/008](../../02-architecture/02-domain-model/11-wagon-maintenance-contract-group.md) — Draft (Черновик), 34 предложения. Аудиты, рендер, CI и PoC открыты.
+
+## 02.12.2026 — CT-004 / CT-008 и управление вагонным парком
+
+WR/WC-01–15 и MW-01–04 согласованы и применены. [CT-004/008](../../02-architecture/02-domain-model/11-wagon-maintenance-contract-group.md). [CT-006/007/013/009](../../02-architecture/02-domain-model/12-wagon-fleet-contract-group.md) — 60 предложений Draft (Черновик). Правовые основания, титул, рендер, CI и PoC открыты.
