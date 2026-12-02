@@ -373,3 +373,7 @@ AH-A–AH-H и [RV-01–15](../../02-architecture/02-domain-model/35-comprehensi
 ## 03.12.2026 — EV
 
 [EV-01–15 и пять правил исполнения](../../02-architecture/02-domain-model/37-ev-evidence-plan.md) согласованы. CI базового SHA 9c7d48d завершён success; технические испытания не подтверждены.
+
+## 03.12.2026 — исполнение EV и FND
+
+[Практический порядок EV и FND](../../02-architecture/02-domain-model/38-fnd-register.md) согласованы. [Первичные структурные результаты](../../02-architecture/02-domain-model/39-ev-initial-results.md); FND-001 требует проверки, техническая реализация не подтверждена.
