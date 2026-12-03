@@ -14,7 +14,7 @@
 
 - [Модульная функциональная архитектура — 51 блок](../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
 - [Матрица приоритетов P1–P4](../../../02-architecture/02-domain-model/53-functional-priorities.md).
-- [Функциональный состав прототипа P1](../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Функциональный состав прототипа P1](../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
 - [Дорожная карта проектирования и разработки](../../../../02-architecture/02-domain-model/55-prototype-development-roadmap.md).
 
 Эти документы остаются источниками согласованной архитектурной классификации и состава прототипа. Настоящий каталог организует дальнейшую функциональную детализацию и не создаёт дублирующий источник бизнес-решений.
