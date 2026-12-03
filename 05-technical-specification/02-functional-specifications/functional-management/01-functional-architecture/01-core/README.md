@@ -20,7 +20,7 @@
 ## Спецификации блоков
 
 - [01. Управление платформой](../../03-functional-blocks/core/01-platform-management/README.md) — Accepted (Согласовано), шесть бизнес-функций.
-- [02. Управление организациями](../../03-functional-blocks/core/02-organization-management/README.md).
+- [02. Управление организациями](../../03-functional-blocks/core/02-organization-management/README.md) — пилотная топология и ограничение P1 по переименованию согласованы; детализация продолжается.
 - [04. Пользователи, роли и права доступа](../../03-functional-blocks/core/04-users-roles-permissions/README.md).
 - [06. Присоединение к платформе](../../03-functional-blocks/core/06-platform-membership/README.md).
 - [07. Управление тенантами](../../03-functional-blocks/core/07-tenant-management/README.md).
