@@ -5,7 +5,7 @@
 ## Содержание
 
 1. [Область реализации и трассируемость](01-scope-and-traceability/README.md).
-2. [Функциональные спецификации](02-functional-specifications/README.md).
+2. [Функциональные спецификации](02-functional-specifications/README.md) — [управление функциональностью](02-functional-specifications/functional-management/README.md), единый каталог и паспорта блоков.
 3. [Контракты API и событий](03-api-and-event-contracts/README.md).
 4. [Спецификации данных](04-data-specifications/README.md).
 5. [Пользовательский интерфейс](05-user-interface/README.md).
