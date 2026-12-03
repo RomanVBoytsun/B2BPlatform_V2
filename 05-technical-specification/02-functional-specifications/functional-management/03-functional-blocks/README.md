@@ -4,7 +4,7 @@
 
 ## Структура
 
-- [Core — ядро](core/README.md).
+- [Core — ядро](core/README.md) — 10 блоков; CORE-01 детализирован и согласован.
 - [Basic — базовый функционал](basic/README.md).
 - [Industry — специализированный функционал](industry/README.md).
 
