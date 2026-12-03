@@ -23,7 +23,7 @@
 - [02. Управление организациями](../../03-functional-blocks/core/02-organization-management/README.md) — первый проход согласован: 7 бизнес-функций; детальные правила и открытые вопросы вынесены на второй проход.
 - [04. Пользователи, роли и права доступа](../../03-functional-blocks/core/04-users-roles-permissions/README.md) — первый проход согласован: 9 бизнес-функций; открытые вопросы второго прохода зарегистрированы.
 - [06. Присоединение к платформе](../../03-functional-blocks/core/06-platform-membership/README.md) — первый проход согласован: 7 бизнес-функций; договор присоединения связан со спецификацией CT-001.
-- [07. Управление тенантами](../../03-functional-blocks/core/07-tenant-management/README.md).
+- [07. Управление тенантами](../../03-functional-blocks/core/07-tenant-management/README.md) — первый проход согласован: 7 бизнес-функций; открытые вопросы второго прохода зарегистрированы.
 - [08. Клиентский и гостевой доступ](../../03-functional-blocks/core/08-client-guest-access/README.md).
 - [09. Подключаемая функциональность](../../03-functional-blocks/core/09-feature-management/README.md).
 - [10. Учёт пользователей и использования платформы](../../03-functional-blocks/core/10-platform-user-usage/README.md).
