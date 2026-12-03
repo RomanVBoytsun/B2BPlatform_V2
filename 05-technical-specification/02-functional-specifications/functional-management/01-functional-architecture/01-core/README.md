@@ -26,7 +26,7 @@
 - [07. Управление тенантами](../../03-functional-blocks/core/07-tenant-management/README.md) — первый проход согласован: 7 бизнес-функций; открытые вопросы второго прохода зарегистрированы.
 - [08. Клиентский и гостевой доступ](../../03-functional-blocks/core/08-client-guest-access/README.md) — первый проход согласован: 8 бизнес-функций; открытые вопросы второго прохода зарегистрированы.
 - [09. Подключаемая функциональность](../../03-functional-blocks/core/09-feature-management/README.md) — первый проход согласован: 7 бизнес-функций; открытые вопросы второго прохода зарегистрированы.
-- [10. Учёт пользователей и использования платформы](../../03-functional-blocks/core/10-platform-user-usage/README.md).
+- [10. Учёт пользователей и использования платформы](../../03-functional-blocks/core/10-platform-user-usage/README.md) — первый проход подготовлен как Draft на согласование: 6 бизнес-функций.
 - [11. Настройки системы](../../03-functional-blocks/core/11-system-configuration/README.md).
 - [12. Независимый аудит](../../03-functional-blocks/core/12-independent-audit/README.md).
 
