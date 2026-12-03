@@ -99,7 +99,7 @@ CORE-02 владеет глобальной идентичностью и мин
 
 - [Пилотная топология организаций](pilot-topology.md).
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Бизнес-модель и идентичность организаций](../../../../../../../../01-requirements/01-business-model-and-organization-identity.md).
-- [Организационная модель](../../../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
-- [Модульная функциональная архитектура](../../../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
-- [Функциональный состав прототипа P1](../../../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Бизнес-модель и идентичность организаций](../../../../../../01-requirements/01-business-model-and-organization-identity.md).
+- [Организационная модель](../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
+- [Модульная функциональная архитектура](../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
