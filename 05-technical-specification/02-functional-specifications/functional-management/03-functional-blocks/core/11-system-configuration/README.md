@@ -1,4 +1,4 @@
-# CORE-11. Настройки системы — System Configuration
+# «Настройки системы» (System Configuration) (CORE-11)
 
 **Категория:** Core — ядро платформы  
 **Код блока:** CORE-11  
