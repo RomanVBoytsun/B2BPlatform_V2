@@ -249,6 +249,8 @@ CORE-11 должен обеспечить:
 - [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
 - [Модель безопасности](../../../../../../02-architecture/07-security-model/README.md).
 - [Управление секретами](../../../../../../02-architecture/07-security-model/08-secrets-management.md).
+- [Управление критическими операциями CRIT-01–CRIT-19](../../../../../../02-architecture/07-security-model/06-critical-operations.md).
+- [Управление интеграциями](../../../../../../02-architecture/02-domain-model/50-integration-management.md).
 - [Паспорт CORE-04 — пользователи, роли и права](../04-users-roles-permissions/README.md).
 - [Паспорт CORE-09 — подключаемая функциональность](../09-feature-management/README.md).
 - [Паспорт CORE-10 — учёт пользователей и использования](../10-platform-user-usage/README.md).
