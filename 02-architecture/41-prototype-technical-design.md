@@ -155,7 +155,7 @@ Ubuntu Server LTS, Docker Compose на одной виртуальной маш�
 
 ## TD-P15. Users, Roles & Permissions — пользователи, роли и права доступа
 
-Согласовано 03.12.2026. Функциональный модуль реализует реестр пользователей/учётных записей, приглашения, базовую аутентификацию, восстановление и блокировку; MFA относится к P2, организационную принадлежность, системные и собственные роли, Permission catalog, области действия, назначение/отзыв ролей и Grant, базовые сессии, SOD и аудит. Аутентификация через Keycloak как IdP; бизнес-авторизация остаётся в прикладных сервисах. RBAC+ABAC+relationship checks; deny by default. Не объединять Person, Account, Employment, Position, Role, Permission, Authority, Entitlement и Grant. Не создавать отдельный микросервис для каждого логического механизма. [Спецификация](02-domain-model/46-users-roles-permissions.md).
+Согласовано 03.12.2026. Функциональный модуль реализует реестр пользователей/учётных записей, приглашения, базовую аутентификацию, восстановление и блокировку, организационную принадлежность, системные и собственные роли, Permission catalog, области действия, назначение/отзыв ролей и Grant, базовые сессии, SOD и аудит. Аутентификация через Keycloak как IdP; бизнес-авторизация остаётся в прикладных сервисах. RBAC+ABAC+relationship checks; deny by default. Не объединять Person, Account, Employment, Position, Role, Permission, Authority, Entitlement и Grant. Не создавать отдельный микросервис для каждого логического механизма. [Спецификация](02-domain-model/46-users-roles-permissions.md).
 
 ## TD-P16. Notifications & Chat — уведомления и чаты
 
