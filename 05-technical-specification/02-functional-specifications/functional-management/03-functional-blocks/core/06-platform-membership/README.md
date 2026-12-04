@@ -1,4 +1,4 @@
-# CORE-06. Присоединение к платформе — Platform Membership & Onboarding
+# «Присоединение к платформе» (Platform Membership & Onboarding) (CORE-06)
 
 **Категория:** Core — ядро платформы  
 **Код блока:** CORE-06  
