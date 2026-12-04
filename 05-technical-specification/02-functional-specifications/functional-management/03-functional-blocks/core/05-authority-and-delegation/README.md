@@ -1,4 +1,4 @@
-# CORE-05. Полномочия и доверенности — Authority & Delegation
+# «Полномочия и доверенности» (Authority & Delegation) (CORE-05)
 
 **Категория:** Core — ядро платформы  
 **Код блока:** CORE-05  
