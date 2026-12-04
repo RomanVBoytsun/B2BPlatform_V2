@@ -226,6 +226,8 @@ CORE-10 должен корректно учитывать:
 - [Модульная функциональная архитектура](../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
 - [Матрица приоритетов P1–P4](../../../../../../02-architecture/02-domain-model/53-functional-priorities.md).
 - [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Паспорт CORE-03 — сотрудники и должности](../03-employees-and-positions/README.md).
 - [Паспорт CORE-04 — пользователи, роли и права доступа](../04-users-roles-permissions/README.md).
+- [Паспорт CORE-08 — клиентский и гостевой доступ](../08-client-guest-access/README.md).
 - [Паспорт CORE-07 — управление тенантами](../07-tenant-management/README.md).
 - [Паспорт CORE-09 — подключаемая функциональность](../09-feature-management/README.md).
