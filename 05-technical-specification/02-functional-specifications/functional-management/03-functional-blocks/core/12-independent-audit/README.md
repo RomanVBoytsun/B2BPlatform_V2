@@ -1,4 +1,4 @@
-# CORE-12. Независимый аудит — Independent Audit
+# «Независимый аудит» (Independent Audit) (CORE-12)
 
 **Категория:** Core — ядро платформы  
 **Код блока:** CORE-12  
