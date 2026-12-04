@@ -1,4 +1,4 @@
-# CORE-03. Сотрудники и должности — Employees & Positions
+# «Сотрудники и должности» (Employees & Positions) (CORE-03)
 
 **Категория:** Core — ядро платформы  
 **Код блока:** CORE-03  
