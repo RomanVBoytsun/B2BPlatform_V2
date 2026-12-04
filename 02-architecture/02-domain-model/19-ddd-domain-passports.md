@@ -48,7 +48,7 @@
 | 2 | Границы ответственности | Идентичность и трудовые отношения |
 | 3 | Основные сущности | Person, Account, Employment |
 | 4 | Агрегаты и инварианты | Employment: действующая подтверждённая связь лица и организации |
-| 5 | Владение данными | Центральные Person/Account/Employment; внешний IAM подтверждает аутентификацию |
+| 5 | Владение данными | CORE-04 владеет Person/Account и платформенной идентичностью; CORE-03 владеет employee_id, должностью и кадровым Employment (employment_id). Оба входят в Identity & Employment, но не дублируют источники истины. Внешний IAM подтверждает аутентификацию |
 | 6 | Команды | ConfirmEmployment; EndEmployment |
 | 7 | События | EmploymentConfirmed; EmploymentEnded |
 | 8 | Контракты | Identity/Employment Reference |
