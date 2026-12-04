@@ -1,4 +1,4 @@
-# CORE-10. Учёт пользователей и использования платформы — Platform User & Usage Management
+# «Учёт пользователей и использования платформы» (Platform User & Usage Management) (CORE-10)
 
 **Категория:** Core — ядро платформы  
 **Код блока:** CORE-10  
