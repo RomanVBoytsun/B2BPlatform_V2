@@ -1,4 +1,4 @@
-# CORE-02. Управление организациями — Organization Management
+# «Управление организациями» (Organization Management) (CORE-02)
 
 **Категория:** Core — ядро платформы  
 **Код блока:** CORE-02  
