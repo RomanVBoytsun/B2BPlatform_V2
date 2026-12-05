@@ -1,26 +1,20 @@
 # Доменная модель
 
-Доменная модель описывает предметные области платформы, границы Bounded Context, владение данными, агрегаты, инварианты, команды, события и межконтекстные контракты.
+Доменная модель определяет бизнес-области, границы ответственности, владение фактами, инварианты и взаимодействия. Функциональный состав и приоритеты являются частью раздела [02 «Функциональные требования»](../../01-requirements/functional-model/README.md).
 
-## Текущее состояние
+## Strategic DDD
 
-- Identity & Employment и Authority & Access — два явно определённых Bounded Context.
-- Остальные доменные области из паспортов DP-01–27 являются кандидатами для дальнейшей проверки; само наличие паспорта не утверждает отдельный Bounded Context или микросервис.
-- Общая Context Map остаётся рабочей моделью до завершения проверки отношений между контекстами, владельцев данных и Published Language.
-- Физическая декомпозиция сервисов выполняется после проверки доменных границ и не выводится напрямую из функциональных блоков или типов договоров.
-
-## Методика
-
-- [Стандарт DDD и определения сервисных границ](00-ddd-design-standard.md).
-- [Шаблон паспорта Bounded Context](context-template.md).
-- [Рабочая Context Map](01-context-map-draft.md).
+- [Стратегическая доменная модель](strategic-ddd.md) — каноническое сводное описание контуров, доменов и их ответственности.
+- [Рабочая Context Map](01-context-map-draft.md) — логические области и кандидаты Bounded Context.
 - [Логическая декомпозиция CT-001–015](18-ddd-context-decomposition.md).
 - [Паспорта доменных областей DP-01–27](19-ddd-domain-passports.md).
+- [Владение данными и источники истины](17-data-ownership-source-of-truth.md).
 - [Направленные межконтекстные контракты](20-ddd-directed-contracts.md).
-- [Оценка границ и блокеров](21-ddd-boundary-assessment.md), [решения по блокерам](22-ddd-blocker-resolution.md), [проверка блокеров](23-ddd-blocker-verification.md).
-- [Реестр технических проверок](24-ddd-verification-register.md).
+- [Оценка доменных границ](21-ddd-boundary-assessment.md).
 
-## Организационная и договорная модель
+Только Identity & Employment и Authority & Access определены как отдельные Bounded Context. Остальные области остаются кандидатами до завершения проверки.
+
+## Договорная и организационная модель
 
 - [Типы договоров CT-001–015](02-contract-types.md).
 - [Организационная модель](03-organizational-model.md).
@@ -30,29 +24,23 @@
 - [CT-014 — ИТ-аутсорсинг](07-it-outsourcing-contract.md).
 - [CT-015 — сопровождение продуктов 1С](08-onec-support-contract.md).
 - [Общая модель Owner Business](09-owner-business-common-model.md).
-- [Группы хозяйственных договоров](10-transport-contract-group.md), [11 — ремонт и обслуживание](11-wagon-maintenance-contract-group.md), [12 — управление вагонным парком](12-wagon-fleet-contract-group.md), [13 — отстой и выбытие](13-wagon-storage-disposal-contract-group.md).
-- [Унифицированная модель договоров](14-unified-contract-model.md), [применимость](15-unified-model-applicability.md), [матрица доменов](16-cross-contract-domain-matrix.md), [владение данными и источники истины](17-data-ownership-source-of-truth.md).
+- [Группы хозяйственных договоров](10-transport-contract-group.md), [ремонт и обслуживание](11-wagon-maintenance-contract-group.md), [управление вагонным парком](12-wagon-fleet-contract-group.md), [отстой и выбытие](13-wagon-storage-disposal-contract-group.md).
+- [Унифицированная модель договоров](14-unified-contract-model.md), [применимость](15-unified-model-applicability.md), [матрица доменов](16-cross-contract-domain-matrix.md).
 
-## Трассируемость и проверка полноты
+## Tactical DDD и детализация
 
-- [Сквозная трассировка требований](25-cross-contract-traceability.md).
-- [Проверка трассировки](26-traceability-verification.md) и [семантическая проверка](27-semantic-traceability-review.md).
-- [Сопоставление требований и сценариев](28-requirement-uc-audit.md), [реестр UC](29-uc-registry-review.md), [паспорта UC](30-uc-passports-original.md), [31 — IT-аутсорсинг](31-uc-passports-it-outsourcing.md), [32 — специализированные сценарии](32-uc-passports-specialized.md).
-- [Проверка приложений](34-uc-appendix-audit.md).
-- [Комплексный обзор](35-comprehensive-review.md), [критерии приёмки](36-rv-acceptance-criteria.md), [план доказательств](37-ev-evidence-plan.md), [реестр несоответствий](38-fnd-register.md), [первичные результаты](39-ev-initial-results.md).
+- [Стандарт DDD](00-ddd-design-standard.md) и [шаблон паспорта](context-template.md).
+- [Паспорта доменов](19-ddd-domain-passports.md), [команды и события](20-ddd-directed-contracts.md), [оценка границ](21-ddd-boundary-assessment.md).
+- [Решения по архитектурным блокерам](22-ddd-blocker-resolution.md).
+- [Реестр проверок BT/VT](24-ddd-verification-register.md); [документальная сверка](23-ddd-blocker-verification.md).
+
+## Трассируемость требований и сценариев
+
+- [Сквозная трассировка CT-001–015](25-cross-contract-traceability.md).
 - [Трассировка CT-001](joining-contract-traceability/README.md) и [CT-014](contexts/it-outsourcing/traceability.md).
+- [Реестр и паспорта сценариев использования](28-requirement-uc-audit.md), [29](29-uc-registry-review.md), [30](30-uc-passports-original.md), [31](31-uc-passports-it-outsourcing.md), [32](32-uc-passports-specialized.md).
 
-## Функциональная модель и прототип
-
-- [Границы прототипа](40-prototype-scope.md).
-- [Технический проект прототипа](../41-prototype-technical-design.md).
-- [Функциональная карта: прототип и полная версия](../42-functional-coverage.md).
-- [Детализация функциональности договоров](43-contract-management-coverage.md).
-- [Нумераторы](44-numbering-management.md), [шаблоны документов](45-document-template-management.md), [пользователи, роли и разрешения](46-users-roles-permissions.md), [уведомления и чаты](47-notifications-and-chat.md), [задачи, почта и календарь](48-tasks-mail-calendar.md), [справочники](49-reference-data-management.md), [интеграции](50-integration-management.md).
-- [Функциональная группировка 51 блока](51-functional-grouping-and-coverage.md), [модульная функциональная архитектура](52-modular-functional-architecture.md), [приоритеты P1–P4](53-functional-priorities.md), [функциональный состав прототипа P1](54-prototype-functional-scope.md), [дорожная карта разработки прототипа](55-prototype-development-roadmap.md).
-- [Трассировка функциональных блоков к доменным областям](56-functional-domain-traceability.md).
-
-## Связанные области архитектуры
+## Связанные архитектурные области
 
 - [Бизнес-процессы](../03-business-processes/README.md).
 - [Модели состояний](../04-state-models/README.md).
