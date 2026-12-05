@@ -380,9 +380,9 @@
 
 | № | Раздел | Согласованная концептуальная детализация |
 |---:|---|---|
-| 1 | Назначение | Заказы, экспедирование и предоставление |
-| 2 | Границы ответственности | Заказы, экспедирование и предоставление; не титул |
-| 3 | Основные сущности | TransportationOrder, ForwardingInstruction, TransportMilestone, ProvisionFact |
+| 1 | Назначение | Заказы перевозки, экспедирование и транспортные факты |
+| 2 | Границы ответственности | Заказы, экспедирование, участки и транспортные факты; не предоставление вагонов, титул или доступность парка |
+| 3 | Основные сущности | TransportationOrder, ForwardingInstruction, TransportMilestone |
 | 4 | Агрегаты и инварианты | Уникальность основания заказа; история фактов |
 | 5 | Владение данными | Tenant DB; внешние факты с происхождением |
 | 6 | Команды | RegisterTransportationOrder; RecordTransportMilestone |
@@ -422,15 +422,15 @@
 
 | № | Раздел | Согласованная концептуальная детализация |
 |---:|---|---|
-| 1 | Назначение | Лизинг, аренда, продажа |
-| 2 | Границы ответственности | Лизинг, аренда, продажа; не авторитетный титул автоматически |
-| 3 | Основные сущности | LeaseSchedule, RentPeriod, HandoverRecord, OwnershipTransferFact |
-| 4 | Агрегаты и инварианты | Единичность передачи и начисления; независимые даты титула |
+| 1 | Назначение | Предоставление, лизинг, аренда и продажа вагонов |
+| 2 | Границы ответственности | Договорные и операционные транзакции предоставления/передачи, лизинга, аренды и продажи; не авторитетный титул и не глобальная доступность автоматически |
+| 3 | Основные сущности | ProvisionOrder, ProvisionFact, ReleaseRecord, LeaseSchedule, RentPeriod, HandoverRecord, OwnershipTransferFact |
+| 4 | Агрегаты и инварианты | Единичность заказа и факта предоставления/передачи; отсутствие двойного начисления; независимые даты титула и фактической передачи |
 | 5 | Владение данными | Tenant DB; титул подтверждается по назначенному источнику |
-| 6 | Команды | RecordAssetHandover; ExtendRentPeriod |
-| 7 | События | AssetHandoverRecorded; RentPeriodExtended |
-| 8 | Контракты | Handover Evidence / Asset Authority |
-| 9 | Зависимости | Contract Management, Asset Rights, Availability, Finance |
+| 6 | Команды | RegisterProvisionOrder; ConfirmProvision; RecordRelease; RecordAssetHandover; ExtendRentPeriod |
+| 7 | События | ProvisionOrderRegistered; WagonProvisionConfirmed; WagonReleased; AssetHandoverRecorded; RentPeriodExtended |
+| 8 | Контракты | Provision / Handover Evidence; Asset Authority; Availability Decision |
+| 9 | Зависимости | Contract Management, Asset Rights, Availability, Transport, Finance |
 | 10 | Транзакции и согласованность | Конкурирующее продление/отчуждение; повторы |
 | 11 | Безопасность | Проверка права распоряжения; локальные роли |
 | 12 | Оценка сервисной границы | Кандидат; CT-007/013 зеркальны по ролям |
