@@ -1,6 +1,6 @@
 # Сверка решений девяти блокеров DDD
 
-**Статус:** Accepted (Согласовано), BV-01–09, 02.12.2026. BR-01-01–BR-09-03 согласованы. Проверка документальная по SHA 5a7fc637105a6d04b138b83182cdedd0c9d376d5; не юридическое заключение, не выполнение технических тестов. Просмотрены указанные источники и фрагменты, полная трассировка не выполнена.
+Документальная сверка BV-01–09 оценивает согласованность правил разрешения блокеров с указанными источниками. Она не является юридическим заключением, техническим испытанием или полной трассировкой. Технические проверки BT остаются открытыми.
 
 [Часть I](../../01-requirements/01-business-model-and-organization-identity.md) · [Часть II](../../01-requirements/02-authority-and-tenant-lifecycle.md) · [D](../../01-requirements/appendices/d-client-authorization.md) · [E](../../01-requirements/appendices/e-contracts-and-documents.md) · [G](../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md) · [SM/ES](06-contract-signing.md) · [CC](contexts/joining-contracts/context-contracts.md) · [TX](contexts/it-outsourcing/transactions.md) · [ARCH-02](../service-granularity.md) · [C4 L2](../01-c4/02-containers/README.md) · [DSL](../01-c4/workspace.dsl)
 
