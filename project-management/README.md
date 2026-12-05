@@ -12,6 +12,15 @@
 6. [Открытые вопросы](05-open-questions/README.md).
 7. [Риски и ограничения](06-risks-and-constraints/README.md).
 
+## Отчёты аудита и контроля
+
+- [Первичная инвентаризация этапа 1](01-stage-1-baseline-audit.md).
+- [Пакетный аудит CORE-01–CORE-12](02-core-functional-audit.md).
+- [Пакетный аудит Basic 13–36](03-basic-functional-audit.md).
+- [Пакетный аудит Industry 37–51](04-industry-functional-audit.md).
+- [Сквозной аудит этапа 1](05-stage-1-cross-audit.md).
+- [Проверка C4 и экспорт диаграмм](06-c4-validation-report.md).
+
 Архитектурные решения фиксируются в [ADR](../03-architecture/08-adr/README.md). История согласований и организационная переписка не являются частью проектной спецификации.
 
 [К оглавлению проекта](../README.md)
