@@ -71,6 +71,6 @@ CORE-02 отвечает за глобальную идентичность и �
 ## 7. Связанные документы
 
 - [Паспорт CORE-02 — Управление организациями](README.md).
-- [Бизнес-модель и идентичность организаций](../../../../../../01-requirements/01-business-model-and-organization-identity.md).
-- [Организационная модель](../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
-- [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Бизнес-модель и идентичность организаций](../../../../../../02-functional-requirements/01-business-model-and-organization-identity.md).
+- [Организационная модель](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
