@@ -101,5 +101,5 @@ CORE-03 является единственным источником исти�
 ## 6. Связанные документы
 
 - [Паспорт CORE-04 — пользователи, роли и права](../04-users-roles-permissions/README.md).
-- [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
-- [Модульная функциональная архитектура](../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
