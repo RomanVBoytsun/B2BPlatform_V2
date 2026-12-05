@@ -4,7 +4,7 @@
 
 ## Назначение и последовательность
 
-DDD применяется для обоснованного определения доменных и сервисных границ, а не для преждевременного проектирования кода. Применяются [ADID](../../07-project-management/00-project-methodology.md), [ARCH-02](../00-architecture-principles.md) и [критерии гранулярности](../service-granularity.md).
+DDD применяется для обоснованного определения доменных и сервисных границ, а не для преждевременного проектирования кода. Применяются [ADID](../../project-management/00-project-methodology.md), [ARCH-02](../00-architecture-principles.md) и [критерии гранулярности](../service-granularity.md).
 
 Бизнес-требования → C4 L1 → предварительная Context Map → проработка Bounded Context → оценка кандидатов на сервисы → актуализация Context Map → C4 L2 → C4 L3.
 
