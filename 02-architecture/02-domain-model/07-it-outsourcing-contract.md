@@ -471,4 +471,4 @@ Financial Settlement принимает только подтверждённы�
 - [Полномочия и безопасность](contexts/it-outsourcing/security.md).
 - [Оценка сервисных границ](contexts/it-outsourcing/service-boundary-assessment.md).
 - [Трассировка требований](contexts/it-outsourcing/traceability.md).
-- [Открытые вопросы проекта](../../../07-project-management/05-open-questions/README.md).
+- [Открытые вопросы проекта](../../07-project-management/05-open-questions/README.md).
