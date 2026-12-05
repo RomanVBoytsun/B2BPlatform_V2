@@ -203,5 +203,5 @@ CORE-06 получает подтверждённый organization_id из CORE-
 - [Организационная модель OM-01–OM-09](../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
 - [Authority Bootstrap BOOT-01–BOOT-12](../../../../../../02-architecture/07-security-model/04-authority-bootstrap.md).
 - [Root Authority ROOT-01–ROOT-21](../../../../../../02-architecture/07-security-model/03-root-authority.md).
-- [Модульная функциональная архитектура](../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
-- [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
