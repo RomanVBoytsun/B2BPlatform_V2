@@ -271,6 +271,6 @@ CORE-12 должен обеспечить раздельную фиксацию 
 - [Compromise Recovery — REC-01–REC-20](../../../../../../02-architecture/07-security-model/14-compromise-recovery.md).
 - [Root Authority — ROOT-01–ROOT-21](../../../../../../02-architecture/07-security-model/03-root-authority.md).
 - [Модель безопасности](../../../../../../02-architecture/07-security-model/README.md).
-- [Модульная функциональная архитектура](../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
-- [Матрица приоритетов P1–P4](../../../../../../02-architecture/02-domain-model/53-functional-priorities.md).
-- [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
+- [Матрица приоритетов P1–P4](../../../../../../01-requirements/functional-model/53-functional-priorities.md).
+- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
