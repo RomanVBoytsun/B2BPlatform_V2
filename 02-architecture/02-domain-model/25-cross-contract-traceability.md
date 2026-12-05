@@ -233,6 +233,6 @@
 | TRM-011-14 | CT-011 | Сервисные границы | S | TB | DP-09–13; профиль DP-21 | [DS-14](13-wagon-storage-disposal-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
 | TRM-011-15 | CT-011 | Аудит | A | TB | DP-26 | [DS-15](13-wagon-storage-disposal-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
 
-[Согласованные критерии TM](26-traceability-verification.md) · [Пакет семантической проверки SV](27-semantic-traceability-review.md).
+
 
 [Аудит исходных требований и UC](28-requirement-uc-audit.md) · [Обратный индекс](28-requirement-uc-index.json).
