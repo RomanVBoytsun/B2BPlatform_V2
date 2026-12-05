@@ -8,7 +8,7 @@
 
 | ID | Раздел | Правило |
 |---|---|---|
-| DM-01 | Назначение | Сохранить три контура Control Plane, Owner Business и Tenant Business. Identity & Employment и Authority & Access — уже согласованные BC; остальные границы оценивать отдельно. |
+| DM-01 | Назначение | Сохранить три контура Control Plane, Owner Business и Tenant Business. Identity & Employment и Authority & Access — существующие Bounded Context; остальные границы оценивать отдельно. |
 | DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access, Cross-Tenant Access, кандидаты согласно действующим паспортам. Не переносить хозяйственные данные в центральный контур. |
 | DM-03 | Сущности | Организация, лицо, Account, Employment и договорные роли имеют независимые идентификаторы; локальные карточки контрагентов — не центральные master-записи. |
 | DM-04 | Агрегаты | Contract/ContractVersion/ContractPosition — кандидаты общего юридического ядра; не утверждать один большой агрегат. Обязательство, WorkItem, WorkResult, Acceptance, Settlement — отдельные кандидаты по инвариантам. |
@@ -41,7 +41,7 @@
 
 | Источник | Получатель | Семантика | Ограничение |
 |---|---|---|---|
-| Identity & Employment | Authority & Access | Подтверждённые Account/Employment | Существующая согласованная граница; точный контракт открыт |
+| Identity & Employment | Authority & Access | Подтверждённые Account/Employment | Существующая граница Bounded Context; точный контракт открыт |
 | Joining Contracts | Tenant Lifecycle | Подтверждённое основание provision | Существующие CC; не менять |
 | Authority & Access / Contract Access | Owner / Tenant Business | Авторизация и подтверждение Grant | Проверка авторитетного основания; точные контракты открыты |
 | Contract Management | Service Fulfilment | Условия, позиция, основание обязательства | IC-01 как ориентир; проверка применимости |
