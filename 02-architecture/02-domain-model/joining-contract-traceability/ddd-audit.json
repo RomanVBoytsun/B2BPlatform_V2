@@ -41,7 +41,6 @@
         "CT-V10",
         "CT-V36"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -51,7 +50,6 @@
         "CT-V03",
         "CT-V44"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -64,7 +62,6 @@
         "CT-V41",
         "CT-V45"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -74,7 +71,6 @@
         "CT-V46",
         "CT-V49"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -83,7 +79,6 @@
       "ctv_ids": [
         "CT-V53"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -92,7 +87,6 @@
       "ctv_ids": [
         "CT-V64"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -102,7 +96,6 @@
         "CT-V72",
         "CT-V73"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -111,7 +104,6 @@
       "ctv_ids": [
         "CT-V74"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -120,7 +112,6 @@
       "ctv_ids": [
         "CT-V18"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
@@ -379,70 +370,60 @@
       "id": "DD-01.01",
       "criterion": "Неизменность contract_id при пролонгации и корректировке того же договора",
       "jc_refs": "JC-36, JC-257",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-01.02",
       "criterion": "Новый contract_id при замене договора",
       "jc_refs": "JC-41",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-01.03",
       "criterion": "Самостоятельная идентичность дополнительных соглашений",
       "jc_refs": "JC-03, JC-31–32",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-01.04",
       "criterion": "Неизменность подписанных оригиналов",
       "jc_refs": "JC-34",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-01.05",
       "criterion": "Версионность применимых договорных условий",
       "jc_refs": "JC-35",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-01.06",
       "criterion": "Сохранение organization_id",
       "jc_refs": "JC-06, JC-44, JC-92",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-01.07",
       "criterion": "Разграничение прежнего и нового tenant_id",
       "jc_refs": "JC-95, JC-115–118",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-02.01",
       "criterion": "Независимость жизненных циклов договора, тенанта, статуса Пользователя и процессов",
       "jc_refs": "JC-08–18, JC-139–141, JC-148",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-02.02",
       "criterion": "Отсутствие универсального статуса организации",
       "jc_refs": "JC-302",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-02.03",
       "criterion": "Сохранение исходной даты прекращения эксплуатации при отмене реактивации",
       "jc_refs": "JC-231–232",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -450,7 +431,6 @@
       "operation": "Первичное подключение",
       "criterion": "Действующее договорное основание при активации",
       "jc_refs": "JC-191–194",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -458,7 +438,6 @@
       "operation": "Реактивация",
       "criterion": "Сохранение существующего tenant_id",
       "jc_refs": "JC-91–96",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -466,7 +445,6 @@
       "operation": "Миграция БД",
       "criterion": "Проверка версии схемы и целостности",
       "jc_refs": "JC-98–100",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -474,7 +452,6 @@
       "operation": "Неуспешная миграция",
       "criterion": "Восстановление согласованного состояния",
       "jc_refs": "JC-101–104",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -482,7 +459,6 @@
       "operation": "Отмена подключения",
       "criterion": "Самостоятельный жизненный цикл процесса",
       "jc_refs": "JC-195–202",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -490,7 +466,6 @@
       "operation": "Отмена реактивации",
       "criterion": "Сохранение Terminated (Эксплуатация прекращена)",
       "jc_refs": "JC-216–222",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -498,7 +473,6 @@
       "operation": "Повторная реактивация",
       "criterion": "Новый экземпляр процесса",
       "jc_refs": "JC-236–237",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -506,7 +480,6 @@
       "operation": "Результаты предыдущих операций",
       "criterion": "Повторное использование после проверки актуальности",
       "jc_refs": "JC-238–240",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -514,7 +487,6 @@
       "operation": "Владение данными",
       "criterion": "Один авторитетный владелец каждого факта",
       "jc_refs": "JC-322–323, JC-502",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -522,7 +494,6 @@
       "operation": "Локальные проекции",
       "criterion": "Не являются источником истины",
       "jc_refs": "JC-327, JC-503",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -530,7 +501,6 @@
       "operation": "Расхождения состояний",
       "criterion": "Контролируемое выявление и урегулирование",
       "jc_refs": "JC-301–304, JC-309, JC-324–326, JC-329–330",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -538,182 +508,156 @@
       "operation": "Восстановление доступа",
       "criterion": "Выполнение всех обязательных проверок",
       "jc_refs": "JC-114, JC-328",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-05.01",
       "criterion": "Отделение архивного хранения от жизненного цикла рабочей БД",
       "jc_refs": "JC-353",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-05.02",
       "criterion": "Запрет штатной реактивации после необратимого удаления",
       "jc_refs": "JC-350, JC-354",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-05.03",
       "criterion": "Создание нового tenant_id только после подтверждения завершения вывода",
       "jc_refs": "JC-351–352",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-05.04",
       "criterion": "Ошибочное удаление — самостоятельный инцидент",
       "jc_refs": "JC-355",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-05.05",
       "criterion": "Аудит вывода из эксплуатации",
       "jc_refs": "JC-359",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-06.01",
       "criterion": "Разграничение команд, событий, запросов и результатов",
       "jc_refs": "JC-432–433",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-06.02",
       "criterion": "Единственный авторитетный источник каждого типа события",
       "jc_refs": "JC-434",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-06.03",
       "criterion": "Независимая версионность событий и доменных объектов",
       "jc_refs": "JC-438–439",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-06.04",
       "criterion": "Идентификаторы корреляции и причинной связи",
       "jc_refs": "JC-440",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-06.05",
       "criterion": "Минимизация передаваемых данных",
       "jc_refs": "JC-441",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-06.06",
       "criterion": "Сохранение единого реестра 88 событий",
       "jc_refs": "JC-431, JC-458",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-06.07",
       "criterion": "Владение событием не определяет границу микросервиса",
       "jc_refs": "JC-459",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-07.01",
       "criterion": "Полнота всех 12 обязательных областей DDD-паспорта",
       "jc_refs": "JC-491–492",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-07.02",
       "criterion": "CT-001 — единственный канонический источник договорных правил",
       "jc_refs": "JC-493–494",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-07.03",
       "criterion": "Разграничение согласованных агрегатов и кандидатов",
       "jc_refs": "JC-499, JC-509",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-07.04",
       "criterion": "Инвариант единственного действующего основания по organization_id",
       "jc_refs": "JC-500–501",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-07.05",
       "criterion": "Определение авторитетного владельца данных",
       "jc_refs": "JC-502",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-07.06",
       "criterion": "Актуализация паспорта при изменении архитектурных границ",
       "jc_refs": "JC-510",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-08.01",
       "criterion": "Определение межконтекстных зависимостей",
       "jc_refs": "JC-505",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-08.02",
       "criterion": "Оценка необходимости ACL и Published Language",
       "jc_refs": "JC-506",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-08.03",
       "criterion": "Обоснование сервисной границы по ARCH-02",
       "jc_refs": "JC-507–508",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-08.04",
       "criterion": "Запрет преждевременного утверждения C4 L2",
       "jc_refs": "JC-508–509",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-09.01",
       "criterion": "Разделение корректировки регистрации и изменения юридических условий",
       "jc_refs": "JC-241–244, JC-255–257",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-09.02",
       "criterion": "Самостоятельный жизненный цикл корректировки",
       "jc_refs": "JC-245–246",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-09.03",
       "criterion": "Сохранение первоначальных фактов и истории",
       "jc_refs": "JC-247–248",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -723,7 +667,6 @@
       "ctv_refs": [
         "CT-V01"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -733,7 +676,6 @@
       "ctv_refs": [
         "CT-V07"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -743,7 +685,6 @@
       "ctv_refs": [
         "CT-V10"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -753,7 +694,6 @@
       "ctv_refs": [
         "CT-V36"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -763,7 +703,6 @@
       "ctv_refs": [
         "CT-V44"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -773,7 +712,6 @@
       "ctv_refs": [
         "CT-V33"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -783,7 +721,6 @@
       "ctv_refs": [
         "CT-V53"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -793,7 +730,6 @@
       "ctv_refs": [
         "CT-V72"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
@@ -803,7 +739,6 @@
       "ctv_refs": [
         "CT-V73"
       ],
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
