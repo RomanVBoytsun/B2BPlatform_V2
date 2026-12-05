@@ -1,6 +1,6 @@
 # Договоры отстоя и выбытия подвижного состава — CT-005 / CT-010 / CT-011
 
-**Статус:** Accepted (Согласовано), ST/SC/DS-01–15, 02.12.2026. [Стандарт](contract-development-standard.md) · [Реестр](02-contract-types.md) · [Управление вагонным парком](12-wagon-fleet-contract-group.md)
+**Статус:** Accepted (Согласовано), ST/SC/DS-01–15. [Стандарт](contract-development-standard.md) · [Реестр](02-contract-types.md) · [Управление вагонным парком](12-wagon-fleet-contract-group.md)
 
 ![Отстой и выбытие подвижного состава](../diagrams/wagon-storage-disposal-contract-group.svg)
 
