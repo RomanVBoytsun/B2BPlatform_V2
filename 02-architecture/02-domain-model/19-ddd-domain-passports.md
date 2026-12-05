@@ -319,14 +319,14 @@
 |---:|---|---|
 | 1 | Назначение | Идентичность вагона |
 | 2 | Границы ответственности | Идентичность вагона; не титул или доступность |
-| 3 | Основные сущности | WagonReference, ExternalWagonIdentifier |
-| 4 | Агрегаты и инварианты | WagonIdentity: стабильный ID; конфликт номера требует сверки |
-| 5 | Владение данными | Авторитетный внешний реестр и локальная модель открыты |
-| 6 | Команды | RegisterWagonReference; ResolveWagonIdentity |
-| 7 | События | WagonReferenceRegistered; WagonIdentityResolved |
-| 8 | Контракты | Asset Identity |
-| 9 | Зависимости | Asset Rights, Availability, профильные области |
-| 10 | Транзакции и согласованность | Конкурентное сопоставление и история идентификаторов |
+| 3 | Основные сущности | WagonReference, ExternalWagonIdentifier, IdentifierNamespace, IdentityMatchEvidence |
+| 4 | Агрегаты и инварианты | WagonIdentity: внутренний устойчивый ID; внешний номер уникален только в подтверждённом namespace/source scope; неоднозначное сопоставление не объединяет записи автоматически |
+| 5 | Владение данными | Авторитетный внешний реестр и локальная модель открыты; ни один источник не назначен глобальным автоматически |
+| 6 | Команды | RegisterWagonReference; ResolveWagonIdentity; RecordIdentityConflict |
+| 7 | События | WagonReferenceRegistered; WagonIdentityResolved; WagonIdentityConflictRecorded |
+| 8 | Контракты | Asset Identity: внутренний ID, внешний namespace/source, значение идентификатора, период действия, происхождение и уверенность сопоставления |
+| 9 | Зависимости | Asset Rights, Availability, Transport, Maintenance, Fleet, Yard, Disposal |
+| 10 | Транзакции и согласованность | Конкурентное сопоставление с версией; повтор внешнего сообщения идемпотентен; конфликт/неоднозначность отправляется на сверку без автоматического слияния |
 | 11 | Безопасность | Не раскрывать чужой парк через ID |
 | 12 | Оценка сервисной границы | Глобальный сервис не утверждён |
 
@@ -340,14 +340,14 @@
 |---:|---|---|
 | 1 | Назначение | Титул и право распоряжения |
 | 2 | Границы ответственности | Титул и право распоряжения; не занятость |
-| 3 | Основные сущности | AssetTitleEvidence, AssetRight, EncumbranceReference |
-| 4 | Агрегаты и инварианты | AssetRight: действующее основание; несовместимые права в авторитетном scope |
-| 5 | Владение данными | Источники титула и обременений не назначены |
-| 6 | Команды | RecordAssetRight; VerifyDispositionRight |
-| 7 | События | AssetRightRecorded; DispositionRightVerified |
-| 8 | Контракты | Asset Authority Evidence |
-| 9 | Зависимости | Fleet, Availability, Disposal |
-| 10 | Транзакции и согласованность | Гонки отчуждения и отзыва; блокировка при конфликте и сверка |
+| 3 | Основные сущности | AssetTitleEvidence, AssetRight, DispositionAuthority, EncumbranceReference |
+| 4 | Агрегаты и инварианты | AssetRight: титул, право пользования и право распоряжения не взаимозаменяемы; несовместимые права/обременения проверяются в подтверждённом authority scope |
+| 5 | Владение данными | Источники титула, полномочий распоряжения и обременений не назначены; договорная запись сама по себе не заменяет авторитетное доказательство |
+| 6 | Команды | RecordAssetRight; RecordTitleEvidence; VerifyDispositionRight; RecordEncumbrance |
+| 7 | События | AssetRightRecorded; AssetTitleEvidenceRecorded; DispositionRightVerified; EncumbranceRecorded |
+| 8 | Контракты | Asset Authority Evidence: asset identity, право/вид действия, субъект, источник доказательства, scope, дата действия/истечения, версия и статус проверки |
+| 9 | Зависимости | Wagon Identity, Fleet Transactions, Availability, Disposal |
+| 10 | Транзакции и согласованность | Проверка актуальности и версии доказательств перед критической операцией; конкурентное отчуждение/отзыв блокируется до сверки; отсутствие/неактуальность доказательства не трактуется как право |
 | 11 | Безопасность | Минимальные доказательства; нет глобального доступа |
 | 12 | Оценка сервисной границы | Авторитетная логическая граница, физическая открыта |
 
@@ -361,14 +361,14 @@
 |---:|---|---|
 | 1 | Назначение | Совместимость интервалов |
 | 2 | Границы ответственности | Совместимость интервалов; не титул или местоположение |
-| 3 | Основные сущности | WagonAllocation, Reservation, OccupancyInterval |
-| 4 | Агрегаты и инварианты | Reservation: нет несовместимых назначений в авторитетном scope |
-| 5 | Владение данными | Источник и межтенантный охват открыты |
-| 6 | Команды | ReserveWagon; ReleaseWagonReservation |
-| 7 | События | WagonReserved; WagonReservationReleased |
-| 8 | Контракты | Availability Decision |
-| 9 | Зависимости | Asset Rights, Transport, Maintenance, Fleet, Yard |
-| 10 | Транзакции и согласованность | Конкурентная резервация; не обещать глобальную гарантию |
+| 3 | Основные сущности | WagonAllocation, Reservation, OccupancyInterval, AvailabilityDecision |
+| 4 | Агрегаты и инварианты | Reservation: нет несовместимых активных интервалов в пределах одного подтверждённого authority scope; резервирование не подтверждает титул или физическое местоположение |
+| 5 | Владение данными | Источник и межтенантный охват открыты; глобальная доступность не заявляется |
+| 6 | Команды | CheckWagonAvailability; ReserveWagon; ConfirmWagonAllocation; ReleaseWagonReservation; ResolveAvailabilityConflict |
+| 7 | События | WagonAvailabilityChecked; WagonReserved; WagonAllocationConfirmed; WagonReservationReleased; WagonAvailabilityConflictRecorded |
+| 8 | Контракты | Availability Decision: wagon_id, период, цель/тип назначения, authority scope, проверенные ограничения, версия и срок актуальности решения |
+| 9 | Зависимости | Wagon Identity, Asset Rights, Transport, Maintenance, Fleet Transactions, Yard Operations |
+| 10 | Транзакции и согласованность | Конкурентная резервация должна быть атомарной в подтверждённом scope; вне него — предварительная проверка с последующей сверкой, без обещания глобальной блокировки; неизвестность/конфликт не даёт положительного решения |
 | 11 | Безопасность | Не раскрывать чужие назначения |
 | 12 | Оценка сервисной границы | Кандидат общего механизма; PoC |
 
@@ -445,14 +445,14 @@
 |---:|---|---|
 | 1 | Назначение | Вместимость и размещение |
 | 2 | Границы ответственности | Вместимость и размещение; не титул |
-| 3 | Основные сущности | StorageOrder, StoragePlacement, YardOccupancyFact |
-| 4 | Агрегаты и инварианты | YardCapacity: не превышать авторитетную вместимость |
-| 5 | Владение данными | Tenant DB; источник вместимости открыт |
-| 6 | Команды | RecordPlacement; ConfirmYardExit |
-| 7 | События | PlacementRecorded; YardExitConfirmed |
-| 8 | Контракты | Yard Occupancy Evidence |
-| 9 | Зависимости | Availability, Contract Management, Acceptance |
-| 10 | Транзакции и согласованность | Конкурирующее резервирование и повтор въезда |
+| 3 | Основные сущности | Yard, YardZone, YardCapacity, StorageOrder, StoragePlacement, YardOccupancyFact |
+| 4 | Агрегаты и инварианты | YardCapacity: не превышать подтверждённую вместимость конкретной площадки/зоны и периода; запись размещения не подтверждает право собственности на вагон |
+| 5 | Владение данными | Tenant DB; авторитетный источник вместимости, конфигурации зон и фактического въезда/выезда открыт |
+| 6 | Команды | RegisterYardCapacity; ReserveYardSpace; RecordPlacement; RecordPlacementMove; ConfirmYardExit |
+| 7 | События | YardCapacityRegistered; YardSpaceReserved; PlacementRecorded; PlacementMoved; YardExitConfirmed |
+| 8 | Контракты | Yard Occupancy Evidence: yard/zone, wagon_id, интервал, место, источник факта, время события и регистрации, версия вместимости |
+| 9 | Зависимости | Wagon Identity, Wagon Availability, Asset Rights, Contract Management, Acceptance |
+| 10 | Транзакции и согласованность | Конкурирующее резервирование места атомарно в пределах одной площадки/зоны и версии вместимости; повтор въезда/выезда идемпотентен; конфликт фактов требует сверки |
 | 11 | Безопасность | Отдельный допуск площадки |
 | 12 | Оценка сервисной границы | Кандидат модуля |
 
