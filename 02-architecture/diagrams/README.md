@@ -1,4 +1,4 @@
-# Дополнительные концептуальные схемы — Draft v0.1
+# Дополнительные концептуальные схемы
 
 Дополнительные концептуальные схемы, не автоматический экспорт Structurizr. Стрелки показывают упрощённые логические зависимости; точные интерфейсы определяются моделью. 
 
@@ -6,7 +6,7 @@
 - [business-model](business-model.svg)
 - [Обзор контекста (прежний эскиз L1)](c4-l1.svg) — не C4-представление.
 - [Обзор слоёв (прежний эскиз L2)](c4-l2.svg) — не C4-представление.
-- [Предварительная схема сервисов B2BPlatform_V2](service-target-concept.svg) — логические домены и контуры, Draft.
+- [Предварительная схема сервисов B2BPlatform_V2](service-target-concept.svg) — логические домены и контуры.
 - [Предварительная декомпозиция сервисов](service-decomposition.svg) — концептуальная схема ARCH-02.
 - [Эволюция сервисной архитектуры](service-evolution.svg) — Prototype → MVP → Production, сценарий развития.
 - [modular-evolution](modular-evolution.svg)
@@ -22,9 +22,9 @@
 
 Нормативный источник C4 — [Structurizr DSL](../01-c4/workspace.dsl). [Автоматическая генерация представлений](../01-c4/README.md).
 
-- [Договорные области и логические БД — вариант Б](owner-business-boundaries.svg) — актуальная концептуальная схема согласованного разделения; прежние схемы контуров, сервисов, DB и deployment требуют синхронизации при детализации.
+- [Договорные области и логические БД — вариант Б](owner-business-boundaries.svg) — концептуальная схема разделения; прежние схемы контуров, сервисов, DB и deployment требуют синхронизации при детализации.
 
-- [Организационная модель OM-01–OM-09](organization-roles.svg) — согласованная концептуальная схема, не C4.
+- [Организационная модель OM-01–OM-09](organization-roles.svg) — концептуальная схема, не C4.
 
 - [Подключение Клиента — распределение ответственности](client-onboarding-responsibility.svg) — концептуальная схема варианта Б, не C4.
 
@@ -34,15 +34,15 @@
 
 [Единый стандарт оформления и публикации концептуальных схем](../00-architecture-description-standard.md#оформление-и-публикация-концептуальных-схем) — нормативный источник правил оформления.
 
-Для CT-001 SVG — редактируемый графический исходник, PNG в `png/` — производный файл. Актуальность и результаты проверок определяются [реестром AUD-17](../02-domain-model/joining-contract-image-audit.json). После исправления 41 SVG прежние PNG этих схем ожидают обновления и не являются актуальным доказательством визуальной проверки.
+Для CT-001 SVG — редактируемый графический исходник, PNG в `png/` — производный файл. Реестр [SVG и контрольных сумм](../02-domain-model/joining-contract-image-audit.json) связывает каждый исходник с его нормативным источником и производным PNG. SVG является редактируемым исходником; PNG генерируется из него.
 
-## Схемы согласованных моделей и рабочие иллюстрации
+## Концептуальные модели и иллюстрации
 
 - [trust-levels.svg](trust-levels.svg) — концептуальная иллюстрация; не C4.
 - [trust-functional-areas.svg](trust-functional-areas.svg) — концептуальная иллюстрация; не C4.
 - [trust-boundaries.svg](trust-boundaries.svg) — концептуальная иллюстрация; не C4.
 - [contract-signing-methods.svg](contract-signing-methods.svg) — концептуальная иллюстрация; не C4.
-- [contract-signing-workflow-draft.svg](contract-signing-workflow-draft.svg) — Draft, не согласованная детализация.
+- [contract-signing-workflow-draft.svg](contract-signing-workflow-draft.svg) — концептуальный вариант процесса.
 - [signing-policy.svg](signing-policy.svg) — концептуальная иллюстрация; не C4.
 - [signature-evidence-draft.svg](signature-evidence-draft.svg) — Draft, не согласованная детализация.
 - [root-authority.svg](root-authority.svg) — концептуальная иллюстрация; не C4.
@@ -310,7 +310,7 @@
 
 ## Первичное назначение администратора
 
-- [joining-initial-administrator.svg](joining-initial-administrator.svg) — CT001-AUD-10.
+- [joining-initial-administrator.svg](joining-initial-administrator.svg) — схема первоначального администратора.
 
 ## Доступ бывшего Пользователя к документам
 
@@ -324,7 +324,7 @@
 - [Контрольные сроки](joining-normative-timeline.svg).
 - [Контроль доставки](joining-notification-escalation.svg).
 
-## Согласованность доменных событий
+## Доменные события
 
 - [Команда, факт и обработка](joining-event-model.svg).
 - [Логические источники событий](joining-event-ownership.svg).
@@ -364,9 +364,9 @@
 - [ct-014-sla-event-model.svg](ct-014-sla-event-model.svg) — журнал событий SLA, паузы и воспроизводимость расчёта.
 - [ct-014-financial-document-flow.svg](ct-014-financial-document-flow.svg) — принятый объём, расчёт, акт/счёт, оплата и корректировки.
 
-- [ct-014-ddd-responsibilities.svg](ct-014-ddd-responsibilities.svg) — согласованные логические области CT-014, не C4.
+- [ct-014-ddd-responsibilities.svg](ct-014-ddd-responsibilities.svg) — логические области CT-014, не C4.
 
-- [ct-014-ddd-aggregates.svg](ct-014-ddd-aggregates.svg) — десять согласованных кандидатов агрегатов и их владельцы, не схема микросервисов.
+- [ct-014-ddd-aggregates.svg](ct-014-ddd-aggregates.svg) — 10 кандидатов агрегатов и их владельцы, не схема микросервисов.
 
 - [ct-014-ddd-command-event.svg](ct-014-ddd-command-event.svg) — команда, проверка и доменное событие CT-014.
 
@@ -389,17 +389,17 @@
 
 - [owner-business-ct014-ct015.svg](owner-business-ct014-ct015.svg) — кандидаты общих логических областей Owner Business; не C4 L2.
 
-- [transport-contract-group.svg](transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012; Accepted (Согласовано).
+- [transport-contract-group.svg](transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012.
 
-- [wagon-maintenance-contract-group.svg](wagon-maintenance-contract-group.svg) — CT-004/008, самостоятельные услуги и общие инварианты; Draft (Черновик).
+- [wagon-maintenance-contract-group.svg](wagon-maintenance-contract-group.svg) — CT-004/008, самостоятельные услуги и общие инварианты.
 
-- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, самостоятельные договорные основания и общие кандидаты Tenant Business; Draft (Черновик).
+- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, самостоятельные договорные основания и общие кандидаты Tenant Business.
 
-- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, Accepted (Согласовано).
-- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg) — CT-005/010/011, Draft (Черновик).
+- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg)
+- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg) — CT-005/010/011.
 
-- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg) — CT-005/010/011, Accepted (Согласовано).
-- [unified-contract-model.svg](unified-contract-model.svg) — общая модель CT-001–015, Draft (Черновик).
+- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg)
+- [unified-contract-model.svg](unified-contract-model.svg) — общая модель CT-001–015.
 
 - [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
 
@@ -411,30 +411,30 @@
 - [unified-model-applicability.svg](unified-model-applicability.svg) — стартовая матрица общих возможностей CT-001–015.
 - [cross-contract-domain-matrix.svg](cross-contract-domain-matrix.svg) — матрица 15 типов × 15 разделов, предварительная применимость.
 
-- [data-ownership-source-of-truth.svg](data-ownership-source-of-truth.svg) — логические контуры владения бизнес-фактами; Accepted (Согласовано).
+- [data-ownership-source-of-truth.svg](data-ownership-source-of-truth.svg) — логические контуры владения бизнес-фактами.
 
-- [ddd-contract-domain-candidates.svg](ddd-contract-domain-candidates.svg) — логические области; Accepted (Согласовано), границы открыты.
+- [ddd-contract-domain-candidates.svg](ddd-contract-domain-candidates.svg) — логические области; границы требуют проверки.
 
-- [ddd-passport-scope.svg](ddd-passport-scope.svg) — 27 паспортов; Accepted (Согласовано), границы открыты.
+- [ddd-passport-scope.svg](ddd-passport-scope.svg) — 27 концептуальных паспортов; границы требуют проверки.
 
-- [ddd-directed-contracts.svg](ddd-directed-contracts.svg) — направления бизнес-фактов; Accepted (Согласовано), формальные границы открыты.
+- [ddd-directed-contracts.svg](ddd-directed-contracts.svg) — направления бизнес-фактов; формальные границы открыты.
 
-- [ddd-boundary-assessment.svg](ddd-boundary-assessment.svg) — 25 групп оценки границ; Accepted (Согласовано), блокеры открыты.
+- [ddd-boundary-assessment.svg](ddd-boundary-assessment.svg) — 25 групп оценки границ; блокеры открыты.
 
-- [ddd-blocker-resolution.svg](ddd-blocker-resolution.svg) — девять блокеров и критерий перехода; Accepted (Согласовано), BT открыты.
+- [ddd-blocker-resolution.svg](ddd-blocker-resolution.svg) — девять блокеров и критерии перехода; BT открыты.
 
-- [ddd-blocker-verification.svg](ddd-blocker-verification.svg) — документальная сверка BT; Accepted (Согласовано), BT открыты.
+- [ddd-blocker-verification.svg](ddd-blocker-verification.svg) — документальная сверка BT; BT открыты.
 
-- [c4-owner-business-delta.svg](c4-owner-business-delta.svg) — авторский обзор согласованного C4 delta, модель Draft (Черновик), не экспорт DSL.
+- [c4-owner-business-delta.svg](c4-owner-business-delta.svg) — обзор C4 delta; не экспорт DSL.
 
-- [uc-registry-scope.svg](uc-registry-scope.svg) — структура исходных и профильных UC, Accepted (Согласовано), концептуально.
+- [uc-registry-scope.svg](uc-registry-scope.svg) — структура исходных и профильных UC.
 
-- [uc-appendix-audit.svg](uc-appendix-audit.svg) — сверка A–H, Accepted (Согласовано), первичная сверка.
+- [uc-appendix-audit.svg](uc-appendix-audit.svg) — матрица сверки приложений A–H.
 
-- [rv-acceptance-chain.svg](rv-acceptance-chain.svg) — согласованная цепочка доказательств RV.
+- [rv-acceptance-chain.svg](rv-acceptance-chain.svg) — цепочка доказательств RV.
 
-- [ev-evidence-workflow.svg](ev-evidence-workflow.svg) — согласованный процесс формирования доказательств.
+- [ev-evidence-workflow.svg](ev-evidence-workflow.svg) — процесс формирования доказательств.
 
-- [fnd-resolution-workflow.svg](fnd-resolution-workflow.svg) — согласованный порядок устранения несоответствий.
+- [fnd-resolution-workflow.svg](fnd-resolution-workflow.svg) — порядок устранения несоответствий.
 - [contract-tariff-price-list.svg](contract-tariff-price-list.svg) — условия тарификации и прайс-листы договора.
 - [document-approval-signatory.svg](document-approval-signatory.svg) — согласование, утверждение, юридическое подписание и публикация документов.
