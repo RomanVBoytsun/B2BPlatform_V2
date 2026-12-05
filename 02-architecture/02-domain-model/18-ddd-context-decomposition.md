@@ -1,12 +1,12 @@
 # DDD Context Map — пакет логической декомпозиции CT-001–015
 
-**Статус:** Accepted (Согласовано), DM-01–15, 02.12.2026. Основание: DS-01–15 Accepted (Согласовано), [регламент DDD](00-ddd-design-standard.md), [действующая карта](01-context-map-draft.md). Только Identity & Employment и Authority & Access имеют ранее согласованный статус отдельных BC; новые области — кандидаты, не утверждённые BC или сервисы.
+Логическая декомпозиция доменных областей по типам договоров. Identity & Employment и Authority & Access имеют статус отдельных Bounded Context; остальные области остаются кандидатами до проверки границ.
 
 ![Логические области ответственности](../diagrams/ddd-contract-domain-candidates.svg)
 
 ## 1. Предложения по всем разделам
 
-| ID | Раздел | Согласованное правило |
+| ID | Раздел | Правило |
 |---|---|---|
 | DM-01 | Назначение | Сохранить три контура Control Plane, Owner Business и Tenant Business. Identity & Employment и Authority & Access — уже согласованные BC; остальные границы оценивать отдельно. |
 | DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access, Cross-Tenant Access, кандидаты согласно действующим паспортам. Не переносить хозяйственные данные в центральный контур. |
