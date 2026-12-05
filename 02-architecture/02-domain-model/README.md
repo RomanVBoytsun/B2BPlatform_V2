@@ -30,7 +30,7 @@
 ## Tactical DDD и детализация
 
 - [Стандарт DDD](00-ddd-design-standard.md) и [шаблон паспорта](context-template.md).
-- [Паспорта доменов](19-ddd-domain-passports.md), [команды и события](20-ddd-directed-contracts.md), [оценка границ](21-ddd-boundary-assessment.md).
+- [Команды, события и кандидаты межконтекстных контрактов](20-ddd-directed-contracts.md).
 - [Решения по архитектурным блокерам](22-ddd-blocker-resolution.md).
 - [Реестр проверок BT/VT](24-ddd-verification-register.md); [документальная сверка](23-ddd-blocker-verification.md).
 
