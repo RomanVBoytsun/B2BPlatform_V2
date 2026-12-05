@@ -109,7 +109,7 @@
 
 ## 5. Связанные документы
 
-- [Модульная функциональная архитектура](../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
+- [Модульная функциональная архитектура](52-modular-functional-architecture.md).
 - [Матрица приоритетов](53-functional-priorities.md).
 - [DDD Context Map — Draft](../../02-architecture/02-domain-model/01-context-map-draft.md).
 - [Концептуальные паспорта доменных областей DP-01–27](../../02-architecture/02-domain-model/19-ddd-domain-passports.md).
