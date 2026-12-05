@@ -41,3 +41,6 @@
 ## Актуализация Owner Business
 
 Логическая область Owner Business и отдельная Owner Business DB отражены в [каноническом DSL](workspace.dsl). Основание и ограничения хранения определены в [ADR Owner Business](../08-adr/02-owner-business-storage.md). C4-модель остаётся Draft до завершения DDD-проверки, генерации и визуальной проверки L1/L2.
+
+
+Проверка PlantUML в CI закреплена на версии 1.2026.10; результат генерации должен включать SVG и PNG для L1 и L2.
