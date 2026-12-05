@@ -25,7 +25,7 @@
 На уровне крупных прикладных границ рассматриваются:
 
 - **Control Plane / Platform Management API:** Organization Registry, Joining Contracts, Tenant Lifecycle, Contract Access, Cross-Tenant Access и другие центральные способности.
-- **Owner Business API:** CT-014/015 и отдельная Owner Business DB.
+- **Owner Business API:** CT-014/015 и блок 51 (коммерческое управление платформой); отдельная Owner Business DB.
 - **Tenant Business API:** хозяйственные операции каждого Пользователя в собственной Tenant DB.
 - **Shared Infrastructure:** IAM, BFF, Gateway, Workflow Workers, Event Broker, Audit Storage, Observability, Notification Adapter и хранилища.
 
