@@ -40,6 +40,16 @@
 - [Трассировка CT-001](joining-contract-traceability/README.md) и [CT-014](contexts/it-outsourcing/traceability.md).
 - [Реестр и паспорта сценариев использования](28-requirement-uc-audit.md), [29](29-uc-registry-review.md), [30](30-uc-passports-original.md), [31](31-uc-passports-it-outsourcing.md), [32](32-uc-passports-specialized.md).
 
+## Дополнительные материалы и результаты проверок
+
+- [Комплексный обзор доменной модели](35-comprehensive-review.md).
+- [Критерии приёмки RV](36-rv-acceptance-criteria.md).
+- [План доказательств EV](37-ev-evidence-plan.md).
+- [Реестр FND](38-fnd-register.md).
+- [Первичные результаты EV](39-ev-initial-results.md).
+- [Сводная функциональная трассировка](56-functional-domain-traceability.md).
+- [Функциональное покрытие](../42-functional-coverage.md).
+
 ## Связанные архитектурные области
 
 - [Бизнес-процессы](../03-business-processes/README.md).
