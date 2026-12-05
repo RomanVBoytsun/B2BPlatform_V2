@@ -1,3 +1,4 @@
+// C4 rendering validation: PlantUML 1.2026.10 pinned in CI.
 workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Production; C4 L1-L2 remain draft pending DDD and validation" {
     model {
         owner = person "Сотрудник Владельца" "Управление платформой, СТП, аудит; собственные ИТ-услуги по отдельным полномочиям"
