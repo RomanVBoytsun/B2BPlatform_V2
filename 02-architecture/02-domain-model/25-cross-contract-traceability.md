@@ -87,15 +87,15 @@
 | TRM-012-03 | CT-012 | Юридические факты | A | TB | DP-09 | [WP-03](10-transport-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-012-04 | CT-012 | Жизненный цикл | A | TB | DP-09 | [WP-04](10-transport-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-012-05 | CT-012 | Безопасность | A | TB | DP-02/06/09 | [WP-05](10-transport-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-06 | CT-012 | Обязательства | A | TB | DP-09/10; профиль DP-16/17 | [WP-06](10-transport-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-07 | CT-012 | Исполнение | A | TB | DP-10; профиль DP-16/17 | [WP-07](10-transport-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-06 | CT-012 | Обязательства | A | TB | DP-09/10; профиль DP-15/16/19 | [WP-06](10-transport-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-07 | CT-012 | Исполнение | A | TB | DP-19; профиль DP-15/16 | [WP-07](10-transport-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-012-08 | CT-012 | SLA | C | TB | DP-11 | [WP-08](10-transport-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-012-09 | CT-012 | Приёмка | A | TB | DP-12 | [WP-09](10-transport-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
 | TRM-012-10 | CT-012 | Финансы | A | TB | DP-13 | [WP-10](10-transport-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-11 | CT-012 | Агрегаты | S | TB | DP-09–13; профиль DP-16/17 | [WP-11](10-transport-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-12 | CT-012 | Команды и события | A | TB | DP-09–13; профиль DP-16/17 | [WP-12](10-transport-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-13 | CT-012 | Транзакции | A | TB | DP-09–13; профиль DP-16/17 | [WP-13](10-transport-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-14 | CT-012 | Сервисные границы | S | TB | DP-09–13; профиль DP-16/17 | [WP-14](10-transport-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-11 | CT-012 | Агрегаты | S | TB | DP-09–13; профиль DP-15/16/19 | [WP-11](10-transport-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-12 | CT-012 | Команды и события | A | TB | DP-09–13; профиль DP-15/16/19 | [WP-12](10-transport-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-13 | CT-012 | Транзакции | A | TB | DP-09–13; профиль DP-15/16/19 | [WP-13](10-transport-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-14 | CT-012 | Сервисные границы | S | TB | DP-09–13; профиль DP-15/16/19 | [WP-14](10-transport-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
 | TRM-012-15 | CT-012 | Аудит | A | TB | DP-26 | [WP-15](10-transport-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-004-01 | CT-004 | Бизнес-модель | A | TB | DP-09 | [WR-01](11-wagon-maintenance-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-004-02 | CT-004 | Роли | A | TB | DP-09 | [WR-02](11-wagon-maintenance-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
