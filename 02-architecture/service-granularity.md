@@ -1,8 +1,7 @@
 # ARCH-02 — Гранулярность сервисов
 
-**Статус принципа:** Accepted.  
-**Статус конкретной декомпозиции:** Draft.  
-**Дата уточнения:** 1 декабря 2026 года.
+**Статус принципа:** Accepted (Согласовано).
+**Статус конкретной декомпозиции:** Draft (Черновик).
 
 ## 1. Архитектурное решение
 
@@ -23,15 +22,16 @@
 
 ## 3. Текущая рабочая гипотеза
 
-На уровне крупных прикладных границ рассматриваются (схемы ниже предшествуют уточнению Owner Business):
+На уровне крупных прикладных границ рассматриваются:
 
-- **Owner Business:** CT-014/015 и отдельная Owner Business DB; исполняемая граница ещё не определена ([вариант Б](08-adr/02-owner-business-storage.md)).
-
-- **Platform Management API (Control Plane):** Registry, Joining Contracts, Tenant Lifecycle, Contract Access, Cross-Tenant Access и Guest Access.
-- **Tenant Business API (Tenant Data Plane):** Directory, Service Contracts, Documents и Field Authorization.
+- **Control Plane / Platform Management API:** Organization Registry, Joining Contracts, Tenant Lifecycle, Contract Access, Cross-Tenant Access и другие центральные способности.
+- **Owner Business API:** CT-014/015 и отдельная Owner Business DB.
+- **Tenant Business API:** хозяйственные операции каждого Пользователя в собственной Tenant DB.
 - **Shared Infrastructure:** IAM, BFF, Gateway, Workflow Workers, Event Broker, Audit Storage, Observability, Notification Adapter и хранилища.
 
 Это группировка для дальнейшего анализа, а не утверждённая конечная декомпозиция. Перечисленные доменные области не объявляются отдельными микросервисами заранее.
+
+[Каноническая C4-модель](01-c4/workspace.dsl) отражает Owner Business API и Owner Business DB как элементы Draft-модели. Иллюстративные схемы ниже могут предшествовать текущей редакции DSL и не заменяют его.
 
 ![Предварительная схема сервисов B2BPlatform_V2](diagrams/service-target-concept.svg)
 
