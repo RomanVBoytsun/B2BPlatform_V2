@@ -20,13 +20,13 @@ workspace "B2BPlatform_V2" "Draft delta Owner Business; not canonical" {
             iam = container "IAM" "Идентичность и учетные записи" "Keycloak (кандидат)"
             management = container "Platform Management API" "Registry, Joining Contracts, Lifecycle, Contract Access, Guest Access" "Модульное приложение"
             business = container "Tenant Business API" "Directory, Contracts, Documents, Field Access" "Модульное приложение"
-            ownerBusiness = container "Owner Business API" "CT-014/015: договоры, исполнение, SLA, приемка, расчеты; кандидат" "Модульное приложение"
+            ownerBusiness = container "Owner Business API" "CT-014/015: ИТ-услуги; Block 51: коммерческие тарифы, подписки и расчеты платформы; кандидат" "Модульное приложение"
             workers = container "Workflow Workers" "Saga, provisioning, migrations, revocation" "Background workers"
             broker = container "Event Broker" "Асинхронные события" "RabbitMQ (кандидат)"
             ownerDb = container "Central Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
                 tags "Database"
             }
-            ownerBusinessDb = container "Owner Business DB" "CT-014/015, локальные контрагенты и Entitlement; отдельная логическая БД" "PostgreSQL logical DB" {
+            ownerBusinessDb = container "Owner Business DB" "CT-014/015, Block 51 commercial data, локальные контрагенты и Entitlement; отдельная логическая БД" "PostgreSQL logical DB" {
                 tags "Database"
             }
             iamDb = container "IAM DB" "Служебное хранилище IAM" "Logical DB" {
