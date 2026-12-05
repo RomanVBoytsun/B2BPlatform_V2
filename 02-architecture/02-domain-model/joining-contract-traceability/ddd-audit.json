@@ -1,7 +1,5 @@
 {
   "schema_version": 1,
-  "audit": "CT001-AUD-23",
-  "status": "In Progress (В работе)",
   "scope": "Согласована структура аудита; не утверждение агрегатов и границ сервисов",
   "handoff_ctv_ids": [
     "CT-V01",
@@ -375,7 +373,6 @@
       ]
     }
   ],
-  "next_package": "CT001-AUD-24: итоговая готовность, доказательства и допуск",
   "diagram": "ddd-audit-boundaries.svg",
   "checks": [
     {
@@ -1307,7 +1304,6 @@
     }
   ],
   "passport_assessment": {
-    "status": "Approved (Согласовано)",
     "areas": [
       {
         "id": 1,
@@ -1376,24 +1372,20 @@
   },
   "residual_tasks": [
     {
-      "id": "DD-R01",
-      "task": "Уточнить агрегаты и авторитетное владение данными",
-      "status": "Approved (Согласовано)"
+      "id": "DDD-01",
+      "task": "Уточнить агрегаты и авторитетное владение данными"
     },
     {
-      "id": "DD-R02",
-      "task": "Детализировать межконтекстные контракты и Context Map",
-      "status": "Approved (Согласовано)"
+      "id": "DDD-02",
+      "task": "Детализировать межконтекстные контракты и Context Map"
     },
     {
-      "id": "DD-R03",
-      "task": "Сравнительная оценка S1/S2 по ARCH-02",
-      "status": "Approved (Согласовано)"
+      "id": "DDD-03",
+      "task": "Сравнительная оценка S1/S2 по ARCH-02"
     },
     {
-      "id": "DD-R04",
-      "task": "Проверить готовность к C4 L2 без преждевременного утверждения сервисных границ",
-      "status": "Approved (Согласовано)"
+      "id": "DDD-04",
+      "task": "Проверить готовность к C4 L2 без преждевременного утверждения сервисных границ"
     }
   ],
   "aggregate_candidates": [
@@ -1546,7 +1538,6 @@
     }
   ],
   "service_boundary_evaluation": {
-    "status": "Approved (Согласовано)",
     "decision_scope": "Working Hypothesis (Рабочая гипотеза)",
     "criteria": [
       {
@@ -1607,20 +1598,7 @@
     "final_boundary": "Open (Открыто)",
     "verification_status": "Not Run (Не выполнено)"
   },
-  "documentation_assessment": {
-    "status": "Ready for Review (Готово к рассмотрению)",
-    "groups": 9,
-    "checks": 56,
-    "ctv_structurally_mapped": 19,
-    "jc_structurally_mapped": 152,
-    "residual_tasks_approved": 4,
-    "verification_status": "Not Run (Не выполнено)",
-    "ci": "Not Confirmed (Не подтверждено)",
-    "visual_review": "Not Confirmed (Не подтверждено)",
-    "semantic_sufficiency": "Not Confirmed (Не подтверждено)"
-  },
   "c4_l2_readiness": {
-    "status": "Draft Allowed (Разрешена предварительная проработка)",
     "criteria": [
       {
         "criterion": "Ответственность и логические границы",
@@ -1655,6 +1633,7 @@
         "result": "S1 — рабочая гипотеза"
       }
     ],
-    "final_approval": "Not Approved (Не согласовано)"
+    "final_approval": "Not Approved (Не согласовано)",
+    "readiness": "Not Validated (Не проверено)"
   }
 }
