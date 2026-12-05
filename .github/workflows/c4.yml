@@ -40,16 +40,29 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y plantuml graphviz fonts-dejavu
+          set +e
           find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tsvg
+          svg_status=$?
           find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tpng
+          png_status=$?
+          set -e
+          if [ "$svg_status" -ne 0 ] || [ "$png_status" -ne 0 ]; then
+            echo "PlantUML diagnostics: svg=$svg_status png=$png_status"
+            for f in c4-output/*.puml; do
+              echo "--- $f ---"
+              nl -ba "$f" | sed -n '55,100p'
+            done
+            exit 1
+          fi
           test "$(find c4-output -name '*.svg' | wc -l)" -ge 2
           test "$(find c4-output -name '*.png' | wc -l)" -ge 2
           printf '%s\n' "$GITHUB_SHA" > c4-output/source-commit.txt
 
-      - name: Preserve C4 export
+      - name: Preserve C4 export and diagnostics
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: c4-diagrams
           path: c4-output/
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 7
