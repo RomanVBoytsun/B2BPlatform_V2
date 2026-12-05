@@ -1,6 +1,6 @@
 # Owner Business — вариант Б
 
-**Статус: Accepted.** 01.12.2026. Решение владельца проекта: вариант Б.
+**Статус: Accepted.** Выбран вариант Б.
 
 ![Логические области и БД](../diagrams/owner-business-boundaries.svg)
 
