@@ -6,7 +6,7 @@
 
 ### ARCH-01
 
-Разделение платформы на Control Plane, хозяйственные области Owner Business и Tenant Data Plane, а также Shared Infrastructure. Уточнение от 01.12.2026: [вариант Б](08-adr/02-owner-business-storage.md).
+Разделение платформы на Control Plane, хозяйственные области Owner Business и Tenant Data Plane, а также Shared Infrastructure. Применяемая модель: [вариант Б](08-adr/02-owner-business-storage.md).
 
 
 Организационные роли: Владелец несовместим с Пользователем и Клиентом; Пользователь и Клиент совместимы по основаниям. [OM-01–OM-09](02-domain-model/03-organizational-model.md).
