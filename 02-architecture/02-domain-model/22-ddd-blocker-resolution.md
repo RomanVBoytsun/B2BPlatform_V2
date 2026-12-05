@@ -1,6 +1,6 @@
 # Разрешение блокирующих вопросов DDD — BT-01–09
 
-**Статус:** Accepted (Согласовано), BR-01-01–BR-09-03, 02.12.2026. [BG/BC/BT](21-ddd-boundary-assessment.md) · [DR/RC](20-ddd-directed-contracts.md) · [DS](17-data-ownership-source-of-truth.md) · [ARCH-02](../service-granularity.md)
+Документ фиксирует концептуальные правила разрешения девяти блокеров DDD. Он не подтверждает завершение технических проверок или утверждение новых Bounded Context. [Оценка границ](21-ddd-boundary-assessment.md) · [межконтекстные контракты](20-ddd-directed-contracts.md) · [владение данными](17-data-ownership-source-of-truth.md) · [гранулярность сервисов](../service-granularity.md)
 
 ![Разрешение блокеров](../diagrams/ddd-blocker-resolution.svg)
 
