@@ -1,49 +1,42 @@
 # Модель безопасности
 
-Описание архитектуры авторизации, границ доступа и модели угроз. Представления согласуются с основной моделью C4; взаимодействия и состояния детализируются соответствующими UML-диаграммами.
+Раздел описывает аутентификацию, бизнес-авторизацию, юридические и внутренние полномочия, критические операции, защиту секретов и ключей, аудит, модель угроз и восстановление после компрометации.
 
-Статус: модели предстоит разработать.
+## Текущее состояние
 
-[К разделу архитектуры](../README.md)
+Концептуальные модели и правила по основным областям безопасности подготовлены. Полная техническая детализация, C4/UML-представления, доказательства эффективности контролей и результаты PoC остаются открытыми. Наличие описанного контроля не означает его реализацию или проверенную эффективность.
 
-[Авторизация — Draft](01-authorization-draft.md)
+## Основные модели
 
-[Юридические и внутренние полномочия — AUTH-01–AUTH-15](02-authority-delegation.md) — согласованная концептуальная модель МЧД + IAD.
+1. [Авторизация](01-authorization-draft.md) — субъект, организация, контекст, основание, ресурс, действие и актуальность полномочий.
+2. [Юридические и внутренние полномочия](02-authority-delegation.md) — МЧД и IAD.
+3. [Root Authority](03-root-authority.md) — корневые полномочия и ответственность.
+4. [Authority Bootstrap](04-authority-bootstrap.md) — первичная инициализация полномочий.
+5. [Separation of Duties](05-separation-of-duties.md) — разделение обязанностей.
+6. [Critical Operations Management](06-critical-operations.md) — критические операции и независимые подтверждения.
+7. [Technical Root of Trust](07-technical-root-of-trust.md) — технические границы доверия.
+8. [Secrets Management](08-secrets-management.md) — секреты и служебные доступы.
+9. [Key Management](09-key-management.md) — криптографические ключи.
+10. [Service Identity](10-service-identity.md) — идентичность сервисов.
+11. [Trusted Deployment](11-trusted-deployment.md) — доверенное развёртывание.
+12. [Independent Audit](12-independent-audit.md) — независимые доказательства аудита.
+13. [Break Glass](13-break-glass.md) — аварийный доступ.
+14. [Compromise Recovery](14-compromise-recovery.md) — восстановление после компрометации.
+15. [Threat Model](15-threat-model.md) — STRIDE, активы, границы доверия и направления проверок.
+16. [Representation Policy](16-representation-policy.md) — юридическое представительство.
+17. [Management Change](17-management-change.md) — смена руководителя и актуализация полномочий.
+18. [Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) — жизненный цикл доверенностей.
+19. [IAD Lifecycle](19-iad-lifecycle.md) — внутреннее делегирование.
+20. [Internal Approval & Signing](20-internal-approval-signing.md) — внутреннее согласование и подписание.
 
-[Root Authority — ROOT-01–ROOT-21](03-root-authority.md) — корневые полномочия и разграничение ответственности.
+## Проверяемые гарантии
 
-[Authority Bootstrap](04-authority-bootstrap.md) — согласованные BOOT-01–BOOT-12.
+- Deny by default и серверная проверка каждого действия.
+- Изоляция тенантов и Owner Business.
+- Разделение аутентификации, Employment, Permission, юридических полномочий, Entitlement и Grant.
+- Актуальность полномочий в момент защищённой записи.
+- Отзыв доступа и прекращение сессий.
+- Независимость аудита и защита доказательств.
+- Отказ при недоступности обязательного защитного механизма.
 
-[Separation of Duties — совместимость ролей Владельца](05-separation-of-duties.md) — SOD-01–SOD-12.
-
-[Critical Operations Management](06-critical-operations.md) — согласованные CRIT-01–CRIT-19 и матрица операций.
-
-[Technical Root of Trust](07-technical-root-of-trust.md) — TRUST-01–TRUST-15.
-
-[Secrets Management](08-secrets-management.md) — SEC-01–SEC-20.
-
-[Key Management](09-key-management.md) — KEY-01–KEY-20 и Envelope Encryption.
-
-[Service Identity](10-service-identity.md) — SI-01–SI-20.
-
-[Trusted Deployment](11-trusted-deployment.md) — TD-01–TD-20.
-
-[Independent Audit](12-independent-audit.md) — AUD-01–AUD-25.
-
-[Break Glass](13-break-glass.md) — BG-01–BG-20.
-
-[Compromise Recovery](14-compromise-recovery.md) — REC-01–REC-20.
-
-[Threat Model](15-threat-model.md) — TM-01–TM-20, предварительный реестр угроз и направления проверок. Концептуальный блок Technical Root of Trust завершён; технические гарантии остаются открытыми.
-
-[Representation Policy](16-representation-policy.md) — REP-01–REP-15.
-
-[Management Change](17-management-change.md) — MC-01–MC-20.
-
-[Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) — POA-01–POA-25.
-
-[IAD Lifecycle](19-iad-lifecycle.md) — IAD-01–IAD-30.
-
-[Internal Approval & Signing](20-internal-approval-signing.md) — WF-01–WF-30.
-
-[CRIT-16–CRIT-19](06-critical-operations.md): разграничение срока разрешения и применимости результата исполненной операции.
+[К архитектуре](../README.md)
