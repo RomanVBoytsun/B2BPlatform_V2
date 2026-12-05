@@ -10,4 +10,4 @@
 
 [Итоговая документационная оценка AUD-20](poc-documentation-assessment.md) — Ready for Review (Готово к рассмотрению); испытания открыты.
 
-[Итоговый аудит CT-001 и условия допуска](../../02-architecture/02-domain-model/joining-contract-traceability/final-audit.md).
+Открытые архитектурные и технические вопросы CT-001 ведутся в [реестре открытых вопросов](../../07-project-management/05-open-questions/README.md) и профильных спецификациях.
