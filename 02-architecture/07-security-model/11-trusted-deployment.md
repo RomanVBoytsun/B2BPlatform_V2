@@ -102,7 +102,7 @@ Desired State сопоставляется с Actual State по версии, di
 
 ## Открытые вопросы
 
-Продукты CI/CD и Registry, инструменты и критерии проверок, формат происхождения и подписи, физическая топология, точные классы операций, защита от обхода инфраструктурными администраторами, проверяемые PoC-критерии. [Independent Audit — AUD-01–AUD-25](12-independent-audit.md) согласован; следующий вопрос — Break Glass.
+Открыты: продукты CI/CD и Registry, инструменты и критерии проверок, формат происхождения и подписи, физическая топология, точные классы операций, защита от обхода инфраструктурными администраторами и проверяемые PoC-критерии. Связанные требования: [Independent Audit — AUD-01–AUD-25](12-independent-audit.md) и [Break Glass — BG-01–BG-20](13-break-glass.md).
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [Service Identity](10-service-identity.md) · [Key Management](09-key-management.md) · [Secrets Management](08-secrets-management.md) · [CRIT](06-critical-operations.md) · [Модель безопасности](README.md)
 
