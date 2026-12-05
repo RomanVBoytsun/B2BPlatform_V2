@@ -39,9 +39,12 @@ jobs:
       - name: Render SVG and PNG
         run: |
           sudo apt-get update
-          sudo apt-get install -y plantuml graphviz fonts-dejavu
+          sudo apt-get install -y graphviz fonts-dejavu curl
+          curl --fail --location --retry 3 https://github.com/plantuml/plantuml/releases/download/v1.2026.10/plantuml.jar --output /tmp/plantuml.jar
+          test -s /tmp/plantuml.jar
+          java -jar /tmp/plantuml.jar --version
           set +e
-          find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tsvg
+          find c4-output -name '*.puml' -print0 | while IFS= read -r -d '' f; do java -jar /tmp/plantuml.jar -charset UTF-8 -tsvg "$f"; done
           svg_status=$?
           find c4-output -name '*.puml' -print0 | while IFS= read -r -d '' f; do java -jar /tmp/plantuml.jar -charset UTF-8 -tpng "$f"; done
           png_status=$?
