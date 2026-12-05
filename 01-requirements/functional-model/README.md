@@ -4,25 +4,25 @@
 
 ## Канонические документы
 
-- [Функциональная группировка 51 блока](../../02-architecture/02-domain-model/51-functional-grouping-and-coverage.md) — состав и границы функциональных блоков.
-- [Модульная функциональная архитектура](../../02-architecture/02-domain-model/52-modular-functional-architecture.md) — распределение функций по модулям.
-- [Матрица приоритетов P1–P4](../../02-architecture/02-domain-model/53-functional-priorities.md) — приоритеты реализации.
-- [Функциональный состав прототипа P1](../../02-architecture/02-domain-model/54-prototype-functional-scope.md) — ограниченный объём прототипа.
-- [Трассировка функциональных блоков к доменным областям](../../02-architecture/02-domain-model/56-functional-domain-traceability.md) — связь функциональной модели с DDD.
-- [Функциональная карта: прототип и полная версия](../../02-architecture/42-functional-coverage.md) — сравнение состава.
-- [Границы прототипа](../../02-architecture/02-domain-model/40-prototype-scope.md) — ограничения и допущения.
-- [Дорожная карта разработки прототипа](../../02-architecture/02-domain-model/55-prototype-development-roadmap.md) — последовательность реализации после проектирования.
+- [Функциональная группировка 51 блока](51-functional-grouping-and-coverage.md) — состав и границы функциональных блоков.
+- [Модульная функциональная архитектура](52-modular-functional-architecture.md) — распределение функций по модулям.
+- [Матрица приоритетов P1–P4](53-functional-priorities.md) — приоритеты реализации.
+- [Функциональный состав прототипа P1](54-prototype-functional-scope.md) — ограниченный объём прототипа.
+- [Трассировка функциональных блоков к доменным областям](56-functional-domain-traceability.md) — связь функциональной модели с DDD.
+- [Функциональная карта: прототип и полная версия](42-functional-coverage.md) — сравнение состава.
+- [Границы прототипа](40-prototype-scope.md) — ограничения и допущения.
+- [Дорожная карта разработки прототипа](55-prototype-development-roadmap.md) — последовательность реализации после проектирования.
 
 ## Детализация сквозных функций
 
-- [Договорная функциональность](../../02-architecture/02-domain-model/43-contract-management-coverage.md).
-- [Нумераторы](../../02-architecture/02-domain-model/44-numbering-management.md).
-- [Шаблоны документов](../../02-architecture/02-domain-model/45-document-template-management.md).
-- [Пользователи, роли и разрешения](../../02-architecture/02-domain-model/46-users-roles-permissions.md).
-- [Уведомления и чаты](../../02-architecture/02-domain-model/47-notifications-and-chat.md).
-- [Задачи, почта и календарь](../../02-architecture/02-domain-model/48-tasks-mail-calendar.md).
-- [Справочники и НСИ](../../02-architecture/02-domain-model/49-reference-data-management.md).
-- [Интеграции](../../02-architecture/02-domain-model/50-integration-management.md).
+- [Договорная функциональность](43-contract-management-coverage.md).
+- [Нумераторы](44-numbering-management.md).
+- [Шаблоны документов](45-document-template-management.md).
+- [Пользователи, роли и разрешения](46-users-roles-permissions.md).
+- [Уведомления и чаты](47-notifications-and-chat.md).
+- [Задачи, почта и календарь](48-tasks-mail-calendar.md).
+- [Справочники и НСИ](49-reference-data-management.md).
+- [Интеграции](50-integration-management.md).
 
 ## Правила использования
 
