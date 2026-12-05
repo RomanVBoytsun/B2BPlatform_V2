@@ -39,6 +39,40 @@
 | Financial Settlement | Начисления и расчётные основания | Отдельно от оплаты и титула |
 | Contractor Directory | Локальные карточки контрагентов | Не является глобальным реестром организаций |
 
+### Реестр доменных областей DP-01–DP-27
+
+| DP | Область | Контур / область применения | Ответственность |
+|---|---|---|---|
+| DP-01 | Identity & Employment | Control Plane | Person, Account, Employment и идентичность пользователя |
+| DP-02 | Authority & Access | Control Plane | Полномочия, Permission, Grant и проверка доступа |
+| DP-03 | Organization Registry | Control Plane | Глобальная идентичность и сопоставление организаций |
+| DP-04 | Joining Contracts | Control Plane | Юридическое основание присоединения и жизненный цикл CT-001 |
+| DP-05 | Tenant Lifecycle | Control Plane | Создание, активация, приостановка, миграция и прекращение тенанта |
+| DP-06 | Contract Access | Control Plane / Tenant Business | Договорное основание и индивидуальные права доступа |
+| DP-07 | Cross-Tenant Access | Control Plane / Tenant Business | Ограниченный гостевой доступ между тенантами |
+| DP-08 | Contractor Directory | Owner Business / Tenant Business | Локальные карточки контрагентов |
+| DP-09 | Contract Management | Owner Business / Tenant Business | Хозяйственные договоры, версии и договорные условия |
+| DP-10 | Service Fulfilment | Owner Business / Tenant Business | Обязательства, задания и подтверждённые результаты услуг |
+| DP-11 | SLA Management | Owner Business / Tenant Business | Сроки, показатели и правила SLA |
+| DP-12 | Service Acceptance | Owner Business / Tenant Business | Проверка и принятие результатов исполнения |
+| DP-13 | Financial Settlement | Owner Business / Tenant Business | Хозяйственные начисления и расчётные основания |
+| DP-14 | Wagon Identity | Tenant Business | Идентичность вагона и сопоставление внешних идентификаторов |
+| DP-15 | Asset Rights | Tenant Business | Собственность, пользование, распоряжение и обременения |
+| DP-16 | Wagon Availability | Tenant Business | Доступность, совместимость интервалов и резервирование |
+| DP-17 | Transport Operations | Tenant Business | Перевозочные заказы, поручения и факты перевозки |
+| DP-18 | Wagon Maintenance | Tenant Business | Ремонтные и обслуживающие факты |
+| DP-19 | Fleet Transactions | Tenant Business | Предоставление, передача/возврат, аренда, лизинг и продажа |
+| DP-20 | Yard Operations | Tenant Business | Вместимость площадок, размещение и освобождение |
+| DP-21 | Scrap & Disposal | Tenant Business | Разделка, образование и выбытие лома |
+| DP-22 | 1C Support Specialization | Owner Business | Специализированные обязательства сопровождения продуктов 1С |
+| DP-23 | Document Signing | Shared capability | Подписание и доказательства подписи |
+| DP-24 | Approval Workflow | Shared capability | Внутреннее согласование и решения по версии объекта |
+| DP-25 | Critical Operations Management | Shared capability | Координация критических операций и независимые подтверждения |
+| DP-26 | Independent Audit | Cross / Independent | Авторитетные доказательства действий и изменений |
+| DP-27 | External Integration / Observability | Infrastructure | Адаптация внешних фактов и техническая телеметрия как раздельные способности |
+
+Наличие паспорта DP не означает, что соответствующая область уже утверждена как отдельный Bounded Context, микросервис или физическое хранилище. Формальные границы и отношения подтверждаются инвариантами, владением фактами и направленными контрактами.
+
 ### Специализация вагонного парка Tenant Business
 
 | Область | Ответственность |
