@@ -218,5 +218,5 @@ CORE-04 должен подтвердить:
 - [Separation of Duties SOD-01–SOD-12](../../../../../../02-architecture/07-security-model/05-separation-of-duties.md).
 - [Critical Operations CRIT-01–CRIT-19](../../../../../../02-architecture/07-security-model/06-critical-operations.md).
 - [Independent Audit AUD-01–AUD-25](../../../../../../02-architecture/07-security-model/12-independent-audit.md).
-- [Модульная функциональная архитектура](../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
-- [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
