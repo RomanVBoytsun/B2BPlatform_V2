@@ -30,14 +30,17 @@
 | SLA Management | Owner Business / Tenant Business | Сроки, приоритеты, измерение и последствия нарушения SLA | Кандидат |
 | Service Acceptance | Owner Business / Tenant Business | Проверка и принятие результатов исполнения | Кандидат |
 | Financial Settlement | Owner Business / Tenant Business | Начисления, расчётные основания и финансовые документы | Кандидат; не смешивать с коммерцией платформы |
-| Wagon Identity | Tenant Business | Стабильная внутренняя идентичность вагона и сопоставление внешних идентификаторов | Кандидат; авторитетный источник и scope открыты |\n| Asset Rights | Tenant Business | Собственность, владение, право пользования/распоряжения и обременения | Кандидат; источники доказательств и юридический scope открыты |\n| Wagon Availability | Tenant Business | Совместимость интервалов, резервирование и назначение вагона | Кандидат; authority scope и межтенантные гарантии открыты |
+| Wagon Identity | Tenant Business | Стабильная внутренняя идентичность вагона и сопоставление внешних идентификаторов | Кандидат; авторитетный источник и scope открыты |
+| Asset Rights | Tenant Business | Собственность, владение, право пользования/распоряжения и обременения | Кандидат; источники доказательств и юридический scope открыты |
+| Wagon Availability | Tenant Business | Совместимость интервалов, резервирование и назначение вагона | Кандидат; authority scope и межтенантные гарантии открыты |
 | Transport Operations | Tenant Business | Заказы, поручения и факты перевозочного процесса | Кандидат |
 | Wagon Maintenance | Tenant Business | Ремонт, очистка, дефектация, дополнительные работы и приёмка | Кандидат |
 | Fleet Transactions | Tenant Business | Лизинг, аренда, купля-продажа и передача/возврат | Кандидат |
 | Yard Operations | Tenant Business | Отстой, размещение и освобождение | Кандидат |
 | Scrap & Disposal | Tenant Business | Образование лома, продажа, утилизация и разделка | Кандидат |
 | 1C Support Specialization | Owner Business | Объекты сопровождения, лицензии, обновления и специализированные обязательства CT-015 | Кандидат |
-| Document Signing | Shared Capabilities | Юридическое подписание и доказательства подписи | Функциональная область; BC не утверждён |\n| Approval Workflow | Shared Capabilities | Внутреннее согласование и решение об утверждении | Функциональная область; BC не утверждён |
+| Document Signing | Shared Capabilities | Юридическое подписание и доказательства подписи | Функциональная область; BC не утверждён |
+| Approval Workflow | Shared Capabilities | Внутреннее согласование и решение об утверждении | Функциональная область; BC не утверждён |
 | Critical Operations Management | Shared Capabilities | Координация критических операций, разделение обязанностей и подтверждения | Функциональная область; BC не утверждён |
 | Independent Audit | Shared Capabilities | Авторитетная фиксация действий и доказательств аудита | Функциональная область; не объединять с телеметрией |
 | Observability / External Integration | Infrastructure | Телеметрия и адаптеры внешних систем | Инфраструктурные способности; не хозяйственные BC |
