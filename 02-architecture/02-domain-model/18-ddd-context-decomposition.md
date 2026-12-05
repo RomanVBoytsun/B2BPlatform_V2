@@ -30,7 +30,7 @@
 |---|---|---|
 | CT-001 | Joining Contracts | Юридический факт присоединения; provision — Tenant Lifecycle |
 | CT-002/003 | Transport Operations | Заказ, поручение, участок, транспортный факт |
-| CT-012 | Wagon Availability / Transport Operations | Назначение, предоставление, освобождение |
+| CT-012 | Wagon Availability / Fleet Transactions | DP-16: проверка совместимости и резервирование; DP-19: заказ предоставления, факт передачи/предоставления и освобождения |
 | CT-004/008 | Wagon Maintenance | Ремонтное посещение, обработка, доказательство качества |
 | CT-006/007/013/009 | Fleet Transactions / Asset Rights | Передача, график, аренда, титул и право распоряжения |
 | CT-005 | Yard Operations | Вместимость, размещение и освобождение |
@@ -48,7 +48,7 @@
 | Contract Management | SLA / Acceptance / Finance | Версии соответствующих условий | IC-02/05/07 как ориентир |
 | Service Fulfilment | SLA / Acceptance | Факты исполнения и доказательства результата | IC-03/04 как ориентир |
 | Service Acceptance | Financial Settlement | Принятый расчётный объём | IC-06; отдельные основания авансов открыты |
-| Asset Rights / Wagon Availability | Fleet / Transport / Maintenance / Yard | Право распоряжения, совместимость интервалов | Кандидат, источники и атомарность открыты |
+| Asset Rights / Wagon Availability | Fleet Transactions / Transport / Maintenance / Yard | Право распоряжения, совместимость интервалов и факты транзакции/передачи | Кандидат; источники, атомарность и границы команд открыты |
 | Внешние источники | Профильные области | Подтверждённые факты с происхождением | ACL, сверка и актуальность; протоколы открыты |
 
 ## 4. Открытые вопросы и критерии
