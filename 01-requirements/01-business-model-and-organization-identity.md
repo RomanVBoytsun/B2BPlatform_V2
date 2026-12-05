@@ -64,7 +64,7 @@ P1 — прототип, не предназначенный для реальн
 
 Карточка контрагента редактируется только в том тенанте, которому она принадлежит. Значимые юридические параметры организации не могут вручную изменяться другой организацией или Владельцем, даже при наличии административных прав. Автоматическая актуализация значимых параметров и история таких изменений отнесены к P2.
 
-Пилотная конфигурация для проверки ядра приведена в [границах прототипа](../02-architecture/02-domain-model/40-prototype-scope.md) и [топологии CORE-02](../05-technical-specification/02-functional-specifications/functional-management/03-functional-blocks/core/02-organization-management/pilot-topology.md).
+Пилотная конфигурация для проверки ядра приведена в [границах прототипа](functional-model/40-prototype-scope.md) и [топологии CORE-02](../05-technical-specification/02-functional-specifications/functional-management/03-functional-blocks/core/02-organization-management/pilot-topology.md).
 
 ### Дополнительные правила P1 для CORE-02
 
