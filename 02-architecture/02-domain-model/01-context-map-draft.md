@@ -24,7 +24,7 @@
 | Tenant Lifecycle | Control Plane | Provisioning, активация, приостановка, возобновление, миграция, прекращение и восстановление тенанта | Кандидат |
 | Contract Access | Control Plane / Tenant Business | Максимальная область договорного доступа и индивидуальные Grant | Кандидат; центральные и локальные обязанности разделяются |
 | Cross-Tenant Access | Control Plane / Tenant Business | Гостевой доступ к конкретному тенанту по заявке и ограниченному разрешению | Кандидат |
-| Contractor Directory | Tenant Business | Локальные карточки контрагентов, профиль и внутренние метаданные | Кандидат |
+| Contractor Directory | Owner Business / Tenant Business | Локальные карточки контрагентов и внутренние метаданные в соответствующем контуре; не глобальная идентичность | Кандидат; отдельные экземпляры по контурам |
 | Contract Management | Owner Business / Tenant Business | Хозяйственные договоры, версии, позиции, документы и договорные условия | Кандидатные раздельные экземпляры по контурам |
 | Service Fulfilment | Owner Business / Tenant Business | Обязательства, задания, исполнение и результаты услуг | Кандидатные раздельные экземпляры |
 | SLA Management | Owner Business / Tenant Business | Сроки, приоритеты, измерение и последствия нарушения SLA | Кандидат |
