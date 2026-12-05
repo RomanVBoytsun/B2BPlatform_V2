@@ -1,6 +1,6 @@
 # EV-01–15 — формирование доказательной базы
 
-**Статус:** Accepted (Согласовано), 03.12.2026. База 9c7d48d10b72b7975ff9ca414087ee78016ef774. [60 критериев RV](36-rv-acceptance-criteria.md).
+План EV определяет требуемые доказательства для проверки критериев RV. [60 критериев RV](36-rv-acceptance-criteria.md).
 
 ![Процесс EV](../diagrams/ev-evidence-workflow.svg)
 
