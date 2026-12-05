@@ -1,65 +1,54 @@
 {
   "id": "TD-12",
   "status": "Open (Открыто)",
-  "detail_status": "Ready for Review (Готово к рассмотрению)",
   "topics": [
     {
       "id": "DD-T01",
       "title": "Концептуальная доменная модель",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T02",
       "title": "Bounded Context и границы ответственности",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T03",
       "title": "Агрегаты и транзакционные инварианты",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T04",
       "title": "Владение данными и доказательствами",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T05",
       "title": "Доменные команды, события и проекции",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T06",
       "title": "Context Map и межконтекстные зависимости",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T07",
       "title": "ACL и Published Language",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T08",
       "title": "Критерии выделения сервисных границ",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     },
     {
       "id": "DD-T09",
       "title": "Полнота DDD-паспорта и техническая приёмка",
-      "status": "Approved (Согласовано)",
       "verification_status": "Not Run (Не выполнено)"
     }
   ],
   "domain_model": {
-    "status": "Approved (Согласовано)",
     "areas": [
       {
         "name": "Joining Contract",
@@ -172,10 +161,8 @@
     ],
     "scope": "Концептуальные области и процессы, не утверждённые агрегаты, Bounded Context или микросервисы. Статус Пользователя учитывается независимо. Канонический CT-001 сохраняется единственным источником правил, DDD-паспорт Draft (Черновик)."
   },
-  "next_package": "Заключительный комплексный аудит CT-001: синхронизация TD, трассируемость, MD/JSON/SVG, ADR/PoC, CI и итоговое заключение",
   "verification_status": "Not Run (Не выполнено)",
   "context_boundaries": {
-    "status": "Approved (Согласовано)",
     "checks": [
       {
         "id": "DD-B01",
@@ -238,7 +225,6 @@
       "JC-368",
       "JC-491–JC-497",
       "JC-502–JC-510",
-      "AUD-23",
       "TD-01",
       "TD-02",
       "TD-05",
@@ -248,7 +234,6 @@
     "verification_status": "Not Run (Не выполнено)"
   },
   "aggregate_invariants": {
-    "status": "Approved (Согласовано)",
     "checks": [
       {
         "id": "DD-A01",
@@ -348,7 +333,6 @@
     "verification_status": "Not Run (Не выполнено)"
   },
   "data_ownership": {
-    "status": "Approved (Согласовано)",
     "checks": [
       {
         "id": "DD-O01",
@@ -505,7 +489,6 @@
       "JC-429",
       "JC-457",
       "JC-502–JC-503",
-      "AUD-23",
       "TD-01",
       "TD-02",
       "TD-07",
@@ -515,7 +498,6 @@
     "verification_status": "Not Run (Не выполнено)"
   },
   "commands_events_projections": {
-    "status": "Approved (Согласовано)",
     "checks": [
       {
         "id": "DD-E01",
@@ -607,7 +589,6 @@
     "verification_status": "Not Run (Не выполнено)"
   },
   "context_map": {
-    "status": "Approved (Согласовано)",
     "checks": [
       {
         "id": "DD-M01",
@@ -718,7 +699,6 @@
       "JC-459",
       "JC-495–JC-497",
       "JC-502–JC-510",
-      "AUD-23",
       "TD-08",
       "TD-11"
     ],
@@ -726,7 +706,6 @@
     "verification_status": "Not Run (Не выполнено)"
   },
   "acl_published_language": {
-    "status": "Approved (Согласовано)",
     "checks": [
       {
         "id": "DD-L01",
@@ -836,14 +815,12 @@
       "JC-447–JC-450",
       "JC-454–JC-455",
       "JC-505–JC-509",
-      "TD-11",
-      "AUD-23"
+      "TD-11"
     ],
     "scope": "Предварительная оценка применимости Published Language и ACL. ACL при необходимости преобразования несовместимых моделей; Published Language и ACL допускают совместное применение. Не утверждаются обязательность механизма для всех контрактов, конкретные схемы, владельцы, формальные отношения, адаптеры или физические сервисы.",
     "verification_status": "Not Run (Не выполнено)"
   },
   "service_boundary": {
-    "status": "Approved (Согласовано)",
     "checks": [
       {
         "id": "DD-S01",
@@ -956,7 +933,6 @@
       "JC-499–JC-510",
       "DD-R03",
       "DD-R04",
-      "AUD-23",
       "TD-03",
       "TD-10",
       "TD-11"
@@ -965,7 +941,6 @@
     "verification_status": "Not Run (Не выполнено)"
   },
   "acceptance": {
-    "status": "Approved (Согласовано)",
     "ddd_areas": [
       {
         "number": 1,
@@ -1233,13 +1208,5 @@
         "status": "Not Confirmed (Не подтверждено)"
       }
     ]
-  },
-  "documentation_assessment": {
-    "status": "Ready for Review (Готово к рассмотрению)",
-    "topics_approved": 9,
-    "acceptance_references": 110,
-    "verification_status": "Not Run (Не выполнено)",
-    "ci": "Not Confirmed (Не подтверждено)",
-    "visual_review": "Not Confirmed (Не подтверждено)"
   }
 }
