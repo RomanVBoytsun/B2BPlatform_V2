@@ -1,4 +1,4 @@
-workspace "B2BPlatform_V2" "Draft v0.2; CD-01–15 accepted as design direction; architecture gate open" {
+workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Production; C4 L1-L2 remain draft pending DDD and validation" {
     model {
         owner = person "Сотрудник Владельца" "Управление платформой, СТП, аудит; собственные ИТ-услуги по отдельным полномочиям"
         user = person "Сотрудник Пользователя" "Работа в собственном тенанте"
