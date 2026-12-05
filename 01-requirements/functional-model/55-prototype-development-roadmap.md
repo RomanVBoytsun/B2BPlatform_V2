@@ -6,12 +6,12 @@
 
 ## Исходные артефакты
 
-- [Границы прототипа P1](../../02-architecture/02-domain-model/40-prototype-scope.md).
-- [Модульная функциональная архитектура — 51 блок](../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
+- [Границы прототипа P1](40-prototype-scope.md).
+- [Модульная функциональная архитектура — 51 блок](52-modular-functional-architecture.md).
 - [Приоритеты P1–P4](53-functional-priorities.md).
 - [Функциональный состав прототипа P1](54-prototype-functional-scope.md).
 - [Технический проект прототипа](../../02-architecture/41-prototype-technical-design.md).
-- [Функциональная карта Prototype / Full Version](../../02-architecture/42-functional-coverage.md).
+- [Функциональная карта Prototype / Full Version](42-functional-coverage.md).
 - [Методика тестирования и критерии приёмки](../04-design-validation-and-acceptance.md).
 
 ## Границы P1
