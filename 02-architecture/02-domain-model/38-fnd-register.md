@@ -1,6 +1,6 @@
 # Практическое исполнение EV и реестр FND
 
-**Статус:** Accepted (Согласовано), 03.12.2026. [План EV](37-ev-evidence-plan.md).
+Реестр FND содержит выявленные несоответствия и их связь с планом доказательств [EV](37-ev-evidence-plan.md).
 
 ![Жизненный цикл FND](../diagrams/fnd-resolution-workflow.svg)
 
