@@ -3,7 +3,7 @@ import json
 import re
 
 def audit_md_json(root):
-    domain = root / "02-architecture/02-domain-model/joining-contract-traceability"
+    domain = root / "03-architecture/02-domain-model/joining-contract-traceability"
     paths = sorted(domain.glob("*.json")) + [root / "08-development/02-proof-of-concept/poc-audit.json"]
     errors, results = [], []
     def walk(x):
