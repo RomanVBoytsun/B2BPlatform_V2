@@ -195,6 +195,13 @@ def main():
             print("Traceability SVG registry error:",error)
     if "links" in report:
         print("Local links:",report["links"]["local_links"],"errors:",len(report["links"]["errors"]),"warnings:",len(report["links"]["warnings"]))
+        if report["links"]["errors"]:
+            from collections import Counter
+            by_area = Counter(x["file"].split("/", 1)[0] for x in report["links"]["errors"])
+            by_type = Counter(x["error"] for x in report["links"]["errors"])
+            print("Link errors by top-level area:", json.dumps(by_area.most_common(20), ensure_ascii=False))
+            print("Link errors by type:", json.dumps(by_type.most_common(20), ensure_ascii=False))
+            print("First 40 link errors:", json.dumps(report["links"]["errors"][:40], ensure_ascii=False))
     if "navigation" in report:
         nav=report["navigation"]
         print("Navigation:",json.dumps({k:v for k,v in nav.items() if k != "graph"},ensure_ascii=False))
