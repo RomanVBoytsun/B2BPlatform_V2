@@ -302,9 +302,9 @@ P1 — функциональный состав и правила опреде�
 ## 11. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Модульная функциональная архитектура](../../../../../../02-architecture/02-domain-model/52-modular-functional-architecture.md).
-- [Матрица приоритетов P1–P4](../../../../../../02-architecture/02-domain-model/53-functional-priorities.md).
-- [Функциональный состав прототипа P1](../../../../../../02-architecture/02-domain-model/54-prototype-functional-scope.md).
+- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
+- [Матрица приоритетов P1–P4](../../../../../../01-requirements/functional-model/53-functional-priorities.md).
+- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
 - [Договор присоединения CT-001](../../../../../../02-architecture/02-domain-model/05-joining-contract.md).
 - [Паспорт CORE-07 — управление тенантами](../07-tenant-management/README.md).
 - [Паспорт CORE-10 — учёт пользователей и использования](../10-platform-user-usage/README.md).
