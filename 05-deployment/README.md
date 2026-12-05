@@ -1,6 +1,6 @@
 # Модель развёртывания
 
-Описание Prototype и Production, включая C4 Deployment, на основании [архитектуры](../02-architecture/README.md), [технологического стека](../03-technology-stack/README.md) и [требований](../01-requirements/README.md). Исторические решения автоматически не наследуются.
+Описание Prototype и Production, включая C4 Deployment, на основании [архитектуры](../03-architecture/README.md), [технологического стека](../04-technology-stack/README.md) и [требований](../02-functional-requirements/README.md). Исторические решения автоматически не наследуются.
 
 ## Содержание
 
@@ -16,4 +16,4 @@
 
 [Вернуться в оглавление](../README.md)
 
-[Развёртывание прототипа — TD-P06](../02-architecture/41-prototype-technical-design.md) согласовано на уровне эскиза; параметры стенда предварительные.
+[Развёртывание прототипа — TD-P06](../03-architecture/41-prototype-technical-design.md) согласовано на уровне эскиза; параметры стенда предварительные.
