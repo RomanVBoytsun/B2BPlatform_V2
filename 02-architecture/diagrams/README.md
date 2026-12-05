@@ -44,7 +44,7 @@
 - [contract-signing-methods.svg](contract-signing-methods.svg) — концептуальная иллюстрация; не C4.
 - [contract-signing-workflow-draft.svg](contract-signing-workflow-draft.svg) — концептуальный вариант процесса.
 - [signing-policy.svg](signing-policy.svg) — концептуальная иллюстрация; не C4.
-- [signature-evidence-draft.svg](signature-evidence-draft.svg) — Draft, не согласованная детализация.
+- [signature-evidence-draft.svg](signature-evidence-draft.svg) — концептуальная схема доказательств подписи.
 - [root-authority.svg](root-authority.svg) — концептуальная иллюстрация; не C4.
 - [iad-delegation-example.svg](iad-delegation-example.svg) — концептуальная иллюстрация; не C4.
 - [owner-minimum-staff.svg](owner-minimum-staff.svg) — концептуальная иллюстрация; не C4.
