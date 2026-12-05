@@ -84,7 +84,7 @@ Owner Business размещается в отдельной логической
 
 [Способы подписания договоров](06-contract-signing.md) — согласованная матрица применимости SM-01–SM-03.
 
-[CT-014 — договор ИТ-аутсорсинга](07-it-outsourcing-contract.md) — IT-01–84 и IT-DDD-01–60 Accepted (Согласовано) на концептуальном уровне; [комплексный аудит](contexts/it-outsourcing/audit.md) начат.
+[CT-014 — договор ИТ-аутсорсинга](07-it-outsourcing-contract.md) — IT-01–84 и IT-DDD-01–60 Accepted (Согласовано) на концептуальном уровне; [комплексный аудит](contexts/it-outsourcing/README.md) начат.
 
 [CT-015 — договор сопровождения продуктов на платформе 1С](08-onec-support-contract.md) — 1C-01–16 и 45 правил детализации Accepted (Согласовано); аудит открыт.
 
