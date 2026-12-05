@@ -1,6 +1,6 @@
 # Договоры ремонта и обслуживания — CT-004 / CT-008
 
-**Статус:** Accepted (Согласовано), WR-01–15, WC-01–15, MW-01–04, 02.12.2026. [Стандарт](contract-development-standard.md) · [Реестр](02-contract-types.md) · [Перевозочная группа](10-transport-contract-group.md)
+**Статус:** Accepted (Согласовано), WR-01–15, WC-01–15, MW-01–04. [Стандарт](contract-development-standard.md) · [Реестр](02-contract-types.md) · [Перевозочная группа](10-transport-contract-group.md)
 
 ![Ремонт и очистка вагонов — границы ответственности](../diagrams/wagon-maintenance-contract-group.svg)
 
