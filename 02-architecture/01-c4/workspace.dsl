@@ -29,7 +29,7 @@ workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Product
             ownerBusinessDb = container "Owner Business DB" "CT-014/015, Block 51 commercial data, локальные контрагенты и Entitlement; отдельная логическая БД" "PostgreSQL logical DB" {
                 tags "Database"
             }
-            iamDb = container "IAM DB" "Служебное хранилище IAM" "Logical DB" {
+            iamDb = container "IAM DB" "Служебное хранилище IAM" "PostgreSQL logical DB" {
                 tags "Database"
             }
             tenantA = container "Tenant A DB" "Данные тенанта A" "PostgreSQL logical DB" {
