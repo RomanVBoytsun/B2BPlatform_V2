@@ -15,10 +15,12 @@
 
 ## Сводные материалы
 
+Функциональный состав и приоритеты ведутся в [разделе 02 «Функциональные требования»](../01-requirements/functional-model/README.md).
+
+
 - [Обзор архитектуры](01-architecture-overview.md).
 - [Гранулярность сервисов](service-granularity.md).
 - [Технический проект прототипа](41-prototype-technical-design.md).
-- [Функциональная карта прототипа и полной версии](42-functional-coverage.md).
 - [Графические схемы](diagrams/README.md).
 
 ## Границы ответственности
