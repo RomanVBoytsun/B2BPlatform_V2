@@ -116,6 +116,6 @@ Requested → PendingApproval → Approved → Active → Revoking → Closed �
 
 ## Открытые вопросы
 
-Продукты, хранение credentials, TTL, альтернативная идентификация и подтверждение C3, физическая топология, реализация scope на ОС/гипервизоре, проверка отзыва и восстановления. Прикладные ограничения не доказывают защищённость от инфраструктурных привилегий. [Compromise Recovery — REC-01–REC-20](14-compromise-recovery.md) согласован; следующий вопрос — Threat Model.
+Открыты: продукты, хранение credentials, TTL, альтернативная идентификация и подтверждение C3, физическая топология, реализация scope на ОС/гипервизоре, проверка отзыва и восстановления. Прикладные ограничения не доказывают защищённость от инфраструктурных привилегий. Связанная модель: [Compromise Recovery — REC-01–REC-20](14-compromise-recovery.md) и [Threat Model — TM-01–TM-20](15-threat-model.md).
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [CRIT](06-critical-operations.md) · [Independent Audit](12-independent-audit.md) · [Secrets Management](08-secrets-management.md) · [Bootstrap](04-authority-bootstrap.md) · [Модель безопасности](README.md)
