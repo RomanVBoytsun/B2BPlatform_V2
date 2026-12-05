@@ -2,11 +2,11 @@ name: C4 validation and export
 on:
   push:
     paths:
-      - '02-architecture/01-c4/**'
+      - '03-architecture/01-c4/**'
       - '.github/workflows/c4.yml'
   pull_request:
     paths:
-      - '02-architecture/01-c4/**'
+      - '03-architecture/01-c4/**'
       - '.github/workflows/c4.yml'
   workflow_dispatch:
 permissions:
@@ -20,8 +20,8 @@ jobs:
         run: |
           mkdir -p c4-output
           chmod a+rwx c4-output
-          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr validate -workspace 02-architecture/01-c4/workspace.dsl
-          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr export -workspace 02-architecture/01-c4/workspace.dsl -format plantuml -output c4-output
+          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr validate -workspace 03-architecture/01-c4/workspace.dsl
+          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr export -workspace 03-architecture/01-c4/workspace.dsl -format plantuml -output c4-output
       - name: Render SVG and PNG
         run: |
           sudo apt-get update

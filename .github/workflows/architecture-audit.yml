@@ -21,10 +21,10 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate architecture artifacts
-        run: python 02-architecture/verify_architecture.py --report architecture-audit.json
+        run: python 03-architecture/verify_architecture.py --report architecture-audit.json
       - name: Validate EV structure
         if: always()
-        run: python 02-architecture/02-domain-model/verify_ev_structure.py --report ev-structure.json
+        run: python 03-architecture/02-domain-model/verify_ev_structure.py --report ev-structure.json
       - name: Preserve EV structural evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -56,7 +56,7 @@ jobs:
           sudo apt-get install -y libcairo2 fonts-dejavu
           python -m pip install CairoSVG==2.7.1
       - name: Render traceability SVGs
-        run: python 02-architecture/02-domain-model/render_traceability_ci.py --output traceability-render
+        run: python 03-architecture/02-domain-model/render_traceability_ci.py --output traceability-render
       - name: Preserve PNG and rendering evidence
         if: always()
         uses: actions/upload-artifact@v4
