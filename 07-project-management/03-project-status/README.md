@@ -33,7 +33,7 @@
 - Логические контуры: Control Plane, Owner Business и Tenant Business.
 - Отдельные Bounded Context: Identity & Employment и Authority & Access.
 - Остальные доменные области DP-01–27 — кандидаты, а не автоматически утверждённые BC или микросервисы.
-- Стратегическая доменная модель сведена в [Strategic DDD](../../02-architecture/02-domain-model/strategic-ddd.md).
+- Стратегическая доменная модель сведена в [Strategic DDD](../../02-architecture/02-domain-model/strategic-ddd.md); добавлен полный реестр DP-01–DP-27 с контурами и ответственностью.
 - C4, модели данных, безопасности, интеграций и развёртывания требуют согласованной проверки между собой.
 
 ## Открытые вопросы и ограничения
